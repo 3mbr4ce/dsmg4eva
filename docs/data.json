@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795908268684,
+ "generatedAt": 1795910052702,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -7356,10 +7356,10 @@
    "surname": "Crownrend",
    "fullName": "Xerxes Crownrend",
    "level": 59,
-   "experience": 15846,
+   "experience": 207585,
    "xpToLevel": 209800,
-   "xpPct": 7.55,
-   "levelProgress": 59.08,
+   "xpPct": 98.94,
+   "levelProgress": 59.99,
    "className": "Warrior",
    "classId": 1,
    "race": "Night Elf",
@@ -7368,7 +7368,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795878208000,
+   "lastLogin": 1795909999000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7442,7 +7442,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 75 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7531,7 +7531,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7610,7 +7610,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 113 / 115",
+      "dur": "Durability 98 / 115",
       "sell": 5197,
       "desc": ""
      }
@@ -7706,7 +7706,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 14982,
       "desc": ""
      }
@@ -7742,7 +7742,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 8769,
       "desc": ""
      }
@@ -7783,7 +7783,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 7270,
       "desc": ""
      }
@@ -7829,7 +7829,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 25538,
       "desc": "",
       "set": {
@@ -7912,7 +7912,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 48 / 55",
       "sell": 7650,
       "desc": ""
      }
@@ -8075,7 +8075,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 75 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -8131,7 +8131,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 71 / 100",
       "sell": 25698,
       "desc": ""
      }
@@ -8202,7 +8202,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 299,
+      "skill": 300,
       "max": 300,
       "recipes": 14
      },
@@ -8300,7 +8300,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.34,
+     "v": 14.5,
      "p": 1
     },
     {
@@ -8318,19 +8318,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.99,
+     "v": 10.19,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.56,
+     "v": 5.76,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 10.56,
+     "v": 10.76,
      "p": 1
     },
     {
@@ -8353,42 +8353,42 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 2860,
+      "v": 2897,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 1237,
+      "v": 1312,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9925,
+      "v": 9962,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5061,
+      "v": 5098,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 830,
+      "v": 855,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 5552,
+      "v": 5577,
       "max": 6000,
       "tier": 4
      }
@@ -8408,7 +8408,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 1061
+   "questsDone": 1082
   },
   {
    "friend": "Ash",
