@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795900323433,
+ "generatedAt": 1795902828866,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795821514000,
+   "lastLogin": 1795901997000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -308,15 +308,15 @@
     {
      "slot": "TABARD",
      "slotName": "Tabard",
-     "itemId": 5976,
-     "name": "Guild Tabard",
+     "itemId": 272449,
+     "name": "Scout's Tabard",
      "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TABARD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135026.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134473.jpg",
      "tt": {
-      "bind": "",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Tabard",
       "sub": "Miscellaneous",
@@ -603,27 +603,27 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 10720,
-     "name": "Gnomish Net-o-Matic Projector",
-     "quality": "COMMON",
+     "itemId": 274444,
+     "name": "Greater Insignia of the Horde",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134325.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133453.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Captures the target in a net for 10 sec.  The net has a lot of hooks however and sometimes gets caught in the user's clothing when fired...... (10 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 750,
+      "sell": 3750,
       "desc": ""
      }
     },
@@ -662,7 +662,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -708,7 +710,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison III (105 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -785,7 +789,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1184,
+    "hk": 1205,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -950,7 +954,7 @@
    "title": "Grunt Sir",
    "titleCount": 1,
    "reputations": {
-    "total": 15,
+    "total": 17,
     "top": [
      {
       "name": "Undercity",
@@ -1041,12 +1045,18 @@
      39.47,
      0,
      1184
+    ],
+    [
+     1795902828865,
+     39.47,
+     0,
+     1205
     ]
    ],
    "weekly": {
     "levels": 1.24,
     "ilvl": -30.78,
-    "hk": 400,
+    "hk": 421,
     "rank": 1
    },
    "ding60At": null
