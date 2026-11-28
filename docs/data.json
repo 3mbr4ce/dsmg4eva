@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795904648819,
+ "generatedAt": 1795908268684,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -2877,11 +2877,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 47,
-   "experience": 128057,
-   "xpToLevel": 129100,
-   "xpPct": 99.19,
-   "levelProgress": 47.99,
+   "level": 48,
+   "experience": 131803,
+   "xpToLevel": 135100,
+   "xpPct": 97.56,
+   "levelProgress": 48.98,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2890,7 +2890,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1795894192000,
+   "lastLogin": 1795908145000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2924,7 +2924,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -3001,7 +3001,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 4811,
       "desc": ""
      }
@@ -3119,7 +3119,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3193,7 +3193,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 4303,
       "desc": ""
      }
@@ -3231,7 +3231,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 56 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 6538,
       "desc": ""
      }
@@ -3269,7 +3269,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3318,13 +3318,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 6414,
-     "name": "Seal of Sylvanas",
+     "itemId": 18585,
+     "name": "Band of Allegiance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -3333,21 +3333,21 @@
       "armor": "",
       "stats": [
        {
-        "s": "+8 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Attack Power",
+        "s": "+4 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 1960,
+      "sell": 14853,
       "desc": ""
      }
     },
@@ -3440,7 +3440,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16235,
       "desc": "",
       "weapon": {
@@ -3492,14 +3492,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 29
+      "points": 30
      },
      {
       "name": "Restoration",
       "points": 5
      }
     ],
-    "split": "4/29/5",
+    "split": "4/30/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3508,11 +3508,11 @@
       "name": "Leatherworking",
       "skill": 231,
       "max": 300,
-      "recipes": 104
+      "recipes": 107
      },
      {
       "name": "Skinning",
-      "skill": 295,
+      "skill": 296,
       "max": 300,
       "recipes": 2
      }
@@ -3521,7 +3521,7 @@
      {
       "name": "Cooking",
       "skill": 225,
-      "max": 225,
+      "max": 300,
       "recipes": 40
      },
      {
@@ -3532,9 +3532,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 185,
+      "skill": 213,
       "max": 225,
-      "recipes": 14
+      "recipes": 15
      }
     ]
    },
@@ -3549,17 +3549,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2055
+     "v": 2064
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2103
+     "v": 2137
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 150
+     "v": 160
     },
     {
      "k": "agility",
@@ -3569,17 +3569,17 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 146
+     "v": 143
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 80
+     "v": 81
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 103
+     "v": 105
     },
     {
      "k": "armor",
@@ -3589,12 +3589,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 502
+     "v": 519
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 48
+     "v": 42
     },
     {
      "k": "spell_power",
@@ -3604,7 +3604,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.3,
+     "v": 11.17,
      "p": 1
     },
     {
@@ -3616,25 +3616,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.08,
+     "v": 9.07,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.14,
+     "v": 10.01,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.76,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.8,
+     "v": 4.76,
      "p": 1
     },
     {
@@ -3656,43 +3656,43 @@
     "top": [
      {
       "name": "Orgrimmar",
-      "standing": "Honored",
-      "v": 11321,
-      "max": 12000,
-      "tier": 5
+      "standing": "Revered",
+      "v": 32,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 5486,
+      "v": 5878,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 4233,
+      "v": 4697,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 312,
+      "v": 573,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 3767,
+      "v": 4757,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2770,
+      "v": 4707,
       "max": 6000,
       "tier": 4
      }
@@ -3712,7 +3712,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 643,
+   "questsDone": 681,
    "history": [
     [
      1795570780222,
@@ -3785,10 +3785,16 @@
      47.99,
      0,
      3
+    ],
+    [
+     1795908268684,
+     48.98,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 3.74,
+    "levels": 4.73,
     "ilvl": -35.18,
     "hk": 2,
     "rank": 0
@@ -3817,7 +3823,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795904372000,
+   "lastLogin": 1795908215000,
    "apiItemLevel": 0,
    "gear": [
     {
