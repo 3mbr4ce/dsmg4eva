@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795903976384,
+ "generatedAt": 1795904648819,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -3805,10 +3805,10 @@
    "surname": "Khingen",
    "fullName": "Sire Khingen",
    "level": 38,
-   "experience": 32712,
+   "experience": 39026,
    "xpToLevel": 80900,
-   "xpPct": 40.44,
-   "levelProgress": 38.4,
+   "xpPct": 48.24,
+   "levelProgress": 38.48,
    "className": "Paladin",
    "classId": 2,
    "race": "Undead",
@@ -3817,7 +3817,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795899647000,
+   "lastLogin": 1795904372000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3856,7 +3856,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 61 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -3864,118 +3864,113 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 6695,
-     "name": "Stygian Bone Amulet",
-     "quality": "RARE",
+     "itemId": 12022,
+     "name": "Iridium Chain of the Boar",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133292.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+4 Stamina",
+        "s": "+6 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+12 Spell Damage Vs Undead",
+        "s": "+6 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 29",
+      "req": "Requires Level 36",
       "reqClass": "",
       "dur": "",
-      "sell": 3156,
+      "sell": 4718,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 279842,
-     "name": "Battle Spaulders",
+     "itemId": 13132,
+     "name": "Skeletal Shoulders",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "178 Armor",
+      "armor": "199 Armor",
       "stats": [
        {
-        "s": "+4 Strength",
+        "s": "+6 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Stamina",
+        "s": "+15 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+7 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 48 / 70",
-      "sell": 4378,
+      "dur": "Durability 70 / 70",
+      "sell": 7340,
       "desc": ""
      }
     },
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 7492,
-     "name": "Captain's Cloak of the Tiger",
+     "itemId": 15165,
+     "name": "Imposing Cape of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133753.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "26 Armor",
+      "armor": "28 Armor",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Strength",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+8 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 34",
+      "req": "Requires Level 37",
       "reqClass": "",
       "dur": "",
-      "sell": 3015,
+      "sell": 3744,
       "desc": ""
      }
     },
@@ -4012,7 +4007,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 97 / 120",
+      "dur": "Durability 92 / 120",
       "sell": 2935,
       "desc": ""
      }
@@ -4114,7 +4109,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 34 / 40",
+      "dur": "Durability 32 / 40",
       "sell": 2225,
       "desc": ""
      }
@@ -4122,42 +4117,88 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 6742,
-     "name": "Stonefist Girdle",
+     "itemId": 10329,
+     "name": "Scarlet Belt",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132524.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132495.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Mail",
-      "armor": "134 Armor",
+      "armor": "136 Armor",
       "stats": [
        {
-        "s": "+6 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+100 Bonus Armor",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 19 / 40",
-      "sell": 2864,
-      "desc": ""
+      "dur": "Durability 39 / 40",
+      "sell": 3151,
+      "desc": "",
+      "set": {
+       "name": "Chain of the Scarlet Crusade (1/6)",
+       "items": [
+        {
+         "n": "Scarlet Belt",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Boots",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Chestpiece",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Leggings",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Wristguards",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Shadow Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +30 Attack Power against Undead.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 21 Holy damage. Deals 3 times as much damage to Undead.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Improves your chance to hit by 1.0%.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -4239,7 +4280,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 42 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 3118,
       "desc": ""
      }
@@ -4247,36 +4288,36 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 6749,
-     "name": "Tiger Band",
+     "itemId": 11973,
+     "name": "Hematite Link of the Boar",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Strength",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Spirit",
+        "s": "+7 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 38",
       "reqClass": "",
       "dur": "",
-      "sell": 2174,
+      "sell": 3971,
       "desc": ""
      }
     },
@@ -4346,50 +4387,41 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 267369,
-     "name": "Wolfsbane",
+     "itemId": 7717,
+     "name": "Ravager",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135326.jpg",
+     "enchants": [
+      "Enchanted: Fiery Weapon"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135575.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
-      "sub": "Sword",
+      "sub": "Axe",
       "armor": "",
-      "stats": [
-       {
-        "s": "+10 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Chance on hit: Sear the target with a vortex of blazing wind, dealing 41 to 63 Holystorm damage. Deals 3 times as much damage to Wolves and Worgen."
+       "Chance on hit: Attack all nearby enemies, dealing weapon damage plus 5 every 3 sec for 9 sec, and reducing your own movement speed by 80%."
       ],
-      "req": "",
-      "reqClass": "Classes: Paladin",
-      "dur": "Durability 79 / 100",
-      "sell": 7459,
+      "req": "Requires Level 37",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 19293,
       "desc": "",
       "weapon": {
-       "dmg": "69 - 105 Damage",
-       "speed": "Speed 3.40",
-       "dps": "(25.6 damage per second)"
+       "dmg": "104 - 157 Damage",
+       "speed": "Speed 3.50",
+       "dps": "(37.3 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 149,
+    "hk": 150,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -4450,92 +4482,92 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1764
+     "v": 1794
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1583
+     "v": 1433
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 145
+     "v": 155
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 51
+     "v": 48
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 138
+     "v": 141
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 62
+     "v": 52
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 67
+     "v": 68
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1595
+     "v": 1514
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 390
+     "v": 418
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 6
+     "v": 14
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 47
+     "v": 37
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.15,
+     "v": 10.39,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.63,
+     "v": 2.59,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.61,
+     "v": 12.35,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.53,
+     "v": 4.33,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 4.88,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.84,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -4650,12 +4682,18 @@
      38.4,
      0,
      149
+    ],
+    [
+     1795904648819,
+     38.48,
+     0,
+     150
     ]
    ],
    "weekly": {
-    "levels": 2.31,
+    "levels": 2.39,
     "ilvl": -32.6,
-    "hk": 8,
+    "hk": 9,
     "rank": 0
    },
    "ding60At": null
