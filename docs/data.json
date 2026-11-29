@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795983890636,
+ "generatedAt": 1795986757538,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -10975,11 +10975,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 46,
-   "experience": 42394,
-   "xpToLevel": 123200,
-   "xpPct": 34.41,
-   "levelProgress": 46.34,
+   "level": 47,
+   "experience": 45726,
+   "xpToLevel": 129100,
+   "xpPct": 35.42,
+   "levelProgress": 47.35,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10988,33 +10988,33 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795975370000,
+   "lastLogin": 1795986022000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 270067,
-     "name": "Wild Headdress",
-     "quality": "UNCOMMON",
+     "itemId": 270099,
+     "name": "Magister Cowl",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
-      "sub": "Leather",
-      "armor": "88 Armor",
+      "sub": "Cloth",
+      "armor": "57 Armor",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+8 Mana Regeneration per 5 sec",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+12 Spell Power",
+        "s": "+18 Spell Power",
         "neg": false,
         "eq": true
        }
@@ -11022,8 +11022,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 25 / 50",
-      "sell": 4240,
+      "dur": "Durability 49 / 50",
+      "sell": 7994,
       "desc": ""
      }
     },
@@ -11109,7 +11109,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 37 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -11158,36 +11158,46 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 274941,
-     "name": "Bristle Hills Mystic Robe",
-     "quality": "UNCOMMON",
+     "itemId": 9469,
+     "name": "Gahz'rilla Scale Armor",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "ROBE",
+     "inventoryType": "CHEST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132665.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132628.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
-      "sub": "Cloth",
-      "armor": "53 Armor",
+      "sub": "Mail",
+      "armor": "290 Armor",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Spell Power",
+        "s": "+11 Spell Damage",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+33 Spell Healing",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+16 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 37 / 70",
-      "sell": 4326,
+      "dur": "Durability 120 / 120",
+      "sell": 14696,
       "desc": ""
      }
     },
@@ -11252,7 +11262,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 15 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11288,7 +11298,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 17 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11334,7 +11344,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 15 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 4049,
       "desc": ""
      }
@@ -11375,7 +11385,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 5864,
       "desc": ""
      }
@@ -11411,7 +11421,7 @@
       "spells": [],
       "req": "Requires Level 26",
       "reqClass": "",
-      "dur": "Durability 23 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 1845,
       "desc": ""
      }
@@ -11516,91 +11526,108 @@
      }
     },
     {
-     "slot": "MAIN_HAND",
-     "slotName": "Main Hand",
-     "itemId": 15243,
-     "name": "Deadly Kris of the Sorcerer",
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Increases mount speed by 3%."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9347,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "MAIN_HAND",
+     "slotName": "Main Hand",
+     "itemId": 274658,
+     "name": "Dune Hacker",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPONMAINHAND",
      "enchants": [
       "Flametongue 4"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Dagger",
+      "inv": "Main Hand",
+      "sub": "Axe",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Intellect",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Stamina",
+        "s": "+10 Nature Resistance",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+29 Spell Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 31",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 31 / 55",
-      "sell": 7871,
+      "dur": "Durability 90 / 90",
+      "sell": 21903,
       "desc": "",
       "weapon": {
-       "dmg": "12 - 23 Damage",
-       "speed": "Speed 1.40",
-       "dps": "(12.5 damage per second)"
+       "dmg": "34 - 63 Damage",
+       "speed": "Speed 2.30",
+       "dps": "(21.1 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 280696,
-     "name": "Elementalist's Guard",
+     "itemId": 274652,
+     "name": "Wall of Water",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134955.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134962.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "1,078 Armor",
+      "armor": "1,676 Armor",
       "stats": [
        {
-        "s": "+6 Intellect",
+        "s": "+3 Mana Regeneration per 5 sec",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+2 Mana Regeneration per 5 sec",
+        "s": "+14 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 55 / 100",
-      "sell": 8281,
+      "dur": "Durability 100 / 100",
+      "sell": 16362,
       "desc": ""
      }
     },
@@ -11646,10 +11673,10 @@
      },
      {
       "name": "Restoration",
-      "points": 6
+      "points": 7
      }
     ],
-    "split": "31/6",
+    "split": "31/7",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -11662,7 +11689,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 222,
+      "skill": 224,
       "max": 300,
       "recipes": 4
      }
@@ -11693,47 +11720,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1487
+     "v": 1615
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3479
+     "v": 3033
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 86
+     "v": 88
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 38
+     "v": 39
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 92
+     "v": 102
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 174
+     "v": 142
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 118
+     "v": 135
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1802
+     "v": 2608
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 244
+     "v": 250
     },
     {
      "k": "ranged_attack_power",
@@ -11743,12 +11770,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 110
+     "v": 154
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.6,
+     "v": 0,
      "p": 1
     },
     {
@@ -11760,13 +11787,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.25,
+     "v": 5.47,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.8,
+     "v": 3.74,
      "p": 1
     },
     {
@@ -11778,7 +11805,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.64,
+     "v": 4.56,
      "p": 1
     },
     {
@@ -11836,7 +11863,7 @@
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 422,
+      "v": 672,
       "max": 6000,
       "tier": 4
      }
@@ -11856,7 +11883,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 501
+   "questsDone": 510
   },
   {
    "friend": "Gareth",
@@ -19275,7 +19302,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795980694000,
+   "lastLogin": 1795986305000,
    "apiItemLevel": 0,
    "gear": [
     {
