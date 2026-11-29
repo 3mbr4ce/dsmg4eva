@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795981171053,
+ "generatedAt": 1795982051840,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -5300,7 +5300,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795974562000,
+   "lastLogin": 1795981295000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5453,7 +5453,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 78 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5461,41 +5461,36 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 20219,
-     "name": "Tattered Hakkari Cape",
+     "itemId": 11930,
+     "name": "The Emperor's New Cape",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133766.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "42 Armor",
+      "armor": "43 Armor",
       "stats": [
        {
-        "s": "+11 Strength",
+        "s": "+8 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+16 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+12 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 14641,
+      "sell": 14588,
       "desc": ""
      }
     },
@@ -5542,7 +5537,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 132 / 135",
       "sell": 25016,
       "desc": ""
      }
@@ -5732,7 +5727,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -5842,7 +5837,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -5939,7 +5934,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 12407,
       "desc": ""
      }
@@ -5982,7 +5977,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6077,13 +6072,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
+     "itemId": 17759,
+     "name": "Mark of Resolution",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6092,12 +6087,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%.",
+       "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 16580,
       "desc": ""
      }
     },
@@ -6159,7 +6155,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 118 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6213,9 +6209,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 94,
-    "rank": 0,
-    "rankName": "Unranked"
+    "hk": 153,
+    "rank": 1,
+    "rankName": "Private"
    },
    "spec": {
     "trees": [
@@ -6278,7 +6274,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3939
+     "v": 3999
     },
     {
      "k": "power",
@@ -6288,17 +6284,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 266
+     "v": 255
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 129
+     "v": 137
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 243
+     "v": 249
     },
     {
      "k": "intellect",
@@ -6313,17 +6309,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3743
+     "v": 3760
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 718
+     "v": 696
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 324
+     "v": 340
     },
     {
      "k": "spell_power",
@@ -6333,7 +6329,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.45,
+     "v": 16.85,
      "p": 1
     },
     {
@@ -6351,7 +6347,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.64,
+     "v": 10.04,
      "p": 1
     },
     {
@@ -6379,9 +6375,9 @@
      "p": 1
     }
    ],
-   "titleCount": 0,
+   "titleCount": 1,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormwind",
@@ -6429,11 +6425,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 17,
+    "count": 18,
     "recent": [
+     "Journeyman Leatherworker",
      "Journeyman Alchemist",
-     "Master Warrior",
-     "Journeyman Tailor"
+     "Master Warrior"
     ]
    },
    "collections": {
@@ -6441,7 +6437,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1268
+   "questsDone": 1270
   },
   {
    "friend": "Ash",
