@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795982051840,
+ "generatedAt": 1795983890636,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -15118,7 +15118,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795910165000,
+   "lastLogin": 1795983819000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15192,7 +15192,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 24788,
       "desc": "",
       "set": {
@@ -15333,7 +15333,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 22483,
       "desc": "",
       "set": {
@@ -15479,7 +15479,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 111 / 120",
+      "dur": "Durability 118 / 120",
       "sell": 34549,
       "desc": "",
       "set": {
@@ -15609,7 +15609,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 14922,
       "desc": ""
      }
@@ -15652,7 +15652,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -15752,7 +15752,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -15803,7 +15803,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 88 / 90",
       "sell": 31337,
       "desc": "",
       "set": {
@@ -16073,7 +16073,7 @@
        }
       ],
       "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 134 to 202 Fire damage. Deals 3 times as much damage to Orcs."
+       "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
       ],
       "req": "Requires Level 56",
       "reqClass": "",
@@ -16146,7 +16146,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16189,7 +16189,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -16210,19 +16210,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 5
+      "points": 32
      },
      {
       "name": "Marksmanship",
-      "points": 41
+      "points": 5
      },
      {
       "name": "Survival",
-      "points": 5
+      "points": 14
      }
     ],
-    "split": "5/41/5",
-    "main": "Marksmanship"
+    "split": "32/5/14",
+    "main": "Beast Mastery"
    },
    "professions": {
     "primaries": [
@@ -16311,12 +16311,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 708
+     "v": 590
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 970
+     "v": 852
     },
     {
      "k": "spell_power",
@@ -16326,19 +16326,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.36,
+     "v": 7.4,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.2,
+     "v": 8.2,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.55,
+     "v": 6.55,
      "p": 1
     },
     {
@@ -16434,7 +16434,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1076
+   "questsDone": 1077
   }
  ],
  "enemies": [
