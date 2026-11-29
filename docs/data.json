@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795918812399,
+ "generatedAt": 1795926418329,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8420,10 +8420,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 50,
-   "experience": 72317,
+   "experience": 146210,
    "xpToLevel": 147500,
-   "xpPct": 49.03,
-   "levelProgress": 50.49,
+   "xpPct": 99.13,
+   "levelProgress": 50.99,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8432,7 +8432,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795913995000,
+   "lastLogin": 1795925928000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8476,7 +8476,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 18 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 9854,
       "desc": ""
      }
@@ -8558,7 +8558,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 27 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8637,7 +8637,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 21 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8725,7 +8725,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 16 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -8765,7 +8765,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 19 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -8801,7 +8801,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 13 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 4343,
       "desc": ""
      }
@@ -8844,7 +8844,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 13 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -8880,7 +8880,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 12591,
       "desc": "",
       "set": {
@@ -9030,7 +9030,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (127 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9044,7 +9046,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 56 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9062,7 +9064,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (126 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9085,7 +9089,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 36 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9126,7 +9130,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 163 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9139,7 +9143,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 705,
+    "hk": 708,
     "rank": 1,
     "rankName": "Private"
    },
@@ -9167,7 +9171,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 284,
+      "skill": 286,
       "max": 300,
       "recipes": 2
      }
@@ -9181,7 +9185,7 @@
      },
      {
       "name": "Fishing",
-      "skill": 218,
+      "skill": 219,
       "max": 225,
       "recipes": 2
      },
@@ -9259,13 +9263,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.8,
+     "v": 6.84,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.08,
+     "v": 5.12,
      "p": 1
     },
     {
@@ -9277,13 +9281,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.42,
+     "v": 17.5,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.72,
+     "v": 10.8,
      "p": 1
     },
     {
@@ -9313,28 +9317,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 9355,
+      "v": 9480,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 6865,
+      "v": 7140,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 4708,
+      "v": 4833,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 842,
+      "v": 1192,
       "max": 12000,
       "tier": 5
      },
@@ -9368,7 +9372,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 702
+   "questsDone": 715
   },
   {
    "friend": "Panzer",
