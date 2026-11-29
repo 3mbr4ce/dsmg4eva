@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795912676210,
+ "generatedAt": 1795914902163,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8419,11 +8419,11 @@
    "name": "Peep",
    "surname": "Jõks",
    "fullName": "Peep Jõks",
-   "level": 48,
-   "experience": 91041,
-   "xpToLevel": 135100,
-   "xpPct": 67.39,
-   "levelProgress": 48.67,
+   "level": 50,
+   "experience": 72317,
+   "xpToLevel": 147500,
+   "xpPct": 49.03,
+   "levelProgress": 50.49,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8432,7 +8432,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795831127000,
+   "lastLogin": 1795913995000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8476,7 +8476,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 55 / 60",
+      "dur": "Durability 18 / 60",
       "sell": 9854,
       "desc": ""
      }
@@ -8525,41 +8525,41 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 279879,
-     "name": "Rune-Etched Epaulets",
+     "itemId": 17749,
+     "name": "Phytoskin Spaulders",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "93 Armor",
+      "armor": "111 Armor",
       "stats": [
        {
-        "s": "+11 Agility",
+        "s": "+15 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Defense",
+        "s": "+10 Nature Resistance",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 41 / 60",
-      "sell": 5532,
+      "dur": "Durability 27 / 60",
+      "sell": 11282,
       "desc": ""
      }
     },
@@ -8637,7 +8637,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 69 / 85",
+      "dur": "Durability 21 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8670,13 +8670,13 @@
     {
      "slot": "TABARD",
      "slotName": "Tabard",
-     "itemId": 275042,
-     "name": "Farholde Keep Tabard",
+     "itemId": 272694,
+     "name": "Private's Tabard",
      "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TABARD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134472.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8688,7 +8688,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 12500,
+      "sell": 2500,
       "desc": ""
      }
     },
@@ -8725,7 +8725,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 16 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -8765,7 +8765,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -8801,7 +8801,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 13 / 30",
       "sell": 4343,
       "desc": ""
      }
@@ -8844,7 +8844,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 57 / 75",
+      "dur": "Durability 13 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -8852,39 +8852,80 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 4109,
-     "name": "Excelsior Boots",
-     "quality": "UNCOMMON",
+     "itemId": 287021,
+     "name": "Defias Enforcer's Prowlers",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Feet",
       "sub": "Leather",
-      "armor": "77 Armor",
+      "armor": "105 Armor",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+16 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+28 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 35 / 45",
-      "sell": 4393,
-      "desc": ""
+      "dur": "Durability 28 / 50",
+      "sell": 12591,
+      "desc": "",
+      "set": {
+       "name": "Defias Enforcer's Garb (1/5)",
+       "items": [
+        {
+         "n": "Defias Enforcer's Mask",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Shoulderpads",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Chest",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Legguards",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Prowlers",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Fire Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +15 Stamina.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Increased Swords +1.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -8984,70 +9025,73 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 279852,
-     "name": "Rock on Stick",
+     "itemId": 17705,
+     "name": "Thrash Blade",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133046.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Mace",
+      "sub": "Sword",
       "armor": "",
-      "stats": [
-       {
-        "s": "+4 Strength",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Chance on hit: Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec."
+       "Chance on hit: Grants an extra attack on your next swing."
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 83 / 90",
-      "sell": 22168,
-      "desc": "Need bigger rock. Maybe bigger stick too?",
+      "dur": "Durability 56 / 90",
+      "sell": 33714,
+      "desc": "",
       "weapon": {
-       "dmg": "57 - 107 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(31.5 damage per second)"
+       "dmg": "66 - 124 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(35.2 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 12531,
-     "name": "Searing Needle",
+     "itemId": 279474,
+     "name": "Dustwallow Dirk",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
       "sub": "Dagger",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
+      "stats": [
+       {
+        "s": "+6 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       }
       ],
-      "req": "Requires Level 46",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 54 / 65",
-      "sell": 30005,
+      "dur": "Durability 36 / 65",
+      "sell": 37180,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 80 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(33.9 damage per second)"
+       "dmg": "43 - 81 Damage",
+       "speed": "Speed 1.70",
+       "dps": "(36.5 damage per second)"
       }
      }
     },
@@ -9082,7 +9126,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 218 / 240",
+      "dur": "Durability 163 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9095,7 +9139,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 696,
+    "hk": 705,
     "rank": 1,
     "rankName": "Private"
    },
@@ -9103,14 +9147,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 3
+      "points": 5
      },
      {
       "name": "Combat",
       "points": 36
      }
     ],
-    "split": "3/36",
+    "split": "5/36",
     "main": "Combat"
    },
    "professions": {
@@ -9123,7 +9167,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 272,
+      "skill": 284,
       "max": 300,
       "recipes": 2
      }
@@ -9133,7 +9177,7 @@
       "name": "Cooking",
       "skill": 225,
       "max": 300,
-      "recipes": 27
+      "recipes": 28
      },
      {
       "name": "Fishing",
@@ -9160,7 +9204,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2385
+     "v": 2678
     },
     {
      "k": "power",
@@ -9170,42 +9214,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 95
+     "v": 87
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 201
+     "v": 207
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 157
+     "v": 179
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 34
+     "v": 35
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 54
+     "v": 55
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1255
+     "v": 1281
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 441
+     "v": 471
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 499
+     "v": 541
     },
     {
      "k": "spell_power",
@@ -9215,31 +9259,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 5,
+     "v": 6.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3.61,
+     "v": 5.08,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 1,
+     "v": 3,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.03,
+     "v": 17.42,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.92,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -9264,47 +9308,47 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8421,
+      "v": 9355,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 6362,
+      "v": 6865,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 4356,
+      "v": 4708,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 163,
+      "v": 842,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 4457,
+      "v": 4970,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4187,
+      "v": 4687,
       "max": 6000,
       "tier": 4
      }
@@ -9324,7 +9368,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 657
+   "questsDone": 702
   },
   {
    "friend": "Panzer",
