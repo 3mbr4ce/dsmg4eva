@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795958678922,
+ "generatedAt": 1795960432042,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -2877,11 +2877,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 48,
-   "experience": 131803,
-   "xpToLevel": 135100,
-   "xpPct": 97.56,
-   "levelProgress": 48.98,
+   "level": 49,
+   "experience": 137024,
+   "xpToLevel": 141200,
+   "xpPct": 97.04,
+   "levelProgress": 49.97,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2890,7 +2890,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1795948257000,
+   "lastLogin": 1795960149000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2924,7 +2924,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 40 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -3001,7 +3001,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 48 / 60",
       "sell": 4811,
       "desc": ""
      }
@@ -3055,7 +3055,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3083,7 +3085,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 68 / 85",
       "sell": 9984,
       "desc": ""
      }
@@ -3119,7 +3121,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3157,7 +3159,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3193,7 +3195,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 4303,
       "desc": ""
      }
@@ -3231,7 +3233,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 61 / 75",
       "sell": 6538,
       "desc": ""
      }
@@ -3245,7 +3247,7 @@
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
-      "Enchanted: Stamina +2 and Armor +16"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
      "tt": {
@@ -3269,7 +3271,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3413,7 +3415,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Windfury 2"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133522.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3438,7 +3442,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 80 / 100",
       "sell": 16235,
       "desc": "",
       "weapon": {
@@ -3490,14 +3494,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 30
+      "points": 31
      },
      {
       "name": "Restoration",
       "points": 5
      }
     ],
-    "split": "4/30/5",
+    "split": "4/31/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3506,7 +3510,7 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 107
+      "recipes": 108
      },
      {
       "name": "Skinning",
@@ -3547,47 +3551,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2064
+     "v": 2174
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2137
+     "v": 2201
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 160
+     "v": 161
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 73
+     "v": 74
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 143
+     "v": 151
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 81
+     "v": 83
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 105
+     "v": 107
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1314
+     "v": 1364
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 519
+     "v": 525
     },
     {
      "k": "ranged_attack_power",
@@ -3602,7 +3606,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.17,
+     "v": 11.15,
      "p": 1
     },
     {
@@ -3620,7 +3624,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.01,
+     "v": 12.07,
      "p": 1
     },
     {
@@ -3655,42 +3659,42 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 32,
+      "v": 341,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 5878,
+      "v": 6112,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 4697,
+      "v": 4995,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 573,
+      "v": 713,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 4757,
+      "v": 5467,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 4707,
+      "v": 5417,
       "max": 6000,
       "tier": 4
      }
@@ -3710,7 +3714,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 681,
+   "questsDone": 715,
    "history": [
     [
      1795570780222,
@@ -3789,10 +3793,16 @@
      48.98,
      0,
      3
+    ],
+    [
+     1795960432042,
+     49.97,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 4.73,
+    "levels": 5.72,
     "ilvl": -35.18,
     "hk": 2,
     "rank": 0
