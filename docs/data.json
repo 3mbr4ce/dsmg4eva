@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795976156471,
+ "generatedAt": 1795977523489,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -2877,11 +2877,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 49,
-   "experience": 137024,
-   "xpToLevel": 141200,
-   "xpPct": 97.04,
-   "levelProgress": 49.97,
+   "level": 50,
+   "experience": 114642,
+   "xpToLevel": 147500,
+   "xpPct": 77.72,
+   "levelProgress": 50.78,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2890,15 +2890,15 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1795960149000,
+   "lastLogin": 1795977225000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 6720,
-     "name": "Spirit Hunter Headdress",
-     "quality": "UNCOMMON",
+     "itemId": 274644,
+     "name": "Undying Headdress",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
@@ -2907,25 +2907,35 @@
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
-      "sub": "Leather",
-      "armor": "85 Armor",
+      "sub": "Mail",
+      "armor": "235 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Spirit",
+        "s": "+17 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+26 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 40 / 50",
-      "sell": 3218,
+      "dur": "Durability 62 / 70",
+      "sell": 10937,
       "desc": ""
      }
     },
@@ -2973,36 +2983,46 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 3765,
-     "name": "Brigand's Pauldrons",
-     "quality": "UNCOMMON",
+     "itemId": 9411,
+     "name": "Rockshard Pauldrons",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "173 Armor",
+      "armor": "209 Armor",
       "stats": [
        {
-        "s": "+8 Strength",
+        "s": "+13 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+3 Strength",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+12 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 48 / 60",
-      "sell": 4811,
+      "dur": "Durability 63 / 70",
+      "sell": 9491,
       "desc": ""
      }
     },
@@ -3050,43 +3070,41 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 19042,
-     "name": "Jangdor's Handcrafted Tunic",
-     "quality": "UNCOMMON",
+     "itemId": 274639,
+     "name": "Sacrificial Chain Vest",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
-      "sub": "Leather",
-      "armor": "129 Armor",
+      "sub": "Mail",
+      "armor": "284 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Strength",
+        "s": "+34 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Stamina",
+        "s": "+16 Spirit",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 68 / 85",
-      "sell": 9984,
+      "dur": "Durability 106 / 120",
+      "sell": 13193,
       "desc": ""
      }
     },
@@ -3121,7 +3139,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3159,7 +3177,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3167,36 +3185,46 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 270087,
-     "name": "Thick Ogre's Belt",
-     "quality": "UNCOMMON",
+     "itemId": 274653,
+     "name": "Deep Ritual Girdle",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Mail",
-      "armor": "136 Armor",
+      "armor": "163 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+11 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+6 Spell Damage",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+16 Spell Healing",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
-      "sell": 4303,
+      "dur": "Durability 35 / 40",
+      "sell": 7697,
       "desc": ""
      }
     },
@@ -3233,7 +3261,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 61 / 75",
+      "dur": "Durability 64 / 75",
       "sell": 6538,
       "desc": ""
      }
@@ -3271,7 +3299,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3383,72 +3411,65 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 2820,
-     "name": "Nifty Stopwatch",
-     "quality": "UNCOMMON",
+     "itemId": 274641,
+     "name": "Theka's Last Breath",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134457.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+6 Mana Regeneration per 5 sec",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
+      ],
+      "req": "Requires Level 42",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 8862,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 280604,
-     "name": "Rage of the Storm",
+     "itemId": 9477,
+     "name": "The Chief's Enforcer",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Windfury 2"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133522.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
-      "sub": "Mace",
+      "sub": "Staff",
       "armor": "",
-      "stats": [
-       {
-        "s": "+16 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+15 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Increases the damage dealt by your Stormstrike ability by 10%."
+       "Chance on hit: Deal 294 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
       ],
-      "req": "",
+      "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 80 / 100",
-      "sell": 16235,
+      "dur": "Durability 90 / 100",
+      "sell": 35053,
       "desc": "",
       "weapon": {
-       "dmg": "102 - 154 Damage",
-       "speed": "Speed 3.60",
-       "dps": "(35.6 damage per second)"
+       "dmg": "118 - 178 Damage",
+       "speed": "Speed 3.40",
+       "dps": "(43.5 damage per second)"
       }
      }
     },
@@ -3494,14 +3515,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 31
+      "points": 32
      },
      {
       "name": "Restoration",
       "points": 5
      }
     ],
-    "split": "4/31/5",
+    "split": "4/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3514,7 +3535,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 296,
+      "skill": 297,
       "max": 300,
       "recipes": 2
      }
@@ -3551,62 +3572,62 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2174
+     "v": 1975
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2201
+     "v": 2670
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 161
+     "v": 137
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 74
+     "v": 51
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 151
+     "v": 127
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 83
+     "v": 113
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 107
+     "v": 133
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1364
+     "v": 1654
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 525
+     "v": 569
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 42
+     "v": 102
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 28
+     "v": 55
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.15,
+     "v": 7.28,
      "p": 1
     },
     {
@@ -3618,25 +3639,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.07,
+     "v": 9.65,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.07,
+     "v": 10.44,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.68,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.76,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -3659,42 +3680,42 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 341,
+      "v": 508,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6112,
+      "v": 6317,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 4995,
+      "v": 5177,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 713,
+      "v": 806,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 5467,
+      "v": 5617,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5417,
+      "v": 5567,
       "max": 6000,
       "tier": 4
      }
@@ -3714,7 +3735,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 715,
+   "questsDone": 737,
    "history": [
     [
      1795570780222,
@@ -3799,10 +3820,16 @@
      49.97,
      0,
      3
+    ],
+    [
+     1795977523488,
+     50.78,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 5.72,
+    "levels": 6.53,
     "ilvl": -35.18,
     "hk": 2,
     "rank": 0
