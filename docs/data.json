@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795910052702,
+ "generatedAt": 1795912676210,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -14856,7 +14856,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795823310000,
+   "lastLogin": 1795910165000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14930,11 +14930,11 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 64 / 70",
+      "dur": "Durability 67 / 70",
       "sell": 24788,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beaststalker Armor (5/8)",
        "items": [
         {
          "n": "Beaststalker's Belt",
@@ -14966,7 +14966,7 @@
         },
         {
          "n": "Beaststalker's Gloves",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -14987,8 +14987,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
         }
        ]
       }
@@ -15071,11 +15071,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 59 / 70",
+      "dur": "Durability 66 / 70",
       "sell": 22483,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beaststalker Armor (5/8)",
        "items": [
         {
          "n": "Beaststalker's Belt",
@@ -15107,7 +15107,7 @@
         },
         {
          "n": "Beaststalker's Gloves",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -15128,8 +15128,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
         }
        ]
       }
@@ -15217,11 +15217,11 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 110 / 120",
+      "dur": "Durability 111 / 120",
       "sell": 34549,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beaststalker Armor (5/8)",
        "items": [
         {
          "n": "Beaststalker's Belt",
@@ -15253,7 +15253,7 @@
         },
         {
          "n": "Beaststalker's Gloves",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -15274,8 +15274,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
         }
        ]
       }
@@ -15347,7 +15347,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 32 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 14922,
       "desc": ""
      }
@@ -15355,19 +15355,19 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 16676,
-     "name": "Beaststalker's Gloves",
-     "quality": "RARE",
+     "itemId": 226883,
+     "name": "Beastmaster's Gauntlets",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Mail",
-      "armor": "218 Armor",
+      "armor": "223 Armor",
       "stats": [
        {
         "s": "+10 Intellect",
@@ -15380,78 +15380,75 @@
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+10 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 54",
-      "reqClass": "",
-      "dur": "Durability 38 / 40",
-      "sell": 14211,
+      "spells": [
+       "Equip: Increases your pet's critical strike chance by 2%."
+      ],
+      "req": "",
+      "reqClass": "Classes: Hunter",
+      "dur": "Durability 46 / 50",
+      "sell": 14593,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beastmaster Armor (1/8)",
        "items": [
         {
-         "n": "Beaststalker's Belt",
+         "n": "Beastmaster's Boots",
          "eq": false
         },
         {
-         "n": "Beaststalker's Boots",
-         "eq": true
-        },
-        {
-         "n": "Beaststalker's Bindings",
+         "n": "Beastmaster's Chest",
          "eq": false
         },
         {
-         "n": "Beaststalker's Cap",
+         "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beaststalker's Tunic",
-         "eq": true
+         "n": "Beastmaster's Helm",
+         "eq": false
         },
         {
-         "n": "Beaststalker's Pants",
-         "eq": true
+         "n": "Beastmaster's Legs",
+         "eq": false
         },
         {
-         "n": "Beaststalker's Mantle",
-         "eq": true
+         "n": "Beastmaster's Shoulders",
+         "eq": false
         },
         {
-         "n": "Beaststalker's Gloves",
-         "eq": true
+         "n": "Beastmaster's Waist",
+         "eq": false
+        },
+        {
+         "n": "Beastmaster's Wrists",
+         "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: +30 Attack Power.",
-         "on": true
+         "s": "(3) Set: Restores 8 mana per 5 sec.",
+         "on": false
         },
         {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+         "on": false
         },
         {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
+         "s": "(5) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: +40 Attack Power.",
+         "on": false
         }
        ]
       }
@@ -15493,7 +15490,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 37 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -15544,11 +15541,11 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 84 / 90",
+      "dur": "Durability 85 / 90",
       "sell": 31337,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beaststalker Armor (5/8)",
        "items": [
         {
          "n": "Beaststalker's Belt",
@@ -15580,7 +15577,7 @@
         },
         {
          "n": "Beaststalker's Gloves",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -15601,8 +15598,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
         }
        ]
       }
@@ -15644,11 +15641,11 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 53 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 21412,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (6/8)",
+       "name": "Beaststalker Armor (5/8)",
        "items": [
         {
          "n": "Beaststalker's Belt",
@@ -15680,7 +15677,7 @@
         },
         {
          "n": "Beaststalker's Gloves",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -15701,8 +15698,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
         }
        ]
       }
@@ -15793,27 +15790,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
-     "quality": "UNCOMMON",
+     "itemId": 22321,
+     "name": "Heart of Wyrmthalak",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Increases mount speed by 3%."
+      "stats": [
+       {
+        "s": "+13 Fire Resistance",
+        "neg": false,
+        "eq": false
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: Melee and Ranged attacks have a chance to deal 134 to 202 Fire damage. Deals 3 times as much damage to Orcs."
+      ],
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 20891,
       "desc": ""
      }
     },
@@ -15881,7 +15884,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -15899,7 +15902,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Scope (+7 Damage)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15922,7 +15927,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 71 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -15943,19 +15948,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 32
-     },
-     {
-      "name": "Marksmanship",
       "points": 5
      },
      {
+      "name": "Marksmanship",
+      "points": 41
+     },
+     {
       "name": "Survival",
-      "points": 14
+      "points": 5
      }
     ],
-    "split": "32/5/14",
-    "main": "Beast Mastery"
+    "split": "5/41/5",
+    "main": "Marksmanship"
    },
    "professions": {
     "primaries": [
@@ -16004,7 +16009,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3277
+     "v": 3297
     },
     {
      "k": "power",
@@ -16024,7 +16029,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 199
+     "v": 201
     },
     {
      "k": "intellect",
@@ -16034,22 +16039,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 120
+     "v": 110
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2764
+     "v": 2769
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 590
+     "v": 708
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 852
+     "v": 970
     },
     {
      "k": "spell_power",
@@ -16059,19 +16064,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.2,
+     "v": 12.36,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.2,
+     "v": 13.2,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.55,
+     "v": 11.55,
      "p": 1
     },
     {
@@ -16112,35 +16117,35 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 2697,
+      "v": 2747,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Stormwind",
+      "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 8433,
+      "v": 9695,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Argent Dawn",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 7599,
+      "v": 8633,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 5723,
+      "v": 5773,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2421,
+      "v": 2471,
       "max": 12000,
       "tier": 5
      },
@@ -16167,7 +16172,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1047
+   "questsDone": 1076
   }
  ],
  "enemies": [
