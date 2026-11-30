@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796072034370,
+ "generatedAt": 1796073251524,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -11156,10 +11156,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 47,
-   "experience": 45726,
+   "experience": 101961,
    "xpToLevel": 129100,
-   "xpPct": 35.42,
-   "levelProgress": 47.35,
+   "xpPct": 78.98,
+   "levelProgress": 47.79,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -11168,7 +11168,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795986022000,
+   "lastLogin": 1796073239000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11202,7 +11202,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 7994,
       "desc": ""
      }
@@ -11681,54 +11681,66 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
+     "itemId": 270275,
+     "name": "Cleansed Vilebranch Medallion",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Hit",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
+      "sell": 9540,
+      "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -11740,9 +11752,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Flametongue 4"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11869,7 +11879,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 224,
+      "skill": 226,
       "max": 300,
       "recipes": 4
      }
@@ -11940,40 +11950,40 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 250
+     "v": 292
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 0
+     "v": 42
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 154
+     "v": 178
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 0,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.47,
+     "v": 5.97,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.74,
+     "v": 3.78,
      "p": 1
     },
     {
@@ -11985,7 +11995,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.56,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -12003,33 +12013,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 13,
+    "total": 15,
     "top": [
      {
-      "name": "Stormwind",
+      "name": "Ironforge",
       "standing": "Honored",
-      "v": 4887,
+      "v": 4996,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Ironforge",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 4821,
+      "v": 4931,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 1678,
+      "v": 1722,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 367,
+      "v": 411,
       "max": 12000,
       "tier": 5
      },
@@ -12063,7 +12073,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 510
+   "questsDone": 522
   },
   {
    "friend": "Gareth",
