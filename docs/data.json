@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796051687692,
+ "generatedAt": 1796054030816,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -3846,10 +3846,10 @@
    "surname": "Khingen",
    "fullName": "Sire Khingen",
    "level": 38,
-   "experience": 39026,
+   "experience": 52904,
    "xpToLevel": 80900,
-   "xpPct": 48.24,
-   "levelProgress": 38.48,
+   "xpPct": 65.39,
+   "levelProgress": 38.65,
    "className": "Paladin",
    "classId": 2,
    "race": "Undead",
@@ -3858,7 +3858,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795965965000,
+   "lastLogin": 1796053749000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3897,7 +3897,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 56 / 70",
+      "dur": "Durability 44 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -3941,36 +3941,36 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 13132,
-     "name": "Skeletal Shoulders",
+     "itemId": 7718,
+     "name": "Herod's Shoulder",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "199 Armor",
+      "armor": "196 Armor",
       "stats": [
-       {
-        "s": "+6 Strength",
-        "neg": false,
-        "eq": false
-       },
        {
         "s": "+15 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 38",
+      "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 65 / 70",
-      "sell": 7340,
+      "dur": "Durability 69 / 70",
+      "sell": 6976,
       "desc": ""
      }
     },
@@ -4048,7 +4048,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 85 / 120",
+      "dur": "Durability 61 / 120",
       "sell": 2935,
       "desc": ""
      }
@@ -4081,78 +4081,170 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 16794,
-     "name": "Gripsteel Wristguards",
-     "quality": "UNCOMMON",
+     "itemId": 10333,
+     "name": "Scarlet Wristguards",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132602.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Mail",
-      "armor": "98 Armor",
+      "armor": "104 Armor",
       "stats": [
        {
-        "s": "+3 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Stamina",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
-      "sell": 2705,
-      "desc": ""
+      "dur": "Durability 33 / 40",
+      "sell": 2864,
+      "desc": "",
+      "set": {
+       "name": "Chain of the Scarlet Crusade (3/6)",
+       "items": [
+        {
+         "n": "Scarlet Belt",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Boots",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Chestpiece",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Leggings",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +10 Shadow Resistance.",
+         "on": true
+        },
+        {
+         "s": "Set: +30 Attack Power against Undead.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 21 Holy damage. Deals 3 times as much damage to Undead.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Improves your chance to hit by 1.0%.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 286992,
-     "name": "Construct's Grips",
+     "itemId": 10331,
+     "name": "Scarlet Gauntlets",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132938.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
       "sub": "Mail",
-      "armor": "142 Armor",
+      "armor": "153 Armor",
       "stats": [
        {
-        "s": "+12 Strength",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Stamina",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 28",
+      "req": "Requires Level 33",
       "reqClass": "",
-      "dur": "Durability 31 / 40",
-      "sell": 2225,
-      "desc": ""
+      "dur": "Durability 30 / 40",
+      "sell": 3403,
+      "desc": "",
+      "set": {
+       "name": "Chain of the Scarlet Crusade (3/6)",
+       "items": [
+        {
+         "n": "Scarlet Belt",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Boots",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Chestpiece",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Leggings",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +10 Shadow Resistance.",
+         "on": true
+        },
+        {
+         "s": "Set: +30 Attack Power against Undead.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 21 Holy damage. Deals 3 times as much damage to Undead.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Improves your chance to hit by 1.0%.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -4186,11 +4278,11 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 34 / 40",
       "sell": 3151,
       "desc": "",
       "set": {
-       "name": "Chain of the Scarlet Crusade (1/6)",
+       "name": "Chain of the Scarlet Crusade (3/6)",
        "items": [
         {
          "n": "Scarlet Belt",
@@ -4206,7 +4298,7 @@
         },
         {
          "n": "Scarlet Gauntlets",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Scarlet Leggings",
@@ -4214,17 +4306,17 @@
         },
         {
          "n": "Scarlet Wristguards",
-         "eq": false
+         "eq": true
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: +10 Shadow Resistance.",
-         "on": false
+         "s": "Set: +10 Shadow Resistance.",
+         "on": true
         },
         {
-         "s": "(3) Set: +30 Attack Power against Undead.",
-         "on": false
+         "s": "Set: +30 Attack Power against Undead.",
+         "on": true
         },
         {
          "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 21 Holy damage. Deals 3 times as much damage to Undead.",
@@ -4280,7 +4372,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 61 / 90",
+      "dur": "Durability 44 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -4321,7 +4413,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 34 / 60",
+      "dur": "Durability 24 / 60",
       "sell": 3118,
       "desc": ""
      }
@@ -4449,7 +4541,7 @@
       ],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 86 / 100",
       "sell": 19293,
       "desc": "",
       "weapon": {
@@ -4462,7 +4554,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 284,
+    "hk": 286,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -4523,7 +4615,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1794
+     "v": 1814
     },
     {
      "k": "power",
@@ -4533,17 +4625,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 155
+     "v": 144
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 48
+     "v": 55
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 141
+     "v": 143
     },
     {
      "k": "intellect",
@@ -4558,17 +4650,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1514
+     "v": 1542
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 418
+     "v": 408
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 14
+     "v": 26
     },
     {
      "k": "spell_power",
@@ -4578,13 +4670,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.39,
+     "v": 12.06,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.59,
+     "v": 3.62,
      "p": 1
     },
     {
@@ -4596,19 +4688,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.33,
+     "v": 4.96,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.96,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.88,
+     "v": 4.96,
      "p": 1
     },
     {
@@ -4735,12 +4827,18 @@
      38.48,
      0,
      284
+    ],
+    [
+     1796054030815,
+     38.65,
+     0,
+     286
     ]
    ],
    "weekly": {
-    "levels": 2.39,
+    "levels": 2.56,
     "ilvl": -32.6,
-    "hk": 143,
+    "hk": 145,
     "rank": 0
    },
    "ding60At": null
