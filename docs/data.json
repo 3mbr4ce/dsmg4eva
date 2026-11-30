@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1795996417692,
+ "generatedAt": 1795999102873,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8665,10 +8665,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 51,
-   "experience": 21048,
+   "experience": 67773,
    "xpToLevel": 153900,
-   "xpPct": 13.68,
-   "levelProgress": 51.14,
+   "xpPct": 44.04,
+   "levelProgress": 51.44,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8677,7 +8677,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795972627000,
+   "lastLogin": 1795997744000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8721,7 +8721,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 9854,
       "desc": ""
      }
@@ -8803,7 +8803,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8882,7 +8882,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 70 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8970,7 +8970,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -9010,7 +9010,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -9046,7 +9046,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 4343,
       "desc": ""
      }
@@ -9089,7 +9089,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 62 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -9125,7 +9125,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 12591,
       "desc": "",
       "set": {
@@ -9275,7 +9275,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Sharpened +6"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9289,7 +9291,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 84 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9307,7 +9309,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Sharpened +6"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9330,7 +9334,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 54 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9371,7 +9375,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 238 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9384,7 +9388,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 708,
+    "hk": 709,
     "rank": 1,
     "rankName": "Private"
    },
@@ -9504,13 +9508,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.54,
+     "v": 11.7,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.82,
+     "v": 9.86,
      "p": 1
     },
     {
@@ -9522,13 +9526,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.09,
+     "v": 17.25,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.6,
+     "v": 10.76,
      "p": 1
     },
     {
@@ -9613,7 +9617,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 722
+   "questsDone": 726
   },
   {
    "friend": "Panzer",
@@ -15180,7 +15184,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795983819000,
+   "lastLogin": 1795996849000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15541,7 +15545,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 118 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 34549,
       "desc": "",
       "set": {
@@ -15714,7 +15718,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -15865,7 +15869,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 31337,
       "desc": "",
       "set": {
@@ -15965,7 +15969,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 21412,
       "desc": "",
       "set": {
@@ -16135,7 +16139,7 @@
        }
       ],
       "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
+       "Equip: Melee and Ranged attacks have a chance to deal 134 to 202 Fire damage. Deals 3 times as much damage to Orcs."
       ],
       "req": "Requires Level 56",
       "reqClass": "",
@@ -16208,7 +16212,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16272,19 +16276,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 32
-     },
-     {
-      "name": "Marksmanship",
       "points": 5
      },
      {
+      "name": "Marksmanship",
+      "points": 41
+     },
+     {
       "name": "Survival",
-      "points": 14
+      "points": 5
      }
     ],
-    "split": "32/5/14",
-    "main": "Beast Mastery"
+    "split": "5/41/5",
+    "main": "Marksmanship"
    },
    "professions": {
     "primaries": [
@@ -16318,7 +16322,7 @@
       "name": "First Aid",
       "skill": 300,
       "max": 300,
-      "recipes": 16
+      "recipes": 18
      }
     ]
    },
@@ -16373,12 +16377,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 590
+     "v": 708
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 852
+     "v": 970
     },
     {
      "k": "spell_power",
@@ -16388,19 +16392,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.4,
+     "v": 12.44,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.2,
+     "v": 13.2,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.55,
+     "v": 11.55,
      "p": 1
     },
     {
@@ -16436,12 +16440,12 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 2747,
+      "v": 2897,
       "max": 21000,
       "tier": 6
      },
@@ -16455,21 +16459,21 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8633,
+      "v": 8671,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 5773,
+      "v": 5811,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2471,
+      "v": 2508,
       "max": 12000,
       "tier": 5
      },
@@ -16496,7 +16500,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1077
+   "questsDone": 1086
   }
  ],
  "enemies": [
