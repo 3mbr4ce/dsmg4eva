@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796075632858,
+ "generatedAt": 1796077585735,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -2931,10 +2931,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 50,
-   "experience": 114642,
+   "experience": 118240,
    "xpToLevel": 147500,
-   "xpPct": 77.72,
-   "levelProgress": 50.78,
+   "xpPct": 80.16,
+   "levelProgress": 50.8,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2943,7 +2943,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1795990474000,
+   "lastLogin": 1796077432000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2987,7 +2987,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 62 / 70",
+      "dur": "Durability 60 / 70",
       "sell": 10937,
       "desc": ""
      }
@@ -3074,7 +3074,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 63 / 70",
+      "dur": "Durability 62 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3156,7 +3156,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 106 / 120",
+      "dur": "Durability 105 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3192,7 +3192,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3230,7 +3230,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3314,7 +3314,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 64 / 75",
+      "dur": "Durability 62 / 75",
       "sell": 6538,
       "desc": ""
      }
@@ -3502,7 +3502,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Windfury 3"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3588,7 +3590,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 297,
+      "skill": 298,
       "max": 300,
       "recipes": 2
      }
@@ -3680,7 +3682,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.28,
+     "v": 7.72,
      "p": 1
     },
     {
@@ -3698,19 +3700,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.44,
+     "v": 10.48,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 4.72,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.68,
+     "v": 4.72,
      "p": 1
     },
     {
@@ -3776,11 +3778,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 8,
+    "count": 12,
     "recent": [
-     "Experienced Shaman",
-     "Novice Spelunker",
-     "Expert Leatherworker"
+     "Journeyman Alchemist",
+     "Journeyman Engineer",
+     "Journeyman Enchanter"
     ]
    },
    "collections": {
@@ -3879,10 +3881,16 @@
      50.78,
      0,
      3
+    ],
+    [
+     1796077585735,
+     50.8,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 6.53,
+    "levels": 6.55,
     "ilvl": -35.18,
     "hk": 2,
     "rank": 0
@@ -5457,7 +5465,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1795981295000,
+   "lastLogin": 1796077353000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5531,7 +5539,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5610,7 +5618,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5694,7 +5702,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 132 / 135",
+      "dur": "Durability 131 / 135",
       "sell": 25016,
       "desc": ""
      }
@@ -5772,7 +5780,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -5884,7 +5892,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -5994,7 +6002,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6091,7 +6099,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 12407,
       "desc": ""
      }
@@ -6134,7 +6142,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6257,13 +6265,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6272,54 +6280,82 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: Increases mount speed by 3%."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 9347,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 647,
-     "name": "Destiny",
-     "quality": "EPIC",
+     "itemId": 17705,
+     "name": "Thrash Blade",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
+     "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Recovery"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
+      "inv": "One-Hand",
       "sub": "Sword",
       "armor": "",
+      "stats": [],
+      "spells": [
+       "Chance on hit: Grants an extra attack on your next swing."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 88 / 90",
+      "sell": 33714,
+      "desc": "",
+      "weapon": {
+       "dmg": "66 - 124 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(35.2 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 13243,
+     "name": "Argent Defender",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Mithril Spike (16-20)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134951.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,121 Armor",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [
-       "Chance on hit: Increases Strength by 200 for 12 sec."
+       "Equip: Has a chance when struck in combat to increase your chance to block by 18% for 10 sec. Undead that strike you are 2 times as likely to activate this effect."
       ],
-      "req": "Requires Level 52",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 118 / 120",
-      "sell": 70024,
-      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
-      "weapon": {
-       "dmg": "155 - 233 Damage",
-       "speed": "Speed 3.60",
-       "dps": "(53.9 damage per second)"
-      }
+      "dur": "Durability 94 / 100",
+      "sell": 35098,
+      "desc": ""
      }
     },
     {
@@ -6366,23 +6402,27 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 153,
-    "rank": 1,
-    "rankName": "Private"
+    "hk": 517,
+    "rank": 3,
+    "rankName": "Sergeant"
    },
    "spec": {
     "trees": [
      {
       "name": "Arms",
-      "points": 32
+      "points": 3
      },
      {
       "name": "Fury",
-      "points": 19
+      "points": 17
+     },
+     {
+      "name": "Protection",
+      "points": 31
      }
     ],
-    "split": "32/19",
-    "main": "Arms"
+    "split": "3/17/31",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -6431,7 +6471,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3999
+     "v": 4109
     },
     {
      "k": "power",
@@ -6441,7 +6481,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 255
+     "v": 245
     },
     {
      "k": "agility",
@@ -6451,7 +6491,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 249
+     "v": 260
     },
     {
      "k": "intellect",
@@ -6466,12 +6506,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3760
+     "v": 5881
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 696
+     "v": 676
     },
     {
      "k": "ranged_attack_power",
@@ -6486,13 +6526,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.85,
+     "v": 15.85,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5,
+     "v": 4,
      "p": 1
     },
     {
@@ -6516,7 +6556,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 5.8,
+     "v": 10.8,
      "p": 1
     },
     {
@@ -6539,28 +6579,28 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5182,
+      "v": 5290,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 870,
+      "v": 977,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 11073,
+      "v": 11503,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5650,
+      "v": 5757,
       "max": 12000,
       "tier": 5
      },
@@ -6582,11 +6622,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 18,
+    "count": 20,
     "recent": [
-     "Journeyman Leatherworker",
-     "Journeyman Alchemist",
-     "Master Warrior"
+     "Rank 3",
+     "Field of Honor: Week 4",
+     "Journeyman Leatherworker"
     ]
    },
    "collections": {
@@ -6594,7 +6634,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1270
+   "questsDone": 1279
   },
   {
    "friend": "Ash",
