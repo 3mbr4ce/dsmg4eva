@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796157912648,
+ "generatedAt": 1796158462016,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -3917,10 +3917,10 @@
    "surname": "Khingen",
    "fullName": "Sire Khingen",
    "level": 38,
-   "experience": 52904,
+   "experience": 60470,
    "xpToLevel": 80900,
-   "xpPct": 65.39,
-   "levelProgress": 38.65,
+   "xpPct": 74.75,
+   "levelProgress": 38.75,
    "className": "Paladin",
    "classId": 2,
    "race": "Undead",
@@ -3929,7 +3929,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796074561000,
+   "lastLogin": 1796158240000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3968,7 +3968,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 41 / 70",
+      "dur": "Durability 26 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -4040,7 +4040,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 52 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -4119,7 +4119,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 52 / 120",
+      "dur": "Durability 31 / 120",
       "sell": 2935,
       "desc": ""
      }
@@ -4175,7 +4175,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 32 / 40",
+      "dur": "Durability 25 / 40",
       "sell": 2864,
       "desc": "",
       "set": {
@@ -4262,7 +4262,7 @@
       "spells": [],
       "req": "Requires Level 33",
       "reqClass": "",
-      "dur": "Durability 29 / 40",
+      "dur": "Durability 20 / 40",
       "sell": 3403,
       "desc": "",
       "set": {
@@ -4349,7 +4349,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 34 / 40",
+      "dur": "Durability 27 / 40",
       "sell": 3151,
       "desc": "",
       "set": {
@@ -4443,7 +4443,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 41 / 90",
+      "dur": "Durability 22 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -4484,7 +4484,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 23 / 60",
+      "dur": "Durability 11 / 60",
       "sell": 3118,
       "desc": ""
      }
@@ -4612,7 +4612,7 @@
       ],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 85 / 100",
+      "dur": "Durability 73 / 100",
       "sell": 19293,
       "desc": "",
       "weapon": {
@@ -4625,9 +4625,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 478,
-    "rank": 0,
-    "rankName": "Unranked"
+    "hk": 630,
+    "rank": 1,
+    "rankName": "Scout"
    },
    "spec": {
     "trees": [
@@ -4741,7 +4741,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.06,
+     "v": 12.22,
      "p": 1
     },
     {
@@ -4787,7 +4787,8 @@
      "p": 1
     }
    ],
-   "titleCount": 0,
+   "title": "Scout Sire",
+   "titleCount": 1,
    "reputations": {
     "total": 16,
     "top": [
@@ -4837,11 +4838,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 7,
+    "count": 8,
     "recent": [
+     "Rank 3",
      "Expert Engineer",
-     "Novice Spelunker",
-     "Explore Thousand Needles"
+     "Novice Spelunker"
     ]
    },
    "collections": {
@@ -4910,13 +4911,19 @@
      38.65,
      0,
      478
+    ],
+    [
+     1796158462016,
+     38.75,
+     0,
+     630
     ]
    ],
    "weekly": {
-    "levels": 2.56,
+    "levels": 2.66,
     "ilvl": -32.6,
-    "hk": 337,
-    "rank": 0
+    "hk": 489,
+    "rank": 1
    },
    "ding60At": null
   }
