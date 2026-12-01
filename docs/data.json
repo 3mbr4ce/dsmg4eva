@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796162031267,
+ "generatedAt": 1796163547958,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -2938,11 +2938,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 50,
-   "experience": 118240,
-   "xpToLevel": 147500,
-   "xpPct": 80.16,
-   "levelProgress": 50.8,
+   "level": 51,
+   "experience": 10201,
+   "xpToLevel": 153900,
+   "xpPct": 6.63,
+   "levelProgress": 51.07,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2951,7 +2951,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796077432000,
+   "lastLogin": 1796162543000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2995,7 +2995,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 60 / 70",
+      "dur": "Durability 56 / 70",
       "sell": 10937,
       "desc": ""
      }
@@ -3082,7 +3082,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 62 / 70",
+      "dur": "Durability 48 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3164,7 +3164,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 105 / 120",
+      "dur": "Durability 116 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3200,7 +3200,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3238,7 +3238,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3284,7 +3284,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3292,39 +3292,88 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 274943,
-     "name": "Gnoll Crusher Leggings",
-     "quality": "UNCOMMON",
+     "itemId": 10330,
+     "name": "Scarlet Leggings",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Spell Power +4 and Armor +24"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Mail",
-      "armor": "202 Armor",
+      "armor": "236 Armor",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+21 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Strength",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 62 / 75",
-      "sell": 6538,
-      "desc": ""
+      "dur": "Durability 85 / 90",
+      "sell": 10802,
+      "desc": "",
+      "set": {
+       "name": "Chain of the Scarlet Crusade (1/6)",
+       "items": [
+        {
+         "n": "Scarlet Belt",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Boots",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Chestpiece",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Leggings",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Wristguards",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Shadow Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +30 Attack Power against Undead.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Improves your chance to hit by 1.0%.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -3360,7 +3409,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3526,7 +3575,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3574,7 +3623,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 4
+      "points": 5
      },
      {
       "name": "Enhancement",
@@ -3585,7 +3634,7 @@
       "points": 5
      }
     ],
-    "split": "4/32/5",
+    "split": "5/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3594,11 +3643,11 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 108
+      "recipes": 110
      },
      {
       "name": "Skinning",
-      "skill": 298,
+      "skill": 300,
       "max": 300,
       "recipes": 2
      }
@@ -3635,17 +3684,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1975
+     "v": 2722
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2670
+     "v": 2539
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 137
+     "v": 148
     },
     {
      "k": "agility",
@@ -3655,27 +3704,27 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 127
+     "v": 139
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 113
+     "v": 102
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 133
+     "v": 135
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1654
+     "v": 1664
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 569
+     "v": 582
     },
     {
      "k": "ranged_attack_power",
@@ -3685,12 +3734,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 55
+     "v": 48
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.72,
+     "v": 9.26,
      "p": 1
     },
     {
@@ -3702,25 +3751,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.65,
+     "v": 9.37,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.48,
+     "v": 10.38,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.72,
+     "v": 4.68,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.72,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -3786,11 +3835,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 12,
+    "count": 13,
     "recent": [
+     "Experienced Spelunker",
      "Journeyman Alchemist",
-     "Journeyman Engineer",
-     "Journeyman Enchanter"
+     "Journeyman Engineer"
     ]
    },
    "collections": {
@@ -3798,7 +3847,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 737,
+   "questsDone": 738,
    "history": [
     [
      1795570780222,
@@ -3895,10 +3944,16 @@
      50.8,
      0,
      3
+    ],
+    [
+     1796163547957,
+     51.07,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 6.55,
+    "levels": 6.82,
     "ilvl": -35.18,
     "hk": 2,
     "rank": 0
@@ -7557,7 +7612,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796078398000,
+   "lastLogin": 1796162302000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8265,49 +8320,59 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 10238,
-     "name": "Heavy Lamellar Boots of the Tiger",
-     "quality": "UNCOMMON",
+     "itemId": 18694,
+     "name": "Shadowy Mail Greaves",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
-      "sub": "Plate",
-      "armor": "342 Armor",
+      "sub": "Mail",
+      "armor": "251 Armor",
       "stats": [
        {
-        "s": "+11 Agility",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Strength",
+        "s": "+14 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Shadow Resistance",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+18 Attack Power Vs Humanoids",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 47",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
-      "sell": 7650,
+      "dur": "Durability 60 / 60",
+      "sell": 24788,
       "desc": ""
      }
     },
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 22255,
-     "name": "Magma Forged Band",
+     "itemId": 13098,
+     "name": "Painweaver Band",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8316,26 +8381,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Agility",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+7 Stamina",
+        "s": "+12 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 52",
+      "req": "Requires Level 58",
       "reqClass": "",
       "dur": "",
-      "sell": 17025,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -8383,13 +8448,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8398,12 +8463,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -8575,7 +8641,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 120,
+    "hk": 122,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -8644,7 +8710,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3639
+     "v": 4934
     },
     {
      "k": "power",
@@ -8654,17 +8720,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 293
+     "v": 275
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 174
+     "v": 151
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 213
+     "v": 235
     },
     {
      "k": "intellect",
@@ -8679,17 +8745,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5331
+     "v": 5194
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 788
+     "v": 778
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 430
+     "v": 410
     },
     {
      "k": "spell_power",
@@ -8699,25 +8765,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.7,
+     "v": 19.55,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5,
+     "v": 7.39,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5,
+     "v": 6,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.22,
+     "v": 9.07,
      "p": 1
     },
     {
@@ -8752,28 +8818,28 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3437,
+      "v": 3690,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 1965,
+      "v": 2375,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 10510,
+      "v": 10762,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5488,
+      "v": 5741,
       "max": 12000,
       "tier": 5
      },
@@ -8785,9 +8851,9 @@
       "tier": 5
      },
      {
-      "name": "Gadgetzan",
+      "name": "Argent Dawn",
       "standing": "Friendly",
-      "v": 5602,
+      "v": 5990,
       "max": 6000,
       "tier": 4
      }
@@ -8807,7 +8873,7 @@
     "pets": 6,
     "toys": 2
    },
-   "questsDone": 1155
+   "questsDone": 1160
   },
   {
    "friend": "Ash",
@@ -12236,7 +12302,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796160164000,
+   "lastLogin": 1796163079000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12371,7 +12437,7 @@
       "sell": 26064,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (3/8)",
+       "name": "Battlegear of Valor (2/8)",
        "items": [
         {
          "n": "Belt of Valor",
@@ -12391,7 +12457,7 @@
         },
         {
          "n": "Gauntlets of Valor",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Helm of Valor",
@@ -12412,8 +12478,8 @@
          "on": true
         },
         {
-         "s": "Set: +15 Strength.",
-         "on": true
+         "s": "(3) Set: +15 Strength.",
+         "on": false
         },
         {
          "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
@@ -12678,113 +12744,39 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 16737,
-     "name": "Gauntlets of Valor",
+     "itemId": 18722,
+     "name": "Death Grips",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "386 Armor",
+      "armor": "404 Armor",
       "stats": [
        {
-        "s": "+3 Agility",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+8 Spirit",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 54",
+      "spells": [
+       "Equip: Immune to Disarm."
+      ],
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 16675,
-      "desc": "",
-      "set": {
-       "name": "Battlegear of Valor (3/8)",
-       "items": [
-        {
-         "n": "Belt of Valor",
-         "eq": false
-        },
-        {
-         "n": "Boots of Valor",
-         "eq": true
-        },
-        {
-         "n": "Bracers of Valor",
-         "eq": false
-        },
-        {
-         "n": "Breastplate of Valor",
-         "eq": false
-        },
-        {
-         "n": "Gauntlets of Valor",
-         "eq": true
-        },
-        {
-         "n": "Helm of Valor",
-         "eq": false
-        },
-        {
-         "n": "Legplates of Valor",
-         "eq": false
-        },
-        {
-         "n": "Spaulders of Valor",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: +15 Strength.",
-         "on": true
-        },
-        {
-         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "sell": 19303,
+      "desc": ""
      }
     },
     {
@@ -12918,7 +12910,7 @@
       "sell": 24823,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (3/8)",
+       "name": "Battlegear of Valor (2/8)",
        "items": [
         {
          "n": "Belt of Valor",
@@ -12938,7 +12930,7 @@
         },
         {
          "n": "Gauntlets of Valor",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Helm of Valor",
@@ -12959,8 +12951,8 @@
          "on": true
         },
         {
-         "s": "Set: +15 Strength.",
-         "on": true
+         "s": "(3) Set: +15 Strength.",
+         "on": false
         },
         {
          "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
@@ -13299,7 +13291,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4599
+     "v": 5819
     },
     {
      "k": "power",
@@ -13309,17 +13301,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 245
+     "v": 235
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 128
+     "v": 125
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 309
+     "v": 294
     },
     {
      "k": "intellect",
@@ -13329,22 +13321,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 67
+     "v": 58
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4176
+     "v": 4148
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 734
+     "v": 714
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 380
+     "v": 374
     },
     {
      "k": "spell_power",
@@ -13354,13 +13346,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.62,
+     "v": 12.99,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.86,
+     "v": 10.71,
      "p": 1
     },
     {
@@ -13372,19 +13364,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.85,
+     "v": 7.54,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.52,
+     "v": 7.36,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.52,
+     "v": 5.36,
      "p": 1
     },
     {
@@ -15548,7 +15540,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796127320000,
+   "lastLogin": 1796162478000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15584,9 +15576,9 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 16677,
-     "name": "Beaststalker's Cap",
-     "quality": "RARE",
+     "itemId": 226887,
+     "name": "Beastmaster's Cap",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
@@ -15596,69 +15588,71 @@
       "unique": "",
       "inv": "Head",
       "sub": "Mail",
-      "armor": "297 Armor",
+      "armor": "314 Armor",
       "stats": [
        {
-        "s": "+13 Intellect",
+        "s": "+14 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Agility",
+        "s": "+23 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
+        "s": "+23 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Spirit",
+        "s": "+10 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 57",
-      "reqClass": "",
-      "dur": "Durability 61 / 70",
-      "sell": 24788,
+      "spells": [
+       "Equip: Increases your pet's maximum health by 3%."
+      ],
+      "req": "",
+      "reqClass": "Classes: Hunter",
+      "dur": "Durability 85 / 85",
+      "sell": 29312,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (2/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
-         "n": "Beaststalker's Belt",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Boots",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Bindings",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Cap",
+         "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beaststalker's Tunic",
+         "n": "Beastmaster's Tunic",
          "eq": true
         },
         {
-         "n": "Beaststalker's Pants",
+         "n": "Beastmaster's Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Cap",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Pants",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Mantle",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Waist",
          "eq": false
         },
         {
-         "n": "Beaststalker's Mantle",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Gloves",
-         "eq": false
+         "n": "Beastmaster's Bindings",
+         "eq": true
         }
        ],
        "effects": [
@@ -15667,20 +15661,20 @@
          "on": true
         },
         {
-         "s": "(3) Set: +30 Attack Power.",
-         "on": false
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
         },
         {
-         "s": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+         "on": true
         },
         {
-         "s": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": false
+         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -15758,27 +15752,27 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 60 / 70",
+      "dur": "Durability 50 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (5/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
          "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beastmaster's Chest",
-         "eq": false
+         "n": "Beastmaster's Tunic",
+         "eq": true
         },
         {
          "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beastmaster's Helm",
-         "eq": false
+         "n": "Beastmaster's Cap",
+         "eq": true
         },
         {
          "n": "Beastmaster's Pants",
@@ -15815,8 +15809,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -15861,9 +15855,9 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 16674,
-     "name": "Beaststalker's Tunic",
-     "quality": "RARE",
+     "itemId": 226886,
+     "name": "Beastmaster's Tunic",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [],
@@ -15873,7 +15867,7 @@
       "unique": "",
       "inv": "Chest",
       "sub": "Mail",
-      "armor": "370 Armor",
+      "armor": "387 Armor",
       "stats": [
        {
         "s": "+13 Intellect",
@@ -15881,12 +15875,7 @@
         "eq": false
        },
        {
-        "s": "+21 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+8 Strength",
+        "s": "+25 Agility",
         "neg": false,
         "eq": false
        },
@@ -15896,51 +15885,53 @@
         "eq": false
        },
        {
-        "s": "+6 Spirit",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 105 / 120",
-      "sell": 34549,
+      "spells": [
+       "Equip: Increases your pet's armor by 10%."
+      ],
+      "req": "",
+      "reqClass": "Classes: Hunter",
+      "dur": "Durability 140 / 140",
+      "sell": 38763,
       "desc": "",
       "set": {
-       "name": "Beaststalker Armor (2/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
-         "n": "Beaststalker's Belt",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Boots",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Bindings",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Cap",
+         "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beaststalker's Tunic",
+         "n": "Beastmaster's Tunic",
          "eq": true
         },
         {
-         "n": "Beaststalker's Pants",
+         "n": "Beastmaster's Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Cap",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Pants",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Mantle",
+         "eq": true
+        },
+        {
+         "n": "Beastmaster's Waist",
          "eq": false
         },
         {
-         "n": "Beaststalker's Mantle",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Gloves",
-         "eq": false
+         "n": "Beastmaster's Bindings",
+         "eq": true
         }
        ],
        "effects": [
@@ -15949,20 +15940,20 @@
          "on": true
         },
         {
-         "s": "(3) Set: +30 Attack Power.",
-         "on": false
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
         },
         {
-         "s": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+         "on": true
         },
         {
-         "s": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": false
+         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -16034,27 +16025,27 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 29 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (5/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
          "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beastmaster's Chest",
-         "eq": false
+         "n": "Beastmaster's Tunic",
+         "eq": true
         },
         {
          "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beastmaster's Helm",
-         "eq": false
+         "n": "Beastmaster's Cap",
+         "eq": true
         },
         {
          "n": "Beastmaster's Pants",
@@ -16091,8 +16082,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -16136,27 +16127,27 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (5/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
          "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beastmaster's Chest",
-         "eq": false
+         "n": "Beastmaster's Tunic",
+         "eq": true
         },
         {
          "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beastmaster's Helm",
-         "eq": false
+         "n": "Beastmaster's Cap",
+         "eq": true
         },
         {
          "n": "Beastmaster's Pants",
@@ -16193,8 +16184,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -16236,7 +16227,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 33 / 40",
+      "dur": "Durability 32 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -16277,27 +16268,27 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 70 / 90",
       "sell": 41315,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (5/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
          "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beastmaster's Chest",
-         "eq": false
+         "n": "Beastmaster's Tunic",
+         "eq": true
         },
         {
          "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beastmaster's Helm",
-         "eq": false
+         "n": "Beastmaster's Cap",
+         "eq": true
         },
         {
          "n": "Beastmaster's Pants",
@@ -16334,8 +16325,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -16379,27 +16370,27 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 60 / 70",
+      "dur": "Durability 52 / 70",
       "sell": 30856,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (5/8)",
+       "name": "Beastmaster Armor (7/8)",
        "items": [
         {
          "n": "Beastmaster's Treads",
          "eq": true
         },
         {
-         "n": "Beastmaster's Chest",
-         "eq": false
+         "n": "Beastmaster's Tunic",
+         "eq": true
         },
         {
          "n": "Beastmaster's Gauntlets",
          "eq": true
         },
         {
-         "n": "Beastmaster's Helm",
-         "eq": false
+         "n": "Beastmaster's Cap",
+         "eq": true
         },
         {
          "n": "Beastmaster's Pants",
@@ -16436,8 +16427,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         }
        ]
       }
@@ -16549,7 +16540,7 @@
        }
       ],
       "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
+       "Equip: Melee and Ranged attacks have a chance to deal 134 to 202 Fire damage. Deals 3 times as much damage to Orcs."
       ],
       "req": "Requires Level 56",
       "reqClass": "",
@@ -16622,7 +16613,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 100",
+      "dur": "Durability 79 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16665,7 +16656,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 75",
+      "dur": "Durability 55 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -16678,7 +16669,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 41,
+    "hk": 42,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -16686,19 +16677,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 32
-     },
-     {
-      "name": "Marksmanship",
       "points": 5
      },
      {
+      "name": "Marksmanship",
+      "points": 41
+     },
+     {
       "name": "Survival",
-      "points": 14
+      "points": 5
      }
     ],
-    "split": "32/5/14",
-    "main": "Beast Mastery"
+    "split": "5/41/5",
+    "main": "Marksmanship"
    },
    "professions": {
     "primaries": [
@@ -16747,52 +16738,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3417
+     "v": 3447
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3465
+     "v": 3480
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 60
+     "v": 52
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 344
+     "v": 351
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 213
+     "v": 216
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 135
+     "v": 136
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 87
+     "v": 75
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2883
+     "v": 2931
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 570
+     "v": 745
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 854
+     "v": 1044
     },
     {
      "k": "spell_power",
@@ -16802,25 +16793,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.06,
+     "v": 14.27,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.5,
+     "v": 14.63,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.83,
+     "v": 12.84,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.93,
+     "v": 14.19,
      "p": 1
     },
     {
@@ -16862,7 +16853,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 10072,
+      "v": 11052,
       "max": 12000,
       "tier": 5
      },
@@ -16898,11 +16889,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 10,
+    "count": 11,
     "recent": [
+     "Lord Valthalak Laid to Rest",
      "Explore Mount Hyjal",
-     "Explore Burning Steppes",
-     "Master Hunter"
+     "Explore Burning Steppes"
     ]
    },
    "collections": {
@@ -16910,7 +16901,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1195
+   "questsDone": 1225
   }
  ],
  "enemies": [
