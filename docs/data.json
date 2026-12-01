@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796163547958,
+ "generatedAt": 1796165647687,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -11359,10 +11359,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 48,
-   "experience": 323,
+   "experience": 63978,
    "xpToLevel": 135100,
-   "xpPct": 0.24,
-   "levelProgress": 48,
+   "xpPct": 47.36,
+   "levelProgress": 48.47,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -11371,7 +11371,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796154871000,
+   "lastLogin": 1796165248000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11405,7 +11405,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 24 / 50",
       "sell": 7994,
       "desc": ""
      }
@@ -11492,7 +11492,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 69 / 70",
+      "dur": "Durability 46 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -11579,7 +11579,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 119 / 120",
+      "dur": "Durability 77 / 120",
       "sell": 14696,
       "desc": ""
      }
@@ -11645,7 +11645,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 15 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11681,7 +11681,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11689,37 +11689,32 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 286429,
-     "name": "Big-Belly Belt",
-     "quality": "RARE",
+     "itemId": 14258,
+     "name": "Bloodwoven Cord of the Elder",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132494.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132496.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Cloth",
-      "armor": "37 Armor",
+      "armor": "33 Armor",
       "stats": [
        {
-        "s": "+8 Strength",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Spell Damage",
+        "s": "+5 Spell Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+26 Spell Healing",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
+        "s": "+6 Spirit",
         "neg": false,
         "eq": true
        }
@@ -11727,8 +11722,8 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
-      "sell": 4049,
+      "dur": "Durability 25 / 25",
+      "sell": 3109,
       "desc": ""
      }
     },
@@ -11768,7 +11763,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 34 / 65",
       "sell": 5864,
       "desc": ""
      }
@@ -11776,36 +11771,51 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 9828,
-     "name": "Scaled Leather Boots of the Gorilla",
-     "quality": "UNCOMMON",
+     "itemId": 17748,
+     "name": "Vinerot Sandals",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
-      "sub": "Leather",
-      "armor": "65 Armor",
+      "sub": "Cloth",
+      "armor": "50 Armor",
       "stats": [
        {
-        "s": "+6 Intellect",
+        "s": "+9 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Strength",
+        "s": "+6 Spell Damage",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+18 Spell Healing",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Nature Resistance",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+10 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 26",
+      "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
-      "sell": 1845,
+      "dur": "Durability 27 / 40",
+      "sell": 9001,
       "desc": ""
      }
     },
@@ -11956,7 +11966,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Flametongue 5"
+      "Frostbrand 4"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
@@ -11980,7 +11990,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 68 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -12021,7 +12031,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 79 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -12056,7 +12066,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 22,
+    "hk": 28,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12115,17 +12125,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1664
+     "v": 2079
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3067
+     "v": 3262
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 89
+     "v": 75
     },
     {
      "k": "agility",
@@ -12140,17 +12150,17 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 143
+     "v": 156
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 137
+     "v": 144
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2608
+     "v": 2589
     },
     {
      "k": "attack_power",
@@ -12160,17 +12170,17 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 14
+     "v": 42
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 162
+     "v": 180
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 0.5,
+     "v": 3.15,
      "p": 1
     },
     {
@@ -12182,13 +12192,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.92,
+     "v": 6.2,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.61,
+     "v": 3.77,
      "p": 1
     },
     {
@@ -12200,7 +12210,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.48,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -12278,7 +12288,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 527
+   "questsDone": 529
   },
   {
    "friend": "Gareth",
