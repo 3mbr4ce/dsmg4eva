@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796134755226,
+ "generatedAt": 1796139169212,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8803,11 +8803,11 @@
    "name": "Peep",
    "surname": "Jõks",
    "fullName": "Peep Jõks",
-   "level": 52,
-   "experience": 154120,
-   "xpToLevel": 160400,
-   "xpPct": 96.08,
-   "levelProgress": 52.96,
+   "level": 53,
+   "experience": 42558,
+   "xpToLevel": 167100,
+   "xpPct": 25.47,
+   "levelProgress": 53.25,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8816,7 +8816,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796099528000,
+   "lastLogin": 1796138539000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8855,7 +8855,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 11959,
       "desc": ""
      }
@@ -8937,7 +8937,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 45 / 60",
+      "dur": "Durability 42 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -9008,7 +9008,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 62 / 85",
+      "dur": "Durability 57 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -9094,15 +9094,15 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (1/8)",
+       "name": "Shadowcraft Armor (2/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Boots",
@@ -9135,8 +9135,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
+         "s": "Set: +8 All Resistances.",
+         "on": true
         },
         {
          "s": "(3) Set: +30 Attack Power.",
@@ -9161,24 +9161,82 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 287010,
-     "name": "Outrider's Gloves",
+     "itemId": 15063,
+     "name": "Devilsaur Gauntlets",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
       "sub": "Leather",
-      "armor": "82 Armor",
+      "armor": "103 Armor",
       "stats": [
        {
-        "s": "+13 Agility",
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+28 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 53",
+      "reqClass": "",
+      "dur": "Durability 34 / 35",
+      "sell": 11701,
+      "desc": "",
+      "set": {
+       "name": "Devilsaur Armor (1/2)",
+       "items": [
+        {
+         "n": "Devilsaur Leggings",
+         "eq": false
+        },
+        {
+         "n": "Devilsaur Gauntlets",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: Improves your chance to hit by 2.0%.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "WAIST",
+     "slotName": "Waist",
+     "itemId": 16713,
+     "name": "Shadowcraft Belt",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WAIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Waist",
+      "sub": "Leather",
+      "armor": "93 Armor",
+      "stats": [
+       {
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
@@ -9186,52 +9244,83 @@
         "s": "+9 Strength",
         "neg": false,
         "eq": false
-       }
-      ],
-      "spells": [
-       "Equip: Increases movement speed while mounted by 5%. This effect does not stack with similar effects."
-      ],
-      "req": "Requires Level 39",
-      "reqClass": "",
-      "dur": "Durability 27 / 35",
-      "sell": 4657,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "WAIST",
-     "slotName": "Waist",
-     "itemId": 279854,
-     "name": "Twilight Initiate's Belt",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "WAIST",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Waist",
-      "sub": "Leather",
-      "armor": "70 Armor",
-      "stats": [
+       },
        {
-        "s": "+11 Agility",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Spirit",
+        "s": "+11 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
-      "sell": 4343,
-      "desc": ""
+      "dur": "Durability 34 / 35",
+      "sell": 11369,
+      "desc": "",
+      "set": {
+       "name": "Shadowcraft Armor (2/8)",
+       "items": [
+        {
+         "n": "Shadowcraft Belt",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Boots",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Bracers",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Tunic",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Pants",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Gloves",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Cap",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "(3) Set: +30 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -9272,7 +9361,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 61 / 75",
+      "dur": "Durability 57 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -9310,7 +9399,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -9418,13 +9507,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 10455,
-     "name": "Chained Essence of Eranikus",
+     "itemId": 260205,
+     "name": "Highborne Research Tablet",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135229.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134464.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -9433,12 +9522,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
+       "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 16580,
+      "sell": 12966,
       "desc": ""
      }
     },
@@ -9464,7 +9553,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 69 / 90",
+      "dur": "Durability 67 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9505,7 +9594,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 43 / 65",
+      "dur": "Durability 40 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9546,7 +9635,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 214 / 240",
+      "dur": "Durability 213 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9567,14 +9656,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 7
+      "points": 8
      },
      {
       "name": "Combat",
       "points": 36
      }
     ],
-    "split": "7/36",
+    "split": "8/36",
     "main": "Combat"
    },
    "professions": {
@@ -9587,7 +9676,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 293,
+      "skill": 296,
       "max": 300,
       "recipes": 2
      }
@@ -9624,7 +9713,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2665
+     "v": 2870
     },
     {
      "k": "power",
@@ -9634,42 +9723,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 76
+     "v": 77
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 254
+     "v": 247
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 169
+     "v": 185
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 35
+     "v": 36
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 51
+     "v": 56
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1415
+     "v": 1413
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 469
+     "v": 493
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 595
+     "v": 610
     },
     {
      "k": "spell_power",
@@ -9679,31 +9768,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.41,
+     "v": 14.72,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.41,
+     "v": 12.68,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4,
+     "v": 5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 20.67,
+     "v": 19.44,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.84,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -9733,42 +9822,42 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 9742,
+      "v": 9792,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8058,
+      "v": 8108,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5088,
+      "v": 5138,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 1541,
+      "v": 1741,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5120,
+      "v": 5270,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4762,
+      "v": 4837,
       "max": 6000,
       "tier": 4
      }
@@ -9788,7 +9877,7 @@
     "pets": 0,
     "toys": 1
    },
-   "questsDone": 760
+   "questsDone": 766
   },
   {
    "friend": "Panzer",
