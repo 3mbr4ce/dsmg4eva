@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796089099574,
+ "generatedAt": 1796093904397,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8837,10 +8837,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 52,
-   "experience": 16913,
+   "experience": 99720,
    "xpToLevel": 160400,
-   "xpPct": 10.54,
-   "levelProgress": 52.11,
+   "xpPct": 62.17,
+   "levelProgress": 52.62,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8849,7 +8849,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796079853000,
+   "lastLogin": 1796093543000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8893,7 +8893,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 44 / 60",
       "sell": 9854,
       "desc": ""
      }
@@ -8975,7 +8975,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 45 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -9054,7 +9054,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 62 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -9142,7 +9142,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -9182,7 +9182,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 27 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -9218,7 +9218,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 4343,
       "desc": ""
      }
@@ -9261,7 +9261,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 62 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -9297,7 +9297,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 12591,
       "desc": "",
       "set": {
@@ -9440,6 +9440,33 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 10455,
+     "name": "Chained Essence of Eranikus",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135229.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 16580,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 17705,
@@ -9461,7 +9488,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 69 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9502,7 +9529,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9543,7 +9570,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 214 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9584,7 +9611,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 288,
+      "skill": 293,
       "max": 300,
       "recipes": 2
      }
@@ -9676,13 +9703,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.53,
+     "v": 6.65,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.61,
+     "v": 4.65,
      "p": 1
     },
     {
@@ -9694,13 +9721,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.02,
+     "v": 17.14,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.72,
+     "v": 10.84,
      "p": 1
     },
     {
@@ -9730,28 +9757,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 9636,
+      "v": 9692,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7652,
+      "v": 7858,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 4982,
+      "v": 5038,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 1416,
+      "v": 1491,
       "max": 12000,
       "tier": 5
      },
@@ -9785,7 +9812,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 745
+   "questsDone": 756
   },
   {
    "friend": "Panzer",
