@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796142182397,
+ "generatedAt": 1796142932898,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -14516,10 +14516,10 @@
    "surname": "Angelos",
    "fullName": "Ryan Angelos",
    "level": 58,
-   "experience": 64797,
+   "experience": 137643,
    "xpToLevel": 202300,
-   "xpPct": 32.03,
-   "levelProgress": 58.32,
+   "xpPct": 68.04,
+   "levelProgress": 58.68,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -14528,43 +14528,117 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796126372000,
+   "lastLogin": 1796142582000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 250532,
-     "name": "Crusader's Silvered Chain Helm",
+     "itemId": 16727,
+     "name": "Lightforge Helm",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133139.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
-      "sub": "Mail",
-      "armor": "163 Armor",
+      "sub": "Plate",
+      "armor": "526 Armor",
       "stats": [
        {
-        "s": "+9 Stamina",
+        "s": "+13 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Spell Power",
+        "s": "+7 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+20 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Mana Regeneration per 5 sec",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 20",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 43 / 65",
-      "sell": 1460,
-      "desc": ""
+      "dur": "Durability 79 / 80",
+      "sell": 28736,
+      "desc": "",
+      "set": {
+       "name": "Lightforge Armor (1/8)",
+       "items": [
+        {
+         "n": "Lightforge Belt",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Bracers",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Breastplate",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Legplates",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Helm",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -14644,7 +14718,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 64 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14718,7 +14792,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 84 / 115",
+      "dur": "Durability 115 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14809,7 +14883,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 9462,
       "desc": ""
      }
@@ -14852,7 +14926,7 @@
       "spells": [],
       "req": "Requires Level 35",
       "reqClass": "",
-      "dur": "Durability 30 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 3878,
       "desc": ""
      }
@@ -14893,7 +14967,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 13274,
       "desc": ""
      }
@@ -14936,7 +15010,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 67 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -14979,7 +15053,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -15163,7 +15237,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 75 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15206,7 +15280,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -15238,13 +15312,13 @@
       "name": "Mining",
       "skill": 300,
       "max": 300,
-      "recipes": 15
+      "recipes": 16
      },
      {
       "name": "Blacksmithing",
-      "skill": 253,
+      "skill": 260,
       "max": 300,
-      "recipes": 163
+      "recipes": 167
      }
     ],
     "secondaries": [
@@ -15252,7 +15326,7 @@
       "name": "Cooking",
       "skill": 284,
       "max": 300,
-      "recipes": 67
+      "recipes": 68
      },
      {
       "name": "Fishing",
@@ -15273,32 +15347,32 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3214
+     "v": 3324
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2303
+     "v": 2498
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 131
+     "v": 145
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 59
+     "v": 66
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 210
+     "v": 221
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 75
+     "v": 88
     },
     {
      "k": "spirit",
@@ -15308,12 +15382,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4462
+     "v": 4861
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 416
+     "v": 444
     },
     {
      "k": "ranged_attack_power",
@@ -15323,42 +15397,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 246
+     "v": 251
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.13,
+     "v": 11.62,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.5,
+     "v": 1.62,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.29,
+     "v": 12.51,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.15,
+     "v": 6.64,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.36,
+     "v": 7.48,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.36,
+     "v": 7.48,
      "p": 1
     },
     {
@@ -15379,16 +15453,16 @@
     "total": 20,
     "top": [
      {
-      "name": "Stormwind",
+      "name": "Ironforge",
       "standing": "Revered",
-      "v": 3202,
+      "v": 3295,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Ironforge",
+      "name": "Stormwind",
       "standing": "Revered",
-      "v": 3195,
+      "v": 3227,
       "max": 21000,
       "tier": 6
      },
@@ -15402,14 +15476,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 7763,
+      "v": 7788,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4040,
+      "v": 4065,
       "max": 12000,
       "tier": 5
      },
@@ -15436,7 +15510,7 @@
     "pets": 8,
     "toys": 2
    },
-   "questsDone": 1026
+   "questsDone": 1030
   },
   {
    "friend": "Zewazi",
