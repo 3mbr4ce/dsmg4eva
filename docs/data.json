@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796139169212,
+ "generatedAt": 1796142182397,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-11-25T07",
@@ -8804,10 +8804,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 53,
-   "experience": 42558,
+   "experience": 53196,
    "xpToLevel": 167100,
-   "xpPct": 25.47,
-   "levelProgress": 53.25,
+   "xpPct": 31.83,
+   "levelProgress": 53.32,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8816,7 +8816,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796138539000,
+   "lastLogin": 1796141554000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8855,7 +8855,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 54 / 60",
       "sell": 11959,
       "desc": ""
      }
@@ -8937,7 +8937,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 42 / 60",
+      "dur": "Durability 40 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -9008,7 +9008,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 57 / 85",
+      "dur": "Durability 52 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -9094,7 +9094,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 33 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9259,7 +9259,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -9361,7 +9361,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 57 / 75",
+      "dur": "Durability 55 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -9399,7 +9399,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -9539,7 +9539,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison V (32 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9553,7 +9555,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 90",
+      "dur": "Durability 66 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9571,7 +9573,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison V (93 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9594,7 +9598,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 65",
+      "dur": "Durability 34 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9676,7 +9680,7 @@
      },
      {
       "name": "Skinning",
-      "skill": 296,
+      "skill": 299,
       "max": 300,
       "recipes": 2
      }
@@ -9696,7 +9700,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 277,
+      "skill": 284,
       "max": 300,
       "recipes": 13
      }
@@ -9768,13 +9772,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.72,
+     "v": 9.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12.68,
+     "v": 7.68,
      "p": 1
     },
     {
@@ -9786,13 +9790,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.44,
+     "v": 19.48,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.68,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -11274,11 +11278,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 47,
-   "experience": 101961,
-   "xpToLevel": 129100,
-   "xpPct": 78.98,
-   "levelProgress": 47.79,
+   "level": 48,
+   "experience": 323,
+   "xpToLevel": 135100,
+   "xpPct": 0.24,
+   "levelProgress": 48,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -11287,7 +11291,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796073239000,
+   "lastLogin": 1796141789000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11321,7 +11325,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 7994,
       "desc": ""
      }
@@ -11408,7 +11412,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 69 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -11495,7 +11499,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 14696,
       "desc": ""
      }
@@ -11643,7 +11647,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 4049,
       "desc": ""
      }
@@ -11684,7 +11688,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 5864,
       "desc": ""
      }
@@ -11871,7 +11875,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Flametongue 5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11982,10 +11988,10 @@
      },
      {
       "name": "Restoration",
-      "points": 7
+      "points": 8
      }
     ],
-    "split": "31/7",
+    "split": "31/8",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -12029,17 +12035,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1615
+     "v": 1664
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3033
+     "v": 3067
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 88
+     "v": 89
     },
     {
      "k": "agility",
@@ -12049,17 +12055,17 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 102
+     "v": 103
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 142
+     "v": 143
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 135
+     "v": 137
     },
     {
      "k": "armor",
@@ -12069,7 +12075,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 292
+     "v": 296
     },
     {
      "k": "ranged_attack_power",
@@ -12096,13 +12102,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.97,
+     "v": 5.92,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.78,
+     "v": 3.61,
      "p": 1
     },
     {
@@ -12114,7 +12120,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.48,
      "p": 1
     },
     {
@@ -12132,7 +12138,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 15,
+    "total": 13,
     "top": [
      {
       "name": "Ironforge",
@@ -12170,9 +12176,9 @@
       "tier": 4
      },
      {
-      "name": "Powderfuse",
+      "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 672,
+      "v": 805,
       "max": 6000,
       "tier": 4
      }
@@ -12192,7 +12198,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 522
+   "questsDone": 527
   },
   {
    "friend": "Gareth",
