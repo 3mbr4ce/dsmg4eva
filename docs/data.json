@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796217604556,
+ "generatedAt": 1796219723432,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -14589,11 +14589,11 @@
    "name": "Ryan",
    "surname": "Angelos",
    "fullName": "Ryan Angelos",
-   "level": 59,
-   "experience": 74485,
-   "xpToLevel": 209800,
-   "xpPct": 35.5,
-   "levelProgress": 59.36,
+   "level": 60,
+   "experience": 0,
+   "xpToLevel": 0,
+   "xpPct": 100,
+   "levelProgress": 60,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -14602,7 +14602,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796171707000,
+   "lastLogin": 1796219674000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14651,7 +14651,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -14792,7 +14792,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14866,7 +14866,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 114 / 115",
+      "dur": "Durability 115 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14957,7 +14957,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 9462,
       "desc": ""
      }
@@ -15084,7 +15084,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -15135,13 +15135,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 2043,
-     "name": "Ring of Forlorn Spirits",
-     "quality": "UNCOMMON",
+     "itemId": 12543,
+     "name": "Songstone of Ironforge",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -15150,12 +15150,17 @@
       "armor": "",
       "stats": [
        {
-        "s": "+2 Stamina",
+        "s": "+7 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Spell Power",
+        "s": "+18 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+2 Spell Piercing",
         "neg": false,
         "eq": true
        }
@@ -15164,7 +15169,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 1500,
+      "sell": 19896,
       "desc": ""
      }
     },
@@ -15362,7 +15367,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 325,
+    "hk": 330,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -15370,14 +15375,14 @@
     "trees": [
      {
       "name": "Protection",
-      "points": 34
+      "points": 35
      },
      {
       "name": "Retribution",
       "points": 16
      }
     ],
-    "split": "34/16",
+    "split": "35/16",
     "main": "Protection"
    },
    "professions": {
@@ -15386,13 +15391,13 @@
       "name": "Mining",
       "skill": 300,
       "max": 300,
-      "recipes": 16
+      "recipes": 17
      },
      {
       "name": "Blacksmithing",
       "skill": 260,
       "max": 300,
-      "recipes": 167
+      "recipes": 168
      }
     ],
     "secondaries": [
@@ -15421,47 +15426,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4402
+     "v": 3276
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2540
+     "v": 1907
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 147
+     "v": 68
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 67
+     "v": 22
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 223
+     "v": 145
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 89
+     "v": 45
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 73
+     "v": 18
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4863
+     "v": 1193
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 451
+     "v": 296
     },
     {
      "k": "ranged_attack_power",
@@ -15471,42 +15476,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 235
+     "v": 261
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.63,
+     "v": 9.07,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.23,
+     "v": 1.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.51,
+     "v": 11.75,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.65,
+     "v": 4.17,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.48,
+     "v": 7.36,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.48,
+     "v": 7.36,
      "p": 1
     },
     {
@@ -15524,19 +15529,19 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 21,
     "top": [
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 3570,
+      "v": 3770,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 3502,
+      "v": 3740,
       "max": 21000,
       "tier": 6
      },
@@ -15550,14 +15555,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 7988,
+      "v": 8076,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4190,
+      "v": 4277,
       "max": 12000,
       "tier": 5
      },
@@ -15572,11 +15577,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 27,
+    "count": 31,
     "recent": [
-     "Explore Darkshore",
-     "Explore Burning Steppes",
-     "Explore Searing Gorge"
+     "Master Paladin",
+     "Explore Feralas",
+     "Explore Ashenvale"
     ]
    },
    "collections": {
@@ -15584,7 +15589,7 @@
     "pets": 8,
     "toys": 2
    },
-   "questsDone": 1044
+   "questsDone": 1055
   },
   {
    "friend": "Zewazi",
