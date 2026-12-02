@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796206796134,
+ "generatedAt": 1796215915581,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5535,7 +5535,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796168951000,
+   "lastLogin": 1796214796000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5609,7 +5609,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 60 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5617,8 +5617,8 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 15411,
-     "name": "Mark of Fordring",
+     "itemId": 17044,
+     "name": "Will of the Martyr",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
@@ -5632,12 +5632,12 @@
       "armor": "",
       "stats": [
        {
-        "s": "+14 Critical Strike",
+        "s": "+10 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+26 Attack Power",
+        "s": "+30 Attack Power",
         "neg": false,
         "eq": true
        }
@@ -5646,7 +5646,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 20891,
       "desc": ""
      }
     },
@@ -5688,7 +5688,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 64 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5737,7 +5737,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +5 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132742.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -5770,7 +5772,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 105 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -5848,7 +5850,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -5960,7 +5962,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6070,7 +6072,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6137,38 +6139,43 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 21316,
-     "name": "Leggings of the Ursa",
+     "itemId": 10382,
+     "name": "Commander's Leggings of the Beast",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134662.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "459 Armor",
+      "armor": "515 Armor",
       "stats": [
        {
-        "s": "+17 Strength",
+        "s": "+11 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+9 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
+       },
+       {
+        "s": "+20 Stamina",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
-      "sell": 12407,
+      "dur": "Durability 65 / 85",
+      "sell": 18808,
       "desc": ""
      }
     },
@@ -6181,7 +6188,7 @@
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132589.jpg",
      "tt": {
@@ -6210,7 +6217,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 49 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6305,40 +6312,56 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
+     "itemId": 17901,
+     "name": "Stormpike Insignia Rank 3",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133430.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+12 Dodge",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+5 Frost Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6347,12 +6370,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -6380,7 +6404,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 78 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -6398,7 +6422,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Mithril Spike (16-20)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134959.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -6426,7 +6452,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 74 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -6462,7 +6488,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -6475,7 +6501,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 622,
+    "hk": 719,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -6544,7 +6570,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5264
+     "v": 5819
     },
     {
      "k": "power",
@@ -6554,17 +6580,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 261
+     "v": 253
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 131
+     "v": 142
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 257
+     "v": 294
     },
     {
      "k": "intellect",
@@ -6579,17 +6605,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5843
+     "v": 5977
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 708
+     "v": 696
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 328
+     "v": 354
     },
     {
      "k": "spell_power",
@@ -6599,25 +6625,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.55,
+     "v": 15.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4,
+     "v": 3,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4,
+     "v": 2,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.03,
+     "v": 9.51,
      "p": 1
     },
     {
@@ -6652,35 +6678,35 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5540,
+      "v": 5577,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1152,
+      "v": 1302,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 128,
+      "v": 166,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Gnomeregan Exiles",
+      "name": "Stormpike Guard",
       "standing": "Honored",
-      "v": 5932,
+      "v": 6320,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Stormpike Guard",
+      "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 1520,
+      "v": 5970,
       "max": 12000,
       "tier": 5
      },
@@ -6707,7 +6733,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1290
+   "questsDone": 1292
   },
   {
    "friend": "Ash",
@@ -19784,7 +19810,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796175657000,
+   "lastLogin": 1796215728000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -21013,7 +21039,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1349
+   "questsDone": 1345
   }
  ]
 }
