@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796225469801,
+ "generatedAt": 1796226340834,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8942,11 +8942,11 @@
    "name": "Peep",
    "surname": "Jõks",
    "fullName": "Peep Jõks",
-   "level": 54,
-   "experience": 112236,
-   "xpToLevel": 173900,
-   "xpPct": 64.54,
-   "levelProgress": 54.65,
+   "level": 55,
+   "experience": 16951,
+   "xpToLevel": 180800,
+   "xpPct": 9.38,
+   "levelProgress": 55.09,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8955,7 +8955,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796216507000,
+   "lastLogin": 1796225733000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8994,7 +8994,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 47 / 60",
       "sell": 11959,
       "desc": ""
      }
@@ -9076,7 +9076,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 50 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -9147,7 +9147,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 69 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -9233,7 +9233,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9333,7 +9333,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9398,7 +9398,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -9500,7 +9500,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 62 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -9538,7 +9538,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -9678,7 +9678,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison II"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9692,7 +9694,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 68 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -9710,7 +9712,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison V (49 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9733,7 +9737,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 44 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9774,7 +9778,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 216 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9787,7 +9791,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 713,
+    "hk": 714,
     "rank": 1,
     "rankName": "Private"
    },
@@ -9795,14 +9799,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 9
+      "points": 10
      },
      {
       "name": "Combat",
       "points": 36
      }
     ],
-    "split": "9/36",
+    "split": "10/36",
     "main": "Combat"
    },
    "professions": {
@@ -9852,7 +9856,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3756
+     "v": 3823
     },
     {
      "k": "power",
@@ -9862,17 +9866,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 79
+     "v": 80
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 249
+     "v": 251
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 186
+     "v": 188
     },
     {
      "k": "intellect",
@@ -9887,17 +9891,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1417
+     "v": 1421
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 499
+     "v": 504
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 615
+     "v": 620
     },
     {
      "k": "spell_power",
@@ -9907,31 +9911,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.72,
+     "v": 16.53,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.4,
+     "v": 14.05,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 12,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.24,
+     "v": 18.83,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.72,
+     "v": 10.6,
      "p": 1
     },
     {
@@ -9961,42 +9965,42 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 10063,
+      "v": 10288,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8406,
+      "v": 8650,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5278,
+      "v": 5372,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 2012,
+      "v": 2106,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5320,
+      "v": 5420,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4887,
+      "v": 4987,
       "max": 6000,
       "tier": 4
      }
@@ -10016,7 +10020,7 @@
     "pets": 0,
     "toys": 1
    },
-   "questsDone": 803
+   "questsDone": 810
   },
   {
    "friend": "Panzer",
