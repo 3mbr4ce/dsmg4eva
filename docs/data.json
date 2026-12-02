@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796247891282,
+ "generatedAt": 1796248468257,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -4022,7 +4022,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796246429000,
+   "lastLogin": 1796248081000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -4061,7 +4061,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -4133,7 +4133,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -4212,7 +4212,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 115 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 2935,
       "desc": ""
      }
@@ -4268,7 +4268,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 2864,
       "desc": "",
       "set": {
@@ -4355,7 +4355,7 @@
       "spells": [],
       "req": "Requires Level 33",
       "reqClass": "",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 3403,
       "desc": "",
       "set": {
@@ -4442,7 +4442,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 3151,
       "desc": "",
       "set": {
@@ -4536,7 +4536,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -4577,7 +4577,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 3118,
       "desc": ""
      }
@@ -4705,7 +4705,7 @@
       ],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 19293,
       "desc": "",
       "weapon": {
@@ -7720,7 +7720,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796162302000,
+   "lastLogin": 1796248366000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8611,6 +8611,38 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
+     "itemId": 17705,
+     "name": "Thrash Blade",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Chance on hit: Grants an extra attack on your next swing."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 33714,
+      "desc": "",
+      "weapon": {
+       "dmg": "66 - 124 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(35.2 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
      "itemId": 15806,
      "name": "Mirah's Song",
      "quality": "RARE",
@@ -8652,57 +8684,6 @@
        "speed": "Speed 1.80",
        "dps": "(40 damage per second)"
       }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 10835,
-     "name": "Crest of Supremacy",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134950.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "1,930 Armor",
-      "stats": [
-       {
-        "s": "+7 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 51",
-      "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 25698,
-      "desc": ""
      }
     },
     {
@@ -8749,7 +8730,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 122,
+    "hk": 131,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -8757,18 +8738,14 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 3
+      "points": 17
      },
      {
       "name": "Fury",
-      "points": 31
-     },
-     {
-      "name": "Protection",
-      "points": 17
+      "points": 34
      }
     ],
-    "split": "3/31/17",
+    "split": "17/34",
     "main": "Fury"
    },
    "professions": {
@@ -8818,7 +8795,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4934
+     "v": 4829
     },
     {
      "k": "power",
@@ -8828,22 +8805,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 275
+     "v": 269
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 151
+     "v": 145
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 235
+     "v": 228
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 37
+     "v": 30
     },
     {
      "k": "spirit",
@@ -8853,17 +8830,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5194
+     "v": 3252
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 778
+     "v": 766
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 410
+     "v": 398
     },
     {
      "k": "spell_power",
@@ -8873,13 +8850,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.55,
+     "v": 19.25,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.39,
+     "v": 7.25,
      "p": 1
     },
     {
@@ -8891,19 +8868,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.07,
+     "v": 8.25,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.52,
+     "v": 5,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 10.52,
+     "v": 5,
      "p": 1
     },
     {
@@ -8952,18 +8929,18 @@
       "tier": 5
      },
      {
+      "name": "Argent Dawn",
+      "standing": "Honored",
+      "v": 1275,
+      "max": 12000,
+      "tier": 5
+     },
+     {
       "name": "Booty Bay",
       "standing": "Honored",
       "v": 880,
       "max": 12000,
       "tier": 5
-     },
-     {
-      "name": "Argent Dawn",
-      "standing": "Friendly",
-      "v": 5990,
-      "max": 6000,
-      "tier": 4
      }
     ]
    },
@@ -8981,7 +8958,7 @@
     "pets": 6,
     "toys": 2
    },
-   "questsDone": 1160
+   "questsDone": 1161
   },
   {
    "friend": "Ash",
@@ -12421,7 +12398,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796246755000,
+   "lastLogin": 1796247917000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19957,7 +19934,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796247615000,
+   "lastLogin": 1796248230000,
    "apiItemLevel": 0,
    "gear": [
     {
