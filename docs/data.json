@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796253501538,
+ "generatedAt": 1796254282154,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1089,10 +1089,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 39,
-   "experience": 71786,
+   "experience": 72851,
    "xpToLevel": 85700,
-   "xpPct": 83.76,
-   "levelProgress": 39.84,
+   "xpPct": 85.01,
+   "levelProgress": 39.85,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1101,7 +1101,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796247629000,
+   "lastLogin": 1796253874000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1165,7 +1165,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1242,7 +1242,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1313,7 +1313,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 67 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1376,7 +1376,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1414,7 +1414,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1460,7 +1460,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1503,7 +1503,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 52 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1546,7 +1546,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1658,9 +1658,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135124.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1674,7 +1672,7 @@
       ],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1692,9 +1690,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1717,7 +1713,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1798,14 +1794,14 @@
     "secondaries": [
      {
       "name": "Cooking",
-      "skill": 119,
-      "max": 150,
-      "recipes": 15
+      "skill": 129,
+      "max": 225,
+      "recipes": 17
      },
      {
       "name": "Fishing",
       "skill": 125,
-      "max": 150,
+      "max": 225,
       "recipes": 2
      },
      {
@@ -2052,10 +2048,16 @@
      39.84,
      0,
      961
+    ],
+    [
+     1796254282153,
+     39.85,
+     0,
+     961
     ]
    ],
    "weekly": {
-    "levels": 0.23,
+    "levels": 0.24,
     "ilvl": 0,
     "hk": 97,
     "rank": 1
