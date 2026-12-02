@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796228509550,
+ "generatedAt": 1796231939073,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -2935,10 +2935,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 51,
-   "experience": 10201,
+   "experience": 86353,
    "xpToLevel": 153900,
-   "xpPct": 6.63,
-   "levelProgress": 51.07,
+   "xpPct": 56.11,
+   "levelProgress": 51.56,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2947,7 +2947,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796162543000,
+   "lastLogin": 1796231212000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2991,7 +2991,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 56 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 10937,
       "desc": ""
      }
@@ -3078,7 +3078,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 48 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3160,7 +3160,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3196,7 +3196,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3234,7 +3234,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3280,7 +3280,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3316,7 +3316,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3405,7 +3405,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3490,13 +3490,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -3505,13 +3505,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
+      "sell": 9347,
+      "desc": ""
      }
     },
     {
@@ -3555,9 +3555,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Windfury 3"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3571,7 +3569,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3735,7 +3733,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.26,
+     "v": 9.38,
      "p": 1
     },
     {
@@ -3753,19 +3751,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.38,
+     "v": 10.42,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 4.72,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.68,
+     "v": 4.72,
      "p": 1
     },
     {
@@ -3788,28 +3786,28 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 508,
+      "v": 533,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6317,
+      "v": 6417,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5177,
+      "v": 5202,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 806,
+      "v": 831,
       "max": 12000,
       "tier": 5
      },
@@ -3843,7 +3841,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 738,
+   "questsDone": 748,
    "history": [
     [
      1795570780222,
@@ -3946,10 +3944,16 @@
      51.07,
      0,
      3
+    ],
+    [
+     1796231939073,
+     51.56,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.49,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
