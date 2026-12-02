@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796250618114,
+ "generatedAt": 1796251369904,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -14721,7 +14721,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796219674000,
+   "lastLogin": 1796250918000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15379,34 +15379,26 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
-      ],
+      "stats": [],
+      "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
-      "desc": ""
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
      }
     },
     {
@@ -15482,11 +15474,38 @@
       "sell": 16362,
       "desc": ""
      }
+    },
+    {
+     "slot": "RANGED",
+     "slotName": "Ranged",
+     "itemId": 272435,
+     "name": "Libram of Law",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "RELIC",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133736.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Relic",
+      "sub": "Libram",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Increases the damage of your Judgement ability by 4%."
+      ],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "",
+      "sell": 13067,
+      "desc": ""
+     }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 330,
+    "hk": 333,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -15516,7 +15535,7 @@
       "name": "Blacksmithing",
       "skill": 260,
       "max": 300,
-      "recipes": 168
+      "recipes": 170
      }
     ],
     "secondaries": [
@@ -15545,47 +15564,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3276
+     "v": 4446
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1907
+     "v": 2687
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 68
+     "v": 149
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 22
+     "v": 68
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 145
+     "v": 223
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 45
+     "v": 97
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 18
+     "v": 74
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1193
+     "v": 4865
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 296
+     "v": 458
     },
     {
      "k": "ranged_attack_power",
@@ -15595,42 +15614,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 261
+     "v": 237
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.07,
+     "v": 11.14,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.5,
+     "v": 2.26,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.75,
+     "v": 12.12,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.17,
+     "v": 6.7,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.36,
+     "v": 7.56,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.36,
+     "v": 7.56,
      "p": 1
     },
     {
@@ -15648,19 +15667,19 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 21,
+    "total": 20,
     "top": [
      {
-      "name": "Ironforge",
+      "name": "Stormwind",
       "standing": "Revered",
-      "v": 3770,
+      "v": 4362,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Stormwind",
+      "name": "Ironforge",
       "standing": "Revered",
-      "v": 3740,
+      "v": 4085,
       "max": 21000,
       "tier": 6
      },
@@ -15674,14 +15693,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 8076,
+      "v": 8278,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4277,
+      "v": 4555,
       "max": 12000,
       "tier": 5
      },
@@ -15708,7 +15727,7 @@
     "pets": 8,
     "toys": 2
    },
-   "questsDone": 1055
+   "questsDone": 1081
   },
   {
    "friend": "Zewazi",
