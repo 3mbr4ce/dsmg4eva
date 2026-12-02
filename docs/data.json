@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796226340834,
+ "generatedAt": 1796228509550,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12370,7 +12370,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796220478000,
+   "lastLogin": 1796227818000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12409,7 +12409,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 55 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -12501,7 +12501,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 60 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -12654,7 +12654,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 100 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -12804,7 +12804,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12857,7 +12857,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 33 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -12957,7 +12957,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 44 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13000,7 +13000,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 68 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -13048,7 +13048,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 47 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -13115,13 +13115,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 12548,
-     "name": "Magni's Will",
+     "itemId": 13373,
+     "name": "Band of Flesh",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -13130,23 +13130,28 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Strength",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+6 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+16 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+40 Bonus Armor",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
       "sell": 19896,
@@ -13224,104 +13229,114 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 14024,
-     "name": "Frightalon",
+     "itemId": 18737,
+     "name": "Bone Slicing Hatchet",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132402.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Axe",
       "armor": "",
       "stats": [
        {
-        "s": "+20 Attack Power",
+        "s": "+13 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Attack Power Vs Undead",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Chance on hit: Increase the duration of Fear effects applied to the target by 25% for 1 min."
-      ],
-      "req": "Requires Level 56",
+      "spells": [],
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
-      "sell": 52229,
+      "dur": "Durability 67 / 90",
+      "sell": 54840,
       "desc": "",
       "weapon": {
-       "dmg": "39 - 73 Damage",
-       "speed": "Speed 1.40",
-       "dps": "(40.0 damage per second)"
+       "dmg": "48 - 90 Damage",
+       "speed": "Speed 1.70",
+       "dps": "(40.6 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 13399,
-     "name": "Gargoyle Shredder Talons",
+     "itemId": 13375,
+     "name": "Crest of Retribution",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPONOFFHAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Thorium Spike (20-30)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
-      "sub": "Fist Weapon",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Wounds the target, causing them to bleed for 140 damage over 14 sec."
+      "sub": "Shield",
+      "armor": "2,057 Armor",
+      "stats": [
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Block",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 57",
+      "spells": [
+       "Equip: Deals 6 to 43 Physical damage every time you block."
+      ],
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
-      "sell": 54840,
-      "desc": "",
-      "weapon": {
-       "dmg": "51 - 96 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(40.8 damage per second)"
-      }
+      "dur": "Durability 76 / 100",
+      "sell": 31835,
+      "desc": ""
      }
     },
     {
@@ -13355,7 +13370,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 153 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -13376,15 +13391,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 17
+      "points": 4
      },
      {
       "name": "Fury",
-      "points": 34
+      "points": 16
+     },
+     {
+      "name": "Protection",
+      "points": 31
      }
     ],
-    "split": "17/34",
-    "main": "Fury"
+    "split": "4/16/31",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -13433,7 +13452,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6044
+     "v": 6239
     },
     {
      "k": "power",
@@ -13443,37 +13462,37 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 245
+     "v": 258
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 128
+     "v": 144
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 309
+     "v": 322
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 32
+     "v": 46
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 51
+     "v": 67
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4176
+     "v": 6305
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 734
+     "v": 728
     },
     {
      "k": "ranged_attack_power",
@@ -13488,37 +13507,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.26,
+     "v": 15.66,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.86,
+     "v": 10.7,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.85,
+     "v": 8.65,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.52,
+     "v": 9.52,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.52,
+     "v": 11.72,
      "p": 1
     },
     {
@@ -13541,35 +13560,35 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 7973,
+      "v": 8011,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 182,
+      "v": 220,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 7921,
+      "v": 9698,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5137,
+      "v": 5287,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 4990,
+      "v": 5027,
       "max": 12000,
       "tier": 5
      },
@@ -13596,7 +13615,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1137
+   "questsDone": 1138
   },
   {
    "friend": "Gareth",
@@ -19889,7 +19908,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796215728000,
+   "lastLogin": 1796227812000,
    "apiItemLevel": 0,
    "gear": [
     {
