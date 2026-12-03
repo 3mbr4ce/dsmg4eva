@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796304044143,
+ "generatedAt": 1796308584177,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12451,7 +12451,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796302837000,
+   "lastLogin": 1796308117000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12490,7 +12490,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 71 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -12582,7 +12582,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -12735,7 +12735,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 117 / 135",
+      "dur": "Durability 133 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -12885,7 +12885,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12926,7 +12926,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 49 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -13026,7 +13026,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13069,7 +13069,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 91 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -13117,7 +13117,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 55 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -13298,27 +13298,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13209,
-     "name": "Seal of the Dawn",
+     "itemId": 13382,
+     "name": "Cannonball Runner",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+      "stats": [
+       {
+        "s": "+5 Hit",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
+      ],
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 20891,
       "desc": ""
      }
     },
@@ -13350,7 +13356,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 58 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -13395,7 +13401,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 89 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -13431,7 +13437,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 217 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -13628,7 +13634,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 549,
+      "v": 574,
       "max": 21000,
       "tier": 6
      },
@@ -13676,7 +13682,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1181
+   "questsDone": 1183
   },
   {
    "friend": "Gareth",
