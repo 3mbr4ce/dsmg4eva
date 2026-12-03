@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796286319556,
+ "generatedAt": 1796294703185,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5587,7 +5587,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796214796000,
+   "lastLogin": 1796294333000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5623,46 +5623,41 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 20521,
-     "name": "Fury Visor",
+     "itemId": 12952,
+     "name": "Gyth's Skull of Nature Resistance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "445 Armor",
+      "armor": "509 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+9 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+15 Nature Resistance",
         "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
-        "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 60 / 80",
-      "sell": 16666,
+      "dur": "Durability 80 / 80",
+      "sell": 26064,
       "desc": ""
      }
     },
@@ -5705,44 +5700,85 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 20517,
-     "name": "Razorsteel Shoulders",
+     "itemId": 272741,
+     "name": "Premier Plate Pauldrons",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135047.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "410 Armor",
+      "armor": "470 Armor",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+19 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+7 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: When struck in combat, inflicts 3 Physical damage to the attacker."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 64 / 80",
-      "sell": 16666,
-      "desc": ""
+      "spells": [],
+      "req": "Requires Level 55",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 80 / 80",
+      "sell": 0,
+      "desc": "",
+      "set": {
+       "name": "Lieutenant Commander's Battlegear (1/6)",
+       "items": [
+        {
+         "n": "Premier Plate Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Premier Plate Boots",
+         "eq": false
+        },
+        {
+         "n": "Premier Plate Leggings",
+         "eq": false
+        },
+        {
+         "n": "Premier Plate Chestguard",
+         "eq": false
+        },
+        {
+         "n": "Premier Plate Pauldrons",
+         "eq": true
+        },
+        {
+         "n": "Premier Plate Helm",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +40 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: +20 Stamina.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -5784,48 +5820,48 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 280073,
-     "name": "Burnished Pridescales",
+     "itemId": 10845,
+     "name": "Warrior's Embrace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132742.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132743.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Plate",
-      "armor": "637 Armor",
+      "armor": "567 Armor",
       "stats": [
        {
-        "s": "+16 Strength",
+        "s": "+6 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Stamina",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+8 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+19 Spirit",
+        "s": "+18 Dodge",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 105 / 135",
-      "sell": 35068,
+      "dur": "Durability 135 / 135",
+      "sell": 25016,
       "desc": ""
      }
     },
@@ -5902,7 +5938,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6014,7 +6050,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6124,7 +6160,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6191,43 +6227,43 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 10382,
-     "name": "Commander's Leggings of the Beast",
-     "quality": "UNCOMMON",
+     "itemId": 11927,
+     "name": "Legplates of the Eternal Guardian",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "515 Armor",
+      "armor": "522 Armor",
       "stats": [
        {
-        "s": "+11 Agility",
+        "s": "+15 Defense",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+9 Strength",
+        "s": "+10 Block",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+20 Stamina",
+        "s": "+160 Bonus Armor",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 65 / 85",
-      "sell": 18808,
+      "dur": "Durability 100 / 100",
+      "sell": 29794,
       "desc": ""
      }
     },
@@ -6269,7 +6305,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6323,13 +6359,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 12548,
-     "name": "Magni's Will",
+     "itemId": 276396,
+     "name": "Ezra's Seal of Authenticity",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6338,82 +6374,44 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Strength",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Dodge",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 54",
       "reqClass": "",
       "dur": "",
-      "sell": 19896,
+      "sell": 19006,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17901,
-     "name": "Stormpike Insignia Rank 3",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133430.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+12 Dodge",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+5 Frost Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [
-       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 0,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6422,13 +6420,39 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 14023,
+     "name": "Barov Peasant Caller",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133706.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Calls forth 3 servants of the House Barov that will fight, cook, and clean for you. (6 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 21936,
       "desc": ""
      }
     },
@@ -6456,7 +6480,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 78 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -6504,7 +6528,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -6540,7 +6564,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -6553,7 +6577,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 719,
+    "hk": 781,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -6565,14 +6589,14 @@
      },
      {
       "name": "Fury",
-      "points": 17
+      "points": 16
      },
      {
       "name": "Protection",
-      "points": 31
+      "points": 32
      }
     ],
-    "split": "3/17/31",
+    "split": "3/16/32",
     "main": "Protection"
    },
    "professions": {
@@ -6613,16 +6637,16 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/steppenwolf-one",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/110/585326-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/110/585326-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/110/585326-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/110/585326-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6856/110/585326-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6856/110/585326-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6856/110/585326-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6856/110/585326-main-sd-raw.png"
    },
    "stats": [
     {
      "k": "health",
      "label": "Health",
-     "v": 5819
+     "v": 5954
     },
     {
      "k": "power",
@@ -6632,17 +6656,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 253
+     "v": 214
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 142
+     "v": 137
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 294
+     "v": 303
     },
     {
      "k": "intellect",
@@ -6652,22 +6676,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 87
+     "v": 59
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5977
+     "v": 6172
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 696
+     "v": 618
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 354
+     "v": 344
     },
     {
      "k": "spell_power",
@@ -6677,37 +6701,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.1,
+     "v": 12.35,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 2,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.51,
+     "v": 11.58,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.48,
+     "v": 9.88,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 12.48,
+     "v": 15.88,
      "p": 1
     },
     {
@@ -6751,7 +6775,7 @@
      {
       "name": "Stormpike Guard",
       "standing": "Honored",
-      "v": 6320,
+      "v": 11315,
       "max": 12000,
       "tier": 5
      },
