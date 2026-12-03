@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796341300805,
+ "generatedAt": 1796342085677,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -13796,7 +13796,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796309892000,
+   "lastLogin": 1796342016000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13845,7 +13845,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 67 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -13986,7 +13986,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 71 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14060,7 +14060,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 95 / 115",
+      "dur": "Durability 115 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14068,13 +14068,13 @@
     {
      "slot": "SHIRT",
      "slotName": "Shirt",
-     "itemId": 859,
-     "name": "Fine Cloth Shirt",
+     "itemId": 221316,
+     "name": "Premo's Poise-Demanding Uniform",
      "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "BODY",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135006.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14082,11 +14082,13 @@
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [],
-      "spells": [],
+      "spells": [
+       "Use: Focus."
+      ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 87,
+      "sell": 7137,
       "desc": ""
      }
     },
@@ -14151,7 +14153,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 9462,
       "desc": ""
      }
@@ -14194,7 +14196,7 @@
       "spells": [],
       "req": "Requires Level 35",
       "reqClass": "",
-      "dur": "Durability 33 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 3878,
       "desc": ""
      }
@@ -14235,7 +14237,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 13274,
       "desc": ""
      }
@@ -14278,7 +14280,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 69 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -14321,7 +14323,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 58 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -14329,8 +14331,8 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 12543,
-     "name": "Songstone of Ironforge",
+     "itemId": 11669,
+     "name": "Naglering",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
@@ -14344,39 +14346,41 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Spell Power",
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+2 Spell Piercing",
+        "s": "+60 Bonus Armor",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "",
+      "spells": [
+       "Equip: When struck in combat inflicts 3 Arcane damage to the attacker."
+      ],
+      "req": "Requires Level 54",
       "reqClass": "",
       "dur": "",
-      "sell": 19896,
+      "sell": 18949,
       "desc": ""
      }
     },
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 20505,
-     "name": "Chivalrous Signet",
+     "itemId": 22433,
+     "name": "Don Mauricio's Band of Domination",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133385.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14385,36 +14389,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Spell Damage",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+18 Spell Healing",
+        "s": "+11 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 58",
       "reqClass": "",
       "dur": "",
-      "sell": 12722,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -14510,7 +14504,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 70 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -14523,38 +14517,53 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 274652,
-     "name": "Wall of Water",
+     "itemId": 10835,
+     "name": "Crest of Supremacy",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
-      "Enchanted: Mithril Spike (16-20)"
+      "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134962.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134950.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "1,676 Armor",
+      "armor": "1,930 Armor",
       "stats": [
        {
-        "s": "+3 Mana Regeneration per 5 sec",
+        "s": "+7 Intellect",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+6 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 74 / 100",
-      "sell": 16362,
+      "dur": "Durability 100 / 100",
+      "sell": 25698,
       "desc": ""
      }
     },
@@ -14588,7 +14597,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 365,
+    "hk": 367,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -14647,32 +14656,32 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4446
+     "v": 4746
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2687
+     "v": 2582
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 149
+     "v": 148
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 68
+     "v": 74
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 223
+     "v": 243
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 97
+     "v": 90
     },
     {
      "k": "spirit",
@@ -14682,12 +14691,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4865
+     "v": 5209
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 458
+     "v": 456
     },
     {
      "k": "ranged_attack_power",
@@ -14697,42 +14706,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 261
+     "v": 234
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.64,
+     "v": 12.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.76,
+     "v": 5.22,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.62,
+     "v": 13.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.7,
+     "v": 7.4,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.56,
+     "v": 7.96,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.56,
+     "v": 7.96,
      "p": 1
     },
     {
@@ -14755,14 +14764,14 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 4450,
+      "v": 4825,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 4135,
+      "v": 4510,
       "max": 21000,
       "tier": 6
      },
@@ -14776,14 +14785,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 8328,
+      "v": 8478,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4717,
+      "v": 4867,
       "max": 12000,
       "tier": 5
      },
@@ -14798,19 +14807,19 @@
    },
    "achievements": {
     "points": 0,
-    "count": 31,
+    "count": 32,
     "recent": [
+     "Explore Un'Goro Crater",
      "Master Paladin",
-     "Explore Feralas",
-     "Explore Ashenvale"
+     "Explore Feralas"
     ]
    },
    "collections": {
     "mounts": 3,
     "pets": 10,
-    "toys": 2
+    "toys": 3
    },
-   "questsDone": 1093
+   "questsDone": 1103
   },
   {
    "friend": "Zewazi",
