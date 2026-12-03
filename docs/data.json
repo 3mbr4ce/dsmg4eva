@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796294703185,
+ "generatedAt": 1796300867813,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12451,7 +12451,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796262054000,
+   "lastLogin": 1796299957000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12735,7 +12735,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 134 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -13369,33 +13369,41 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 13399,
-     "name": "Gargoyle Shredder Talons",
+     "itemId": 13375,
+     "name": "Crest of Retribution",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPONOFFHAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Thorium Spike (20-30)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
-      "sub": "Fist Weapon",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Wounds the target, causing them to bleed for 140 damage over 14 sec."
+      "sub": "Shield",
+      "armor": "2,057 Armor",
+      "stats": [
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Block",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 57",
+      "spells": [
+       "Equip: Deals 6 to 43 Physical damage every time you block."
+      ],
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
-      "sell": 54840,
-      "desc": "",
-      "weapon": {
-       "dmg": "51 - 96 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(40.8 damage per second)"
-      }
+      "dur": "Durability 100 / 100",
+      "sell": 31835,
+      "desc": ""
      }
     },
     {
@@ -13450,15 +13458,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 17
+      "points": 4
      },
      {
       "name": "Fury",
-      "points": 34
+      "points": 16
+     },
+     {
+      "name": "Protection",
+      "points": 31
      }
     ],
-    "split": "17/34",
-    "main": "Fury"
+    "split": "4/16/31",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -13517,7 +13529,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 230
+     "v": 244
     },
     {
      "k": "agility",
@@ -13532,22 +13544,22 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 46
+     "v": 33
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 58
+     "v": 44
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4183
+     "v": 6240
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 704
+     "v": 732
     },
     {
      "k": "ranged_attack_power",
@@ -13586,13 +13598,13 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.36,
+     "v": 9.36,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.36,
+     "v": 11.56,
      "p": 1
     },
     {
@@ -15788,7 +15800,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796285005000,
+   "lastLogin": 1796300492000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15864,7 +15876,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 83 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -16000,7 +16012,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -16375,7 +16387,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -16516,7 +16528,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 82 / 90",
       "sell": 41315,
       "desc": "",
       "set": {
@@ -16618,7 +16630,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 30856,
       "desc": "",
       "set": {
@@ -16767,33 +16779,27 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 22321,
-     "name": "Heart of Wyrmthalak",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Fire Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 112 to 168 Fire damage. Deals 3 times as much damage to Orcs."
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 56",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
+      "sell": 3750,
       "desc": ""
      }
     },
@@ -16861,7 +16867,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16904,7 +16910,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -16917,9 +16923,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 517,
-    "rank": 1,
-    "rankName": "Private"
+    "hk": 589,
+    "rank": 2,
+    "rankName": "Corporal"
    },
    "spec": {
     "trees": [
@@ -17041,7 +17047,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.35,
+     "v": 9.39,
      "p": 1
     },
     {
@@ -17120,16 +17126,16 @@
       "tier": 5
      },
      {
-      "name": "Gnomeregan Exiles",
+      "name": "Stormpike Guard",
       "standing": "Honored",
-      "v": 2863,
+      "v": 3556,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Stormpike Guard",
+      "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 448,
+      "v": 2863,
       "max": 12000,
       "tier": 5
      }
@@ -17149,7 +17155,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1232
+   "questsDone": 1233
   }
  ],
  "enemies": [
