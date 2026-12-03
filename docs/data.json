@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796263328496,
+ "generatedAt": 1796264882697,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1089,9 +1089,9 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 39,
-   "experience": 72851,
+   "experience": 72861,
    "xpToLevel": 85700,
-   "xpPct": 85.01,
+   "xpPct": 85.02,
    "levelProgress": 39.85,
    "className": "Rogue",
    "classId": 4,
@@ -1101,7 +1101,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796253874000,
+   "lastLogin": 1796264746000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1165,7 +1165,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1242,7 +1242,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1313,7 +1313,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 73 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1376,7 +1376,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1414,7 +1414,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1460,7 +1460,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1503,7 +1503,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1546,7 +1546,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1658,7 +1658,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135124.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1672,7 +1674,7 @@
       ],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1690,7 +1692,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1713,7 +1717,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1814,10 +1818,10 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/blue-embrace",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/134/9043590-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/134/9043590-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/134/9043590-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/134/9043590-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6948/134/9043590-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6948/134/9043590-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6948/134/9043590-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6948/134/9043590-main-sd-raw.png"
    },
    "stats": [
     {
@@ -1884,7 +1888,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.58,
+     "v": 1.62,
      "p": 1
     },
     {
@@ -1975,11 +1979,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 3,
+    "count": 4,
     "recent": [
+     "Novice Spelunker",
      "Explore Thousand Needles",
-     "Journeyman Leatherworker",
-     "Novice Rogue"
+     "Journeyman Leatherworker"
     ]
    },
    "collections": {
