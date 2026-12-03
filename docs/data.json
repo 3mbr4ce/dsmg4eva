@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796254282154,
+ "generatedAt": 1796258831072,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -14723,7 +14723,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796250918000,
+   "lastLogin": 1796258027000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15381,26 +15381,34 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 12846,
-     "name": "Argent Dawn Commission",
-     "quality": "COMMON",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+      ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
+      "sell": 9576,
+      "desc": ""
      }
     },
     {
@@ -15507,7 +15515,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 333,
+    "hk": 365,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -15535,9 +15543,9 @@
      },
      {
       "name": "Blacksmithing",
-      "skill": 260,
+      "skill": 267,
       "max": 300,
-      "recipes": 170
+      "recipes": 173
      }
     ],
     "secondaries": [
@@ -15557,10 +15565,10 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/ryan-angelos",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/149/6727317-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/149/6727317-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/149/6727317-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/149/6727317-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/149/6727317-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6940/149/6727317-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6940/149/6727317-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6940/149/6727317-main-sd-raw.png"
    },
    "stats": [
     {
@@ -15616,24 +15624,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 237
+     "v": 261
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.14,
+     "v": 11.64,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.26,
+     "v": 2.76,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.12,
+     "v": 12.62,
      "p": 1
     },
     {
@@ -15674,14 +15682,14 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 4362,
+      "v": 4412,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 4085,
+      "v": 4097,
       "max": 21000,
       "tier": 6
      },
@@ -15695,14 +15703,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 8278,
+      "v": 8291,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4555,
+      "v": 4567,
       "max": 12000,
       "tier": 5
      },
@@ -15726,10 +15734,10 @@
    },
    "collections": {
     "mounts": 3,
-    "pets": 8,
+    "pets": 10,
     "toys": 2
    },
-   "questsDone": 1081
+   "questsDone": 1086
   },
   {
    "friend": "Zewazi",
