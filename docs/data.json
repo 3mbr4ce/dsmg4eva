@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796325354060,
+ "generatedAt": 1796327688551,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -4044,7 +4044,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796248081000,
+   "lastLogin": 1796327470000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5603,7 +5603,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796324989000,
+   "lastLogin": 1796327495000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5677,7 +5677,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 67 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5754,7 +5754,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 66 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5886,7 +5886,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 130 / 135",
+      "dur": "Durability 115 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -5964,7 +5964,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6076,7 +6076,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6186,7 +6186,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6288,7 +6288,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 71 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6331,7 +6331,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 53 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6426,33 +6426,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 8164,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 13965,
      "name": "Blackhand's Breadth",
      "quality": "RARE",
@@ -6479,6 +6452,33 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 17774,
+     "name": "Mark of the Chosen",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 8164,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 647,
@@ -6487,7 +6487,8 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -6508,7 +6509,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 106 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6549,7 +6550,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -10125,7 +10126,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796242512000,
+   "lastLogin": 1796327237000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10179,7 +10180,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 29417,
       "desc": "",
       "set": {
@@ -10327,7 +10328,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 27948,
       "desc": "",
       "set": {
@@ -10482,7 +10483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 134 / 140",
+      "dur": "Durability 140 / 140",
       "sell": 39487,
       "desc": "",
       "set": {
@@ -10589,7 +10590,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18409,
       "desc": "",
       "set": {
@@ -10701,7 +10702,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14925,
       "desc": "",
       "set": {
@@ -10911,7 +10912,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 99 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 42548,
       "desc": ""
      }
@@ -10964,7 +10965,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 29639,
       "desc": "",
       "set": {
@@ -11215,7 +11216,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 93 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 57457,
       "desc": "",
       "weapon": {
@@ -11255,7 +11256,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 242,
+    "hk": 244,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -11283,7 +11284,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 37
+      "recipes": 43
      },
      {
       "name": "Herbalism",
@@ -11315,10 +11316,10 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/panzer-error",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/226/6684642-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/226/6684642-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/226/6684642-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/226/6684642-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6938/226/6684642-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6938/226/6684642-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6938/226/6684642-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6938/226/6684642-main-sd-raw.png"
    },
    "stats": [
     {
@@ -11427,40 +11428,40 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 536,
+      "v": 786,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 10640,
+      "v": 11440,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8400,
+      "v": 8462,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5136,
+      "v": 5198,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3343,
+      "v": 3406,
       "max": 12000,
       "tier": 5
      },
@@ -11475,11 +11476,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 27,
+    "count": 59,
     "recent": [
-     "Artisan Alchemist",
-     "Explore Westfall",
-     "Expert Alchemist"
+     "Explore Kalimdor",
+     "Explore Thousand Needles",
+     "Explore Azeroth"
     ]
    },
    "collections": {
@@ -11487,7 +11488,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1145
+   "questsDone": 1148
   },
   {
    "friend": "Panzer",
