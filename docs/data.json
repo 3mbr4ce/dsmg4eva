@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796319072860,
+ "generatedAt": 1796319832226,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -2973,10 +2973,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 52,
-   "experience": 13470,
+   "experience": 15324,
    "xpToLevel": 160400,
-   "xpPct": 8.4,
-   "levelProgress": 52.08,
+   "xpPct": 9.55,
+   "levelProgress": 52.1,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2985,7 +2985,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796318459000,
+   "lastLogin": 1796319540000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3599,9 +3599,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Windfury 3"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3663,7 +3661,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 5
+      "points": 6
      },
      {
       "name": "Enhancement",
@@ -3674,7 +3672,7 @@
       "points": 5
      }
     ],
-    "split": "5/32/5",
+    "split": "6/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3832,28 +3830,28 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 533,
+      "v": 558,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6417,
+      "v": 6442,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5202,
+      "v": 5227,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 831,
+      "v": 931,
       "max": 12000,
       "tier": 5
      },
@@ -3887,7 +3885,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 755,
+   "questsDone": 756,
    "history": [
     [
      1795570780222,
@@ -4008,10 +4006,16 @@
      52.08,
      0,
      3
+    ],
+    [
+     1796319832225,
+     52.1,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 1.01,
+    "levels": 1.03,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
