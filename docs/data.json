@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796327688551,
+ "generatedAt": 1796330661296,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5603,7 +5603,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796327495000,
+   "lastLogin": 1796329975000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5677,7 +5677,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -5754,7 +5754,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 66 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5886,7 +5886,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 115 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -5964,7 +5964,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6076,7 +6076,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6186,7 +6186,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6288,7 +6288,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 71 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6331,7 +6331,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6454,27 +6454,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
+     "itemId": 11815,
+     "name": "Hand of Justice",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -6487,8 +6493,7 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -6509,7 +6514,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 106 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6550,7 +6555,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 69 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -6668,12 +6673,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 744
+     "v": 756
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 362
+     "v": 374
     },
     {
      "k": "spell_power",
