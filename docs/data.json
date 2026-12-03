@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796334847640,
+ "generatedAt": 1796336275479,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796334574000,
+   "lastLogin": 1796335760000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -657,6 +657,42 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
+     "itemId": 10823,
+     "name": "Vanquisher's Sword",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+22 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 41 / 90",
+      "sell": 18003,
+      "desc": "",
+      "weapon": {
+       "dmg": "46 - 86 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(30 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
      "itemId": 3187,
      "name": "Sacrificial Kris of the Bandit",
      "quality": "UNCOMMON",
@@ -697,42 +733,6 @@
        "dmg": "25 - 47 Damage",
        "speed": "Speed 1.40",
        "dps": "(25.7 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 10823,
-     "name": "Vanquisher's Sword",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+22 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 41 / 90",
-      "sell": 18003,
-      "desc": "",
-      "weapon": {
-       "dmg": "46 - 86 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(30 damage per second)"
       }
      }
     },
@@ -792,12 +792,12 @@
    "spec": {
     "trees": [
      {
-      "name": "Subtlety",
+      "name": "Combat",
       "points": 31
      }
     ],
     "split": "31",
-    "main": "Subtlety"
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -913,7 +913,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 0,
+     "v": 2,
      "p": 1
     },
     {
@@ -925,7 +925,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -1091,10 +1091,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 39,
-   "experience": 72861,
+   "experience": 84506,
    "xpToLevel": 85700,
-   "xpPct": 85.02,
-   "levelProgress": 39.85,
+   "xpPct": 98.61,
+   "levelProgress": 39.99,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1103,7 +1103,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796264746000,
+   "lastLogin": 1796335877000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1167,7 +1167,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1244,7 +1244,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1315,7 +1315,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 73 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1378,7 +1378,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1416,7 +1416,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1505,7 +1505,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1653,6 +1653,33 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 274444,
+     "name": "Greater Insignia of the Horde",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133453.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 3750,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 7682,
@@ -1676,7 +1703,7 @@
       ],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1719,7 +1746,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 7892,
       "desc": "",
       "weapon": {
@@ -1768,7 +1795,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 961,
+    "hk": 1034,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1938,28 +1965,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6552,
+      "v": 6577,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 5870,
+      "v": 5970,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3813,
+      "v": 3838,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3320,
+      "v": 3345,
       "max": 6000,
       "tier": 4
      },
@@ -1993,7 +2020,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 379,
+   "questsDone": 381,
    "history": [
     [
      1795570780222,
@@ -2060,12 +2087,18 @@
      39.85,
      0,
      961
+    ],
+    [
+     1796336275479,
+     39.99,
+     0,
+     1034
     ]
    ],
    "weekly": {
-    "levels": 0.24,
+    "levels": 0.38,
     "ilvl": 0,
-    "hk": 97,
+    "hk": 170,
     "rank": 1
    },
    "ding60At": null
@@ -7739,7 +7772,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796324993000,
+   "lastLogin": 1796334866000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7813,7 +7846,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 56 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7892,7 +7925,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 52 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7974,7 +8007,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 82 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8070,11 +8103,11 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 32 / 45",
       "sell": 23168,
       "desc": "",
       "set": {
-       "name": "Battlegear of Heroism (3/8)",
+       "name": "Battlegear of Heroism (2/8)",
        "items": [
         {
          "n": "Boots of Heroism",
@@ -8101,8 +8134,8 @@
          "eq": false
         },
         {
-         "n": "Belt of Heroism",
-         "eq": true
+         "n": "Waist of Heroism",
+         "eq": false
         },
         {
          "n": "Bracers of Heroism",
@@ -8115,8 +8148,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 15 health per 5 sec.",
-         "on": true
+         "s": "(3) Set: Restores 15 health per 5 sec.",
+         "on": false
         },
         {
          "s": "(4) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
@@ -8170,11 +8203,11 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 42 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
-       "name": "Battlegear of Heroism (3/8)",
+       "name": "Battlegear of Heroism (2/8)",
        "items": [
         {
          "n": "Boots of Heroism",
@@ -8201,8 +8234,8 @@
          "eq": false
         },
         {
-         "n": "Belt of Heroism",
-         "eq": true
+         "n": "Waist of Heroism",
+         "eq": false
         },
         {
          "n": "Bracers of Heroism",
@@ -8215,8 +8248,8 @@
          "on": true
         },
         {
-         "s": "Set: Restores 15 health per 5 sec.",
-         "on": true
+         "s": "(3) Set: Restores 15 health per 5 sec.",
+         "on": false
         },
         {
          "s": "(4) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
@@ -8237,106 +8270,44 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 226864,
-     "name": "Belt of Heroism",
+     "itemId": 13959,
+     "name": "Omokk's Girth Restrainer",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "380 Armor",
+      "armor": "353 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Strength",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Health Per 5 Sec.",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
+      "spells": [
+       "Equip: Decreases all threat generated by 1%."
+      ],
       "req": "",
-      "reqClass": "Classes: Warrior",
-      "dur": "Durability 42 / 45",
-      "sell": 23251,
-      "desc": "",
-      "set": {
-       "name": "Battlegear of Heroism (3/8)",
-       "items": [
-        {
-         "n": "Boots of Heroism",
-         "eq": false
-        },
-        {
-         "n": "Chest of Heroism",
-         "eq": false
-        },
-        {
-         "n": "Gauntlets of Heroism",
-         "eq": true
-        },
-        {
-         "n": "Helm of Heroism",
-         "eq": false
-        },
-        {
-         "n": "Legs of Heroism",
-         "eq": false
-        },
-        {
-         "n": "Shoulders of Heroism",
-         "eq": false
-        },
-        {
-         "n": "Belt of Heroism",
-         "eq": true
-        },
-        {
-         "n": "Bracers of Heroism",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 15 health per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "(4) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
-        },
-        {
-         "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: +20 Strength.",
-         "on": false
-        }
-       ]
-      }
+      "reqClass": "",
+      "dur": "Durability 34 / 45",
+      "sell": 17509,
+      "desc": ""
      }
     },
     {
@@ -8385,7 +8356,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 72 / 100",
       "sell": 36560,
       "desc": "",
       "set": {
@@ -8452,46 +8423,41 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 18694,
-     "name": "Shadowy Mail Greaves",
+     "itemId": 12553,
+     "name": "Swiftwalker Boots",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132536.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
-      "sub": "Mail",
-      "armor": "251 Armor",
+      "sub": "Leather",
+      "armor": "115 Armor",
       "stats": [
        {
-        "s": "+20 Stamina",
+        "s": "+21 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Shadow Resistance",
+        "s": "+5 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Attack Power Vs Humanoids",
+        "s": "+8 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
-      "sell": 24788,
+      "dur": "Durability 38 / 50",
+      "sell": 17812,
       "desc": ""
      }
     },
@@ -8635,6 +8601,38 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
+     "itemId": 17705,
+     "name": "Thrash Blade",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Chance on hit: Grants an extra attack on your next swing."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 71 / 90",
+      "sell": 33714,
+      "desc": "",
+      "weapon": {
+       "dmg": "66 - 124 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(35.2 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
      "itemId": 15806,
      "name": "Mirah's Song",
      "quality": "RARE",
@@ -8668,7 +8666,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 83 / 90",
+      "dur": "Durability 55 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8676,57 +8674,6 @@
        "speed": "Speed 1.80",
        "dps": "(40 damage per second)"
       }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 10835,
-     "name": "Crest of Supremacy",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134950.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "1,930 Armor",
-      "stats": [
-       {
-        "s": "+7 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 51",
-      "reqClass": "",
-      "dur": "Durability 98 / 100",
-      "sell": 25698,
-      "desc": ""
      }
     },
     {
@@ -8760,7 +8707,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 58 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -8838,7 +8785,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4829
+     "v": 4469
     },
     {
      "k": "power",
@@ -8848,22 +8795,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 275
+     "v": 273
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 151
+     "v": 156
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 228
+     "v": 204
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 37
+     "v": 30
     },
     {
      "k": "spirit",
@@ -8873,17 +8820,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5197
+     "v": 3114
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 790
+     "v": 772
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 422
+     "v": 418
     },
     {
      "k": "spell_power",
@@ -8893,37 +8840,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.55,
+     "v": 20.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.59,
+     "v": 8.84,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 7,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.75,
+     "v": 8.8,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.2,
+     "v": 5,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.2,
+     "v": 5,
      "p": 1
     },
     {
@@ -8946,28 +8893,28 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3690,
+      "v": 3727,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 2375,
+      "v": 2525,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 10762,
+      "v": 10800,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5741,
+      "v": 5778,
       "max": 12000,
       "tier": 5
      },
@@ -9001,7 +8948,7 @@
     "pets": 6,
     "toys": 2
    },
-   "questsDone": 1161
+   "questsDone": 1162
   },
   {
    "friend": "Ash",
@@ -11506,11 +11453,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 49,
-   "experience": 3277,
-   "xpToLevel": 141200,
-   "xpPct": 2.32,
-   "levelProgress": 49.02,
+   "level": 50,
+   "experience": 4178,
+   "xpToLevel": 147500,
+   "xpPct": 2.83,
+   "levelProgress": 50.03,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -11519,7 +11466,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796320298000,
+   "lastLogin": 1796335454000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11553,7 +11500,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 37 / 50",
       "sell": 7994,
       "desc": ""
      }
@@ -11640,7 +11587,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 51 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -11717,7 +11664,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 56 / 70",
       "sell": 8736,
       "desc": ""
      }
@@ -11783,7 +11730,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11819,7 +11766,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 25 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11860,7 +11807,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 25 / 25",
+      "dur": "Durability 19 / 25",
       "sell": 3109,
       "desc": ""
      }
@@ -11901,7 +11848,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 53 / 65",
       "sell": 5864,
       "desc": ""
      }
@@ -11952,7 +11899,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 31 / 40",
       "sell": 9001,
       "desc": ""
      }
@@ -12122,7 +12069,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -12163,7 +12110,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -12210,10 +12157,10 @@
      },
      {
       "name": "Restoration",
-      "points": 9
+      "points": 10
      }
     ],
-    "split": "31/9",
+    "split": "31/10",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -12226,7 +12173,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 228,
+      "skill": 244,
       "max": 300,
       "recipes": 4
      }
@@ -12257,47 +12204,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1989
+     "v": 2045
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3611
+     "v": 3645
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 76
+     "v": 78
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 40
+     "v": 41
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 95
+     "v": 96
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 177
+     "v": 178
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 130
+     "v": 131
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2365
+     "v": 2367
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 230
+     "v": 236
     },
     {
      "k": "ranged_attack_power",
@@ -12312,7 +12259,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.09,
+     "v": 3.3,
      "p": 1
     },
     {
@@ -12324,13 +12271,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.57,
+     "v": 6.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.67,
+     "v": 3.76,
      "p": 1
     },
     {
@@ -12342,7 +12289,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.48,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -12391,16 +12338,16 @@
       "tier": 5
      },
      {
-      "name": "Brotherhood of the Horse",
+      "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 2241,
+      "v": 2477,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Booty Bay",
+      "name": "Brotherhood of the Horse",
       "standing": "Friendly",
-      "v": 907,
+      "v": 2241,
       "max": 6000,
       "tier": 4
      }
@@ -12420,7 +12367,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 545
+   "questsDone": 569
   },
   {
    "friend": "Gareth",
