@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796300867813,
+ "generatedAt": 1796304044143,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12451,7 +12451,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796299957000,
+   "lastLogin": 1796302837000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12490,7 +12490,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -12582,7 +12582,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 75 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -12735,7 +12735,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 134 / 135",
+      "dur": "Durability 117 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -12885,7 +12885,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12926,7 +12926,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 49 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -13026,7 +13026,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13069,7 +13069,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 91 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -13117,7 +13117,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 55 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -13298,33 +13298,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -13356,7 +13350,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -13401,7 +13395,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 89 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -13437,7 +13431,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 217 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -13544,12 +13538,12 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 33
+     "v": 46
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 44
+     "v": 58
     },
     {
      "k": "armor",
@@ -13559,12 +13553,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 732
+     "v": 720
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 380
+     "v": 368
     },
     {
      "k": "spell_power",
@@ -13634,7 +13628,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 249,
+      "v": 549,
       "max": 21000,
       "tier": 6
      },
@@ -13682,7 +13676,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1178
+   "questsDone": 1181
   },
   {
    "friend": "Gareth",
