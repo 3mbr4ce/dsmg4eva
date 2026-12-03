@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796315865414,
+ "generatedAt": 1796319072860,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -2972,11 +2972,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 51,
-   "experience": 137261,
-   "xpToLevel": 153900,
-   "xpPct": 89.19,
-   "levelProgress": 51.89,
+   "level": 52,
+   "experience": 13470,
+   "xpToLevel": 160400,
+   "xpPct": 8.4,
+   "levelProgress": 52.08,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -2985,7 +2985,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796237782000,
+   "lastLogin": 1796318459000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3037,13 +3037,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 274068,
-     "name": "Thermaplugg Medal of Honor",
+     "itemId": 19159,
+     "name": "Woven Ivy Necklace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133278.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -3052,27 +3052,27 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+6 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+6 Spirit",
+        "s": "+10 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 29",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 3223,
-      "desc": "Azeroth's Best Pummeler"
+      "sell": 21141,
+      "desc": ""
      }
     },
     {
@@ -3116,7 +3116,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 60 / 70",
+      "dur": "Durability 59 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3198,7 +3198,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 109 / 120",
+      "dur": "Durability 108 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3528,40 +3528,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 2820,
-     "name": "Nifty Stopwatch",
+     "itemId": 270225,
+     "name": "Jewel of the Guard Captain",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 9347,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 274641,
-     "name": "Theka's Last Breath",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134457.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134891.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -3570,18 +3543,51 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Mana Regeneration per 5 sec",
+        "s": "+7 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
-      "req": "Requires Level 42",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8862,
+      "sell": 9911,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 19120,
+     "name": "Rune of the Guard Captain",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+7 Hit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 10002,
       "desc": ""
      }
     },
@@ -3609,7 +3615,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 89 / 100",
+      "dur": "Durability 88 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3709,101 +3715,101 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dala-huun",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/7/24459527-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/7/24459527-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/7/24459527-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/7/24459527-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/7/24459527-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6947/7/24459527-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6947/7/24459527-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6947/7/24459527-main-sd-raw.png"
    },
    "stats": [
     {
      "k": "health",
      "label": "Health",
-     "v": 2722
+     "v": 2840
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2539
+     "v": 2603
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 148
+     "v": 156
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 51
+     "v": 61
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 139
+     "v": 144
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 102
+     "v": 104
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 135
+     "v": 131
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1664
+     "v": 1684
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 582
+     "v": 634
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 102
+     "v": 134
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 48
+     "v": 73
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.58,
+     "v": 10.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5,
+     "v": 5.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.37,
+     "v": 9.88,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.5,
+     "v": 10.83,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.6,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.8,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -3881,7 +3887,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 750,
+   "questsDone": 755,
    "history": [
     [
      1795570780222,
@@ -3996,10 +4002,16 @@
      51.89,
      0,
      3
+    ],
+    [
+     1796319072859,
+     52.08,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 0.82,
+    "levels": 1.01,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
