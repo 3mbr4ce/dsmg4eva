@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796311212345,
+ "generatedAt": 1796312013462,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5587,7 +5587,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796294333000,
+   "lastLogin": 1796311317000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6432,27 +6432,43 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 14023,
-     "name": "Barov Peasant Caller",
+     "itemId": 17902,
+     "name": "Stormpike Insignia Rank 4",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133706.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133431.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+12 Dodge",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+18 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Frost Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
       "spells": [
-       "Use: Calls forth 3 servants of the House Barov that will fight, cook, and clean for you. (6 Min Cooldown)"
+       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 21936,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -6577,7 +6593,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 781,
+    "hk": 962,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -6719,7 +6735,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.58,
+     "v": 12.47,
      "p": 1
     },
     {
@@ -6752,37 +6768,37 @@
     "total": 20,
     "top": [
      {
+      "name": "Stormpike Guard",
+      "standing": "Revered",
+      "v": 7914,
+      "max": 21000,
+      "tier": 6
+     },
+     {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5577,
+      "v": 5727,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1302,
+      "v": 1527,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 166,
+      "v": 466,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Stormpike Guard",
-      "standing": "Honored",
-      "v": 11315,
-      "max": 12000,
-      "tier": 5
-     },
-     {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5970,
+      "v": 6082,
       "max": 12000,
       "tier": 5
      },
@@ -6809,7 +6825,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1292
+   "questsDone": 1296
   },
   {
    "friend": "Ash",
