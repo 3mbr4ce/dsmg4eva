@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796264882697,
+ "generatedAt": 1796271752883,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8976,10 +8976,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 56,
-   "experience": 14991,
+   "experience": 67028,
    "xpToLevel": 187900,
-   "xpPct": 7.98,
-   "levelProgress": 56.08,
+   "xpPct": 35.67,
+   "levelProgress": 56.36,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8988,7 +8988,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796262123000,
+   "lastLogin": 1796270795000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9027,7 +9027,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 49 / 60",
       "sell": 11959,
       "desc": ""
      }
@@ -9109,7 +9109,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 53 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -9180,7 +9180,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 73 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -9266,7 +9266,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9368,7 +9368,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9433,7 +9433,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -9535,7 +9535,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 61 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9594,7 +9594,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -9669,26 +9669,34 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 12846,
-     "name": "Argent Dawn Commission",
-     "quality": "COMMON",
+     "itemId": 1490,
+     "name": "Guardian Talisman",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [],
+      "stats": [
+       {
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [
+       "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)"
+      ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
+      "sell": 9347,
+      "desc": ""
      }
     },
     {
@@ -9726,7 +9734,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison V (116 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135326.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9740,7 +9750,7 @@
       ],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 76 / 90",
       "sell": 40154,
       "desc": "",
       "weapon": {
@@ -9758,7 +9768,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison V (114 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9781,7 +9793,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 53 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -9822,7 +9834,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 239 / 240",
+      "dur": "Durability 211 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9900,7 +9912,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4021
+     "v": 4156
     },
     {
      "k": "power",
@@ -9920,7 +9932,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 198
+     "v": 207
     },
     {
      "k": "intellect",
@@ -9955,13 +9967,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.65,
+     "v": 16.77,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14.17,
+     "v": 14.25,
      "p": 1
     },
     {
@@ -9973,13 +9985,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.2,
+     "v": 17.36,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.52,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -10004,33 +10016,33 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 22,
+    "total": 21,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 10613,
+      "v": 10973,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9050,
+      "v": 9140,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5697,
+      "v": 5787,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 2281,
+      "v": 2371,
       "max": 12000,
       "tier": 5
      },
@@ -10064,7 +10076,7 @@
     "pets": 0,
     "toys": 1
    },
-   "questsDone": 828
+   "questsDone": 837
   },
   {
    "friend": "Panzer",
