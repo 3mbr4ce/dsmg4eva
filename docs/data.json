@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796421267811,
+ "generatedAt": 1796422333953,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -10563,10 +10563,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 50,
-   "experience": 34574,
+   "experience": 146167,
    "xpToLevel": 147500,
-   "xpPct": 23.44,
-   "levelProgress": 50.23,
+   "xpPct": 99.1,
+   "levelProgress": 50.99,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10575,7 +10575,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796408273000,
+   "lastLogin": 1796422264000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10609,7 +10609,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 7994,
       "desc": ""
      }
@@ -10617,13 +10617,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 279850,
-     "name": "Curio-Adorned Necklace",
+     "itemId": 279833,
+     "name": "Courier's Clasp",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133302.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -10632,17 +10632,22 @@
       "armor": "",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Spell Power",
+        "s": "+8 Spell Power",
         "neg": false,
         "eq": true
        },
        {
         "s": "+7 Spirit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Spell Damage Vs Humanoids",
         "neg": false,
         "eq": true
        }
@@ -10651,7 +10656,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 6986,
+      "sell": 14869,
       "desc": ""
      }
     },
@@ -10696,7 +10701,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 49 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -10704,41 +10709,46 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 277206,
-     "name": "Brilliant Cloak",
+     "itemId": 14292,
+     "name": "Arachnidian Cape of the Prophet",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133768.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132656.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "27 Armor",
+      "armor": "32 Armor",
       "stats": [
        {
-        "s": "+5 Intellect",
+        "s": "+9 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+3 Spell Damage",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+6 Spell Power",
+        "s": "+8 Spell Healing",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+5 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 44",
       "reqClass": "",
       "dur": "",
-      "sell": 3570,
+      "sell": 6795,
       "desc": ""
      }
     },
@@ -10773,7 +10783,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 51 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 8736,
       "desc": ""
      }
@@ -10839,7 +10849,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -10875,7 +10885,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -10916,7 +10926,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 16 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 3109,
       "desc": ""
      }
@@ -10924,9 +10934,9 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 279878,
-     "name": "Apprentice Sorcerer's Slacks",
-     "quality": "RARE",
+     "itemId": 279826,
+     "name": "Marshdweller's Pants",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [],
@@ -10936,20 +10946,25 @@
       "unique": "",
       "inv": "Legs",
       "sub": "Cloth",
-      "armor": "52 Armor",
+      "armor": "62 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Spell Damage",
+        "s": "+13 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Spell Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+17 Spirit",
+        "s": "+10 Spirit",
         "neg": false,
         "eq": true
        }
@@ -10957,8 +10972,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
-      "sell": 5864,
+      "dur": "Durability 55 / 55",
+      "sell": 12066,
       "desc": ""
      }
     },
@@ -11008,7 +11023,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 29 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 9001,
       "desc": ""
      }
@@ -11176,7 +11191,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -11217,7 +11232,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -11280,7 +11295,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 248,
+      "skill": 251,
       "max": 300,
       "recipes": 4
      }
@@ -11311,12 +11326,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2045
+     "v": 2165
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3645
+     "v": 3705
     },
     {
      "k": "strength",
@@ -11331,22 +11346,22 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 96
+     "v": 104
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 178
+     "v": 182
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 131
+     "v": 129
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2367
+     "v": 2382
     },
     {
      "k": "attack_power",
@@ -11361,12 +11376,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 189
+     "v": 192
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.46,
+     "v": 3.62,
      "p": 1
     },
     {
@@ -11378,13 +11393,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.5,
+     "v": 6.59,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.84,
+     "v": 3.92,
      "p": 1
     },
     {
@@ -11396,7 +11411,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.68,
+     "v": 4.76,
      "p": 1
     },
     {
@@ -11419,42 +11434,42 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 5196,
+      "v": 5940,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 5186,
+      "v": 5611,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 1875,
+      "v": 2150,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 871,
+      "v": 1352,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 2477,
+      "v": 2877,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Brotherhood of the Horse",
+      "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2241,
+      "v": 2625,
       "max": 6000,
       "tier": 4
      }
@@ -11474,7 +11489,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 598
+   "questsDone": 621
   },
   {
    "friend": "Gareth",
