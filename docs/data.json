@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796393754497,
+ "generatedAt": 1796397922816,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1094,11 +1094,11 @@
    "name": "Blue",
    "surname": "Embrace",
    "fullName": "Blue Embrace",
-   "level": 39,
-   "experience": 84506,
-   "xpToLevel": 85700,
-   "xpPct": 98.61,
-   "levelProgress": 39.99,
+   "level": 40,
+   "experience": 3635,
+   "xpToLevel": 90700,
+   "xpPct": 4.01,
+   "levelProgress": 40.04,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1107,7 +1107,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796335877000,
+   "lastLogin": 1796397497000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1319,7 +1319,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 82 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1420,7 +1420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1466,7 +1466,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1509,7 +1509,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1552,7 +1552,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1686,77 +1686,72 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 7682,
-     "name": "Torturing Poker",
-     "quality": "RARE",
+     "itemId": 15215,
+     "name": "Furious Falchion of Power",
+     "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135124.jpg",
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Dagger",
+      "inv": "Main Hand",
+      "sub": "Sword",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Melee attacks with this weapon torture the target, dealing 1 Fire damage and increasing your damage dealt to that target with this effect by 1, stacking up to 10 times."
+      "stats": [
+       {
+        "s": "+16 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 29",
+      "spells": [],
+      "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
-      "sell": 7892,
+      "dur": "Durability 75 / 75",
+      "sell": 16744,
       "desc": "",
       "weapon": {
-       "dmg": "21 - 45 Damage",
-       "speed": "Speed 1.70",
-       "dps": "(19.6 damage per second)"
+       "dmg": "46 - 87 Damage",
+       "speed": "Speed 2.50",
+       "dps": "(26.6 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 7683,
-     "name": "Bloody Brass Knuckles",
-     "quality": "RARE",
+     "itemId": 8196,
+     "name": "Ebon Scimitar of Power",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Fist Weapon",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+15 Attack Power Vs Humanoids",
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 29",
+      "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
-      "sell": 7892,
+      "dur": "Durability 75 / 75",
+      "sell": 13979,
       "desc": "",
       "weapon": {
-       "dmg": "24 - 46 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(21.9 damage per second)"
+       "dmg": "33 - 62 Damage",
+       "speed": "Speed 1.90",
+       "dps": "(25.0 damage per second)"
       }
      }
     },
@@ -1806,12 +1801,12 @@
    "spec": {
     "trees": [
      {
-      "name": "Subtlety",
-      "points": 30
+      "name": "Combat",
+      "points": 31
      }
     ],
-    "split": "30",
-    "main": "Subtlety"
+    "split": "31",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -1860,7 +1855,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2386
+     "v": 2433
     },
     {
      "k": "power",
@@ -1870,22 +1865,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 65
+     "v": 66
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 145
+     "v": 147
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 133
+     "v": 134
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 32
+     "v": 33
     },
     {
      "k": "spirit",
@@ -1895,17 +1890,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1011
+     "v": 1015
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 296
+     "v": 319
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 337
+     "v": 360
     },
     {
      "k": "spell_power",
@@ -1915,13 +1910,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.34,
+     "v": 1.49,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.62,
+     "v": 1.25,
      "p": 1
     },
     {
@@ -1933,13 +1928,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.74,
+     "v": 16.21,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.08,
+     "v": 10.88,
      "p": 1
     },
     {
@@ -2024,7 +2019,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 381,
+   "questsDone": 382,
    "history": [
     [
      1795570780222,
@@ -2097,10 +2092,16 @@
      39.99,
      0,
      1034
+    ],
+    [
+     1796397922815,
+     40.04,
+     0,
+     1034
     ]
    ],
    "weekly": {
-    "levels": 0.38,
+    "levels": 0.43,
     "ilvl": 0,
     "hk": 170,
     "rank": 1
