@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796413141125,
+ "generatedAt": 1796414026485,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5649,7 +5649,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796329975000,
+   "lastLogin": 1796413308000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5685,19 +5685,19 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 20521,
-     "name": "Fury Visor",
+     "itemId": 11746,
+     "name": "Golem Skull Helm",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "445 Armor",
+      "armor": "477 Armor",
       "stats": [
        {
         "s": "+18 Strength",
@@ -5705,26 +5705,21 @@
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+18 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
+        "s": "+8 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
-      "sell": 16666,
+      "dur": "Durability 73 / 80",
+      "sell": 21040,
       "desc": ""
      }
     },
@@ -5736,7 +5731,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Strength +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -5800,7 +5797,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 74 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5856,7 +5853,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 Agility"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -5932,7 +5931,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 133 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6010,7 +6009,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6122,7 +6121,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6232,7 +6231,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6334,7 +6333,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6377,7 +6376,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6431,13 +6430,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 12548,
-     "name": "Magni's Will",
+     "itemId": 276396,
+     "name": "Ezra's Seal of Authenticity",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6446,39 +6445,44 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Strength",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Dodge",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 54",
       "reqClass": "",
       "dur": "",
-      "sell": 19896,
+      "sell": 19006,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6487,26 +6491,25 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 17902,
+     "name": "Stormpike Insignia Rank 4",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133431.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6515,18 +6518,28 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
+        "s": "+12 Dodge",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+18 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Frost Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -6560,7 +6573,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6614,7 +6627,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1010,
+    "hk": 1146,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -6622,15 +6635,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 32
+      "points": 3
      },
      {
       "name": "Fury",
-      "points": 19
+      "points": 16
+     },
+     {
+      "name": "Protection",
+      "points": 32
      }
     ],
-    "split": "32/19",
-    "main": "Arms"
+    "split": "3/16/32",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -6679,7 +6696,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5534
+     "v": 5864
     },
     {
      "k": "power",
@@ -6689,17 +6706,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 265
+     "v": 272
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 134
+     "v": 139
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 275
+     "v": 297
     },
     {
      "k": "intellect",
@@ -6709,22 +6726,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 87
+     "v": 78
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3967
+     "v": 4009
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 756
+     "v": 758
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 374
+     "v": 372
     },
     {
      "k": "spell_power",
@@ -6734,37 +6751,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.2,
+     "v": 13.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.5,
+     "v": 1.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.5,
+     "v": 1.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.18,
+     "v": 10.26,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.48,
+     "v": 8.92,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.48,
+     "v": 10.92,
      "p": 1
     },
     {
@@ -6787,7 +6804,7 @@
      {
       "name": "Stormpike Guard",
       "standing": "Revered",
-      "v": 9149,
+      "v": 15045,
       "max": 21000,
       "tier": 6
      },
