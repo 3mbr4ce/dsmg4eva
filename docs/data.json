@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796342085677,
+ "generatedAt": 1796345867230,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3007,11 +3007,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 52,
-   "experience": 15324,
-   "xpToLevel": 160400,
-   "xpPct": 9.55,
-   "levelProgress": 52.1,
+   "level": 53,
+   "experience": 22690,
+   "xpToLevel": 167100,
+   "xpPct": 13.58,
+   "levelProgress": 53.14,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3020,7 +3020,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796319540000,
+   "lastLogin": 1796344801000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3064,7 +3064,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 64 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 10937,
       "desc": ""
      }
@@ -3151,7 +3151,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 59 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3233,7 +3233,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 108 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3269,7 +3269,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3307,7 +3307,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3883,
       "desc": ""
      }
@@ -3353,7 +3353,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 37 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3389,7 +3389,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 78 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3478,7 +3478,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 6021,
       "desc": ""
      }
@@ -3648,7 +3648,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 88 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3696,7 +3696,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 6
+      "points": 7
      },
      {
       "name": "Enhancement",
@@ -3707,7 +3707,7 @@
       "points": 5
      }
     ],
-    "split": "6/32/5",
+    "split": "7/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3740,7 +3740,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 213,
+      "skill": 223,
       "max": 225,
       "recipes": 15
      }
@@ -3757,62 +3757,62 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2840
+     "v": 2904
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2603
+     "v": 2637
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 156
+     "v": 157
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 61
+     "v": 62
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 144
+     "v": 146
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 104
+     "v": 105
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 131
+     "v": 132
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1684
+     "v": 1686
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 634
+     "v": 611
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 134
+     "v": 106
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 73
+     "v": 57
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.45,
+     "v": 10.51,
      "p": 1
     },
     {
@@ -3824,25 +3824,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.88,
+     "v": 9.84,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.83,
+     "v": 10.81,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.6,
+     "v": 4.52,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.52,
      "p": 1
     },
     {
@@ -3860,47 +3860,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 13,
+    "total": 14,
     "top": [
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 558,
+      "v": 758,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6442,
+      "v": 6642,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5227,
+      "v": 5352,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 931,
+      "v": 1281,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 5617,
+      "v": 5730,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5567,
+      "v": 5730,
       "max": 6000,
       "tier": 4
      }
@@ -3920,7 +3920,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 756,
+   "questsDone": 780,
    "history": [
     [
      1795570780222,
@@ -4047,10 +4047,16 @@
      52.1,
      0,
      3
+    ],
+    [
+     1796345867230,
+     53.14,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 1.03,
+    "levels": 2.07,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -13796,7 +13802,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796342016000,
+   "lastLogin": 1796345376000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13845,7 +13851,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 75 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -13986,7 +13992,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 77 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14060,7 +14066,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 112 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14153,7 +14159,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 9462,
       "desc": ""
      }
@@ -14196,7 +14202,7 @@
       "spells": [],
       "req": "Requires Level 35",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 3878,
       "desc": ""
      }
@@ -14237,7 +14243,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 13274,
       "desc": ""
      }
@@ -14280,7 +14286,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 88 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -14504,7 +14510,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -14562,7 +14568,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 25698,
       "desc": ""
      }
@@ -14807,11 +14813,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 32,
+    "count": 33,
     "recent": [
+     "Explore Arathi Highlands",
      "Explore Un'Goro Crater",
-     "Master Paladin",
-     "Explore Feralas"
+     "Master Paladin"
     ]
    },
    "collections": {
@@ -14819,7 +14825,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1103
+   "questsDone": 1106
   },
   {
    "friend": "Zewazi",
