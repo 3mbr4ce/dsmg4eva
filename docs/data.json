@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796423927133,
+ "generatedAt": 1796425999869,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -11444,7 +11444,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796423902000,
+   "lastLogin": 1796424980000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11483,7 +11483,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 76 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11575,7 +11575,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 75 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -11728,7 +11728,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 129 / 135",
+      "dur": "Durability 124 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -11878,7 +11878,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12016,7 +12016,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12059,7 +12059,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 94 / 100",
+      "dur": "Durability 87 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -12107,7 +12107,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -12321,40 +12321,46 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 14024,
-     "name": "Frightalon",
+     "itemId": 15806,
+     "name": "Mirah's Song",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Sharpened +8"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+20 Attack Power",
+        "s": "+9 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Chance on hit: Increase the duration of Fear effects applied to the target by 25% for 1 min."
-      ],
-      "req": "Requires Level 56",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 56 / 65",
+      "dur": "Durability 85 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
-       "dmg": "39 - 73 Damage",
-       "speed": "Speed 1.40",
-       "dps": "(40.0 damage per second)"
+       "dmg": "50 - 94 Damage",
+       "speed": "Speed 1.80",
+       "dps": "(40 damage per second)"
       }
      }
     },
@@ -12393,7 +12399,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 87 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12429,7 +12435,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 236 / 240",
       "sell": 37306,
       "desc": "",
       "weapon": {
@@ -12521,12 +12527,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 251
+     "v": 260
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 104
+     "v": 113
     },
     {
      "k": "stamina",
@@ -12546,17 +12552,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6120
+     "v": 6138
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 722
+     "v": 720
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 308
+     "v": 306
     },
     {
      "k": "spell_power",
@@ -12566,13 +12572,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.7,
+     "v": 15.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.7,
+     "v": 10.15,
      "p": 1
     },
     {
@@ -12584,7 +12590,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.49,
+     "v": 6.94,
      "p": 1
     },
     {
