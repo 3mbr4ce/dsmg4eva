@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796414026485,
+ "generatedAt": 1796415933520,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5649,7 +5649,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796413308000,
+   "lastLogin": 1796415737000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5685,19 +5685,19 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 11746,
-     "name": "Golem Skull Helm",
+     "itemId": 20521,
+     "name": "Fury Visor",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "477 Armor",
+      "armor": "445 Armor",
       "stats": [
        {
         "s": "+18 Strength",
@@ -5705,21 +5705,26 @@
         "eq": false
        },
        {
-        "s": "+18 Stamina",
+        "s": "+10 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+8 Defense",
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 51",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 80",
-      "sell": 21040,
+      "dur": "Durability 75 / 80",
+      "sell": 16666,
       "desc": ""
      }
     },
@@ -5797,7 +5802,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 74 / 80",
+      "dur": "Durability 67 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5931,7 +5936,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 133 / 135",
+      "dur": "Durability 128 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6009,7 +6014,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 39 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6121,7 +6126,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 39 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6231,7 +6236,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6333,7 +6338,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 77 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6376,7 +6381,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6430,13 +6435,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 276396,
-     "name": "Ezra's Seal of Authenticity",
+     "itemId": 12548,
+     "name": "Magni's Will",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133363.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6445,44 +6450,39 @@
       "armor": "",
       "stats": [
        {
-        "s": "+9 Strength",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Stamina",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Dodge",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 54",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 19006,
+      "sell": 19896,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 10455,
+     "name": "Chained Essence of Eranikus",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135229.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6491,25 +6491,25 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+       "Use: Creates a cloud of poison in a 6 yard radius around the caster. Enemies inside the cloud suffer 140 Nature damage every 2 sec.  Deals 2 times as much damage to Trolls.  Lasts for 20 sec. (10 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 16580,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 17902,
-     "name": "Stormpike Insignia Rank 4",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133431.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6518,28 +6518,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Dodge",
+        "s": "+12 Attack Power",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+18 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+8 Frost Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [
-       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
       ],
-      "req": "",
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -6552,7 +6542,8 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -6573,7 +6564,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 119 / 120",
+      "dur": "Durability 110 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6635,19 +6626,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 3
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 16
-     },
-     {
-      "name": "Protection",
-      "points": 32
+      "points": 19
      }
     ],
-    "split": "3/16/32",
-    "main": "Protection"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -6696,7 +6683,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5864
+     "v": 5534
     },
     {
      "k": "power",
@@ -6706,7 +6693,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 272
+     "v": 270
     },
     {
      "k": "agility",
@@ -6716,7 +6703,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 297
+     "v": 275
     },
     {
      "k": "intellect",
@@ -6726,22 +6713,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 78
+     "v": 87
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4009
+     "v": 3977
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 758
+     "v": 766
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 372
+     "v": 384
     },
     {
      "k": "spell_power",
@@ -6751,37 +6738,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 13.45,
+     "v": 15.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 1.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.26,
+     "v": 8.43,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.92,
+     "v": 8.48,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 10.92,
+     "v": 5.48,
      "p": 1
     },
     {
