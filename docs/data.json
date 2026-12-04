@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796419445327,
+ "generatedAt": 1796421267811,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5657,7 +5657,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796418917000,
+   "lastLogin": 1796420362000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5726,7 +5726,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 73 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 21040,
       "desc": ""
      }
@@ -5805,7 +5805,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 63 / 80",
+      "dur": "Durability 59 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5939,7 +5939,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 113 / 135",
+      "dur": "Durability 107 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6017,7 +6017,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
+      "dur": "Durability 31 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6129,7 +6129,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6341,7 +6341,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 70 / 85",
+      "dur": "Durability 66 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6384,7 +6384,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 54 / 65",
+      "dur": "Durability 52 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6540,78 +6540,41 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17705,
-     "name": "Thrash Blade",
-     "quality": "RARE",
+     "itemId": 647,
+     "name": "Destiny",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Recovery"
+      "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
+      "inv": "Two-Hand",
       "sub": "Sword",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Grants an extra attack on your next swing."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 86 / 90",
-      "sell": 33714,
-      "desc": "",
-      "weapon": {
-       "dmg": "66 - 124 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(35.2 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 280063,
-     "name": "Bloodfur Bulwark",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Mithril Spike (16-20)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134959.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,057 Armor",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+10 Block",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+15 Block Value",
-        "neg": false,
-        "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 55",
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
+      ],
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
-      "sell": 31707,
-      "desc": ""
+      "dur": "Durability 103 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "weapon": {
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
+      }
      }
     },
     {
@@ -6666,19 +6629,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 3
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 16
-     },
-     {
-      "name": "Protection",
-      "points": 32
+      "points": 19
      }
     ],
-    "split": "3/16/32",
-    "main": "Protection"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -6727,7 +6686,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5954
+     "v": 5804
     },
     {
      "k": "power",
@@ -6737,7 +6696,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 260
+     "v": 270
     },
     {
      "k": "agility",
@@ -6747,7 +6706,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 303
+     "v": 293
     },
     {
      "k": "intellect",
@@ -6762,12 +6721,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6066
+     "v": 4009
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 746
+     "v": 766
     },
     {
      "k": "ranged_attack_power",
@@ -6812,7 +6771,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 12.8,
+     "v": 5.8,
      "p": 1
     },
     {
@@ -11539,7 +11498,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796406920000,
+   "lastLogin": 1796420604000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11578,7 +11537,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 72 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11670,7 +11629,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 74 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -11823,7 +11782,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 107 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -11973,7 +11932,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12014,7 +11973,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 52 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -12111,7 +12070,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12154,7 +12113,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 93 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -12202,7 +12161,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -12383,13 +12342,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13382,
-     "name": "Cannonball Runner",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12398,18 +12357,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+5 Hit",
+        "s": "+12 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
       ],
-      "req": "Requires Level 56",
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -12441,7 +12400,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 45 / 65",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -12486,7 +12445,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 77 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12522,7 +12481,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 235 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -12535,7 +12494,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 290,
+    "hk": 373,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12644,12 +12603,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 716
+     "v": 728
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 320
+     "v": 332
     },
     {
      "k": "spell_power",
@@ -12719,7 +12678,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 1474,
+      "v": 1774,
       "max": 21000,
       "tier": 6
      },
@@ -12745,11 +12704,11 @@
       "tier": 5
      },
      {
-      "name": "Booty Bay",
-      "standing": "Friendly",
-      "v": 4562,
-      "max": 6000,
-      "tier": 4
+      "name": "Stormpike Guard",
+      "standing": "Honored",
+      "v": 595,
+      "max": 12000,
+      "tier": 5
      }
     ]
    },
