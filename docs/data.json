@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796408955353,
+ "generatedAt": 1796413141125,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12731,10 +12731,10 @@
    "surname": "Shieldsworn",
    "fullName": "Chasida Shieldsworn",
    "level": 51,
-   "experience": 9493,
+   "experience": 47760,
    "xpToLevel": 153900,
-   "xpPct": 6.17,
-   "levelProgress": 51.06,
+   "xpPct": 31.03,
+   "levelProgress": 51.31,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -12743,7 +12743,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796407819000,
+   "lastLogin": 1796412978000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13344,7 +13344,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 4749,
       "desc": ""
      }
@@ -13499,34 +13499,61 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 221518,
-     "name": "Whisper",
+     "itemId": 17705,
+     "name": "Thrash Blade",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
+     "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133042.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Mace",
+      "inv": "One-Hand",
+      "sub": "Sword",
       "armor": "",
+      "stats": [],
+      "spells": [
+       "Chance on hit: Grants an extra attack on your next swing."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 33714,
+      "desc": "",
+      "weapon": {
+       "dmg": "66 - 124 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(35.2 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 9643,
+     "name": "Optomatic Deflector",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "1,578 Armor",
       "stats": [
        {
-        "s": "+23 Strength",
+        "s": "+5 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+14 Spell Power",
+        "s": "+10 Block",
         "neg": false,
         "eq": true
        }
@@ -13534,14 +13561,9 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 44863,
-      "desc": "",
-      "weapon": {
-       "dmg": "124 - 187 Damage",
-       "speed": "Speed 3.40",
-       "dps": "(45.7 damage per second)"
-      }
+      "dur": "Durability 85 / 85",
+      "sell": 15988,
+      "desc": ""
      }
     }
    ],
@@ -13554,16 +13576,16 @@
    "spec": {
     "trees": [
      {
-      "name": "Holy",
-      "points": 11
+      "name": "Protection",
+      "points": 31
      },
      {
       "name": "Retribution",
-      "points": 31
+      "points": 11
      }
     ],
-    "split": "11/31",
-    "main": "Retribution"
+    "split": "31/11",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -13575,7 +13597,7 @@
      },
      {
       "name": "Blacksmithing",
-      "skill": 204,
+      "skill": 212,
       "max": 300,
       "recipes": 41
      }
@@ -13595,7 +13617,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 289,
+      "skill": 291,
       "max": 300,
       "recipes": 19
      }
@@ -13622,7 +13644,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 199
+     "v": 163
     },
     {
      "k": "agility",
@@ -13647,12 +13669,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3025
+     "v": 4778
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 563
+     "v": 491
     },
     {
      "k": "ranged_attack_power",
@@ -13662,42 +13684,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 71
+     "v": 22
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.52,
+     "v": 4.06,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0.5,
+     "v": 0,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.16,
+     "v": 4.66,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.58,
+     "v": 5.06,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.17,
+     "v": 11.65,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.24,
+     "v": 7.72,
      "p": 1
     },
     {
@@ -13715,7 +13737,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 14,
+    "total": 15,
     "top": [
      {
       "name": "Stormwind",
@@ -13748,14 +13770,14 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 4106,
+      "v": 4656,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 3158,
+      "v": 3433,
       "max": 6000,
       "tier": 4
      }
@@ -13775,7 +13797,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 783
+   "questsDone": 786
   },
   {
    "friend": "Gareth",
