@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796423104609,
+ "generatedAt": 1796423927133,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -11444,7 +11444,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796420604000,
+   "lastLogin": 1796423902000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11483,7 +11483,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 72 / 80",
+      "dur": "Durability 77 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11575,7 +11575,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 80",
+      "dur": "Durability 78 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -11728,7 +11728,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 107 / 135",
+      "dur": "Durability 129 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -11878,7 +11878,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -11919,7 +11919,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -12016,7 +12016,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12059,7 +12059,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 93 / 100",
+      "dur": "Durability 94 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -12107,7 +12107,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -12288,13 +12288,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 13382,
+     "name": "Cannonball Runner",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12303,18 +12303,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 53",
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 20891,
       "desc": ""
      }
     },
@@ -12326,7 +12326,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Sharpened +8"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135652.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12346,7 +12348,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 45 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -12391,7 +12393,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 77 / 100",
+      "dur": "Durability 96 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12399,13 +12401,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 274643,
-     "name": "Gutcutter Hatchet",
+     "itemId": 13173,
+     "name": "Flightblade Throwing Axe",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12414,26 +12416,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Attack Power",
+        "s": "+6 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 235 / 240",
-      "sell": 18370,
+      "dur": "Durability 240 / 240",
+      "sell": 37306,
       "desc": "",
       "weapon": {
-       "dmg": "40 - 76 Damage",
-       "speed": "Speed 2.00",
-       "dps": "(29 damage per second)"
+       "dmg": "54 - 102 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(35.5 damage per second)"
       }
      }
     }
@@ -12509,7 +12511,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6209
+     "v": 6119
     },
     {
      "k": "power",
@@ -12519,7 +12521,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 242
+     "v": 251
     },
     {
      "k": "agility",
@@ -12529,7 +12531,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 320
+     "v": 314
     },
     {
      "k": "intellect",
@@ -12539,7 +12541,7 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 58
+     "v": 64
     },
     {
      "k": "armor",
@@ -12549,12 +12551,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 728
+     "v": 722
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 332
+     "v": 308
     },
     {
      "k": "spell_power",
