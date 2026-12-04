@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796418786323,
+ "generatedAt": 1796419445327,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5657,7 +5657,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796417398000,
+   "lastLogin": 1796418917000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5693,19 +5693,19 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 20521,
-     "name": "Fury Visor",
+     "itemId": 11746,
+     "name": "Golem Skull Helm",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "445 Armor",
+      "armor": "477 Armor",
       "stats": [
        {
         "s": "+18 Strength",
@@ -5713,26 +5713,21 @@
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+18 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
+        "s": "+8 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 72 / 80",
-      "sell": 16666,
+      "dur": "Durability 73 / 80",
+      "sell": 21040,
       "desc": ""
      }
     },
@@ -5810,7 +5805,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 66 / 80",
+      "dur": "Durability 63 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5944,7 +5939,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 118 / 135",
+      "dur": "Durability 113 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6022,7 +6017,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 34 / 45",
+      "dur": "Durability 33 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6134,7 +6129,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6244,7 +6239,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
+      "dur": "Durability 31 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6346,7 +6341,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 73 / 85",
+      "dur": "Durability 70 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6389,7 +6384,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 55 / 65",
+      "dur": "Durability 54 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6614,7 +6609,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 95 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -6732,7 +6727,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5684
+     "v": 5954
     },
     {
      "k": "power",
@@ -6752,7 +6747,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 285
+     "v": 303
     },
     {
      "k": "intellect",
@@ -6762,12 +6757,12 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 87
+     "v": 78
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6034
+     "v": 6066
     },
     {
      "k": "attack_power",
@@ -6787,37 +6782,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.45,
+     "v": 15.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.5,
+     "v": 2.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.43,
+     "v": 8.75,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.48,
+     "v": 8.8,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 12.48,
+     "v": 12.8,
      "p": 1
     },
     {
