@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796348069862,
+ "generatedAt": 1796349150895,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -11492,7 +11492,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796325259000,
+   "lastLogin": 1796348202000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11531,7 +11531,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 66 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11623,7 +11623,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 77 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -11776,7 +11776,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 128 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -11926,7 +11926,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 39 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -11967,7 +11967,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 48 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -12064,7 +12064,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12107,7 +12107,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 93 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -12155,7 +12155,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -12309,13 +12309,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12324,39 +12324,46 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 23033,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13209,
-     "name": "Seal of the Dawn",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -12396,7 +12403,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 81 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -12441,7 +12448,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12477,7 +12484,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 232 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -12490,7 +12497,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 118,
+    "hk": 290,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12599,12 +12606,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 714
+     "v": 726
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 318
+     "v": 330
     },
     {
      "k": "spell_power",
@@ -12614,13 +12621,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.15,
+     "v": 16.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.15,
+     "v": 11.15,
      "p": 1
     },
     {
@@ -12662,12 +12669,12 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 18,
+    "total": 19,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 8011,
+      "v": 8136,
       "max": 21000,
       "tier": 6
      },
@@ -12681,21 +12688,21 @@
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 220,
+      "v": 345,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5287,
+      "v": 5337,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5027,
+      "v": 5077,
       "max": 12000,
       "tier": 5
      },
@@ -12722,7 +12729,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1183
+   "questsDone": 1185
   },
   {
    "friend": "Gareth",
