@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796355630161,
+ "generatedAt": 1796359165302,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -19020,7 +19020,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796263246000,
+   "lastLogin": 1796358752000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19064,11 +19064,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 5 / 60",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (5/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -19084,7 +19084,7 @@
         },
         {
          "n": "Premier Beasthide Tunic",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Epaulets",
@@ -19194,11 +19194,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 22 / 60",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (5/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -19214,7 +19214,7 @@
         },
         {
          "n": "Premier Beasthide Tunic",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Epaulets",
@@ -19245,80 +19245,136 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 13340,
-     "name": "Cape of the Black Baron",
+     "itemId": 18734,
+     "name": "Pale Moon Cloak",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "45 Armor",
+      "armor": "44 Armor",
       "stats": [
        {
-        "s": "+15 Agility",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Attack Power",
+        "s": "+12 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Hit",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+10 Shadow Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "",
-      "sell": 17274,
+      "sell": 16452,
       "desc": ""
      }
     },
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 22274,
-     "name": "Grizzled Pelt",
+     "itemId": 272730,
+     "name": "Premier Beasthide Tunic",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "151 Armor",
+      "armor": "169 Armor",
       "stats": [
        {
-        "s": "+16 Agility",
+        "s": "+7 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Strength",
+        "s": "+11 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Stamina",
+        "s": "+26 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 15903,
-      "desc": ""
+      "req": "Requires Level 55",
+      "reqClass": "Classes: Druid",
+      "dur": "Durability 51 / 100",
+      "sell": 0,
+      "desc": "",
+      "set": {
+       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "items": [
+        {
+         "n": "Premier Beasthide Gloves",
+         "eq": true
+        },
+        {
+         "n": "Premier Beasthide Footwraps",
+         "eq": true
+        },
+        {
+         "n": "Premier Beasthide Leggings",
+         "eq": false
+        },
+        {
+         "n": "Premier Beasthide Tunic",
+         "eq": true
+        },
+        {
+         "n": "Premier Beasthide Epaulets",
+         "eq": true
+        },
+        {
+         "n": "Premier Beasthide Shroud",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +40 Attack Power.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": true
+        },
+        {
+         "s": "(6) Set: +20 Stamina.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -19387,7 +19443,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 15 / 35",
       "sell": 15287,
       "desc": "",
       "set": {
@@ -19495,11 +19551,11 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 11 / 35",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (5/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -19515,7 +19571,7 @@
         },
         {
          "n": "Premier Beasthide Tunic",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Epaulets",
@@ -19589,7 +19645,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 7 / 35",
       "sell": 15346,
       "desc": "",
       "set": {
@@ -19695,7 +19751,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 18 / 75",
       "sell": 22233,
       "desc": ""
      }
@@ -19743,11 +19799,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 12 / 50",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (5/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -19763,7 +19819,7 @@
         },
         {
          "n": "Premier Beasthide Tunic",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Epaulets",
@@ -19881,13 +19937,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280060,
-     "name": "Lucky Shovelnose Tuft",
-     "quality": "RARE",
+     "itemId": 270275,
+     "name": "Cleansed Vilebranch Medallion",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132184.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -19896,23 +19952,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+11 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+11 Spirit",
+        "s": "+7 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Use: Increases your chance to Dodge by 5% for 15 sec. (5 Min Cooldown)"
+       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
       ],
-      "req": "Requires Level 55",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 19598,
+      "sell": 9540,
       "desc": ""
      }
     },
@@ -19981,7 +20032,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 82 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -20021,9 +20072,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 6389,
-    "rank": 6,
-    "rankName": "Knight"
+    "hk": 7677,
+    "rank": 7,
+    "rankName": "Knight-Lieutenant"
    },
    "spec": {
     "trees": [
@@ -20086,52 +20137,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5013
+     "v": 5313
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3064
+     "v": 3184
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 207
+     "v": 199
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 183
+     "v": 152
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 254
+     "v": 274
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 140
+     "v": 148
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 124
+     "v": 113
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1561
+     "v": 1476
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 468
+     "v": 474
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 74
+     "v": 96
     },
     {
      "k": "spell_power",
@@ -20141,25 +20192,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.29,
+     "v": 7.24,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.14,
+     "v": 7.77,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.05,
+     "v": 13.5,
      "p": 1
     },
     {
@@ -20237,11 +20288,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 20,
+    "count": 21,
     "recent": [
+     "Rank 7",
      "Explore Wetlands",
-     "Expert Alchemist",
-     "Journeyman Alchemist"
+     "Expert Alchemist"
     ]
    },
    "collections": {
@@ -20249,7 +20300,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1346
+   "questsDone": 1350
   }
  ]
 }
