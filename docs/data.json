@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796434907076,
+ "generatedAt": 1796437163992,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5657,34 +5657,34 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796420362000,
+   "lastLogin": 1796437076000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 11285,
-     "name": "Jagged Arrow",
-     "quality": "COMMON",
+     "itemId": 19316,
+     "name": "Ice Threaded Arrow",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135855.jpg",
      "tt": {
-      "bind": "",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Ammo",
       "sub": "Arrow",
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 2,
+      "sell": 7,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 13 damage per second",
+       "dmg": "Adds 16.5 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -5726,7 +5726,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 71 / 80",
+      "dur": "Durability 59 / 80",
       "sell": 21040,
       "desc": ""
      }
@@ -5805,7 +5805,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 59 / 80",
+      "dur": "Durability 40 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -5939,7 +5939,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 107 / 135",
+      "dur": "Durability 86 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6017,7 +6017,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 31 / 45",
+      "dur": "Durability 23 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6129,7 +6129,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 27 / 45",
       "sell": 16675,
       "desc": "",
       "set": {
@@ -6239,7 +6239,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 31 / 45",
+      "dur": "Durability 23 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6341,7 +6341,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 66 / 85",
+      "dur": "Durability 43 / 85",
       "sell": 18808,
       "desc": ""
      }
@@ -6384,7 +6384,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 52 / 65",
+      "dur": "Durability 37 / 65",
       "sell": 27368,
       "desc": ""
      }
@@ -6392,52 +6392,6 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 13373,
-     "name": "Band of Flesh",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+3 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+16 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+40 Bonus Armor",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "",
-      "dur": "",
-      "sell": 19896,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
      "itemId": 12548,
      "name": "Magni's Will",
      "quality": "RARE",
@@ -6477,15 +6431,61 @@
      }
     },
     {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 19325,
+     "name": "Don Julio's Band",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 55",
+      "reqClass": "",
+      "dur": "",
+      "sell": 188888,
+      "desc": ""
+     }
+    },
+    {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6494,46 +6494,39 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 14023,
+     "name": "Barov Peasant Caller",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133706.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Use: Calls forth 3 servants of the House Barov that will fight, cook, and clean for you. (6 Min Cooldown)"
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 21936,
       "desc": ""
      }
     },
@@ -6567,7 +6560,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 103 / 120",
+      "dur": "Durability 102 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -6608,7 +6601,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -6621,7 +6614,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1147,
+    "hk": 1377,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -6686,7 +6679,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5804
+     "v": 5714
     },
     {
      "k": "power",
@@ -6696,17 +6689,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 270
+     "v": 264
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 139
+     "v": 136
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 293
+     "v": 287
     },
     {
      "k": "intellect",
@@ -6721,17 +6714,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4009
+     "v": 3963
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 766
+     "v": 756
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 384
+     "v": 380
     },
     {
      "k": "spell_power",
@@ -6741,7 +6734,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.45,
+     "v": 15.3,
      "p": 1
     },
     {
@@ -6753,13 +6746,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 2.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.75,
+     "v": 8.6,
      "p": 1
     },
     {
@@ -6789,40 +6782,40 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 20,
+    "total": 21,
     "top": [
      {
       "name": "Stormpike Guard",
-      "standing": "Revered",
-      "v": 15045,
-      "max": 21000,
-      "tier": 6
+      "standing": "Exalted",
+      "v": 999,
+      "max": 1000,
+      "tier": 7
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5727,
+      "v": 5827,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1527,
+      "v": 1627,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 466,
+      "v": 866,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6082,
+      "v": 6182,
       "max": 12000,
       "tier": 5
      },
@@ -6837,11 +6830,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 20,
+    "count": 21,
     "recent": [
+     "Master of Alterac Valley",
      "Rank 3",
-     "Field of Honor: Week 4",
-     "Journeyman Leatherworker"
+     "Field of Honor: Week 4"
     ]
    },
    "collections": {
@@ -6849,7 +6842,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1301
+   "questsDone": 1305
   },
   {
    "friend": "Ash",
