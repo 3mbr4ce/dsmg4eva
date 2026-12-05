@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796441259041,
+ "generatedAt": 1796450039349,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -19045,7 +19045,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796358752000,
+   "lastLogin": 1796449425000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19089,7 +19089,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 5 / 60",
+      "dur": "Durability 57 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19101,11 +19101,11 @@
         },
         {
          "n": "Premier Beasthide Footwraps",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -19219,7 +19219,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 22 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19231,11 +19231,11 @@
         },
         {
          "n": "Premier Beasthide Footwraps",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -19321,7 +19321,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +5 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19354,7 +19356,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 51 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19366,11 +19368,11 @@
         },
         {
          "n": "Premier Beasthide Footwraps",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -19430,110 +19432,42 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 226788,
-     "name": "Feralheart Bands",
-     "quality": "RARE",
+     "itemId": 272754,
+     "name": "Premier Knight-Captain's Beasthide Bracers",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "79 Armor",
+      "armor": "86 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Agility",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Stamina",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 15 / 35",
-      "sell": 15287,
-      "desc": "",
-      "set": {
-       "name": "Feralheart Raiment (2/8)",
-       "items": [
-        {
-         "n": "Feralheart Boots",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Chest",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Gloves",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Helm",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Legs",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Shoulders",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Girdle",
-         "eq": true
-        },
-        {
-         "n": "Feralheart Bands",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "(3) Set: Restores 8 mana per 5 sec.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 40 / 40",
+      "sell": 0,
+      "desc": ""
      }
     },
     {
@@ -19576,7 +19510,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 11 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19588,11 +19522,11 @@
         },
         {
          "n": "Premier Beasthide Footwraps",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -19627,22 +19561,22 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 226789,
-     "name": "Feralheart Girdle",
-     "quality": "RARE",
+     "itemId": 272756,
+     "name": "Premier Knight-Captain's Beasthide Waistguard",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132512.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "102 Armor",
+      "armor": "111 Armor",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
@@ -19652,161 +19586,45 @@
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Stamina",
+        "s": "+26 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+7 Hit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 7 / 35",
-      "sell": 15346,
-      "desc": "",
-      "set": {
-       "name": "Feralheart Raiment (2/8)",
-       "items": [
-        {
-         "n": "Feralheart Boots",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Chest",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Gloves",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Helm",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Legs",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Shoulders",
-         "eq": false
-        },
-        {
-         "n": "Feralheart Girdle",
-         "eq": true
-        },
-        {
-         "n": "Feralheart Bands",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "(3) Set: Restores 8 mana per 5 sec.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: +40 Attack Power.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 40 / 40",
+      "sell": 0,
+      "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 15065,
-     "name": "Warbear Woolies",
+     "itemId": 272731,
+     "name": "Premier Beasthide Leggings",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
       "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Legs",
-      "sub": "Leather",
-      "armor": "142 Armor",
-      "stats": [
-       {
-        "s": "+18 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+28 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+12 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 52",
-      "reqClass": "",
-      "dur": "Durability 18 / 75",
-      "sell": 22233,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FEET",
-     "slotName": "Feet",
-     "itemId": 272705,
-     "name": "Premier Beasthide Footwraps",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Feet",
+      "inv": "Legs",
       "sub": "Leather",
-      "armor": "116 Armor",
+      "armor": "148 Armor",
       "stats": [
        {
-        "s": "+4 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Agility",
+        "s": "+5 Agility",
         "neg": false,
         "eq": false
        },
@@ -19816,15 +19634,20 @@
         "eq": false
        },
        {
-        "s": "+19 Stamina",
+        "s": "+26 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+6 Dodge",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 12 / 50",
+      "dur": "Durability 75 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19836,11 +19659,11 @@
         },
         {
          "n": "Premier Beasthide Footwraps",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -19866,6 +19689,95 @@
         },
         {
          "s": "(6) Set: +20 Stamina.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 272768,
+     "name": "Premier Knight-Champion's Beasthide Boots",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Leather",
+      "armor": "136 Armor",
+      "stats": [
+       {
+        "s": "+8 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+26 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Druid",
+      "dur": "Durability 58 / 60",
+      "sell": 0,
+      "desc": "",
+      "set": {
+       "name": "Field Marshal's Sanctuary (1/6)",
+       "items": [
+        {
+         "n": "Premier Lieutenant Commander's Beasthide Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Premier Knight-Champion's Beasthide Boots",
+         "eq": true
+        },
+        {
+         "n": "Premier Marshal's Beasthide Legguards",
+         "eq": false
+        },
+        {
+         "n": "Premier Field Marshal's Beasthide Breastplate",
+         "eq": false
+        },
+        {
+         "n": "Premier Marshal's Beasthide Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Premier Field Marshal's Beasthide Helmet",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +20 Stamina.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: +40 Attack Power.",
          "on": false
         }
        ]
@@ -20027,7 +19939,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +25"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -20057,7 +19971,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 82 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -20097,9 +20011,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 7677,
-    "rank": 7,
-    "rankName": "Knight-Lieutenant"
+    "hk": 8757,
+    "rank": 9,
+    "rankName": "Knight-Champion"
    },
    "spec": {
     "trees": [
@@ -20121,7 +20035,7 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 84
+      "recipes": 85
      },
      {
       "name": "Skinning",
@@ -20162,32 +20076,32 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5313
+     "v": 6018
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3184
+     "v": 3049
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 199
+     "v": 191
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 152
+     "v": 167
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 274
+     "v": 321
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 148
+     "v": 139
     },
     {
      "k": "spirit",
@@ -20197,12 +20111,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1476
+     "v": 1548
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 474
+     "v": 458
     },
     {
      "k": "ranged_attack_power",
@@ -20217,7 +20131,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.24,
+     "v": 7.99,
      "p": 1
     },
     {
@@ -20229,13 +20143,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.77,
+     "v": 7.62,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.5,
+     "v": 14.73,
      "p": 1
     },
     {
@@ -20263,6 +20177,7 @@
      "p": 1
     }
    ],
+   "title": "Knight-Champion Daytona",
    "titleCount": 1,
    "reputations": {
     "total": 22,
@@ -20277,28 +20192,28 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 4041,
+      "v": 4261,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 3267,
+      "v": 3487,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 487,
+      "v": 707,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6105,
+      "v": 6325,
       "max": 12000,
       "tier": 5
      },
@@ -20325,7 +20240,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1350
+   "questsDone": 1351
   }
  ]
 }
