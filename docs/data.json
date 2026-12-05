@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796486054337,
+ "generatedAt": 1796487873785,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -10755,11 +10755,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 50,
-   "experience": 146167,
-   "xpToLevel": 147500,
-   "xpPct": 99.1,
-   "levelProgress": 50.99,
+   "level": 51,
+   "experience": 55440,
+   "xpToLevel": 153900,
+   "xpPct": 36.02,
+   "levelProgress": 51.36,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10768,7 +10768,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796422264000,
+   "lastLogin": 1796487249000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10976,7 +10976,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 69 / 70",
       "sell": 8736,
       "desc": ""
      }
@@ -11042,7 +11042,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11361,7 +11361,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Frostbrand 4"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11472,10 +11474,10 @@
      },
      {
       "name": "Restoration",
-      "points": 10
+      "points": 11
      }
     ],
-    "split": "31/10",
+    "split": "31/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -11488,7 +11490,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 251,
+      "skill": 261,
       "max": 300,
       "recipes": 4
      }
@@ -11519,17 +11521,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2165
+     "v": 2227
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3705
+     "v": 3754
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 78
+     "v": 79
     },
     {
      "k": "agility",
@@ -11539,17 +11541,17 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 104
+     "v": 106
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 182
+     "v": 183
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 129
+     "v": 131
     },
     {
      "k": "armor",
@@ -11559,7 +11561,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 236
+     "v": 240
     },
     {
      "k": "ranged_attack_power",
@@ -11574,7 +11576,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.62,
+     "v": 3.81,
      "p": 1
     },
     {
@@ -11586,13 +11588,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.59,
+     "v": 6.51,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.92,
+     "v": 3.83,
      "p": 1
     },
     {
@@ -11604,7 +11606,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.76,
+     "v": 4.72,
      "p": 1
     },
     {
@@ -11627,42 +11629,42 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 5940,
+      "v": 6221,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 5611,
+      "v": 5892,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2150,
+      "v": 2431,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 1352,
+      "v": 1877,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 2877,
+      "v": 2952,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2625,
+      "v": 2775,
       "max": 6000,
       "tier": 4
      }
@@ -11682,7 +11684,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 621
+   "questsDone": 632
   },
   {
    "friend": "Gareth",
