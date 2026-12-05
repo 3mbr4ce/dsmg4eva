@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796499523843,
+ "generatedAt": 1796501593295,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1107,7 +1107,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796496533000,
+   "lastLogin": 1796500696000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1319,7 +1319,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 73 / 85",
+      "dur": "Durability 72 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1420,7 +1420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 25 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1812,15 +1812,15 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 182,
+      "skill": 184,
       "max": 225,
       "recipes": 11
      },
      {
       "name": "Herbalism",
-      "skill": 135,
-      "max": 150,
-      "recipes": 2
+      "skill": 150,
+      "max": 225,
+      "recipes": 4
      }
     ],
     "secondaries": [
@@ -5725,7 +5725,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796482072000,
+   "lastLogin": 1796500567000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5794,7 +5794,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -5873,7 +5873,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6007,7 +6007,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 132 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6085,7 +6085,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6307,7 +6307,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 15881,
       "desc": "",
       "set": {
@@ -6374,29 +6374,29 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 10382,
-     "name": "Commander's Leggings of the Beast",
-     "quality": "UNCOMMON",
+     "itemId": 18380,
+     "name": "Eldritch Reinforced Legplates",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
       "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "515 Armor",
+      "armor": "566 Armor",
       "stats": [
        {
-        "s": "+11 Agility",
+        "s": "+9 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        },
@@ -6404,13 +6404,23 @@
         "s": "+20 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Arcane Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
-      "sell": 18808,
+      "dur": "Durability 100 / 100",
+      "sell": 38388,
       "desc": ""
      }
     },
@@ -6452,7 +6462,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6590,13 +6600,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6605,47 +6615,40 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
+     "itemId": 13544,
+     "name": "Spectral Essence",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134337.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Use: Releases the spirit from an Undead corpse within 10 yds, laying it to rest and restoring 878 to 988 Health. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
-      "desc": ""
+      "sell": 0,
+      "desc": "Allows communication with the deceased of Caer Darrow."
      }
     },
     {
@@ -6764,7 +6767,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1494,
+    "hk": 1495,
     "rank": 4,
     "rankName": "Master Sergeant"
    },
@@ -6843,12 +6846,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 250
+     "v": 256
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 134
+     "v": 123
     },
     {
      "k": "stamina",
@@ -6858,7 +6861,7 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 30
+     "v": 39
     },
     {
      "k": "spirit",
@@ -6868,7 +6871,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6260
+     "v": 6289
     },
     {
      "k": "attack_power",
@@ -6878,7 +6881,7 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 428
+     "v": 394
     },
     {
      "k": "spell_power",
@@ -6888,7 +6891,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.2,
+     "v": 15.65,
      "p": 1
     },
     {
@@ -6900,13 +6903,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.5,
+     "v": 4.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.18,
+     "v": 7.63,
      "p": 1
     },
     {
@@ -6936,7 +6939,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 21,
+    "total": 22,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -6948,47 +6951,47 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5827,
+      "v": 5986,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1627,
+      "v": 1805,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 866,
+      "v": 1025,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6182,
+      "v": 6341,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Argent Dawn",
-      "standing": "Friendly",
-      "v": 5523,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 889,
+      "max": 12000,
+      "tier": 5
      }
     ]
    },
    "achievements": {
     "points": 0,
-    "count": 21,
+    "count": 22,
     "recent": [
+     "Master Spelunker",
      "Master of Alterac Valley",
-     "Rank 3",
-     "Field of Honor: Week 4"
+     "Rank 3"
     ]
    },
    "collections": {
@@ -6996,7 +6999,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1307
+   "questsDone": 1316
   },
   {
    "friend": "Ash",
@@ -15134,7 +15137,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796495604000,
+   "lastLogin": 1796501169000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15210,7 +15213,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 74 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -15346,7 +15349,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 62 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -15489,7 +15492,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 125 / 140",
+      "dur": "Durability 140 / 140",
       "sell": 38763,
       "desc": "",
       "set": {
@@ -15619,7 +15622,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 32 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -15721,7 +15724,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -15821,7 +15824,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 34 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -15862,7 +15865,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 41315,
       "desc": "",
       "set": {
@@ -15964,7 +15967,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 59 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 30856,
       "desc": "",
       "set": {
@@ -16206,7 +16209,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16249,7 +16252,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 66 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -16262,7 +16265,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 943,
+    "hk": 944,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -16296,7 +16299,7 @@
       "name": "Mining",
       "skill": 300,
       "max": 300,
-      "recipes": 14
+      "recipes": 15
      }
     ],
     "secondaries": [
@@ -16494,7 +16497,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1257
+   "questsDone": 1258
   }
  ],
  "enemies": [
