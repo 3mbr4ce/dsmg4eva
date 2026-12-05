@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796507618785,
+ "generatedAt": 1796508744444,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -42,11 +42,11 @@
    "name": "Sir",
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
-   "level": 40,
-   "experience": 45187,
-   "xpToLevel": 90700,
-   "xpPct": 49.82,
-   "levelProgress": 40.5,
+   "level": 41,
+   "experience": 38832,
+   "xpToLevel": 95800,
+   "xpPct": 40.53,
+   "levelProgress": 41.41,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796499507000,
+   "lastLogin": 1796507785000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 72 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -363,7 +363,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -406,7 +406,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -442,7 +442,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 2636,
       "desc": ""
      }
@@ -485,7 +485,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -528,7 +528,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 33 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -662,7 +662,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -680,7 +682,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 66 / 75",
       "sell": 16744,
       "desc": "",
       "weapon": {
@@ -699,7 +701,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (105 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -718,7 +721,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -764,7 +767,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 226 / 240",
+      "dur": "Durability 219 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -785,10 +788,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 31
+      "points": 32
      }
     ],
-    "split": "31",
+    "split": "32",
     "main": "Combat"
    },
    "professions": {
@@ -838,7 +841,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3183
+     "v": 3231
     },
     {
      "k": "power",
@@ -848,17 +851,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 65
+     "v": 66
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 149
+     "v": 151
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 184
+     "v": 185
     },
     {
      "k": "intellect",
@@ -868,22 +871,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 61
+     "v": 62
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1066
+     "v": 1070
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 327
+     "v": 332
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 371
+     "v": 376
     },
     {
      "k": "spell_power",
@@ -893,13 +896,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.24,
+     "v": 7.97,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.72,
+     "v": 7.45,
      "p": 1
     },
     {
@@ -911,13 +914,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.35,
+     "v": 15.96,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.8,
+     "v": 10.64,
      "p": 1
     },
     {
@@ -947,28 +950,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7752,
+      "v": 7940,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1308,
+      "v": 1683,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 5763,
+      "v": 5951,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4727,
+      "v": 5290,
       "max": 6000,
       "tier": 4
      },
@@ -981,10 +984,10 @@
      },
      {
       "name": "Ratchet",
-      "standing": "Neutral",
-      "v": 2886,
-      "max": 3000,
-      "tier": 3
+      "standing": "Friendly",
+      "v": 186,
+      "max": 6000,
+      "tier": 4
      }
     ]
    },
@@ -1002,7 +1005,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 450,
+   "questsDone": 456,
    "history": [
     [
      1795570780222,
@@ -1075,10 +1078,16 @@
      40.5,
      0,
      1779
+    ],
+    [
+     1796508744443,
+     41.41,
+     0,
+     1779
     ]
    ],
    "weekly": {
-    "levels": 1.03,
+    "levels": 1.94,
     "ilvl": 0,
     "hk": 228,
     "rank": 0
@@ -3043,10 +3052,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 54,
-   "experience": 51732,
+   "experience": 139775,
    "xpToLevel": 173900,
-   "xpPct": 29.75,
-   "levelProgress": 54.3,
+   "xpPct": 80.38,
+   "levelProgress": 54.8,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3055,52 +3064,47 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796498018000,
+   "lastLogin": 1796508508000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 274644,
-     "name": "Undying Headdress",
+     "itemId": 11124,
+     "name": "Helm of Exile",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133123.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Mail",
-      "armor": "235 Armor",
+      "armor": "266 Armor",
       "stats": [
        {
-        "s": "+8 Intellect",
+        "s": "+18 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Stamina",
+        "s": "+11 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+26 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+8 Health Per 5 Sec.",
+        "s": "+17 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
-      "sell": 10937,
+      "dur": "Durability 69 / 70",
+      "sell": 17122,
       "desc": ""
      }
     },
@@ -3268,7 +3272,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 13193,
       "desc": ""
      }
@@ -3312,38 +3316,51 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 9632,
-     "name": "Jangdor's Handcrafted Gloves",
-     "quality": "UNCOMMON",
+     "itemId": 20369,
+     "name": "Azurite Fists",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132957.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132964.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
-      "sub": "Leather",
-      "armor": "76 Armor",
+      "sub": "Mail",
+      "armor": "195 Armor",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+7 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+6 Agility",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+7 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
-      "sell": 3883,
+      "dur": "Durability 38 / 40",
+      "sell": 9541,
       "desc": ""
      }
     },
@@ -3388,7 +3405,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 37 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3424,7 +3441,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3521,7 +3538,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3677,9 +3694,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Windfury 3"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3693,7 +3708,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3780,14 +3795,14 @@
      {
       "name": "Fishing",
       "skill": 225,
-      "max": 225,
+      "max": 300,
       "recipes": 2
      },
      {
       "name": "First Aid",
-      "skill": 237,
+      "skill": 260,
       "max": 300,
-      "recipes": 15
+      "recipes": 17
      }
     ]
    },
@@ -3802,80 +3817,80 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3119
+     "v": 2894
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2911
+     "v": 3181
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 155
+     "v": 145
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 69
+     "v": 77
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 158
+     "v": 143
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 121
+     "v": 139
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 126
+     "v": 149
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1725
+     "v": 1851
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 653
+     "v": 597
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 134
+     "v": 80
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 78
+     "v": 67
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.97,
+     "v": 12.46,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.5,
+     "v": 6.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10.11,
+     "v": 11.45,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.19,
+     "v": 11.64,
      "p": 1
     },
     {
@@ -3905,33 +3920,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 14,
+    "total": 16,
     "top": [
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 1246,
+      "v": 1321,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6905,
+      "v": 6961,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5502,
+      "v": 5558,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1431,
+      "v": 1637,
       "max": 12000,
       "tier": 5
      },
@@ -3953,11 +3968,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 13,
+    "count": 14,
     "recent": [
+     "Explore Dustwallow Marsh",
      "Experienced Spelunker",
-     "Journeyman Alchemist",
-     "Journeyman Engineer"
+     "Journeyman Alchemist"
     ]
    },
    "collections": {
@@ -3965,7 +3980,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 802,
+   "questsDone": 822,
    "history": [
     [
      1795570780222,
@@ -4134,10 +4149,16 @@
      54.3,
      0,
      4
+    ],
+    [
+     1796508744443,
+     54.8,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 3.23,
+    "levels": 3.73,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
@@ -17465,7 +17486,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796434236000,
+   "lastLogin": 1796508570000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18047,7 +18068,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison III (98 |4Charge:Charges;)"
+      "Instant Poison III (105 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135328.jpg",
      "tt": {
@@ -18090,7 +18111,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison III (102 |4Charge:Charges;)"
+      "Instant Poison III (105 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132409.jpg",
      "tt": {
