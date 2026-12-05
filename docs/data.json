@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796450039349,
+ "generatedAt": 1796451696047,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -7998,11 +7998,11 @@
    "name": "Peep",
    "surname": "Jõks",
    "fullName": "Peep Jõks",
-   "level": 58,
-   "experience": 76650,
-   "xpToLevel": 202300,
-   "xpPct": 37.89,
-   "levelProgress": 58.38,
+   "level": 59,
+   "experience": 87064,
+   "xpToLevel": 209800,
+   "xpPct": 41.5,
+   "levelProgress": 59.41,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8011,7 +8011,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796430629000,
+   "lastLogin": 1796450268000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8050,7 +8050,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 11959,
       "desc": ""
      }
@@ -8132,7 +8132,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 40 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8203,7 +8203,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 59 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8289,7 +8289,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -8391,7 +8391,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8456,7 +8456,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 27 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -8558,7 +8558,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 57 / 75",
+      "dur": "Durability 73 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8617,7 +8617,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -8692,28 +8692,22 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 1490,
-     "name": "Guardian Talisman",
+     "itemId": 19141,
+     "name": "Luffa",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)"
+       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
@@ -8771,7 +8765,7 @@
       ],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 63 / 90",
+      "dur": "Durability 88 / 90",
       "sell": 40154,
       "desc": "",
       "weapon": {
@@ -8812,7 +8806,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 42 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 37180,
       "desc": "",
       "weapon": {
@@ -8853,7 +8847,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 191 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -8866,7 +8860,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 718,
+    "hk": 719,
     "rank": 1,
     "rankName": "Private"
    },
@@ -8874,14 +8868,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 13
+      "points": 14
      },
      {
       "name": "Combat",
       "points": 36
      }
     ],
-    "split": "13/36",
+    "split": "14/36",
     "main": "Combat"
    },
    "professions": {
@@ -8904,7 +8898,7 @@
       "name": "Cooking",
       "skill": 267,
       "max": 300,
-      "recipes": 30
+      "recipes": 31
      },
      {
       "name": "Fishing",
@@ -8916,7 +8910,7 @@
       "name": "First Aid",
       "skill": 300,
       "max": 300,
-      "recipes": 13
+      "recipes": 14
      }
     ]
    },
@@ -8931,7 +8925,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4330
+     "v": 4266
     },
     {
      "k": "power",
@@ -8941,22 +8935,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 81
+     "v": 83
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 241
+     "v": 243
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 212
+     "v": 205
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 37
+     "v": 38
     },
     {
      "k": "spirit",
@@ -8966,17 +8960,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1544
+     "v": 1548
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 547
+     "v": 553
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 649
+     "v": 654
     },
     {
      "k": "spell_power",
@@ -8986,13 +8980,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.64,
+     "v": 16.42,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14.08,
+     "v": 13.86,
      "p": 1
     },
     {
@@ -9004,13 +8998,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.01,
+     "v": 16.82,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.68,
+     "v": 10.64,
      "p": 1
     },
     {
@@ -9035,47 +9029,47 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 21,
+    "total": 22,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 341,
+      "v": 416,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9802,
+      "v": 9821,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6367,
+      "v": 6386,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3221,
+      "v": 3240,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5482,
+      "v": 5607,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 5050,
+      "v": 5175,
       "max": 6000,
       "tier": 4
      }
@@ -9092,10 +9086,10 @@
    },
    "collections": {
     "mounts": 1,
-    "pets": 0,
+    "pets": 1,
     "toys": 1
    },
-   "questsDone": 895
+   "questsDone": 944
   },
   {
    "friend": "Panzer",
