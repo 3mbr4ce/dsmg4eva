@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796488765482,
+ "generatedAt": 1796489651131,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8268,10 +8268,10 @@
    "surname": "Jõks",
    "fullName": "Peep Jõks",
    "level": 59,
-   "experience": 87064,
+   "experience": 99464,
    "xpToLevel": 209800,
-   "xpPct": 41.5,
-   "levelProgress": 59.41,
+   "xpPct": 47.41,
+   "levelProgress": 59.47,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8280,7 +8280,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796450268000,
+   "lastLogin": 1796489099000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8894,37 +8894,6 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 13475,
-     "name": "Dalson Family Wedding Ring",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+13 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 8109,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
      "itemId": 9533,
      "name": "Masons Fraternity Ring",
      "quality": "RARE",
@@ -8955,6 +8924,42 @@
       "reqClass": "",
       "dur": "",
       "sell": 10483,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 273800,
+     "name": "Thomas's Ring",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+20 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 15251,
       "desc": ""
      }
     },
@@ -9194,7 +9199,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4266
+     "v": 4071
     },
     {
      "k": "power",
@@ -9214,7 +9219,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 205
+     "v": 192
     },
     {
      "k": "intellect",
@@ -9224,7 +9229,7 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 60
+     "v": 69
     },
     {
      "k": "armor",
@@ -9234,12 +9239,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 553
+     "v": 573
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 654
+     "v": 674
     },
     {
      "k": "spell_power",
@@ -9358,7 +9363,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 944
+   "questsDone": 946
   },
   {
    "friend": "Panzer",
@@ -10756,10 +10761,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 51,
-   "experience": 57406,
+   "experience": 63481,
    "xpToLevel": 153900,
-   "xpPct": 37.3,
-   "levelProgress": 51.37,
+   "xpPct": 41.25,
+   "levelProgress": 51.41,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10768,7 +10773,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796488489000,
+   "lastLogin": 1796489630000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10894,7 +10899,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 69 / 70",
+      "dur": "Durability 67 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -10976,7 +10981,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 68 / 70",
+      "dur": "Durability 67 / 70",
       "sell": 8736,
       "desc": ""
      }
@@ -11042,7 +11047,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11078,7 +11083,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11119,7 +11124,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 25 / 25",
+      "dur": "Durability 24 / 25",
       "sell": 3109,
       "desc": ""
      }
@@ -11165,7 +11170,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 12066,
       "desc": ""
      }
@@ -11216,7 +11221,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 9001,
       "desc": ""
      }
@@ -11576,7 +11581,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.85,
+     "v": 3.89,
      "p": 1
     },
     {
@@ -11594,7 +11599,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.83,
+     "v": 3.87,
      "p": 1
     },
     {
@@ -11606,7 +11611,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.72,
+     "v": 4.76,
      "p": 1
     },
     {
