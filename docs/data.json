@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796483600387,
+ "generatedAt": 1796484277445,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1095,10 +1095,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 40,
-   "experience": 5407,
+   "experience": 6197,
    "xpToLevel": 90700,
-   "xpPct": 5.96,
-   "levelProgress": 40.06,
+   "xpPct": 6.83,
+   "levelProgress": 40.07,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1107,7 +1107,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796477670000,
+   "lastLogin": 1796484084000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1171,7 +1171,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1248,7 +1248,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 27 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1319,7 +1319,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 35 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1382,7 +1382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 18 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1420,7 +1420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1466,7 +1466,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 19 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1509,7 +1509,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 29 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1552,7 +1552,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 22 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1691,7 +1691,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1709,7 +1711,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 44 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 16744,
       "desc": "",
       "weapon": {
@@ -1727,7 +1729,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1745,7 +1749,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 44 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 13979,
       "desc": "",
       "weapon": {
@@ -1781,7 +1785,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 50 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1794,7 +1798,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1034,
+    "hk": 1035,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1812,7 +1816,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 150,
+      "skill": 167,
       "max": 225,
       "recipes": 8
      },
@@ -1910,7 +1914,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.97,
+     "v": 8.01,
      "p": 1
     },
     {
@@ -1928,13 +1932,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.29,
+     "v": 16.33,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.96,
+     "v": 11,
      "p": 1
     },
     {
@@ -2110,12 +2114,18 @@
      40.06,
      0,
      1034
+    ],
+    [
+     1796484277445,
+     40.07,
+     0,
+     1035
     ]
    ],
    "weekly": {
-    "levels": 0.45,
+    "levels": 0.46,
     "ilvl": 0,
-    "hk": 170,
+    "hk": 171,
     "rank": 1
    },
    "ding60At": null
