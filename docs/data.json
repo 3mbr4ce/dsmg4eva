@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796469108072,
+ "generatedAt": 1796473088383,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -12758,10 +12758,10 @@
    "surname": "Shieldsworn",
    "fullName": "Chasida Shieldsworn",
    "level": 51,
-   "experience": 47760,
+   "experience": 122989,
    "xpToLevel": 153900,
-   "xpPct": 31.03,
-   "levelProgress": 51.31,
+   "xpPct": 79.91,
+   "levelProgress": 51.8,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -12770,7 +12770,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796412978000,
+   "lastLogin": 1796471968000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12809,7 +12809,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 56 / 80",
       "sell": 11281,
       "desc": "",
       "set": {
@@ -12934,7 +12934,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 65 / 80",
       "sell": 10647,
       "desc": "",
       "set": {
@@ -13061,7 +13061,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 85 / 115",
       "sell": 12576,
       "desc": ""
      }
@@ -13129,7 +13129,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 2777,
       "desc": ""
      }
@@ -13167,7 +13167,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 6572,
       "desc": "",
       "set": {
@@ -13251,7 +13251,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 33 / 40",
       "sell": 2695,
       "desc": ""
      }
@@ -13292,7 +13292,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 81 / 100",
       "sell": 14168,
       "desc": "",
       "set": {
@@ -13371,7 +13371,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 38 / 55",
       "sell": 4749,
       "desc": ""
      }
@@ -13526,61 +13526,34 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17705,
-     "name": "Thrash Blade",
+     "itemId": 221518,
+     "name": "Whisper",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133042.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
+      "inv": "Two-Hand",
+      "sub": "Mace",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Grants an extra attack on your next swing."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 33714,
-      "desc": "",
-      "weapon": {
-       "dmg": "66 - 124 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(35.2 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 9643,
-     "name": "Optomatic Deflector",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "1,578 Armor",
       "stats": [
        {
-        "s": "+5 Strength",
+        "s": "+23 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Block",
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Spell Power",
         "neg": false,
         "eq": true
        }
@@ -13588,37 +13561,42 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
-      "sell": 15988,
-      "desc": ""
+      "dur": "Durability 81 / 100",
+      "sell": 44863,
+      "desc": "",
+      "weapon": {
+       "dmg": "124 - 187 Damage",
+       "speed": "Speed 3.40",
+       "dps": "(45.7 damage per second)"
+      }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 9,
+    "hk": 10,
     "rank": 0,
     "rankName": "Unranked"
    },
    "spec": {
     "trees": [
      {
-      "name": "Protection",
-      "points": 31
+      "name": "Holy",
+      "points": 11
      },
      {
       "name": "Retribution",
-      "points": 11
+      "points": 31
      }
     ],
-    "split": "31/11",
-    "main": "Protection"
+    "split": "11/31",
+    "main": "Retribution"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 221,
+      "skill": 225,
       "max": 300,
       "recipes": 11
      },
@@ -13644,7 +13622,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 291,
+      "skill": 292,
       "max": 300,
       "recipes": 19
      }
@@ -13661,7 +13639,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3841
+     "v": 3616
     },
     {
      "k": "power",
@@ -13671,7 +13649,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 163
+     "v": 182
     },
     {
      "k": "agility",
@@ -13681,7 +13659,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 208
+     "v": 193
     },
     {
      "k": "intellect",
@@ -13696,12 +13674,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4778
+     "v": 3025
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 491
+     "v": 529
     },
     {
      "k": "ranged_attack_power",
@@ -13711,42 +13689,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 22
+     "v": 71
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 4.06,
+     "v": 10.76,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.66,
+     "v": 11.16,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.06,
+     "v": 4.82,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 11.65,
+     "v": 6.41,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.72,
+     "v": 5.48,
      "p": 1
     },
     {
@@ -13764,7 +13742,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 15,
+    "total": 16,
     "top": [
      {
       "name": "Stormwind",
@@ -13824,7 +13802,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 786
+   "questsDone": 789
   },
   {
    "friend": "Gareth",
