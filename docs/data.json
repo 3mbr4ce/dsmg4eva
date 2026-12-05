@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796495961309,
+ "generatedAt": 1796496856885,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1095,9 +1095,9 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 40,
-   "experience": 7303,
+   "experience": 7352,
    "xpToLevel": 90700,
-   "xpPct": 8.05,
+   "xpPct": 8.11,
    "levelProgress": 40.08,
    "className": "Rogue",
    "classId": 4,
@@ -1107,7 +1107,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796491178000,
+   "lastLogin": 1796496533000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1171,7 +1171,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1248,7 +1248,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1319,7 +1319,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 73 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1382,7 +1382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1420,7 +1420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1466,7 +1466,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1509,7 +1509,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1552,7 +1552,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1691,9 +1691,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Crippling Poison"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1711,7 +1709,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 67 / 75",
       "sell": 16744,
       "desc": "",
       "weapon": {
@@ -1729,9 +1727,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1749,7 +1745,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 60 / 75",
       "sell": 13979,
       "desc": "",
       "weapon": {
@@ -1785,7 +1781,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1798,7 +1794,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1035,
+    "hk": 1036,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1816,13 +1812,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 180,
+      "skill": 182,
       "max": 225,
       "recipes": 11
      },
      {
       "name": "Herbalism",
-      "skill": 115,
+      "skill": 135,
       "max": 150,
       "recipes": 2
      }
@@ -2126,12 +2122,18 @@
      40.08,
      0,
      1035
+    ],
+    [
+     1796496856885,
+     40.08,
+     0,
+     1036
     ]
    ],
    "weekly": {
     "levels": 0.47,
     "ilvl": 0,
-    "hk": 171,
+    "hk": 172,
     "rank": 1
    },
    "ding60At": null
@@ -11719,7 +11721,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796473510000,
+   "lastLogin": 1796496588000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11758,7 +11760,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 72 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11845,7 +11847,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 50000,
       "desc": "",
       "set": {
@@ -11998,7 +12000,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 130 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -12148,7 +12150,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12189,7 +12191,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
@@ -12286,7 +12288,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12337,7 +12339,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 94 / 100",
       "sell": 45802,
       "desc": "",
       "set": {
@@ -12442,7 +12444,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 71 / 75",
       "sell": 34496,
       "desc": "",
       "set": {
@@ -12509,6 +12511,47 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
+     "itemId": 17713,
+     "name": "Blackstone Ring",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+6 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+20 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 49",
+      "reqClass": "",
+      "dur": "",
+      "sell": 14295,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
      "itemId": 13373,
      "name": "Band of Flesh",
      "quality": "RARE",
@@ -12553,56 +12596,15 @@
      }
     },
     {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
-     "itemId": 13098,
-     "name": "Painweaver Band",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "",
-      "sell": 23033,
-      "desc": ""
-     }
-    },
-    {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12611,12 +12613,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -12684,7 +12687,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 54 / 65",
       "sell": 52093,
       "desc": "",
       "weapon": {
@@ -12729,7 +12732,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12765,7 +12768,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 239 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -12778,7 +12781,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 593,
+    "hk": 695,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12810,7 +12813,7 @@
      },
      {
       "name": "Engineering",
-      "skill": 293,
+      "skill": 299,
       "max": 300,
       "recipes": 78
      }
@@ -12847,7 +12850,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6194
+     "v": 6149
     },
     {
      "k": "power",
@@ -12867,7 +12870,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 319
+     "v": 316
     },
     {
      "k": "intellect",
@@ -12887,12 +12890,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 740
+     "v": 748
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 352
+     "v": 360
     },
     {
      "k": "spell_power",
@@ -12902,7 +12905,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 13.98,
+     "v": 14.02,
      "p": 1
     },
     {
@@ -12914,7 +12917,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.5,
+     "v": 2.5,
      "p": 1
     },
     {
@@ -12950,12 +12953,19 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
       "v": 8401,
+      "max": 21000,
+      "tier": 6
+     },
+     {
+      "name": "Stormpike Guard",
+      "standing": "Revered",
+      "v": 4917,
       "max": 21000,
       "tier": 6
      },
@@ -12970,13 +12980,6 @@
       "name": "Ironforge",
       "standing": "Revered",
       "v": 1405,
-      "max": 21000,
-      "tier": 6
-     },
-     {
-      "name": "Stormpike Guard",
-      "standing": "Revered",
-      "v": 792,
       "max": 21000,
       "tier": 6
      },
@@ -13010,7 +13013,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1239
+   "questsDone": 1242
   },
   {
    "friend": "Gareth",
