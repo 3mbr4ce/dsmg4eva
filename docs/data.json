@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796496856885,
+ "generatedAt": 1796498654374,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3043,10 +3043,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 54,
-   "experience": 1150,
+   "experience": 51732,
    "xpToLevel": 173900,
-   "xpPct": 0.66,
-   "levelProgress": 54.01,
+   "xpPct": 29.75,
+   "levelProgress": 54.3,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3055,7 +3055,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796490088000,
+   "lastLogin": 1796498018000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3857,7 +3857,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.85,
+     "v": 10.97,
      "p": 1
     },
     {
@@ -3875,19 +3875,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.15,
+     "v": 11.19,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.52,
+     "v": 4.56,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.52,
+     "v": 4.56,
      "p": 1
     },
     {
@@ -3910,42 +3910,42 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 1096,
+      "v": 1246,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6867,
+      "v": 6905,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5465,
+      "v": 5502,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1393,
+      "v": 1431,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Booty Bay",
+      "standing": "Honored",
+      "v": 130,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 5730,
-      "max": 6000,
-      "tier": 4
-     },
-     {
-      "name": "Booty Bay",
-      "standing": "Friendly",
-      "v": 5730,
+      "v": 5930,
       "max": 6000,
       "tier": 4
      }
@@ -3965,7 +3965,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 797,
+   "questsDone": 802,
    "history": [
     [
      1795570780222,
@@ -4128,10 +4128,16 @@
      54.01,
      0,
      4
+    ],
+    [
+     1796498654374,
+     54.3,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 2.94,
+    "levels": 3.23,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
