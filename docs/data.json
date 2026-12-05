@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796493256446,
+ "generatedAt": 1796495961309,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -15125,7 +15125,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796417637000,
+   "lastLogin": 1796495604000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15201,7 +15201,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 74 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -15337,7 +15337,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 62 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -15480,7 +15480,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 140 / 140",
+      "dur": "Durability 125 / 140",
       "sell": 38763,
       "desc": "",
       "set": {
@@ -15610,7 +15610,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 32 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -15712,7 +15712,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -15812,7 +15812,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 34 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -15853,7 +15853,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 76 / 90",
       "sell": 41315,
       "desc": "",
       "set": {
@@ -15955,7 +15955,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 59 / 70",
       "sell": 30856,
       "desc": "",
       "set": {
@@ -16109,33 +16109,27 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 22321,
-     "name": "Heart of Wyrmthalak",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Fire Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 56",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
+      "sell": 3750,
       "desc": ""
      }
     },
@@ -16203,7 +16197,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16246,7 +16240,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 66 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -16259,7 +16253,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 939,
+    "hk": 943,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -16267,19 +16261,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 5
+      "points": 32
      },
      {
       "name": "Marksmanship",
-      "points": 41
+      "points": 5
      },
      {
       "name": "Survival",
-      "points": 5
+      "points": 14
      }
     ],
-    "split": "5/41/5",
-    "main": "Marksmanship"
+    "split": "32/5/14",
+    "main": "Beast Mastery"
    },
    "professions": {
     "primaries": [
@@ -16368,12 +16362,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 749
+     "v": 613
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 1042
+     "v": 906
     },
     {
      "k": "spell_power",
@@ -16383,19 +16377,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.39,
+     "v": 10.43,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.67,
+     "v": 10.67,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.84,
+     "v": 8.84,
      "p": 1
     },
     {
@@ -16431,7 +16425,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -16450,7 +16444,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 11052,
+      "v": 11057,
       "max": 12000,
       "tier": 5
      },
@@ -16491,7 +16485,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1242
+   "questsDone": 1257
   }
  ],
  "enemies": [
