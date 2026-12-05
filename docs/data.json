@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796477069809,
+ "generatedAt": 1796477938548,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1095,10 +1095,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 40,
-   "experience": 4459,
+   "experience": 5407,
    "xpToLevel": 90700,
-   "xpPct": 4.92,
-   "levelProgress": 40.05,
+   "xpPct": 5.96,
+   "levelProgress": 40.06,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1107,7 +1107,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796441098000,
+   "lastLogin": 1796477670000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1319,7 +1319,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 37 / 85",
+      "dur": "Durability 35 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1382,7 +1382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 19 / 35",
+      "dur": "Durability 18 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1420,7 +1420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 17 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1812,9 +1812,9 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 146,
-      "max": 150,
-      "recipes": 6
+      "skill": 150,
+      "max": 225,
+      "recipes": 8
      },
      {
       "name": "Herbalism",
@@ -1910,7 +1910,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.89,
+     "v": 7.97,
      "p": 1
     },
     {
@@ -2104,10 +2104,16 @@
      40.05,
      0,
      1034
+    ],
+    [
+     1796477938548,
+     40.06,
+     0,
+     1034
     ]
    ],
    "weekly": {
-    "levels": 0.44,
+    "levels": 0.45,
     "ilvl": 0,
     "hk": 170,
     "rank": 1
@@ -4122,7 +4128,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796327470000,
+   "lastLogin": 1796477265000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -4870,10 +4876,10 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/sire-khingen",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/154/9854874-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/154/9854874-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/154/9854874-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/154/9854874-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/154/9854874-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/154/9854874-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6942/154/9854874-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/154/9854874-main-sd-raw.png"
    },
    "stats": [
     {
@@ -5031,15 +5037,15 @@
    },
    "achievements": {
     "points": 0,
-    "count": 8,
+    "count": 9,
     "recent": [
+     "Explore Durotar",
      "Rank 3",
-     "Expert Engineer",
-     "Novice Spelunker"
+     "Expert Engineer"
     ]
    },
    "collections": {
-    "mounts": 0,
+    "mounts": 1,
     "pets": 1,
     "toys": 0
    },
