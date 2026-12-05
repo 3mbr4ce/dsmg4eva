@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796430817815,
+ "generatedAt": 1796433922383,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -11444,7 +11444,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796424980000,
+   "lastLogin": 1796433916000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11483,7 +11483,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 76 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11491,13 +11491,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 11755,
-     "name": "Verek's Collar",
+     "itemId": 22150,
+     "name": "Beads of Ogre Might",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133684.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -11506,39 +11506,34 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
         "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Defense",
+        "s": "+10 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+12 Dodge",
+        "s": "+24 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 51",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 16061,
+      "sell": 10283,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 16733,
-     "name": "Spaulders of Valor",
+     "itemId": 226867,
+     "name": "Pauldrons of Heroism",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
@@ -11549,69 +11544,69 @@
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "470 Armor",
+      "armor": "507 Armor",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Stamina",
+        "s": "+18 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Defense",
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "",
-      "dur": "Durability 75 / 80",
-      "sell": 26064,
+      "req": "",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 80 / 80",
+      "sell": 50000,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (2/8)",
+       "name": "Battlegear of Heroism (4/8)",
        "items": [
         {
-         "n": "Belt of Valor",
-         "eq": false
-        },
-        {
-         "n": "Boots of Valor",
+         "n": "Sabatons of Heroism",
          "eq": true
         },
         {
-         "n": "Bracers of Valor",
+         "n": "Chest of Heroism",
          "eq": false
         },
         {
-         "n": "Breastplate of Valor",
-         "eq": false
-        },
-        {
-         "n": "Gauntlets of Valor",
-         "eq": false
-        },
-        {
-         "n": "Helm of Valor",
-         "eq": false
-        },
-        {
-         "n": "Legplates of Valor",
-         "eq": false
-        },
-        {
-         "n": "Spaulders of Valor",
+         "n": "Gauntlets of Heroism",
          "eq": true
+        },
+        {
+         "n": "Helm of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Legguards of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Pauldrons of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Waist of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Wrists of Heroism",
+         "eq": false
         }
        ],
        "effects": [
@@ -11620,19 +11615,19 @@
          "on": true
         },
         {
-         "s": "(3) Set: +15 Strength.",
+         "s": "Set: Restores 15 health per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": true
+        },
+        {
+         "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
          "on": false
         },
         {
-         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "s": "(6) Set: +20 Strength.",
          "on": false
         }
        ]
@@ -11728,7 +11723,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 124 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -11878,7 +11873,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -11919,15 +11914,15 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18303,
       "desc": "",
       "set": {
-       "name": "Battlegear of Heroism (1/8)",
+       "name": "Battlegear of Heroism (4/8)",
        "items": [
         {
-         "n": "Boots of Heroism",
-         "eq": false
+         "n": "Sabatons of Heroism",
+         "eq": true
         },
         {
          "n": "Chest of Heroism",
@@ -11942,12 +11937,12 @@
          "eq": false
         },
         {
-         "n": "Legs of Heroism",
-         "eq": false
+         "n": "Legguards of Heroism",
+         "eq": true
         },
         {
-         "n": "Shoulders of Heroism",
-         "eq": false
+         "n": "Pauldrons of Heroism",
+         "eq": true
         },
         {
          "n": "Waist of Heroism",
@@ -11960,16 +11955,16 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
+         "s": "Set: +8 All Resistances.",
+         "on": true
         },
         {
-         "s": "(3) Set: Restores 15 health per 5 sec.",
-         "on": false
+         "s": "Set: Restores 15 health per 5 sec.",
+         "on": true
         },
         {
-         "s": "(4) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
+         "s": "Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": true
         },
         {
          "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
@@ -12016,7 +12011,7 @@
       ],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 11334,
       "desc": ""
      }
@@ -12024,126 +12019,86 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 280024,
-     "name": "Legplates of Reinforced Crystal",
+     "itemId": 226868,
+     "name": "Legguards of Heroism",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134677.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "575 Armor",
+      "armor": "601 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+16 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+22 Stamina",
+        "s": "+24 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+7 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+21 Block Value",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 87 / 100",
-      "sell": 40307,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FEET",
-     "slotName": "Feet",
-     "itemId": 16734,
-     "name": "Boots of Valor",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Feet",
-      "sub": "Plate",
-      "armor": "424 Armor",
-      "stats": [
-       {
-        "s": "+5 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+20 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+2 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 54",
-      "reqClass": "",
-      "dur": "Durability 60 / 65",
-      "sell": 24823,
+      "req": "",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 100 / 100",
+      "sell": 45802,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (2/8)",
+       "name": "Battlegear of Heroism (4/8)",
        "items": [
         {
-         "n": "Belt of Valor",
-         "eq": false
-        },
-        {
-         "n": "Boots of Valor",
+         "n": "Sabatons of Heroism",
          "eq": true
         },
         {
-         "n": "Bracers of Valor",
+         "n": "Chest of Heroism",
          "eq": false
         },
         {
-         "n": "Breastplate of Valor",
-         "eq": false
-        },
-        {
-         "n": "Gauntlets of Valor",
-         "eq": false
-        },
-        {
-         "n": "Helm of Valor",
-         "eq": false
-        },
-        {
-         "n": "Legplates of Valor",
-         "eq": false
-        },
-        {
-         "n": "Spaulders of Valor",
+         "n": "Gauntlets of Heroism",
          "eq": true
+        },
+        {
+         "n": "Helm of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Legguards of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Pauldrons of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Waist of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Wrists of Heroism",
+         "eq": false
         }
        ],
        "effects": [
@@ -12152,19 +12107,124 @@
          "on": true
         },
         {
-         "s": "(3) Set: +15 Strength.",
+         "s": "Set: Restores 15 health per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": true
+        },
+        {
+         "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
          "on": false
         },
         {
-         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+         "s": "(6) Set: +20 Strength.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 226871,
+     "name": "Sabatons of Heroism",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Plate",
+      "armor": "470 Armor",
+      "stats": [
+       {
+        "s": "+12 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+26 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+7 Hit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 75 / 75",
+      "sell": 34496,
+      "desc": "",
+      "set": {
+       "name": "Battlegear of Heroism (4/8)",
+       "items": [
+        {
+         "n": "Sabatons of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Chest of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Gauntlets of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Helm of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Legguards of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Pauldrons of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Waist of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Wrists of Heroism",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 15 health per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": true
+        },
+        {
+         "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
          "on": false
         },
         {
-         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "s": "(6) Set: +20 Strength.",
          "on": false
         }
        ]
@@ -12288,13 +12348,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13382,
-     "name": "Cannonball Runner",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133712.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12303,64 +12363,59 @@
       "armor": "",
       "stats": [
        {
-        "s": "+5 Hit",
+        "s": "+12 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Use: Summons a Scarlet Cannon that fires at targets, dealing 85 to 139 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
       ],
-      "req": "Requires Level 56",
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
+      "sell": 18047,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 15806,
-     "name": "Mirah's Song",
+     "itemId": 22317,
+     "name": "Lefty's Brass Knuckle",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Sword",
+      "sub": "Fist Weapon",
       "armor": "",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+12 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
+        "s": "+8 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+8 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
-      "sell": 52229,
+      "dur": "Durability 65 / 65",
+      "sell": 52093,
       "desc": "",
       "weapon": {
-       "dmg": "50 - 94 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(40 damage per second)"
+       "dmg": "42 - 78 Damage",
+       "speed": "Speed 1.50",
+       "dps": "(40.0 damage per second)"
       }
      }
     },
@@ -12399,7 +12454,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 87 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -12407,13 +12462,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 13173,
-     "name": "Flightblade Throwing Axe",
+     "itemId": 274643,
+     "name": "Gutcutter Hatchet",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12422,26 +12477,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+9 Strength",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Spirit",
+        "s": "+12 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 236 / 240",
-      "sell": 37306,
+      "dur": "Durability 240 / 240",
+      "sell": 18370,
       "desc": "",
       "weapon": {
-       "dmg": "54 - 102 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(35.5 damage per second)"
+       "dmg": "40 - 76 Damage",
+       "speed": "Speed 2.00",
+       "dps": "(29 damage per second)"
       }
      }
     }
@@ -12517,7 +12572,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6119
+     "v": 6194
     },
     {
      "k": "power",
@@ -12527,17 +12582,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 260
+     "v": 246
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 113
+     "v": 112
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 314
+     "v": 319
     },
     {
      "k": "intellect",
@@ -12547,22 +12602,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 64
+     "v": 69
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6138
+     "v": 6165
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 720
+     "v": 740
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 306
+     "v": 352
     },
     {
      "k": "spell_power",
@@ -12572,37 +12627,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.15,
+     "v": 13.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.15,
+     "v": 9.1,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.94,
+     "v": 6.2,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.36,
+     "v": 9.6,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 11.56,
+     "v": 11.8,
      "p": 1
     },
     {
@@ -12680,7 +12735,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1185
+   "questsDone": 1226
   },
   {
    "friend": "Gareth",
