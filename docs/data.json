@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796517385579,
+ "generatedAt": 1796520258944,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8243,11 +8243,11 @@
    "name": "Peep",
    "surname": "Jõks",
    "fullName": "Peep Jõks",
-   "level": 59,
-   "experience": 99464,
-   "xpToLevel": 209800,
-   "xpPct": 47.41,
-   "levelProgress": 59.47,
+   "level": 60,
+   "experience": 0,
+   "xpToLevel": 0,
+   "xpPct": 100,
+   "levelProgress": 60,
    "className": "Rogue",
    "classId": 4,
    "race": "Gnome",
@@ -8256,47 +8256,52 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796490779000,
+   "lastLogin": 1796519688000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 19984,
-     "name": "Ebon Mask",
+     "itemId": 12587,
+     "name": "Eye of Rend",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "122 Armor",
+      "armor": "143 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+17 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+36 Attack Power",
+        "s": "+21 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
-      "sell": 11959,
+      "dur": "Durability 46 / 60",
+      "sell": 21651,
       "desc": ""
      }
     },
@@ -8377,7 +8382,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 44 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8448,7 +8453,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 68 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8534,7 +8539,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 33 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -8607,7 +8612,7 @@
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Agility +7"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
@@ -8636,7 +8641,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8701,7 +8706,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -8803,7 +8808,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 58 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8862,7 +8867,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -8996,45 +9001,59 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 11817,
-     "name": "Lord General's Sword",
+     "itemId": 12709,
+     "name": "Pip's Skinner",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135326.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Main Hand",
-      "sub": "Sword",
+      "sub": "Dagger",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Increases attack power by 84 for 10 sec."
+      "stats": [
+       {
+        "s": "+20 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Skinning Skill",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+30 Attack Power Vs Beasts",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 51",
+      "spells": [],
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
-      "sell": 40154,
-      "desc": "",
+      "dur": "Durability 65 / 65",
+      "sell": 57582,
+      "desc": "Also serves as a skinning knife.",
       "weapon": {
-       "dmg": "67 - 125 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(36.9 damage per second)"
+       "dmg": "37 - 70 Damage",
+       "speed": "Speed 1.30",
+       "dps": "(41.2 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 279474,
-     "name": "Dustwallow Dirk",
+     "itemId": 13368,
+     "name": "Bonescraper",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135311.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -9043,26 +9062,21 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+30 Attack Power",
         "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
-      "sell": 37180,
+      "dur": "Durability 44 / 65",
+      "sell": 54840,
       "desc": "",
       "weapon": {
-       "dmg": "43 - 81 Damage",
-       "speed": "Speed 1.70",
-       "dps": "(36.5 damage per second)"
+       "dmg": "40 - 74 Damage",
+       "speed": "Speed 1.40",
+       "dps": "(40.7 damage per second)"
       }
      }
     },
@@ -9097,7 +9111,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 191 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -9110,7 +9124,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 719,
+    "hk": 729,
     "rank": 1,
     "rankName": "Private"
    },
@@ -9118,15 +9132,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 14
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 36
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "14/36",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -9175,27 +9193,27 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4071
+     "v": 3958
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 83
+     "v": 99
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 243
+     "v": 247
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 192
+     "v": 181
     },
     {
      "k": "intellect",
@@ -9205,22 +9223,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 69
+     "v": 70
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1548
+     "v": 1537
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 573
+     "v": 609
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 674
+     "v": 697
     },
     {
      "k": "spell_power",
@@ -9230,31 +9248,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.42,
+     "v": 16.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.86,
+     "v": 14.3,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 8,
+     "v": 8.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.82,
+     "v": 16.68,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.64,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -9279,33 +9297,33 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 22,
+    "total": 23,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 416,
+      "v": 673,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9821,
+      "v": 9913,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6386,
+      "v": 6478,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3240,
+      "v": 3445,
       "max": 12000,
       "tier": 5
      },
@@ -9327,11 +9345,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 9,
+    "count": 12,
     "recent": [
-     "Explore Moonglade",
-     "Expert Leatherworker",
-     "Explore Un'Goro Crater"
+     "Novice Spelunker",
+     "Experienced Spelunker",
+     "Master Rogue"
     ]
    },
    "collections": {
@@ -9339,7 +9357,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 946
+   "questsDone": 967
   },
   {
    "friend": "Panzer",
