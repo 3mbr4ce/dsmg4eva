@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796559479039,
+ "generatedAt": 1796560146704,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 41,
-   "experience": 38832,
+   "experience": 52581,
    "xpToLevel": 95800,
-   "xpPct": 40.53,
-   "levelProgress": 41.41,
+   "xpPct": 54.89,
+   "levelProgress": 41.55,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796507785000,
+   "lastLogin": 1796559869000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -363,7 +363,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 33 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -485,7 +485,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 67 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -662,9 +662,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Crippling Poison"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -701,8 +699,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison III (105 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -721,7 +718,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 79 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -914,13 +911,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.96,
+     "v": 16,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.64,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -950,28 +947,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7940,
+      "v": 7983,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1683,
+      "v": 1758,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 5951,
+      "v": 5970,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 5290,
+      "v": 5308,
       "max": 6000,
       "tier": 4
      },
@@ -1005,7 +1002,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 456,
+   "questsDone": 460,
    "history": [
     [
      1795570780222,
@@ -1084,10 +1081,16 @@
      41.41,
      0,
      1779
+    ],
+    [
+     1796560146704,
+     41.55,
+     0,
+     1779
     ]
    ],
    "weekly": {
-    "levels": 1.94,
+    "levels": 2.08,
     "ilvl": 0,
     "hk": 228,
     "rank": 0
