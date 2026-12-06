@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796536435386,
+ "generatedAt": 1796538902183,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -19373,7 +19373,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796449425000,
+   "lastLogin": 1796538548000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19417,7 +19417,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 57 / 60",
+      "dur": "Durability 55 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19547,7 +19547,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19650,7 +19650,7 @@
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: All Stats +3"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg",
      "tt": {
@@ -19684,7 +19684,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19765,7 +19765,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +7"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19838,7 +19840,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19927,7 +19929,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -19975,7 +19977,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20031,7 +20033,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -20064,7 +20068,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20299,7 +20303,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 119 / 120",
+      "dur": "Durability 117 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -20339,7 +20343,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8757,
+    "hk": 8769,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -20366,10 +20370,10 @@
       "recipes": 85
      },
      {
-      "name": "Skinning",
+      "name": "Herbalism",
       "skill": 300,
       "max": 300,
-      "recipes": 2
+      "recipes": 4
      }
     ],
     "secondaries": [
@@ -20404,52 +20408,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6018
+     "v": 6093
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3049
+     "v": 3109
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 191
+     "v": 194
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 167
+     "v": 175
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 321
+     "v": 326
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 139
+     "v": 143
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 113
+     "v": 116
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1548
+     "v": 1524
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 458
+     "v": 436
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 96
+     "v": 68
     },
     {
      "k": "spell_power",
@@ -20459,7 +20463,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.99,
+     "v": 8.39,
      "p": 1
     },
     {
@@ -20471,13 +20475,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.62,
+     "v": 7.69,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.73,
+     "v": 15.13,
      "p": 1
     },
     {
@@ -20556,11 +20560,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 21,
+    "count": 24,
     "recent": [
-     "Rank 7",
-     "Explore Wetlands",
-     "Expert Alchemist"
+     "Explore Burning Steppes",
+     "Explore Loch Modan",
+     "Explore Elwynn Forest"
     ]
    },
    "collections": {
