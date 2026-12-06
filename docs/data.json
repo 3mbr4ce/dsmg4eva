@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796523569060,
+ "generatedAt": 1796527032035,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1103,11 +1103,11 @@
    "name": "Blue",
    "surname": "Embrace",
    "fullName": "Blue Embrace",
-   "level": 40,
-   "experience": 7352,
-   "xpToLevel": 90700,
-   "xpPct": 8.11,
-   "levelProgress": 40.08,
+   "level": 41,
+   "experience": 3351,
+   "xpToLevel": 95800,
+   "xpPct": 3.5,
+   "levelProgress": 41.03,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1116,7 +1116,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796500696000,
+   "lastLogin": 1796526277000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1180,7 +1180,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1257,7 +1257,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1265,38 +1265,41 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 4643,
-     "name": "Grimsteel Cape",
+     "itemId": 279884,
+     "name": "South Seas Shroud",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [
-      "Enchanted: Armor +10"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "23 Armor",
+      "armor": "28 Armor",
       "stats": [
-       {
-        "s": "+2 Agility",
-        "neg": false,
-        "eq": false
-       },
        {
         "s": "+7 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+3 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2170,
+      "sell": 4043,
       "desc": ""
      }
     },
@@ -1328,7 +1331,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 72 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1391,7 +1394,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 1191,
       "desc": ""
      }
@@ -1429,7 +1432,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 25 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1475,7 +1478,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 30 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1518,7 +1521,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 56 / 65",
+      "dur": "Durability 59 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1561,7 +1564,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1718,7 +1721,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 67 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 16744,
       "desc": "",
       "weapon": {
@@ -1731,36 +1734,46 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 8196,
-     "name": "Ebon Scimitar of Power",
-     "quality": "UNCOMMON",
+     "itemId": 279887,
+     "name": "I'lalai Flayer",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132397.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Sword",
+      "sub": "Axe",
       "armor": "",
       "stats": [
        {
-        "s": "+14 Attack Power",
+        "s": "+3 Agility",
         "neg": false,
-        "eq": true
+        "eq": false
+       },
+       {
+        "s": "+4 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 38",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 75",
-      "sell": 13979,
+      "dur": "Durability 88 / 90",
+      "sell": 14800,
       "desc": "",
       "weapon": {
-       "dmg": "33 - 62 Damage",
-       "speed": "Speed 1.90",
-       "dps": "(25.0 damage per second)"
+       "dmg": "52 - 97 Damage",
+       "speed": "Speed 2.60",
+       "dps": "(28.7 damage per second)"
       }
      }
     },
@@ -1790,7 +1803,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1803,7 +1816,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1036,
+    "hk": 1040,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1811,23 +1824,23 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 31
+      "points": 32
      }
     ],
-    "split": "31",
+    "split": "32",
     "main": "Combat"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 184,
+      "skill": 222,
       "max": 225,
       "recipes": 11
      },
      {
       "name": "Herbalism",
-      "skill": 150,
+      "skill": 151,
       "max": 225,
       "recipes": 4
      }
@@ -1864,7 +1877,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2433
+     "v": 2601
     },
     {
      "k": "power",
@@ -1874,17 +1887,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 66
+     "v": 71
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 147
+     "v": 150
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 134
+     "v": 143
     },
     {
      "k": "intellect",
@@ -1894,22 +1907,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 66
+     "v": 70
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1015
+     "v": 1016
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 319
+     "v": 315
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 360
+     "v": 353
     },
     {
      "k": "spell_power",
@@ -1919,13 +1932,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.05,
+     "v": 8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.29,
+     "v": 1.11,
      "p": 1
     },
     {
@@ -1937,7 +1950,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.33,
+     "v": 16.21,
      "p": 1
     },
     {
@@ -1973,28 +1986,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6577,
+      "v": 6765,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
-      "standing": "Friendly",
-      "v": 5970,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 345,
+      "max": 12000,
+      "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3838,
+      "v": 4401,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3345,
+      "v": 3532,
       "max": 6000,
       "tier": 4
      },
@@ -2007,10 +2020,10 @@
      },
      {
       "name": "Ratchet",
-      "standing": "Neutral",
-      "v": 2947,
-      "max": 3000,
-      "tier": 3
+      "standing": "Friendly",
+      "v": 247,
+      "max": 6000,
+      "tier": 4
      }
     ]
    },
@@ -2028,7 +2041,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 382,
+   "questsDone": 388,
    "history": [
     [
      1795570780222,
@@ -2137,12 +2150,18 @@
      40.08,
      0,
      1036
+    ],
+    [
+     1796527032035,
+     41.03,
+     0,
+     1040
     ]
    ],
    "weekly": {
-    "levels": 0.47,
+    "levels": 1.42,
     "ilvl": 0,
-    "hk": 172,
+    "hk": 176,
     "rank": 1
    },
    "ding60At": null
