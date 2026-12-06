@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796538902183,
+ "generatedAt": 1796546343068,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -10750,11 +10750,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 53,
-   "experience": 27836,
-   "xpToLevel": 167100,
-   "xpPct": 16.66,
-   "levelProgress": 53.17,
+   "level": 54,
+   "experience": 13111,
+   "xpToLevel": 173900,
+   "xpPct": 7.54,
+   "levelProgress": 54.08,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10763,7 +10763,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796535775000,
+   "lastLogin": 1796545822000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10807,7 +10807,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 18149,
       "desc": ""
      }
@@ -10899,7 +10899,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 38 / 70",
+      "dur": "Durability 69 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -10953,27 +10953,27 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 17775,
-     "name": "Acumen Robes",
+     "itemId": 270113,
+     "name": "Singed Cloth Robe",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "ROBE",
+     "inventoryType": "CHEST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132690.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135007.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Cloth",
-      "armor": "64 Armor",
+      "armor": "65 Armor",
       "stats": [
        {
-        "s": "+15 Intellect",
+        "s": "+14 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+16 Spell Power",
         "neg": false,
         "eq": true
        }
@@ -10981,8 +10981,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 70",
-      "sell": 8736,
+      "dur": "Durability 68 / 70",
+      "sell": 9372,
       "desc": ""
      }
     },
@@ -11047,7 +11047,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11083,7 +11083,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 20 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11124,7 +11124,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 12 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 3109,
       "desc": ""
      }
@@ -11170,7 +11170,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 25 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 12066,
       "desc": ""
      }
@@ -11221,7 +11221,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 19 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 9001,
       "desc": ""
      }
@@ -11391,7 +11391,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 70 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -11432,7 +11432,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 79 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -11467,7 +11467,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 29,
+    "hk": 32,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -11479,14 +11479,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 2
+      "points": 3
      },
      {
       "name": "Restoration",
       "points": 11
      }
     ],
-    "split": "31/2/11",
+    "split": "31/3/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -11499,7 +11499,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 264,
+      "skill": 270,
       "max": 300,
       "recipes": 4
      }
@@ -11530,47 +11530,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2349
+     "v": 2414
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4257
+     "v": 4306
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 82
+     "v": 84
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 43
+     "v": 44
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 109
+     "v": 111
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 213
+     "v": 214
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 144
+     "v": 146
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2600
+     "v": 2603
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 250
+     "v": 256
     },
     {
      "k": "ranged_attack_power",
@@ -11580,30 +11580,30 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 162
+     "v": 180
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 5.89,
+     "v": 6.78,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 8.93,
+     "v": 9.89,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.79,
+     "v": 3.76,
      "p": 1
     },
     {
@@ -11615,7 +11615,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.56,
      "p": 1
     },
     {
@@ -11636,30 +11636,30 @@
     "total": 15,
     "top": [
      {
-      "name": "Stormwind",
+      "name": "Ironforge",
       "standing": "Honored",
-      "v": 6452,
+      "v": 7036,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Ironforge",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 6217,
+      "v": 6708,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2542,
+      "v": 2798,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 1988,
+      "v": 2451,
       "max": 12000,
       "tier": 5
      },
@@ -11681,11 +11681,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 4,
+    "count": 5,
     "recent": [
+     "Explore Searing Gorge",
      "Experienced Shaman",
-     "Explore Arathi Highlands",
-     "Novice Shaman"
+     "Explore Arathi Highlands"
     ]
    },
    "collections": {
@@ -11693,7 +11693,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 674
+   "questsDone": 704
   },
   {
    "friend": "Gareth",
