@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796591543421,
+ "generatedAt": 1796593201171,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -6945,7 +6945,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796579299000,
+   "lastLogin": 1796592626000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7019,7 +7019,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 66 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7098,7 +7098,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 66 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7184,7 +7184,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 92 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -7275,7 +7275,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 17311,
       "desc": ""
      }
@@ -7318,7 +7318,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -7380,7 +7380,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 17509,
       "desc": ""
      }
@@ -7421,7 +7421,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 54 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -7491,7 +7491,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 46 / 60",
       "sell": 23607,
       "desc": "",
       "set": {
@@ -7624,13 +7624,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7639,12 +7639,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -7703,7 +7704,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 71 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -7751,7 +7752,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 66 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -7792,7 +7793,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -7805,7 +7806,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 211,
+    "hk": 389,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -7925,13 +7926,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.1,
+     "v": 21.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.06,
+     "v": 10.06,
      "p": 1
     },
     {
@@ -7978,28 +7979,35 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3837,
+      "v": 3916,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 2807,
+      "v": 2887,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 11065,
+      "v": 11383,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Stormpike Guard",
+      "standing": "Honored",
+      "v": 6984,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5888,
+      "v": 5968,
       "max": 12000,
       "tier": 5
      },
@@ -8007,13 +8015,6 @@
       "name": "Argent Dawn",
       "standing": "Honored",
       "v": 2368,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "Booty Bay",
-      "standing": "Honored",
-      "v": 1084,
       "max": 12000,
       "tier": 5
      }
@@ -8033,7 +8034,7 @@
     "pets": 6,
     "toys": 2
    },
-   "questsDone": 1173
+   "questsDone": 1176
   },
   {
    "friend": "Ash",
