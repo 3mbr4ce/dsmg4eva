@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796520258944,
+ "generatedAt": 1796521288623,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -14117,7 +14117,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796485238000,
+   "lastLogin": 1796520981000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14166,7 +14166,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 35 / 80",
+      "dur": "Durability 27 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -14307,7 +14307,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 43 / 80",
+      "dur": "Durability 29 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14381,7 +14381,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 55 / 115",
+      "dur": "Durability 31 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14441,8 +14441,8 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 250583,
-     "name": "Warder's Wristguards",
+     "itemId": 226985,
+     "name": "Soulforge Wristguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
@@ -14453,114 +14453,309 @@
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "231 Armor",
+      "armor": "296 Armor",
       "stats": [
        {
-        "s": "+11 Stamina",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Defense",
+        "s": "+16 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+7 Spell Power",
+        "s": "+6 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 45",
-      "reqClass": "",
-      "dur": "Durability 25 / 45",
-      "sell": 9462,
-      "desc": ""
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 14 / 45",
+      "sell": 22263,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (3/8)",
+       "items": [
+        {
+         "n": "Soulforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legs",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 250568,
-     "name": "Warder's Gauntlet",
-     "quality": "RARE",
+     "itemId": 226990,
+     "name": "Soulforge Handguards",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Spell Power +5 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132973.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
-      "sub": "Mail",
-      "armor": "159 Armor",
+      "sub": "Plate",
+      "armor": "393 Armor",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+11 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Defense",
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+11 Spell Power",
+        "s": "+12 Parry",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 35",
-      "reqClass": "",
-      "dur": "Durability 12 / 40",
-      "sell": 3878,
-      "desc": ""
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 17 / 55",
+      "sell": 18038,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (3/8)",
+       "items": [
+        {
+         "n": "Soulforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legs",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 250573,
-     "name": "Warder's Waistguard",
+     "itemId": 226986,
+     "name": "Soulforge Waistguard",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132518.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "324 Armor",
+      "armor": "380 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+13 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Defense",
+        "s": "+18 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+15 Spell Power",
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 50",
-      "reqClass": "",
-      "dur": "Durability 24 / 45",
-      "sell": 13274,
-      "desc": ""
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 16 / 45",
+      "sell": 22344,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (3/8)",
+       "items": [
+        {
+         "n": "Soulforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legs",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -14601,7 +14796,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 41 / 90",
+      "dur": "Durability 19 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -14644,7 +14839,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 34 / 65",
+      "dur": "Durability 24 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -14769,34 +14964,26 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
-      ],
+      "stats": [],
+      "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
-      "desc": ""
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
      }
     },
     {
@@ -14825,7 +15012,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 37 / 90",
+      "dur": "Durability 30 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -14871,7 +15058,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 39 / 100",
+      "dur": "Durability 21 / 100",
       "sell": 33426,
       "desc": ""
      }
@@ -14906,9 +15093,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 367,
-    "rank": 0,
-    "rankName": "Unranked"
+    "hk": 368,
+    "rank": 1,
+    "rankName": "Private"
    },
    "spec": {
     "trees": [
@@ -14965,12 +15152,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4641
+     "v": 4851
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2687
+     "v": 3167
     },
     {
      "k": "strength",
@@ -14985,12 +15172,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 236
+     "v": 250
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 97
+     "v": 129
     },
     {
      "k": "spirit",
@@ -15000,7 +15187,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5366
+     "v": 5708
     },
     {
      "k": "attack_power",
@@ -15015,42 +15202,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 246
+     "v": 214
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.64,
+     "v": 12.14,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.96,
+     "v": 4.7,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.62,
+     "v": 13.65,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.9,
+     "v": 6.34,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 7.76,
+     "v": 7.95,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.76,
+     "v": 7.2,
      "p": 1
     },
     {
@@ -15066,21 +15253,22 @@
      "p": 1
     }
    ],
-   "titleCount": 0,
+   "title": "Private Ryan",
+   "titleCount": 1,
    "reputations": {
-    "total": 20,
+    "total": 21,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 5087,
+      "v": 5337,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 4735,
+      "v": 4910,
       "max": 21000,
       "tier": 6
      },
@@ -15094,21 +15282,21 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 8628,
+      "v": 8803,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5130,
+      "v": 5305,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 536,
+      "v": 1273,
       "max": 12000,
       "tier": 5
      }
@@ -15128,7 +15316,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1177
+   "questsDone": 1225
   },
   {
    "friend": "Zewazi",
