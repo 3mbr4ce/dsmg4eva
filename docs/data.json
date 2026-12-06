@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796577091641,
+ "generatedAt": 1796578723794,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3080,10 +3080,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 55,
-   "experience": 97420,
+   "experience": 179851,
    "xpToLevel": 180800,
-   "xpPct": 53.88,
-   "levelProgress": 55.54,
+   "xpPct": 99.48,
+   "levelProgress": 55.99,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3092,7 +3092,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796567052000,
+   "lastLogin": 1796578367000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3131,7 +3131,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 69 / 70",
+      "dur": "Durability 53 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -3218,7 +3218,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 57 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3295,7 +3295,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 81 / 100",
       "sell": 16857,
       "desc": ""
      }
@@ -3331,7 +3331,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3382,7 +3382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3428,7 +3428,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3464,7 +3464,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 72 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3561,7 +3561,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 57 / 60",
+      "dur": "Durability 44 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3712,34 +3712,38 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 9477,
-     "name": "The Chief's Enforcer",
-     "quality": "RARE",
+     "itemId": 274270,
+     "name": "Weed Whacker",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Windfury 3"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
-      "sub": "Staff",
+      "sub": "Axe",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Deal 294 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
+      "stats": [
+       {
+        "s": "+12 Strength",
+        "neg": false,
+        "eq": false
+       }
       ],
-      "req": "Requires Level 45",
+      "spells": [
+       "Chance on hit: Assault the target with a dangerous toxin, dealing 100 to 152 Nature damage. Deals 3 times as much damage to Plants."
+      ],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
-      "sell": 35053,
+      "dur": "Durability 77 / 85",
+      "sell": 44629,
       "desc": "",
       "weapon": {
-       "dmg": "118 - 178 Damage",
-       "speed": "Speed 3.40",
-       "dps": "(43.5 damage per second)"
+       "dmg": "109 - 165 Damage",
+       "speed": "Speed 3.10",
+       "dps": "(44.2 damage per second)"
       }
      }
     },
@@ -3825,7 +3829,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 260,
+      "skill": 290,
       "max": 300,
       "recipes": 17
      }
@@ -3852,7 +3856,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 155
+     "v": 167
     },
     {
      "k": "agility",
@@ -3882,7 +3886,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 608
+     "v": 632
     },
     {
      "k": "ranged_attack_power",
@@ -3897,7 +3901,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.76,
+     "v": 8.55,
      "p": 1
     },
     {
@@ -3915,19 +3919,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.86,
+     "v": 12.02,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.48,
+     "v": 4.64,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.48,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -3945,7 +3949,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 16,
+    "total": 15,
     "top": [
      {
       "name": "Orgrimmar",
@@ -4005,7 +4009,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 834,
+   "questsDone": 850,
    "history": [
     [
      1795570780222,
@@ -4186,10 +4190,16 @@
      55.54,
      0,
      4
+    ],
+    [
+     1796578723794,
+     55.99,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 4.47,
+    "levels": 4.92,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
@@ -13996,7 +14006,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796565215000,
+   "lastLogin": 1796578199000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14045,7 +14055,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 53 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -14186,7 +14196,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 58 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14265,7 +14275,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 75 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14363,7 +14373,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14473,7 +14483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 41 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14578,7 +14588,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 30 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14680,7 +14690,7 @@
       "spells": [],
       "req": "Requires Level 25",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 62 / 90",
       "sell": 3149,
       "desc": ""
      }
@@ -14723,7 +14733,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -14904,7 +14914,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 61 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -14950,7 +14960,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 57 / 100",
       "sell": 33426,
       "desc": ""
      }
@@ -14985,7 +14995,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 369,
+    "hk": 376,
     "rank": 1,
     "rankName": "Private"
    },
@@ -15094,7 +15104,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 229
+     "v": 245
     },
     {
      "k": "melee_crit",
@@ -15153,14 +15163,14 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 6097,
+      "v": 6222,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 5343,
+      "v": 5393,
       "max": 21000,
       "tier": 6
      },
@@ -15174,21 +15184,21 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9162,
+      "v": 9212,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5663,
+      "v": 5713,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 3739,
+      "v": 3774,
       "max": 12000,
       "tier": 5
      }
@@ -15208,7 +15218,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1252
+   "questsDone": 1262
   },
   {
    "friend": "Zewazi",
