@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796595174690,
+ "generatedAt": 1796598762295,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1121,10 +1121,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 41,
-   "experience": 6860,
+   "experience": 75308,
    "xpToLevel": 95800,
-   "xpPct": 7.16,
-   "levelProgress": 41.07,
+   "xpPct": 78.61,
+   "levelProgress": 41.79,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1133,7 +1133,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796570551000,
+   "lastLogin": 1796598674000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1197,7 +1197,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 31 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1205,13 +1205,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 15690,
-     "name": "Kodobone Necklace",
-     "quality": "UNCOMMON",
+     "itemId": 10824,
+     "name": "Amberglow Talisman",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -1220,12 +1220,17 @@
       "armor": "",
       "stats": [
        {
+        "s": "+1 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
         "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Spirit",
+        "s": "+10 Spirit",
         "neg": false,
         "eq": true
        }
@@ -1234,7 +1239,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 4912,
+      "sell": 7201,
       "desc": ""
      }
     },
@@ -1274,7 +1279,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 28 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1348,7 +1353,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 57 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1381,38 +1386,36 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 270032,
-     "name": "Cultist's Armguards",
-     "quality": "RARE",
+     "itemId": 4059,
+     "name": "Glyphed Bracers",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [
-      "Enchanted: Defense +3"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "44 Armor",
+      "armor": "46 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+6 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+4 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 30 / 35",
-      "sell": 1191,
+      "dur": "Durability 23 / 30",
+      "sell": 2233,
       "desc": ""
      }
     },
@@ -1449,7 +1452,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1495,7 +1498,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1538,7 +1541,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 59 / 65",
+      "dur": "Durability 38 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1581,7 +1584,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 22 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1715,54 +1718,60 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 15215,
-     "name": "Furious Falchion of Power",
-     "quality": "UNCOMMON",
+     "itemId": 10823,
+     "name": "Vanquisher's Sword",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
+     "inventoryType": "WEAPON",
+     "enchants": [
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Main Hand",
+      "inv": "One-Hand",
       "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+16 Attack Power",
+        "s": "+22 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
-      "sell": 16744,
+      "dur": "Durability 90 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "46 - 87 Damage",
-       "speed": "Speed 2.50",
-       "dps": "(26.6 damage per second)"
+       "dmg": "46 - 86 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(30 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 279887,
-     "name": "I'lalai Flayer",
+     "itemId": 6802,
+     "name": "Sword of Omen",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132397.jpg",
+     "enchants": [
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Axe",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
@@ -1771,12 +1780,12 @@
         "eq": false
        },
        {
-        "s": "+4 Strength",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+4 Stamina",
         "neg": false,
         "eq": false
        }
@@ -1784,13 +1793,13 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
-      "sell": 14800,
+      "dur": "Durability 80 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "52 - 97 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(28.7 damage per second)"
+       "dmg": "39 - 74 Damage",
+       "speed": "Speed 1.90",
+       "dps": "(29.7 damage per second)"
       }
      }
     },
@@ -1820,7 +1829,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1833,7 +1842,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1040,
+    "hk": 1042,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1851,13 +1860,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 222,
-      "max": 225,
+      "skill": 252,
+      "max": 300,
       "recipes": 11
      },
      {
       "name": "Herbalism",
-      "skill": 153,
+      "skill": 160,
       "max": 225,
       "recipes": 4
      }
@@ -1894,7 +1903,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2601
+     "v": 2496
     },
     {
      "k": "power",
@@ -1904,17 +1913,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 71
+     "v": 76
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 150
+     "v": 157
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 143
+     "v": 136
     },
     {
      "k": "intellect",
@@ -1924,22 +1933,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 70
+     "v": 76
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1016
+     "v": 1032
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 315
+     "v": 323
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 353
+     "v": 363
     },
     {
      "k": "spell_power",
@@ -1949,13 +1958,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8,
+     "v": 8.49,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.11,
+     "v": 1.49,
      "p": 1
     },
     {
@@ -1967,13 +1976,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.26,
+     "v": 16.97,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 11.04,
+     "v": 11,
      "p": 1
     },
     {
@@ -2003,28 +2012,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6840,
+      "v": 7190,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 357,
+      "v": 445,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4413,
+      "v": 4501,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3545,
+      "v": 3632,
       "max": 6000,
       "tier": 4
      },
@@ -2058,7 +2067,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 411,
+   "questsDone": 413,
    "history": [
     [
      1795570780222,
@@ -2179,12 +2188,18 @@
      41.07,
      0,
      1040
+    ],
+    [
+     1796598762295,
+     41.79,
+     0,
+     1042
     ]
    ],
    "weekly": {
-    "levels": 1.46,
+    "levels": 2.18,
     "ilvl": 0,
-    "hk": 176,
+    "hk": 178,
     "rank": 1
    },
    "ding60At": null
