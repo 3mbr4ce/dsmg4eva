@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796557127789,
+ "generatedAt": 1796559479039,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -10751,10 +10751,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 54,
-   "experience": 43576,
+   "experience": 58673,
    "xpToLevel": 173900,
-   "xpPct": 25.06,
-   "levelProgress": 54.25,
+   "xpPct": 33.74,
+   "levelProgress": 54.34,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10763,7 +10763,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796556690000,
+   "lastLogin": 1796559185000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10807,7 +10807,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 68 / 70",
+      "dur": "Durability 69 / 70",
       "sell": 18149,
       "desc": ""
      }
@@ -10981,7 +10981,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 9372,
       "desc": ""
      }
@@ -11047,7 +11047,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11083,7 +11083,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11170,7 +11170,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 52 / 55",
       "sell": 12066,
       "desc": ""
      }
@@ -11366,7 +11366,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Frostbrand 4"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11497,7 +11499,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 270,
+      "skill": 272,
       "max": 300,
       "recipes": 4
      }
@@ -11578,7 +11580,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 180
+     "v": 164
     },
     {
      "k": "melee_crit",
@@ -11601,7 +11603,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.8,
+     "v": 3.88,
      "p": 1
     },
     {
@@ -11613,7 +11615,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -11636,28 +11638,28 @@
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7098,
+      "v": 7123,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 6827,
+      "v": 6927,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2861,
+      "v": 2886,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 2645,
+      "v": 2670,
       "max": 12000,
       "tier": 5
      },
@@ -11691,7 +11693,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 708
+   "questsDone": 710
   },
   {
    "friend": "Gareth",
