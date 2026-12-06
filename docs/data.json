@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796584281749,
+ "generatedAt": 1796586845588,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3079,11 +3079,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 55,
-   "experience": 179851,
-   "xpToLevel": 180800,
-   "xpPct": 99.48,
-   "levelProgress": 55.99,
+   "level": 56,
+   "experience": 118469,
+   "xpToLevel": 187900,
+   "xpPct": 63.05,
+   "levelProgress": 56.63,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3092,7 +3092,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796578367000,
+   "lastLogin": 1796586678000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3131,7 +3131,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 53 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -3218,7 +3218,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 57 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3295,7 +3295,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16857,
       "desc": ""
      }
@@ -3331,7 +3331,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3382,7 +3382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3428,7 +3428,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3464,7 +3464,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 72 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3561,7 +3561,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 44 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3717,7 +3717,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Windfury 3"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3737,7 +3739,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 44629,
       "desc": "",
       "weapon": {
@@ -3785,7 +3787,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 9
+      "points": 10
      },
      {
       "name": "Enhancement",
@@ -3796,7 +3798,7 @@
       "points": 5
      }
     ],
-    "split": "9/32/5",
+    "split": "10/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3846,47 +3848,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3315
+     "v": 3382
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3275
+     "v": 3324
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 167
+     "v": 169
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 85
+     "v": 86
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 168
+     "v": 170
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 144
+     "v": 146
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 147
+     "v": 149
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1892
+     "v": 1894
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 632
+     "v": 640
     },
     {
      "k": "ranged_attack_power",
@@ -3901,7 +3903,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.55,
+     "v": 11.37,
      "p": 1
     },
     {
@@ -3913,13 +3915,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.48,
+     "v": 11.49,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.02,
+     "v": 11.99,
      "p": 1
     },
     {
@@ -3949,33 +3951,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 15,
+    "total": 16,
     "top": [
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 1981,
+      "v": 2006,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 7201,
+      "v": 7301,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5873,
+      "v": 5898,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2102,
+      "v": 2127,
       "max": 12000,
       "tier": 5
      },
@@ -4009,7 +4011,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 850,
+   "questsDone": 876,
    "history": [
     [
      1795570780222,
@@ -4196,10 +4198,16 @@
      55.99,
      0,
      4
+    ],
+    [
+     1796586845588,
+     56.63,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 4.92,
+    "levels": 5.56,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
