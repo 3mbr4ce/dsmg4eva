@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796565221388,
+ "generatedAt": 1796567095636,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3073,11 +3073,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 54,
-   "experience": 139775,
-   "xpToLevel": 173900,
-   "xpPct": 80.38,
-   "levelProgress": 54.8,
+   "level": 55,
+   "experience": 97420,
+   "xpToLevel": 180800,
+   "xpPct": 53.88,
+   "levelProgress": 55.54,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3086,7 +3086,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796508508000,
+   "lastLogin": 1796567052000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3220,32 +3220,68 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 16658,
-     "name": "Wildhunter Cloak",
-     "quality": "UNCOMMON",
+     "itemId": 11930,
+     "name": "The Emperor's New Cape",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "22 Armor",
+      "armor": "43 Armor",
       "stats": [
        {
-        "s": "+2 Stamina",
+        "s": "+8 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+16 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 55",
+      "reqClass": "",
+      "dur": "",
+      "sell": 14588,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "CHEST",
+     "slotName": "Chest",
+     "itemId": 12049,
+     "name": "Splintsteel Armor",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "CHEST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132638.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Chest",
+      "sub": "Mail",
+      "armor": "288 Armor",
+      "stats": [
+       {
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
        },
        {
-        "s": "+9 Attack Power Vs Beasts",
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+12 Spirit",
         "neg": false,
         "eq": true
        }
@@ -3253,49 +3289,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "",
-      "sell": 1649,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "CHEST",
-     "slotName": "Chest",
-     "itemId": 274639,
-     "name": "Sacrificial Chain Vest",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "CHEST",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132747.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Chest",
-      "sub": "Mail",
-      "armor": "284 Armor",
-      "stats": [
-       {
-        "s": "+6 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+34 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+16 Spirit",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 42",
-      "reqClass": "",
-      "dur": "Durability 119 / 120",
-      "sell": 13193,
+      "dur": "Durability 99 / 100",
+      "sell": 16857,
       "desc": ""
      }
     },
@@ -3330,7 +3325,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3381,7 +3376,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3427,7 +3422,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 37 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3463,7 +3458,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3560,7 +3555,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 57 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3609,36 +3604,36 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 18585,
-     "name": "Band of Allegiance",
-     "quality": "RARE",
+     "itemId": 12002,
+     "name": "Marble Circle of the Gorilla",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+9 Strength",
+        "s": "+9 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
       "dur": "",
-      "sell": 14853,
+      "sell": 6322,
       "desc": ""
      }
     },
@@ -3716,7 +3711,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Windfury 3"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -3730,7 +3727,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 98 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3778,7 +3775,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 8
+      "points": 9
      },
      {
       "name": "Enhancement",
@@ -3789,7 +3786,7 @@
       "points": 5
      }
     ],
-    "split": "8/32/5",
+    "split": "9/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3798,7 +3795,7 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 110
+      "recipes": 112
      },
      {
       "name": "Skinning",
@@ -3839,62 +3836,62 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2894
+     "v": 3315
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3181
+     "v": 3275
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 145
+     "v": 155
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 77
+     "v": 85
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 143
+     "v": 168
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 139
+     "v": 144
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 149
+     "v": 147
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1851
+     "v": 1892
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 597
+     "v": 608
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 80
+     "v": 64
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 67
+     "v": 85
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.46,
+     "v": 12.76,
      "p": 1
     },
     {
@@ -3906,25 +3903,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.45,
+     "v": 11.48,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.64,
+     "v": 11.86,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.56,
+     "v": 4.48,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.56,
+     "v": 4.48,
      "p": 1
     },
     {
@@ -3947,28 +3944,28 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 1321,
+      "v": 1981,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 6961,
+      "v": 7201,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5558,
+      "v": 5873,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1637,
+      "v": 2102,
       "max": 12000,
       "tier": 5
      },
@@ -3990,11 +3987,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 14,
+    "count": 15,
     "recent": [
+     "Explore Moonglade",
      "Explore Dustwallow Marsh",
-     "Experienced Spelunker",
-     "Journeyman Alchemist"
+     "Experienced Spelunker"
     ]
    },
    "collections": {
@@ -4002,7 +3999,7 @@
     "pets": 4,
     "toys": 2
    },
-   "questsDone": 822,
+   "questsDone": 834,
    "history": [
     [
      1795570780222,
@@ -4177,10 +4174,16 @@
      54.8,
      0,
      4
+    ],
+    [
+     1796567095635,
+     55.54,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 3.73,
+    "levels": 4.47,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
@@ -10754,10 +10757,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 54,
-   "experience": 109884,
+   "experience": 114188,
    "xpToLevel": 173900,
-   "xpPct": 63.19,
-   "levelProgress": 54.63,
+   "xpPct": 65.66,
+   "levelProgress": 54.66,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10766,7 +10769,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796564949000,
+   "lastLogin": 1796566582000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10810,7 +10813,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 65 / 70",
       "sell": 18149,
       "desc": ""
      }
@@ -10902,7 +10905,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 65 / 70",
+      "dur": "Durability 64 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -10984,7 +10987,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 62 / 70",
+      "dur": "Durability 59 / 70",
       "sell": 9372,
       "desc": ""
      }
@@ -11050,7 +11053,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 2589,
       "desc": ""
      }
@@ -11086,7 +11089,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11127,7 +11130,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 23 / 25",
+      "dur": "Durability 22 / 25",
       "sell": 3109,
       "desc": ""
      }
@@ -11173,7 +11176,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 47 / 55",
+      "dur": "Durability 45 / 55",
       "sell": 12066,
       "desc": ""
      }
@@ -11394,7 +11397,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -11502,7 +11505,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 281,
+      "skill": 282,
       "max": 300,
       "recipes": 4
      }
