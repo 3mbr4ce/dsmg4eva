@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796581578886,
+ "generatedAt": 1796584281749,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5787,7 +5787,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796570555000,
+   "lastLogin": 1796584168000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5856,7 +5856,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 72 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -5935,7 +5935,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 75 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6069,7 +6069,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 123 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6147,15 +6147,15 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (2/8)",
+       "name": "Battlegear of Valor (1/8)",
        "items": [
         {
          "n": "Belt of Valor",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Boots of Valor",
@@ -6188,8 +6188,8 @@
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
         },
         {
          "s": "(3) Set: +15 Strength.",
@@ -6246,7 +6246,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -6254,22 +6254,22 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 16736,
-     "name": "Belt of Valor",
-     "quality": "RARE",
+     "itemId": 272403,
+     "name": "Valiant's Waistguard",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132523.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "341 Armor",
+      "armor": "385 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+24 Agility",
         "neg": false,
         "eq": false
        },
@@ -6279,86 +6279,17 @@
         "eq": false
        },
        {
-        "s": "+12 Stamina",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+6 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+4 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "Durability 44 / 45",
-      "sell": 15881,
-      "desc": "",
-      "set": {
-       "name": "Battlegear of Valor (2/8)",
-       "items": [
-        {
-         "n": "Belt of Valor",
-         "eq": true
-        },
-        {
-         "n": "Boots of Valor",
-         "eq": false
-        },
-        {
-         "n": "Bracers of Valor",
-         "eq": true
-        },
-        {
-         "n": "Breastplate of Valor",
-         "eq": false
-        },
-        {
-         "n": "Gauntlets of Valor",
-         "eq": false
-        },
-        {
-         "n": "Helm of Valor",
-         "eq": false
-        },
-        {
-         "n": "Legplates of Valor",
-         "eq": false
-        },
-        {
-         "n": "Spaulders of Valor",
-         "eq": false
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "(3) Set: +15 Strength.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 55 / 55",
+      "sell": 50000,
+      "desc": ""
      }
     },
     {
@@ -6409,7 +6340,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 94 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -6452,7 +6383,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6503,13 +6434,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 13373,
-     "name": "Band of Flesh",
+     "itemId": 12548,
+     "name": "Magni's Will",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133721.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6518,28 +6449,23 @@
       "armor": "",
       "stats": [
        {
-        "s": "+3 Agility",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Strength",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+40 Bonus Armor",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "",
       "reqClass": "",
       "dur": "",
       "sell": 19896,
@@ -6595,6 +6521,34 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 23033,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
      "itemId": 11815,
      "name": "Hand of Justice",
      "quality": "RARE",
@@ -6626,102 +6580,43 @@
      }
     },
     {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 8164,
-      "desc": ""
-     }
-    },
-    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17705,
-     "name": "Thrash Blade",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Recovery"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Grants an extra attack on your next swing."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 33714,
-      "desc": "",
-      "weapon": {
-       "dmg": "66 - 124 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(35.2 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
+     "itemId": 647,
+     "name": "Destiny",
      "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "SHIELD",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
+      "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,291 Armor",
+      "inv": "Two-Hand",
+      "sub": "Sword",
+      "armor": "",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+25 Block Value",
-        "neg": false,
-        "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
+      ],
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 119 / 120",
-      "sell": 159059,
-      "desc": ""
+      "dur": "Durability 120 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "weapon": {
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
+      }
      }
     },
     {
@@ -6768,7 +6663,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1507,
+    "hk": 1508,
     "rank": 4,
     "rankName": "Master Sergeant"
    },
@@ -6776,19 +6671,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 3
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 16
-     },
-     {
-      "name": "Protection",
-      "points": 32
+      "points": 19
      }
     ],
-    "split": "3/16/32",
-    "main": "Protection"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -6822,7 +6713,7 @@
       "name": "First Aid",
       "skill": 300,
       "max": 300,
-      "recipes": 18
+      "recipes": 19
      }
     ]
    },
@@ -6837,7 +6728,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5909
+     "v": 5564
     },
     {
      "k": "power",
@@ -6847,17 +6738,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 245
+     "v": 256
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 126
+     "v": 140
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 300
+     "v": 277
     },
     {
      "k": "intellect",
@@ -6867,22 +6758,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 70
+     "v": 66
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6353
+     "v": 4094
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 770
+     "v": 792
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 412
+     "v": 440
     },
     {
      "k": "spell_power",
@@ -6892,37 +6783,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.8,
+     "v": 17.5,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.76,
+     "v": 8.74,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.5,
+     "v": 4.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.62,
+     "v": 8.08,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.32,
+     "v": 8.08,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 10.32,
+     "v": 5.08,
      "p": 1
     },
     {
@@ -6980,7 +6871,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 3006,
+      "v": 4047,
       "max": 12000,
       "tier": 5
      }
@@ -7000,7 +6891,7 @@
     "pets": 9,
     "toys": 3
    },
-   "questsDone": 1341
+   "questsDone": 1345
   },
   {
    "friend": "Ash",
