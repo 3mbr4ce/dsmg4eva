@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796586845588,
+ "generatedAt": 1796589541875,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -17418,10 +17418,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 41,
-   "experience": 49133,
+   "experience": 59333,
    "xpToLevel": 95800,
-   "xpPct": 51.29,
-   "levelProgress": 41.51,
+   "xpPct": 61.93,
+   "levelProgress": 41.62,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -17430,7 +17430,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796521623000,
+   "lastLogin": 1796589281000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17980,9 +17980,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison III (53 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135328.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -18018,43 +18016,36 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 6692,
-     "name": "Pronged Reaver",
+     "itemId": 10823,
+     "name": "Vanquisher's Sword",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison III (88 |4Charge:Charges;)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132409.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Axe",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Spirit",
+        "s": "+22 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 30",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 61 / 90",
-      "sell": 8681,
+      "dur": "Durability 90 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "38 - 72 Damage",
-       "speed": "Speed 2.40",
-       "dps": "(22.9 damage per second)"
+       "dmg": "46 - 86 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(30 damage per second)"
       }
      }
     },
@@ -18173,7 +18164,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 68
+     "v": 63
     },
     {
      "k": "agility",
@@ -18193,7 +18184,7 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 47
+     "v": 42
     },
     {
      "k": "armor",
@@ -18203,12 +18194,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 449
+     "v": 466
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 480
+     "v": 502
     },
     {
      "k": "spell_power",
@@ -18269,30 +18260,30 @@
     "total": 13,
     "top": [
      {
-      "name": "Darnassus",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 6616,
+      "v": 6716,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Stormwind",
+      "name": "Darnassus",
       "standing": "Honored",
-      "v": 6566,
+      "v": 6653,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 2860,
+      "v": 2897,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 617,
+      "v": 655,
       "max": 12000,
       "tier": 5
      },
@@ -18326,7 +18317,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 506
+   "questsDone": 507
   },
   {
    "friend": "Tryi",
@@ -19179,7 +19170,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796576178000,
+   "lastLogin": 1796589151000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19223,7 +19214,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 52 / 60",
+      "dur": "Durability 51 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19353,7 +19344,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 55 / 60",
+      "dur": "Durability 52 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19490,7 +19481,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 89 / 100",
+      "dur": "Durability 82 / 100",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19601,7 +19592,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 37 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -19615,7 +19606,7 @@
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Lotus Claw"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
@@ -19646,7 +19637,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19735,7 +19726,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 37 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -19783,7 +19774,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 65 / 75",
+      "dur": "Durability 61 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19874,7 +19865,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20109,7 +20100,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 111 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -20149,7 +20140,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8771,
+    "hk": 8774,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -20214,7 +20205,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6093
+     "v": 6018
     },
     {
      "k": "power",
@@ -20234,7 +20225,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 326
+     "v": 321
     },
     {
      "k": "intellect",
@@ -20249,7 +20240,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1524
+     "v": 1484
     },
     {
      "k": "attack_power",
