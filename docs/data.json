@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796578723794,
+ "generatedAt": 1796579617722,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -7032,7 +7032,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796573516000,
+   "lastLogin": 1796579299000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7185,7 +7185,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7271,7 +7271,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -7362,7 +7362,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 17311,
       "desc": ""
      }
@@ -7375,7 +7375,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +7"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -7403,7 +7405,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -7465,7 +7467,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 17509,
       "desc": ""
      }
@@ -7506,7 +7508,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 72 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -7576,7 +7578,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 56 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 23607,
       "desc": "",
       "set": {
@@ -7709,13 +7711,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7724,13 +7726,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: Increases mount speed by 3%."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -7789,7 +7790,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -7891,7 +7892,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 196,
+    "hk": 211,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -7919,9 +7920,9 @@
      },
      {
       "name": "Engineering",
-      "skill": 261,
+      "skill": 300,
       "max": 300,
-      "recipes": 61
+      "recipes": 62
      }
     ],
     "secondaries": [
@@ -7971,7 +7972,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 135
+     "v": 142
     },
     {
      "k": "stamina",
@@ -7991,7 +7992,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2483
+     "v": 2497
     },
     {
      "k": "attack_power",
@@ -8001,7 +8002,7 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 482
+     "v": 496
     },
     {
      "k": "spell_power",
@@ -8011,13 +8012,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.75,
+     "v": 20.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.71,
+     "v": 9.06,
      "p": 1
     },
     {
@@ -8029,7 +8030,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.75,
+     "v": 8.1,
      "p": 1
     },
     {
@@ -8064,28 +8065,28 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3784,
+      "v": 3837,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 2675,
+      "v": 2807,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 10933,
+      "v": 11065,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5835,
+      "v": 5888,
       "max": 12000,
       "tier": 5
      },
@@ -8107,11 +8108,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 17,
+    "count": 18,
     "recent": [
+     "Artisan Engineer",
      "Novice Spelunker",
-     "Explore Burning Steppes",
-     "Master Warrior"
+     "Explore Burning Steppes"
     ]
    },
    "collections": {
@@ -8119,7 +8120,7 @@
     "pets": 6,
     "toys": 2
    },
-   "questsDone": 1172
+   "questsDone": 1173
   },
   {
    "friend": "Ash",
