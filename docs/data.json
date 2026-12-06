@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796590425549,
+ "generatedAt": 1796591543421,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 41,
-   "experience": 52581,
+   "experience": 88332,
    "xpToLevel": 95800,
-   "xpPct": 54.89,
-   "levelProgress": 41.55,
+   "xpPct": 92.2,
+   "levelProgress": 41.92,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796559869000,
+   "lastLogin": 1796590807000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 15 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 13 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 72 / 85",
+      "dur": "Durability 27 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -333,38 +333,36 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 270032,
-     "name": "Cultist's Armguards",
+     "itemId": 19508,
+     "name": "Branded Leather Bracers",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [
-      "Enchanted: Stamina +2"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "44 Armor",
+      "armor": "55 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+20 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
-      "sell": 1191,
+      "dur": "Durability 19 / 35",
+      "sell": 3889,
       "desc": ""
      }
     },
@@ -406,7 +404,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 8 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -442,7 +440,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 11 / 30",
       "sell": 2636,
       "desc": ""
      }
@@ -485,7 +483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 75",
+      "dur": "Durability 21 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -528,7 +526,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
+      "dur": "Durability 11 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -657,42 +655,6 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 15215,
-     "name": "Furious Falchion of Stamina",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135314.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Main Hand",
-      "sub": "Sword",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 40",
-      "reqClass": "",
-      "dur": "Durability 66 / 75",
-      "sell": 16744,
-      "desc": "",
-      "weapon": {
-       "dmg": "46 - 87 Damage",
-       "speed": "Speed 2.50",
-       "dps": "(26.6 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
      "itemId": 10823,
      "name": "Vanquisher's Sword",
      "quality": "RARE",
@@ -718,13 +680,59 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 79 / 90",
+      "dur": "Durability 34 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
        "dmg": "46 - 86 Damage",
        "speed": "Speed 2.20",
        "dps": "(30 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 6802,
+     "name": "Sword of Omen",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 59 / 90",
+      "sell": 18003,
+      "desc": "",
+      "weapon": {
+       "dmg": "39 - 74 Damage",
+       "speed": "Speed 1.90",
+       "dps": "(29.7 damage per second)"
       }
      }
     },
@@ -764,7 +772,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 219 / 240",
+      "dur": "Durability 110 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -838,7 +846,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3231
+     "v": 2511
     },
     {
      "k": "power",
@@ -848,42 +856,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 66
+     "v": 33
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 151
+     "v": 91
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 185
+     "v": 137
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 27
+     "v": 6
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 62
+     "v": 29
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1070
+     "v": 241
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 332
+     "v": 249
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 376
+     "v": 266
     },
     {
      "k": "spell_power",
@@ -893,13 +901,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.97,
+     "v": 4.88,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.45,
+     "v": 4.2,
      "p": 1
     },
     {
@@ -911,13 +919,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16,
+     "v": 9.56,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.68,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -947,35 +955,35 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7983,
+      "v": 8183,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1758,
+      "v": 1808,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
-      "standing": "Friendly",
-      "v": 5970,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 20,
+      "max": 12000,
+      "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 5308,
+      "v": 5358,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Warsong Outriders",
       "standing": "Friendly",
-      "v": 420,
+      "v": 920,
       "max": 6000,
       "tier": 4
      },
@@ -1002,7 +1010,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 460,
+   "questsDone": 461,
    "history": [
     [
      1795570780222,
@@ -1087,10 +1095,16 @@
      41.55,
      0,
      1779
+    ],
+    [
+     1796591543421,
+     41.92,
+     0,
+     1779
     ]
    ],
    "weekly": {
-    "levels": 2.08,
+    "levels": 2.45,
     "ilvl": 0,
     "hk": 228,
     "rank": 0
@@ -3080,10 +3094,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 56,
-   "experience": 118469,
+   "experience": 126031,
    "xpToLevel": 187900,
-   "xpPct": 63.05,
-   "levelProgress": 56.63,
+   "xpPct": 67.07,
+   "levelProgress": 56.67,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3092,7 +3106,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796586678000,
+   "lastLogin": 1796590658000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3131,7 +3145,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 56 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -3218,7 +3232,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 53 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3295,7 +3309,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 76 / 100",
       "sell": 16857,
       "desc": ""
      }
@@ -3331,7 +3345,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3382,7 +3396,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 31 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3428,7 +3442,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 30 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3464,7 +3478,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 69 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3561,7 +3575,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 46 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3712,40 +3726,34 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 274270,
-     "name": "Weed Whacker",
-     "quality": "UNCOMMON",
+     "itemId": 9477,
+     "name": "The Chief's Enforcer",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Windfury 3"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135424.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
-      "sub": "Axe",
+      "sub": "Staff",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Strength",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Chance on hit: Assault the target with a dangerous toxin, dealing 100 to 152 Nature damage. Deals 3 times as much damage to Plants."
+       "Chance on hit: Deal 294 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
       ],
-      "req": "",
+      "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
-      "sell": 44629,
+      "dur": "Durability 80 / 100",
+      "sell": 35053,
       "desc": "",
       "weapon": {
-       "dmg": "109 - 165 Damage",
-       "speed": "Speed 3.10",
-       "dps": "(44.2 damage per second)"
+       "dmg": "118 - 178 Damage",
+       "speed": "Speed 3.40",
+       "dps": "(43.5 damage per second)"
       }
      }
     },
@@ -3858,7 +3866,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 169
+     "v": 157
     },
     {
      "k": "agility",
@@ -3888,7 +3896,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 640
+     "v": 616
     },
     {
      "k": "ranged_attack_power",
@@ -3903,7 +3911,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.37,
+     "v": 12.57,
      "p": 1
     },
     {
@@ -3921,19 +3929,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.99,
+     "v": 12.03,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.64,
+     "v": 4.68,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.64,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -4009,7 +4017,7 @@
    "collections": {
     "mounts": 2,
     "pets": 4,
-    "toys": 2
+    "toys": 3
    },
    "questsDone": 876,
    "history": [
@@ -4204,10 +4212,16 @@
      56.63,
      0,
      4
+    ],
+    [
+     1796591543421,
+     56.67,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 5.56,
+    "levels": 5.6,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
