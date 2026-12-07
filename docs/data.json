@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796625153076,
+ "generatedAt": 1796631706015,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -15223,34 +15223,34 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796516885000,
+   "lastLogin": 1796631447000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 19316,
-     "name": "Ice Threaded Arrow",
-     "quality": "UNCOMMON",
+     "itemId": 11285,
+     "name": "Jagged Arrow",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135855.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "",
       "unique": "",
       "inv": "Ammo",
       "sub": "Arrow",
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 51",
+      "req": "Requires Level 40",
       "reqClass": "",
       "dur": "",
-      "sell": 7,
+      "sell": 2,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 16.5 damage per second",
+       "dmg": "Adds 13 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -16207,27 +16207,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
+     "itemId": 22321,
+     "name": "Heart of Wyrmthalak",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+13 Fire Resistance",
+        "neg": false,
+        "eq": false
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
+      ],
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 20891,
       "desc": ""
      }
     },
@@ -16351,7 +16357,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 949,
+    "hk": 951,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -16393,7 +16399,7 @@
       "name": "Cooking",
       "skill": 300,
       "max": 300,
-      "recipes": 24
+      "recipes": 25
      },
      {
       "name": "Fishing",
@@ -16475,7 +16481,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.43,
+     "v": 15.47,
      "p": 1
     },
     {
@@ -16528,42 +16534,42 @@
      {
       "name": "Stormpike Guard",
       "standing": "Exalted",
-      "v": 748,
+      "v": 999,
       "max": 1000,
       "tier": 7
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3465,
+      "v": 3602,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Argent Dawn",
-      "standing": "Honored",
-      "v": 11057,
-      "max": 12000,
-      "tier": 5
+      "standing": "Revered",
+      "v": 600,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 9163,
+      "v": 9301,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 6956,
+      "v": 7506,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3038,
+      "v": 3176,
       "max": 12000,
       "tier": 5
      }
@@ -16583,7 +16589,7 @@
     "pets": 7,
     "toys": 2
    },
-   "questsDone": 1258
+   "questsDone": 1267
   }
  ],
  "enemies": [
