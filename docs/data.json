@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796685213311,
+ "generatedAt": 1796687647357,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3133,11 +3133,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 56,
-   "experience": 126031,
-   "xpToLevel": 187900,
-   "xpPct": 67.07,
-   "levelProgress": 56.67,
+   "level": 58,
+   "experience": 19160,
+   "xpToLevel": 202300,
+   "xpPct": 9.47,
+   "levelProgress": 58.09,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3146,7 +3146,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796590658000,
+   "lastLogin": 1796687227000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3185,7 +3185,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 56 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -3272,7 +3272,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 53 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3349,8 +3349,35 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 76 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 16857,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "SHIRT",
+     "slotName": "Shirt",
+     "itemId": 221316,
+     "name": "Premo's Poise-Demanding Uniform",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "BODY",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Shirt",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Focus."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 7137,
       "desc": ""
      }
     },
@@ -3385,7 +3412,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3436,7 +3463,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3482,7 +3509,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 30 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3518,7 +3545,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 69 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3615,7 +3642,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 46 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3787,7 +3814,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 80 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3835,7 +3862,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 10
+      "points": 12
      },
      {
       "name": "Enhancement",
@@ -3846,7 +3873,7 @@
       "points": 5
      }
     ],
-    "split": "10/32/5",
+    "split": "12/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -3873,7 +3900,7 @@
      },
      {
       "name": "Fishing",
-      "skill": 225,
+      "skill": 226,
       "max": 300,
       "recipes": 2
      },
@@ -3881,7 +3908,7 @@
       "name": "First Aid",
       "skill": 290,
       "max": 300,
-      "recipes": 17
+      "recipes": 18
      }
     ]
    },
@@ -3896,47 +3923,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3382
+     "v": 3514
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3324
+     "v": 3422
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 157
+     "v": 160
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 86
+     "v": 87
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 170
+     "v": 173
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 146
+     "v": 149
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 149
+     "v": 152
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1894
+     "v": 1896
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 616
+     "v": 629
     },
     {
      "k": "ranged_attack_power",
@@ -3946,12 +3973,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 85
+     "v": 86
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.57,
+     "v": 12.51,
      "p": 1
     },
     {
@@ -3963,25 +3990,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.49,
+     "v": 11.41,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.03,
+     "v": 11.93,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 4.6,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.68,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -3999,7 +4026,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 16,
+    "total": 18,
     "top": [
      {
       "name": "Orgrimmar",
@@ -4047,11 +4074,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 15,
+    "count": 16,
     "recent": [
+     "Explore Mount Hyjal",
      "Explore Moonglade",
-     "Explore Dustwallow Marsh",
-     "Experienced Spelunker"
+     "Explore Dustwallow Marsh"
     ]
    },
    "collections": {
@@ -4059,7 +4086,7 @@
     "pets": 4,
     "toys": 3
    },
-   "questsDone": 876,
+   "questsDone": 937,
    "history": [
     [
      1795570780222,
@@ -4258,10 +4285,16 @@
      56.67,
      0,
      4
+    ],
+    [
+     1796687647357,
+     58.09,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 5.6,
+    "levels": 7.02,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
