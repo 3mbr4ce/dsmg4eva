@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796610717228,
+ "generatedAt": 1796611255558,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8108,7 +8108,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796601831000,
+   "lastLogin": 1796611115000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8152,7 +8152,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 27 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -8229,7 +8229,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 27 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8300,7 +8300,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 42 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8386,7 +8386,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -8488,7 +8488,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8553,7 +8553,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 17 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -8655,7 +8655,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 41 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8714,7 +8714,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 11959,
       "desc": ""
      }
@@ -8853,45 +8853,46 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 280068,
-     "name": "Bloody Claws of Attack",
+     "itemId": 12709,
+     "name": "Pip's Skinner",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison VI (208 |4Charge:Charges;)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Fist Weapon",
+      "inv": "Main Hand",
+      "sub": "Dagger",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Critical Strike",
+        "s": "+20 Attack Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+8 Attack Power",
+        "s": "+10 Skinning Skill",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+30 Attack Power Vs Beasts",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increased Fist Weapons +1."
-      ],
-      "req": "Requires Level 56",
+      "spells": [],
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 27 / 65",
-      "sell": 54365,
-      "desc": "",
+      "dur": "Durability 64 / 65",
+      "sell": 57582,
+      "desc": "Also serves as a skinning knife.",
       "weapon": {
-       "dmg": "73 - 136 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(40.2 damage per second)"
+       "dmg": "37 - 70 Damage",
+       "speed": "Speed 1.30",
+       "dps": "(41.2 damage per second)"
       }
      }
     },
@@ -8904,7 +8905,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison VI (205 |4Charge:Charges;)"
+      "Crippling Poison II"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -8923,7 +8924,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 20 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -8964,7 +8965,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 141 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -8977,7 +8978,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 824,
+    "hk": 852,
     "rank": 1,
     "rankName": "Private"
    },
@@ -8985,15 +8986,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 35
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "16/35",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -9047,7 +9052,7 @@
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
@@ -9082,12 +9087,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 592
+     "v": 604
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 702
+     "v": 714
     },
     {
      "k": "spell_power",
@@ -9097,19 +9102,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 23.24,
+     "v": 17.74,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.56,
+     "v": 15.06,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14,
+     "v": 8.5,
      "p": 1
     },
     {
@@ -9121,7 +9126,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.92,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -9146,7 +9151,7 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 24,
+    "total": 23,
     "top": [
      {
       "name": "Stormwind",
