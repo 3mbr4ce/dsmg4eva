@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796644427549,
+ "generatedAt": 1796646825908,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -15223,7 +15223,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796642044000,
+   "lastLogin": 1796646417000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15299,7 +15299,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 80 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -15437,7 +15437,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 62 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -15584,7 +15584,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 140 / 140",
+      "dur": "Durability 138 / 140",
       "sell": 38763,
       "desc": "",
       "set": {
@@ -15920,7 +15920,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -15961,7 +15961,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 88 / 90",
       "sell": 41315,
       "desc": "",
       "set": {
@@ -16065,7 +16065,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 30856,
       "desc": "",
       "set": {
@@ -16219,34 +16219,26 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 22321,
-     "name": "Heart of Wyrmthalak",
-     "quality": "RARE",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Fire Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
-      ],
-      "req": "Requires Level 56",
+      "stats": [],
+      "spells": [],
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
-      "desc": ""
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
      }
     },
     {
@@ -16315,7 +16307,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -16358,7 +16350,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -16562,7 +16554,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 600,
+      "v": 900,
       "max": 21000,
       "tier": 6
      },
