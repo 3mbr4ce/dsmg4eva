@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796617809094,
+ "generatedAt": 1796625153076,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -19255,7 +19255,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796589151000,
+   "lastLogin": 1796622926000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19299,7 +19299,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 51 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19350,41 +19350,41 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 13089,
-     "name": "Skibi's Pendant",
-     "quality": "RARE",
+     "itemId": 19491,
+     "name": "Amulet of the Darkmoon",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133282.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133301.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+13 Agility",
+        "s": "+19 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Spirit",
+        "s": "+10 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 44",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 8039,
+      "sell": 25000,
       "desc": ""
      }
     },
@@ -19429,7 +19429,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 52 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19566,7 +19566,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 82 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19677,7 +19677,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -19722,7 +19722,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 33 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19811,7 +19811,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -19859,7 +19859,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 61 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19950,7 +19950,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 56 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20185,7 +20185,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 111 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -20225,7 +20225,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8774,
+    "hk": 8787,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -20246,10 +20246,10 @@
    "professions": {
     "primaries": [
      {
-      "name": "Leatherworking",
-      "skill": 250,
+      "name": "Alchemy",
+      "skill": 300,
       "max": 300,
-      "recipes": 85
+      "recipes": 45
      },
      {
       "name": "Herbalism",
@@ -20290,7 +20290,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6018
+     "v": 6168
     },
     {
      "k": "power",
@@ -20300,17 +20300,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 194
+     "v": 199
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 175
+     "v": 181
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 321
+     "v": 331
     },
     {
      "k": "intellect",
@@ -20320,22 +20320,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 116
+     "v": 113
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1484
+     "v": 1496
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 464
+     "v": 446
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 96
+     "v": 68
     },
     {
      "k": "spell_power",
@@ -20345,7 +20345,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.39,
+     "v": 8.69,
      "p": 1
     },
     {
@@ -20363,7 +20363,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.13,
+     "v": 15.43,
      "p": 1
     },
     {
@@ -20394,7 +20394,7 @@
    "title": "Knight-Champion Daytona",
    "titleCount": 1,
    "reputations": {
-    "total": 22,
+    "total": 23,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -20442,11 +20442,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 24,
+    "count": 27,
     "recent": [
-     "Explore Burning Steppes",
-     "Explore Loch Modan",
-     "Explore Elwynn Forest"
+     "Artisan Alchemist",
+     "Explore Mulgore",
+     "Artisan Leatherworker"
     ]
    },
    "collections": {
