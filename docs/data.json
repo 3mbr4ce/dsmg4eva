@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796667470190,
+ "generatedAt": 1796668795338,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796590807000,
+   "lastLogin": 1796668638000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -661,7 +661,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (105 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -698,7 +699,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison III (105 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -846,7 +849,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2511
+     "v": 3126
     },
     {
      "k": "power",
@@ -856,42 +859,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 33
+     "v": 75
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 91
+     "v": 154
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 137
+     "v": 178
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 6
+     "v": 27
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 29
+     "v": 62
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 241
+     "v": 1087
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 249
+     "v": 354
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 266
+     "v": 392
     },
     {
      "k": "spell_power",
@@ -901,13 +904,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 4.88,
+     "v": 8.29,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.2,
+     "v": 7.61,
      "p": 1
     },
     {
@@ -919,7 +922,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.56,
+     "v": 16.37,
      "p": 1
     },
     {
