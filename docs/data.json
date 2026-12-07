@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796633625585,
+ "generatedAt": 1796642720294,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -15223,7 +15223,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796631447000,
+   "lastLogin": 1796642044000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15371,7 +15371,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15507,7 +15509,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 Agility"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15543,7 +15547,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: All Stats +4"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132625.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15675,7 +15681,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +9 Agility"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15780,7 +15788,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15877,41 +15887,41 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 22232,
-     "name": "Marksman's Girdle",
-     "quality": "RARE",
+     "itemId": 272397,
+     "name": "Ranger's Belt",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132507.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Mail",
-      "armor": "202 Armor",
+      "armor": "217 Armor",
       "stats": [
        {
-        "s": "+21 Agility",
+        "s": "+14 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+24 Agility",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+2 Mana Regeneration per 5 sec",
+        "s": "+11 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
-      "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 15668,
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Hunter",
+      "dur": "Durability 50 / 50",
+      "sell": 50000,
       "desc": ""
      }
     },
@@ -16023,7 +16033,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +7"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132588.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16273,7 +16285,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +25"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135127.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16369,14 +16383,14 @@
      },
      {
       "name": "Marksmanship",
-      "points": 41
+      "points": 33
      },
      {
       "name": "Survival",
-      "points": 5
+      "points": 13
      }
     ],
-    "split": "5/41/5",
+    "split": "5/33/13",
     "main": "Marksmanship"
    },
    "professions": {
@@ -16426,52 +16440,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4352
+     "v": 5035
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3480
+     "v": 3750
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 60
+     "v": 64
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 353
+     "v": 421
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 211
+     "v": 226
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 136
+     "v": 154
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 75
+     "v": 79
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2935
+     "v": 3086
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 749
+     "v": 839
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 1042
+     "v": 1196
     },
     {
      "k": "spell_power",
@@ -16481,25 +16495,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.47,
+     "v": 16.76,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.67,
+     "v": 16.96,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.84,
+     "v": 14.14,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.27,
+     "v": 16.83,
      "p": 1
     },
     {
