@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796684028237,
+ "generatedAt": 1796685213311,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1129,11 +1129,11 @@
    "name": "Blue",
    "surname": "Embrace",
    "fullName": "Blue Embrace",
-   "level": 41,
-   "experience": 75308,
-   "xpToLevel": 95800,
-   "xpPct": 78.61,
-   "levelProgress": 41.79,
+   "level": 42,
+   "experience": 19271,
+   "xpToLevel": 101000,
+   "xpPct": 19.08,
+   "levelProgress": 42.19,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1142,7 +1142,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796666873000,
+   "lastLogin": 1796685044000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1178,36 +1178,31 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 6720,
-     "name": "Spirit Hunter Headdress",
+     "itemId": 7529,
+     "name": "Cabalist Helm of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133119.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133120.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "85 Armor",
+      "armor": "103 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+9 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
-      "sell": 3218,
+      "dur": "Durability 30 / 50",
+      "sell": 6897,
       "desc": ""
      }
     },
@@ -1255,41 +1250,41 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 5964,
-     "name": "Barbaric Shoulders",
+     "itemId": 14660,
+     "name": "Scorpashi Shoulder Pads",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "76 Armor",
+      "armor": "95 Armor",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Strength",
+        "s": "+6 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 30",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
-      "sell": 2609,
+      "dur": "Durability 29 / 50",
+      "sell": 7063,
       "desc": ""
      }
     },
@@ -1337,33 +1332,43 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 7374,
-     "name": "Dusky Leather Armor",
+     "itemId": 15164,
+     "name": "Imposing Vest of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132720.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "102 Armor",
+      "armor": "126 Armor",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+6 Agility",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+16 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 30",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 79 / 85",
-      "sell": 3760,
+      "dur": "Durability 53 / 85",
+      "sell": 9135,
       "desc": ""
      }
     },
@@ -1423,7 +1428,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 15 / 30",
       "sell": 4390,
       "desc": ""
      }
@@ -1466,7 +1471,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 17 / 30",
       "sell": 4273,
       "desc": ""
      }
@@ -1474,89 +1479,74 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 252521,
-     "name": "Stalker's Leather Belt",
-     "quality": "RARE",
+     "itemId": 15178,
+     "name": "Potent Belt of the Monkey",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132505.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "63 Armor",
+      "armor": "71 Armor",
       "stats": [
        {
-        "s": "+6 Intellect",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Agility",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+6 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 30",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
-      "sell": 1063,
+      "dur": "Durability 18 / 30",
+      "sell": 4935,
       "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 5963,
-     "name": "Barbaric Leggings",
+     "itemId": 14659,
+     "name": "Scorpashi Leggings",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134592.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "87 Armor",
+      "armor": "110 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+15 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 29",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
-      "sell": 3151,
+      "dur": "Durability 41 / 65",
+      "sell": 9382,
       "desc": ""
      }
     },
@@ -1593,7 +1583,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 21 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -1762,7 +1752,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 38 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1810,7 +1800,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 39 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1846,7 +1836,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 43 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1859,7 +1849,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1053,
+    "hk": 1060,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1867,10 +1857,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 32
+      "points": 33
      }
     ],
-    "split": "32",
+    "split": "33",
     "main": "Combat"
    },
    "professions": {
@@ -1920,7 +1910,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2691
+     "v": 3490
     },
     {
      "k": "power",
@@ -1930,42 +1920,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 84
+     "v": 79
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 170
+     "v": 165
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 149
+     "v": 200
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 33
+     "v": 27
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 69
+     "v": 56
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1125
+     "v": 1239
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 347
+     "v": 355
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 392
+     "v": 399
     },
     {
      "k": "spell_power",
@@ -1975,13 +1965,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.2,
+     "v": 8.56,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.2,
+     "v": 1.6,
      "p": 1
     },
     {
@@ -1993,13 +1983,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.42,
+     "v": 17.29,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 11.04,
+     "v": 10.92,
      "p": 1
     },
     {
@@ -2029,28 +2019,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7190,
+      "v": 7340,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 445,
+      "v": 782,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4501,
+      "v": 4651,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3632,
+      "v": 3895,
       "max": 6000,
       "tier": 4
      },
@@ -2084,7 +2074,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 413,
+   "questsDone": 419,
    "history": [
     [
      1795570780222,
@@ -2223,12 +2213,18 @@
      41.79,
      0,
      1053
+    ],
+    [
+     1796685213311,
+     42.19,
+     0,
+     1060
     ]
    ],
    "weekly": {
-    "levels": 2.18,
+    "levels": 2.58,
     "ilvl": 0,
-    "hk": 189,
+    "hk": 196,
     "rank": 1
    },
    "ding60At": null
