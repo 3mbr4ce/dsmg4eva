@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796617134821,
+ "generatedAt": 1796617809094,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1133,7 +1133,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796598674000,
+   "lastLogin": 1796617736000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1197,7 +1197,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 3218,
       "desc": ""
      }
@@ -1279,7 +1279,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -1353,7 +1353,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 57 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 3760,
       "desc": ""
      }
@@ -1414,7 +1414,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2233,
       "desc": ""
      }
@@ -1452,7 +1452,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 12 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2031,
       "desc": ""
      }
@@ -1498,7 +1498,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 1063,
       "desc": ""
      }
@@ -1541,7 +1541,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 38 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 3151,
       "desc": ""
      }
@@ -1584,7 +1584,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 22 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 2991,
       "desc": ""
      }
@@ -1724,8 +1724,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -1744,7 +1743,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1763,8 +1762,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -1793,7 +1791,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 88 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1829,7 +1827,7 @@
       "spells": [],
       "req": "Requires Level 28",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5456,
       "desc": "",
       "weapon": {
@@ -1842,7 +1840,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1042,
+    "hk": 1051,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1860,9 +1858,9 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 252,
+      "skill": 266,
       "max": 300,
-      "recipes": 11
+      "recipes": 13
      },
      {
       "name": "Herbalism",
@@ -1976,13 +1974,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.97,
+     "v": 17.01,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 11,
+     "v": 11.04,
      "p": 1
     },
     {
@@ -2194,12 +2192,18 @@
      41.79,
      0,
      1042
+    ],
+    [
+     1796617809094,
+     41.79,
+     0,
+     1051
     ]
    ],
    "weekly": {
     "levels": 2.18,
     "ilvl": 0,
-    "hk": 178,
+    "hk": 187,
     "rank": 1
    },
    "ding60At": null
@@ -10611,10 +10615,10 @@
    "surname": "Fat",
    "fullName": "Damp Fat",
    "level": 56,
-   "experience": 73727,
+   "experience": 89547,
    "xpToLevel": 187900,
-   "xpPct": 39.24,
-   "levelProgress": 56.39,
+   "xpPct": 47.66,
+   "levelProgress": 56.48,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10623,7 +10627,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796594657000,
+   "lastLogin": 1796617172000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10667,7 +10671,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 19 / 50",
+      "dur": "Durability 17 / 50",
       "sell": 11364,
       "desc": ""
      }
@@ -10841,7 +10845,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 70",
+      "dur": "Durability 31 / 70",
       "sell": 9372,
       "desc": ""
      }
@@ -10999,7 +11003,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 24 / 40",
+      "dur": "Durability 22 / 40",
       "sell": 12046,
       "desc": ""
      }
@@ -11369,7 +11373,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 287,
+      "skill": 290,
       "max": 300,
       "recipes": 4
      }
@@ -11473,7 +11477,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.11,
+     "v": 4.15,
      "p": 1
     },
     {
@@ -11485,7 +11489,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -11551,11 +11555,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 5,
+    "count": 6,
     "recent": [
+     "Explore Moonglade",
      "Explore Searing Gorge",
-     "Experienced Shaman",
-     "Explore Arathi Highlands"
+     "Experienced Shaman"
     ]
    },
    "collections": {
@@ -11563,7 +11567,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 751
+   "questsDone": 752
   },
   {
    "friend": "Gareth",
