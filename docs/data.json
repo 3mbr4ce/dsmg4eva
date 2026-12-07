@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796672214856,
+ "generatedAt": 1796673278773,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -9260,7 +9260,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796594352000,
+   "lastLogin": 1796673214000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9314,7 +9314,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 29417,
       "desc": "",
       "set": {
@@ -9462,7 +9462,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 27948,
       "desc": "",
       "set": {
@@ -9617,7 +9617,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 133 / 140",
+      "dur": "Durability 134 / 140",
       "sell": 39487,
       "desc": "",
       "set": {
@@ -9724,7 +9724,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 18409,
       "desc": "",
       "set": {
@@ -9836,7 +9836,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14925,
       "desc": "",
       "set": {
@@ -9946,7 +9946,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18479,
       "desc": "",
       "set": {
@@ -10046,7 +10046,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 101 / 105",
+      "dur": "Durability 103 / 105",
       "sell": 42548,
       "desc": ""
      }
@@ -10099,7 +10099,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 66 / 70",
+      "dur": "Durability 68 / 70",
       "sell": 29639,
       "desc": "",
       "set": {
@@ -10309,54 +10309,51 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 280056,
-     "name": "Flameslash Crescent",
-     "quality": "RARE",
+     "itemId": 19323,
+     "name": "The Unstoppable Force",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader",
       "Windfury 4"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135580.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
-      "sub": "Axe",
+      "sub": "Mace",
       "armor": "",
       "stats": [
        {
-        "s": "+8 Intellect",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+19 Strength",
+        "s": "+17 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+14 Critical Strike",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 54",
+      "spells": [
+       "Chance on hit: Stuns target for 1 sec."
+      ],
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
-      "sell": 57457,
+      "dur": "Durability 117 / 120",
+      "sell": 312980,
       "desc": "",
       "weapon": {
-       "dmg": "145 - 219 Damage",
+       "dmg": "152 - 255 Damage",
        "speed": "Speed 3.60",
-       "dps": "(50.6 damage per second)"
+       "dps": "(56.5 damage per second)"
       }
      }
     },
@@ -10390,7 +10387,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 804,
+    "hk": 992,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -10418,7 +10415,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 47
+      "recipes": 49
      },
      {
       "name": "Herbalism",
@@ -10459,17 +10456,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3985
+     "v": 4240
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4555
+     "v": 4435
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 234
+     "v": 233
     },
     {
      "k": "agility",
@@ -10479,12 +10476,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 199
+     "v": 216
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 221
+     "v": 213
     },
     {
      "k": "spirit",
@@ -10499,7 +10496,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 827
+     "v": 817
     },
     {
      "k": "ranged_attack_power",
@@ -10509,24 +10506,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 230
+     "v": 227
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.8,
+     "v": 17.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12,
+     "v": 13,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 18.03,
+     "v": 18.9,
      "p": 1
     },
     {
@@ -10562,14 +10559,14 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormpike Guard",
-      "standing": "Revered",
-      "v": 3663,
-      "max": 21000,
-      "tier": 6
+      "standing": "Exalted",
+      "v": 80,
+      "max": 1000,
+      "tier": 7
      },
      {
       "name": "Ironforge",
@@ -10581,7 +10578,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 474,
+      "v": 749,
       "max": 21000,
       "tier": 6
      },
@@ -10610,11 +10607,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 59,
+    "count": 60,
     "recent": [
+     "Master of Alterac Valley",
      "Explore Kalimdor",
-     "Explore Thousand Needles",
-     "Explore Azeroth"
+     "Explore Thousand Needles"
     ]
    },
    "collections": {
@@ -10633,11 +10630,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 56,
-   "experience": 122531,
-   "xpToLevel": 187900,
-   "xpPct": 65.21,
-   "levelProgress": 56.65,
+   "level": 57,
+   "experience": 86313,
+   "xpToLevel": 195000,
+   "xpPct": 44.26,
+   "levelProgress": 57.44,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10646,7 +10643,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796666679000,
+   "lastLogin": 1796672932000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10690,7 +10687,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 16 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 11364,
       "desc": ""
      }
@@ -10782,7 +10779,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 34 / 70",
+      "dur": "Durability 54 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -10864,7 +10861,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 70",
+      "dur": "Durability 49 / 70",
       "sell": 9372,
       "desc": ""
      }
@@ -10935,7 +10932,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 18 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 8512,
       "desc": ""
      }
@@ -10971,7 +10968,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 2778,
       "desc": ""
      }
@@ -11022,7 +11019,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 22 / 40",
+      "dur": "Durability 30 / 40",
       "sell": 12046,
       "desc": ""
      }
@@ -11068,7 +11065,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 52 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 23686,
       "desc": ""
      }
@@ -11114,7 +11111,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 35 / 60",
+      "dur": "Durability 40 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -11284,7 +11281,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 63 / 90",
+      "dur": "Durability 72 / 90",
       "sell": 21903,
       "desc": "",
       "weapon": {
@@ -11325,7 +11322,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 69 / 100",
+      "dur": "Durability 80 / 100",
       "sell": 16362,
       "desc": ""
      }
@@ -11372,14 +11369,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 5
+      "points": 6
      },
      {
       "name": "Restoration",
       "points": 11
      }
     ],
-    "split": "31/5/11",
+    "split": "31/6/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -11392,7 +11389,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 295,
+      "skill": 300,
       "max": 300,
       "recipes": 4
      }
@@ -11423,47 +11420,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2962
+     "v": 3030
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4524
+     "v": 4633
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 95
+     "v": 96
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 52
+     "v": 53
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 142
+     "v": 144
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 226
+     "v": 231
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 121
+     "v": 122
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2806
+     "v": 2808
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 282
+     "v": 286
     },
     {
      "k": "ranged_attack_power",
@@ -11478,7 +11475,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.01,
+     "v": 8.94,
      "p": 1
     },
     {
@@ -11496,7 +11493,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.15,
+     "v": 4.16,
      "p": 1
     },
     {
@@ -11586,7 +11583,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 763
+   "questsDone": 790
   },
   {
    "friend": "Gareth",
