@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796766839412,
+ "generatedAt": 1796767904343,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796766508000,
+   "lastLogin": 1796766953000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5909,7 +5909,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796755852000,
+   "lastLogin": 1796766873000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6706,86 +6706,53 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17705,
-     "name": "Thrash Blade",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Recovery",
-      "Sharpened +8"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Grants an extra attack on your next swing."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 33714,
-      "desc": "",
-      "weapon": {
-       "dmg": "66 - 124 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(35.2 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
+     "itemId": 647,
+     "name": "Destiny",
      "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "SHIELD",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
+      "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,291 Armor",
+      "inv": "Two-Hand",
+      "sub": "Sword",
+      "armor": "",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+25 Block Value",
-        "neg": false,
-        "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
+      ],
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "Durability 120 / 120",
-      "sell": 159059,
-      "desc": ""
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "weapon": {
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
+      }
      }
     },
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 18738,
-     "name": "Carapace Spine Crossbow",
+     "itemId": 19107,
+     "name": "Bloodseeker",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135536.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6794,26 +6761,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
+        "s": "+8 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "",
       "reqClass": "",
       "dur": "Durability 75 / 75",
-      "sell": 39171,
+      "sell": 44171,
       "desc": "",
       "weapon": {
-       "dmg": "82 - 124 Damage",
+       "dmg": "85 - 128 Damage",
        "speed": "Speed 3.30",
-       "dps": "(31.2 damage per second)"
+       "dps": "(32.3 damage per second)"
       }
      }
     }
@@ -6828,19 +6795,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 3
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 16
-     },
-     {
-      "name": "Protection",
-      "points": 32
+      "points": 19
      }
     ],
-    "split": "3/16/32",
-    "main": "Protection"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -6889,7 +6852,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5579
+     "v": 5234
     },
     {
      "k": "power",
@@ -6899,17 +6862,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 237
+     "v": 255
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 130
+     "v": 132
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 278
+     "v": 255
     },
     {
      "k": "intellect",
@@ -6924,17 +6887,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6384
+     "v": 4097
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 742
+     "v": 778
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 408
+     "v": 412
     },
     {
      "k": "spell_power",
@@ -6944,13 +6907,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20,
+     "v": 20.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.6,
+     "v": 11.9,
      "p": 1
     },
     {
@@ -6962,7 +6925,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.58,
+     "v": 7.68,
      "p": 1
     },
     {
@@ -6974,7 +6937,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 10.08,
+     "v": 5.08,
      "p": 1
     },
     {
@@ -7032,7 +6995,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 4047,
+      "v": 4884,
       "max": 12000,
       "tier": 5
      }
@@ -7052,7 +7015,7 @@
     "pets": 9,
     "toys": 3
    },
-   "questsDone": 1359
+   "questsDone": 1360
   },
   {
    "friend": "Ash",
