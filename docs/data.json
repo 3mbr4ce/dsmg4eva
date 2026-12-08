@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796758730801,
+ "generatedAt": 1796760867806,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -9476,7 +9476,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796673214000,
+   "lastLogin": 1796760601000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9530,7 +9530,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 82 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 29417,
       "desc": "",
       "set": {
@@ -9678,7 +9678,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 68 / 70",
+      "dur": "Durability 67 / 70",
       "sell": 27948,
       "desc": "",
       "set": {
@@ -9833,7 +9833,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 134 / 140",
+      "dur": "Durability 138 / 140",
       "sell": 39487,
       "desc": "",
       "set": {
@@ -9940,7 +9940,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18409,
       "desc": "",
       "set": {
@@ -10052,7 +10052,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 14925,
       "desc": "",
       "set": {
@@ -10162,7 +10162,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 18479,
       "desc": "",
       "set": {
@@ -10234,7 +10234,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Spell Power +5 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/367075.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -10262,7 +10264,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 103 / 105",
+      "dur": "Durability 99 / 105",
       "sell": 42548,
       "desc": ""
      }
@@ -10315,7 +10317,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 68 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 29639,
       "desc": "",
       "set": {
@@ -10382,13 +10384,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 13345,
-     "name": "Seal of Rivendare",
-     "quality": "RARE",
+     "itemId": 19325,
+     "name": "Don Julio's Band",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -10397,21 +10399,31 @@
       "armor": "",
       "stats": [
        {
-        "s": "+17 Intellect",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Spell Power",
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 188888,
       "desc": ""
      }
     },
@@ -10603,7 +10615,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 992,
+    "hk": 993,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -10611,18 +10623,18 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 17
+      "points": 16
      },
      {
       "name": "Enhancement",
-      "points": 26
+      "points": 31
      },
      {
       "name": "Restoration",
-      "points": 8
+      "points": 4
      }
     ],
-    "split": "17/26/8",
+    "split": "16/31/4",
     "main": "Enhancement"
    },
    "professions": {
@@ -10672,12 +10684,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4240
+     "v": 4390
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4435
+     "v": 4165
     },
     {
      "k": "strength",
@@ -10692,12 +10704,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 216
+     "v": 226
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 213
+     "v": 195
     },
     {
      "k": "spirit",
@@ -10707,39 +10719,39 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2369
+     "v": 2401
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 817
+     "v": 813
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 38
+     "v": 52
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 227
+     "v": 219
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.8,
+     "v": 18.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13,
+     "v": 14,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 18.9,
+     "v": 19.6,
      "p": 1
     },
     {
@@ -10751,7 +10763,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5,
+     "v": 0,
      "p": 1
     },
     {
@@ -10775,7 +10787,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 19,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -15445,7 +15457,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796671287000,
+   "lastLogin": 1796760858000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16155,7 +16167,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Attack Power +10 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16697,17 +16711,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3086
+     "v": 3126
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 839
+     "v": 849
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 1196
+     "v": 1206
     },
     {
      "k": "spell_power",
@@ -16717,7 +16731,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.8,
+     "v": 16.84,
      "p": 1
     },
     {
@@ -16775,16 +16789,16 @@
       "tier": 7
      },
      {
-      "name": "Darnassus",
+      "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 3602,
+      "v": 4125,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Argent Dawn",
+      "name": "Darnassus",
       "standing": "Revered",
-      "v": 3250,
+      "v": 3602,
       "max": 21000,
       "tier": 6
      },
