@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796698431098,
+ "generatedAt": 1796705639782,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8319,52 +8319,52 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796690245000,
+   "lastLogin": 1796705340000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 12587,
-     "name": "Eye of Rend",
+     "itemId": 13404,
+     "name": "Mask of the Unforgiven",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "143 Armor",
+      "armor": "132 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+13 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Hit",
+        "s": "+6 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+21 Critical Strike",
+        "s": "+20 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "Durability 60 / 60",
-      "sell": 21651,
+      "sell": 16004,
       "desc": ""
      }
     },
@@ -8837,7 +8837,7 @@
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Attack Power +10 and Armor +40"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
@@ -9069,7 +9069,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison VI (235 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9112,7 +9114,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison VI (241 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9253,7 +9257,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3853
+     "v": 3718
     },
     {
      "k": "power",
@@ -9263,7 +9267,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 99
+     "v": 84
     },
     {
      "k": "agility",
@@ -9273,7 +9277,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 174
+     "v": 165
     },
     {
      "k": "intellect",
@@ -9288,17 +9292,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1581
+     "v": 1570
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 592
+     "v": 587
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 702
+     "v": 712
     },
     {
      "k": "spell_power",
@@ -9308,31 +9312,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.24,
+     "v": 17.78,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.56,
+     "v": 15.06,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9,
+     "v": 8.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.48,
+     "v": 18.76,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.92,
+     "v": 5.2,
      "p": 1
     },
     {
