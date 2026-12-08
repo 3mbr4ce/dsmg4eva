@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796745260271,
+ "generatedAt": 1796750007107,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -3148,10 +3148,10 @@
    "surname": "Huun",
    "fullName": "Dala Huun",
    "level": 58,
-   "experience": 26756,
+   "experience": 88287,
    "xpToLevel": 202300,
-   "xpPct": 13.23,
-   "levelProgress": 58.13,
+   "xpPct": 43.64,
+   "levelProgress": 58.44,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3160,7 +3160,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796744976000,
+   "lastLogin": 1796748949000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3199,7 +3199,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 70",
+      "dur": "Durability 28 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -3286,7 +3286,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 63 / 70",
+      "dur": "Durability 31 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -3363,7 +3363,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 41 / 100",
       "sell": 16857,
       "desc": ""
      }
@@ -3426,7 +3426,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 18 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -3477,7 +3477,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 18 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -3523,7 +3523,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 18 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -3559,7 +3559,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 81 / 90",
+      "dur": "Durability 35 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -3656,7 +3656,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 54 / 60",
+      "dur": "Durability 27 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -3813,6 +3813,7 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
+      "Weighted +8",
       "Windfury 3"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
@@ -3828,7 +3829,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 89 / 100",
+      "dur": "Durability 47 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -3992,7 +3993,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.51,
+     "v": 12.59,
      "p": 1
     },
     {
@@ -4010,19 +4011,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.93,
+     "v": 12.01,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.6,
+     "v": 4.68,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.6,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -4100,7 +4101,7 @@
     "pets": 4,
     "toys": 3
    },
-   "questsDone": 938,
+   "questsDone": 945,
    "history": [
     [
      1795570780222,
@@ -4311,10 +4312,16 @@
      58.13,
      0,
      4
+    ],
+    [
+     1796750007107,
+     58.44,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 7.06,
+    "levels": 7.37,
     "ilvl": 0,
     "hk": 1,
     "rank": 0
