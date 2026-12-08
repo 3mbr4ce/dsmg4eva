@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796771600108,
+ "generatedAt": 1796772257432,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -10676,11 +10676,11 @@
    "name": "Damp",
    "surname": "Fat",
    "fullName": "Damp Fat",
-   "level": 58,
-   "experience": 123620,
-   "xpToLevel": 202300,
-   "xpPct": 61.11,
-   "levelProgress": 58.61,
+   "level": 60,
+   "experience": 0,
+   "xpToLevel": 0,
+   "xpPct": 100,
+   "levelProgress": 60,
    "className": "Shaman",
    "classId": 7,
    "race": "Dwarf",
@@ -10689,52 +10689,47 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796752410000,
+   "lastLogin": 1796771907000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 11839,
-     "name": "Chief Architect's Monocle",
+     "itemId": 22267,
+     "name": "Spellweaver's Turban",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133146.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133164.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Cloth",
-      "armor": "64 Armor",
+      "armor": "73 Armor",
       "stats": [
-       {
-        "s": "+24 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
-       },
        {
         "s": "+10 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+3 Spirit",
+        "s": "+33 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+13 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 50",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
-      "sell": 11364,
+      "dur": "Durability 50 / 50",
+      "sell": 17274,
       "desc": ""
      }
     },
@@ -10879,27 +10874,32 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 270113,
-     "name": "Singed Cloth Robe",
+     "itemId": 15824,
+     "name": "Astoria Robes",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "CHEST",
+     "inventoryType": "ROBE",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135007.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132648.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Cloth",
-      "armor": "65 Armor",
+      "armor": "76 Armor",
       "stats": [
        {
-        "s": "+14 Intellect",
+        "s": "+20 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Spell Power",
+        "s": "+10 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Spirit",
         "neg": false,
         "eq": true
        }
@@ -10907,8 +10907,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
-      "sell": 9372,
+      "dur": "Durability 70 / 70",
+      "sell": 15791,
       "desc": ""
      }
     },
@@ -10978,7 +10978,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 8512,
       "desc": ""
      }
@@ -10986,37 +10986,111 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 4980,
-     "name": "Prospector Gloves",
-     "quality": "UNCOMMON",
+     "itemId": 16672,
+     "name": "Gauntlets of Elements",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132938.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
-      "sub": "Leather",
-      "armor": "69 Armor",
+      "sub": "Mail",
+      "armor": "218 Armor",
       "stats": [
        {
-        "s": "+8 Intellect",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Spell Power",
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+16 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
-      "sell": 2778,
-      "desc": ""
+      "dur": "Durability 40 / 40",
+      "sell": 14211,
+      "desc": "",
+      "set": {
+       "name": "The Elements (1/8)",
+       "items": [
+        {
+         "n": "Cord of Elements",
+         "eq": false
+        },
+        {
+         "n": "Boots of Elements",
+         "eq": false
+        },
+        {
+         "n": "Bindings of Elements",
+         "eq": false
+        },
+        {
+         "n": "Coif of Elements",
+         "eq": false
+        },
+        {
+         "n": "Gauntlets of Elements",
+         "eq": true
+        },
+        {
+         "n": "Kilt of Elements",
+         "eq": false
+        },
+        {
+         "n": "Pauldrons of Elements",
+         "eq": false
+        },
+        {
+         "n": "Vest of Elements",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -11111,7 +11185,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 72 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 23686,
       "desc": ""
      }
@@ -11157,7 +11231,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -11237,9 +11311,9 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
+     "itemId": 13968,
+     "name": "Eye of the Beast",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
@@ -11252,12 +11326,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%.",
+       "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -11297,80 +11372,47 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 274658,
-     "name": "Dune Hacker",
+     "itemId": 13161,
+     "name": "Trindlehaven Staff",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Frostbrand 4"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132404.jpg",
+     "inventoryType": "TWOHWEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135166.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Main Hand",
-      "sub": "Axe",
+      "inv": "Two-Hand",
+      "sub": "Staff",
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+25 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Nature Resistance",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 42",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 21903,
-      "desc": "",
-      "weapon": {
-       "dmg": "34 - 63 Damage",
-       "speed": "Speed 2.30",
-       "dps": "(21.1 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 274652,
-     "name": "Wall of Water",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134962.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "1,676 Armor",
-      "stats": [
-       {
-        "s": "+3 Mana Regeneration per 5 sec",
-        "neg": false,
-        "eq": true
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+6 Mana Regeneration per 5 sec",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "Durability 100 / 100",
-      "sell": 16362,
-      "desc": ""
+      "sell": 65286,
+      "desc": "",
+      "weapon": {
+       "dmg": "65 - 98 Damage",
+       "speed": "Speed 2.10",
+       "dps": "(38.8 damage per second)"
+      }
      }
     },
     {
@@ -11415,14 +11457,14 @@
      },
      {
       "name": "Enhancement",
-      "points": 7
+      "points": 9
      },
      {
       "name": "Restoration",
       "points": 11
      }
     ],
-    "split": "31/7/11",
+    "split": "31/9/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -11466,22 +11508,22 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3094
+     "v": 3175
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4757
+     "v": 5140
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 98
+     "v": 101
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 53
+     "v": 55
     },
     {
      "k": "stamina",
@@ -11491,22 +11533,22 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 238
+     "v": 260
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 124
+     "v": 164
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2808
+     "v": 1305
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 292
+     "v": 302
     },
     {
      "k": "ranged_attack_power",
@@ -11516,12 +11558,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 199
+     "v": 225
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.06,
+     "v": 5.5,
      "p": 1
     },
     {
@@ -11533,13 +11575,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.97,
+     "v": 13.19,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.28,
+     "v": 3.97,
      "p": 1
     },
     {
@@ -11551,7 +11593,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.76,
+     "v": 4.48,
      "p": 1
     },
     {
@@ -11569,47 +11611,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8276,
+      "v": 8651,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 7960,
+      "v": 8410,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3506,
+      "v": 3806,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3155,
+      "v": 3530,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 3202,
+      "v": 3390,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2962,
+      "v": 3150,
       "max": 6000,
       "tier": 4
      }
@@ -11617,11 +11659,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 7,
+    "count": 8,
     "recent": [
+     "Master Shaman",
      "Explore Mount Hyjal",
-     "Explore Moonglade",
-     "Explore Searing Gorge"
+     "Explore Moonglade"
     ]
    },
    "collections": {
@@ -11629,7 +11671,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 841
+   "questsDone": 870
   },
   {
    "friend": "Gareth",
