@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796754517055,
+ "generatedAt": 1796756025969,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5909,7 +5909,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796692439000,
+   "lastLogin": 1796755852000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5945,41 +5945,43 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
-     "quality": "RARE",
+     "itemId": 12640,
+     "name": "Lionheart Helm",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "enchants": [
+      "Enchanted: Attack Speed +1%"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "534 Armor",
+      "armor": "565 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+20 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Hit",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 76 / 80",
-      "sell": 30173,
+      "dur": "Durability 100 / 100",
+      "sell": 21894,
       "desc": ""
      }
     },
@@ -6057,7 +6059,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6191,7 +6193,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 131 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6269,7 +6271,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6336,40 +6338,46 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 18722,
-     "name": "Death Grips",
+     "itemId": 18366,
+     "name": "Gordok's Handguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Agility +10"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "404 Armor",
+      "armor": "392 Armor",
       "stats": [
        {
-        "s": "+22 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Hit",
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Spirit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Immune to Disarm."
-      ],
-      "req": "Requires Level 57",
+      "spells": [],
+      "req": "",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 19303,
+      "sell": 17509,
       "desc": ""
      }
     },
@@ -6409,7 +6417,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -6462,7 +6470,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -6505,7 +6513,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6670,13 +6678,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -6685,12 +6693,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -6703,7 +6712,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Recovery"
+      "Enchanted: Recovery",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
@@ -6718,7 +6728,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -6761,7 +6771,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 119 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 159059,
       "desc": ""
      }
@@ -6879,7 +6889,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5774
+     "v": 5579
     },
     {
      "k": "power",
@@ -6889,17 +6899,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 246
+     "v": 237
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 140
+     "v": 130
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 291
+     "v": 278
     },
     {
      "k": "intellect",
@@ -6909,22 +6919,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 66
+     "v": 75
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6385
+     "v": 6384
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 760
+     "v": 742
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 428
+     "v": 408
     },
     {
      "k": "spell_power",
@@ -6934,25 +6944,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.5,
+     "v": 20,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.1,
+     "v": 11.6,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.5,
+     "v": 7.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.08,
+     "v": 7.58,
      "p": 1
     },
     {
@@ -6970,7 +6980,7 @@
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
@@ -7042,7 +7052,7 @@
     "pets": 9,
     "toys": 3
    },
-   "questsDone": 1357
+   "questsDone": 1359
   },
   {
    "friend": "Ash",
