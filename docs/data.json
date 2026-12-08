@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796724894740,
+ "generatedAt": 1796732400218,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -1142,7 +1142,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796722467000,
+   "lastLogin": 1796730893000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1201,7 +1201,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 26 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -1283,7 +1283,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 27 / 50",
       "sell": 7063,
       "desc": ""
      }
@@ -1367,7 +1367,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 46 / 85",
+      "dur": "Durability 45 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -1471,7 +1471,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 15 / 30",
       "sell": 4273,
       "desc": ""
      }
@@ -1507,7 +1507,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 17 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -1545,7 +1545,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 39 / 65",
+      "dur": "Durability 35 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -1583,7 +1583,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 20 / 45",
+      "dur": "Durability 17 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -1733,7 +1733,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -1752,7 +1753,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 90",
+      "dur": "Durability 33 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1771,7 +1772,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -1800,7 +1802,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 90",
+      "dur": "Durability 34 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -1849,7 +1851,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1064,
+    "hk": 1065,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -1867,13 +1869,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 275,
+      "skill": 278,
       "max": 300,
       "recipes": 13
      },
      {
       "name": "Herbalism",
-      "skill": 163,
+      "skill": 165,
       "max": 225,
       "recipes": 4
      }
@@ -1881,7 +1883,7 @@
     "secondaries": [
      {
       "name": "Cooking",
-      "skill": 129,
+      "skill": 138,
       "max": 225,
       "recipes": 17
      },
@@ -1983,13 +1985,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.33,
+     "v": 17.37,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.96,
+     "v": 11,
      "p": 1
     },
     {
@@ -2225,12 +2227,18 @@
      42.19,
      0,
      1064
+    ],
+    [
+     1796732400218,
+     42.19,
+     0,
+     1065
     ]
    ],
    "weekly": {
     "levels": 2.58,
     "ilvl": 0,
-    "hk": 200,
+    "hk": 201,
     "rank": 1
    },
    "ding60At": null
