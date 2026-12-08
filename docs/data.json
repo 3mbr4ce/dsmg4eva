@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796687647357,
+ "generatedAt": 1796690019944,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -5882,7 +5882,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796683948000,
+   "lastLogin": 1796689866000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5951,7 +5951,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 76 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -6030,7 +6030,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 78 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6164,7 +6164,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
+      "dur": "Durability 132 / 135",
       "sell": 35068,
       "desc": ""
      }
@@ -6242,7 +6242,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -6382,7 +6382,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -6435,7 +6435,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 96 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -6478,7 +6478,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6643,33 +6643,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 280065,
-     "name": "Behemoth Bones",
-     "quality": "RARE",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+34 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)"
+       "Equip: Increases mount speed by 3%."
       ],
-      "req": "Requires Level 56",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20962,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -6697,7 +6691,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -6740,7 +6734,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 159059,
       "desc": ""
      }
@@ -6898,12 +6892,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 794
+     "v": 760
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 462
+     "v": 428
     },
     {
      "k": "spell_power",
@@ -6973,28 +6967,28 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 6216,
+      "v": 6241,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1920,
+      "v": 1945,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 1293,
+      "v": 1318,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6456,
+      "v": 6482,
       "max": 12000,
       "tier": 5
      },
@@ -7009,11 +7003,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 22,
+    "count": 23,
     "recent": [
+     "Explore Eastern Plaguelands",
      "Master Spelunker",
-     "Master of Alterac Valley",
-     "Rank 3"
+     "Master of Alterac Valley"
     ]
    },
    "collections": {
@@ -7021,7 +7015,7 @@
     "pets": 9,
     "toys": 3
    },
-   "questsDone": 1356
+   "questsDone": 1357
   },
   {
    "friend": "Ash",
