@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796776436462,
+ "generatedAt": 1796778911385,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8172,7 +8172,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796766500000,
+   "lastLogin": 1796778411000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8216,7 +8216,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 28 / 60",
       "sell": 16004,
       "desc": ""
      }
@@ -8293,7 +8293,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 34 / 60",
       "sell": 11282,
       "desc": ""
      }
@@ -8364,7 +8364,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 34 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -8450,11 +8450,11 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 20 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (2/8)",
+       "name": "Shadowcraft Armor (3/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -8462,7 +8462,7 @@
         },
         {
          "n": "Shadowcraft Boots",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Bracers",
@@ -8495,8 +8495,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: +30 Attack Power.",
-         "on": false
+         "s": "Set: +30 Attack Power.",
+         "on": true
         },
         {
          "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
@@ -8552,7 +8552,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 25 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8617,11 +8617,11 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 21 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (2/8)",
+       "name": "Shadowcraft Armor (3/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -8629,7 +8629,7 @@
         },
         {
          "n": "Shadowcraft Boots",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Bracers",
@@ -8662,8 +8662,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: +30 Attack Power.",
-         "on": false
+         "s": "Set: +30 Attack Power.",
+         "on": true
         },
         {
          "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
@@ -8719,7 +8719,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 40 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8746,41 +8746,101 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 20255,
-     "name": "Whisperwalk Boots",
+     "itemId": 16711,
+     "name": "Shadowcraft Boots",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132562.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Leather",
-      "armor": "104 Armor",
+      "armor": "115 Armor",
       "stats": [
        {
-        "s": "+17 Agility",
+        "s": "+21 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+3 Hit",
+        "neg": false,
+        "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increases your effective stealth level by 1."
-      ],
-      "req": "",
+      "spells": [],
+      "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
-      "sell": 11959,
-      "desc": ""
+      "dur": "Durability 42 / 50",
+      "sell": 17812,
+      "desc": "",
+      "set": {
+       "name": "Shadowcraft Armor (3/8)",
+       "items": [
+        {
+         "n": "Shadowcraft Belt",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Boots",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Bracers",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Tunic",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Pants",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Gloves",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Cap",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: +30 Attack Power.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -8922,7 +8982,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison VI (215 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -8947,7 +9009,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 25 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -8965,7 +9027,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison VI (237 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -8983,7 +9047,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 14 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -8996,41 +9060,36 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 274643,
-     "name": "Gutcutter Hatchet",
+     "itemId": 18680,
+     "name": "Ancient Bone Bow",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "THROWN",
+     "inventoryType": "RANGED",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135422.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Thrown",
-      "sub": "Thrown",
+      "inv": "Ranged",
+      "sub": "Bow",
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+11 Agility",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
-      "sell": 18370,
+      "dur": "Durability 71 / 75",
+      "sell": 39171,
       "desc": "",
       "weapon": {
-       "dmg": "40 - 76 Damage",
-       "speed": "Speed 2.00",
-       "dps": "(29 damage per second)"
+       "dmg": "61 - 114 Damage",
+       "speed": "Speed 2.80",
+       "dps": "(31.2 damage per second)"
       }
      }
     }
@@ -9106,7 +9165,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3718
+     "v": 3628
     },
     {
      "k": "power",
@@ -9121,12 +9180,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 269
+     "v": 284
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 165
+     "v": 159
     },
     {
      "k": "intellect",
@@ -9141,17 +9200,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1570
+     "v": 1571
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 587
+     "v": 620
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 712
+     "v": 760
     },
     {
      "k": "spell_power",
@@ -9161,13 +9220,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.78,
+     "v": 18.34,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.06,
+     "v": 8.5,
      "p": 1
     },
     {
@@ -9179,13 +9238,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.76,
+     "v": 19.84,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.2,
+     "v": 5.24,
      "p": 1
     },
     {
@@ -9270,7 +9329,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 983
+   "questsDone": 984
   },
   {
    "friend": "Panzer",
@@ -14091,7 +14150,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796754386000,
+   "lastLogin": 1796778423000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14140,7 +14199,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 65 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -14281,7 +14340,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 60 / 80",
+      "dur": "Durability 69 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14458,7 +14517,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14568,7 +14627,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 49 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14673,7 +14732,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14773,7 +14832,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 92 / 100",
+      "dur": "Durability 85 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -14816,7 +14875,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 55 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -14941,26 +15000,34 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 12846,
-     "name": "Argent Dawn Commission",
-     "quality": "COMMON",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+      ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
+      "sell": 9576,
+      "desc": ""
      }
     },
     {
@@ -14989,7 +15056,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 74 / 90",
+      "dur": "Durability 77 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15035,7 +15102,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 86 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -15179,24 +15246,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 191
+     "v": 199
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.14,
+     "v": 12.64,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.14,
+     "v": 5.68,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.7,
+     "v": 14.2,
      "p": 1
     },
     {
@@ -15238,14 +15305,14 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 6850,
+      "v": 7050,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 5946,
+      "v": 5996,
       "max": 21000,
       "tier": 6
      },
@@ -15257,23 +15324,23 @@
       "tier": 6
      },
      {
-      "name": "Gnomeregan Exiles",
+      "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 9540,
+      "v": 10416,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Argent Dawn",
+      "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9101,
+      "v": 9590,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 6048,
+      "v": 6098,
       "max": 12000,
       "tier": 5
      }
@@ -15289,11 +15356,11 @@
     ]
    },
    "collections": {
-    "mounts": 3,
+    "mounts": 4,
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1341
+   "questsDone": 1344
   },
   {
    "friend": "Zewazi",
@@ -19367,7 +19434,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796757900000,
+   "lastLogin": 1796778802000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20339,7 +20406,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8806,
+    "hk": 8810,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -20363,7 +20430,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 45
+      "recipes": 46
      },
      {
       "name": "Herbalism",
@@ -20387,9 +20454,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 225,
-      "max": 225,
-      "recipes": 14
+      "skill": 300,
+      "max": 300,
+      "recipes": 17
      }
     ]
    },
@@ -20444,12 +20511,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 474
+     "v": 446
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 96
+     "v": 68
     },
     {
      "k": "spell_power",
@@ -20568,7 +20635,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1355
+   "questsDone": 1356
   }
  ]
 }
