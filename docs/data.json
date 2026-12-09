@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796856023724,
+ "generatedAt": 1796858065245,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1136,10 +1136,10 @@
    "surname": "Madbadchilly",
    "fullName": "Billy Madbadchilly",
    "level": 20,
-   "experience": 9394,
+   "experience": 15862,
    "xpToLevel": 23200,
-   "xpPct": 40.49,
-   "levelProgress": 20.4,
+   "xpPct": 68.37,
+   "levelProgress": 20.68,
    "className": "Mage",
    "classId": 8,
    "race": "Undead",
@@ -1148,7 +1148,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796845457000,
+   "lastLogin": 1796857549000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1182,7 +1182,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 26 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 425,
       "desc": ""
      }
@@ -1226,7 +1226,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +2"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135012.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1244,7 +1246,7 @@
       "spells": [],
       "req": "Requires Level 20",
       "reqClass": "",
-      "dur": "Durability 42 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 1036,
       "desc": ""
      }
@@ -1282,7 +1284,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +2"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1300,7 +1304,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 12 / 20",
+      "dur": "Durability 20 / 20",
       "sell": 295,
       "desc": ""
      }
@@ -1331,7 +1335,7 @@
       "spells": [],
       "req": "Requires Level 18",
       "reqClass": "",
-      "dur": "Durability 14 / 20",
+      "dur": "Durability 20 / 20",
       "sell": 445,
       "desc": ""
      }
@@ -1372,7 +1376,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 13 / 20",
+      "dur": "Durability 20 / 20",
       "sell": 312,
       "desc": ""
      }
@@ -1413,7 +1417,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 32 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 676,
       "desc": ""
      }
@@ -1449,7 +1453,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 699,
       "desc": ""
      }
@@ -1552,7 +1556,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 2473,
       "desc": "",
       "weapon": {
@@ -1624,7 +1628,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 28 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 1081,
       "desc": "",
       "weapon": {
@@ -1655,15 +1659,15 @@
     "primaries": [
      {
       "name": "Skinning",
-      "skill": 22,
+      "skill": 23,
       "max": 75,
       "recipes": 1
      },
      {
-      "name": "Alchemy",
-      "skill": 55,
+      "name": "Enchanting",
+      "skill": 25,
       "max": 75,
-      "recipes": 7
+      "recipes": 6
      }
     ],
     "secondaries": [
@@ -1692,7 +1696,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 682
+     "v": 742
     },
     {
      "k": "power",
@@ -1712,7 +1716,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 47
+     "v": 51
     },
     {
      "k": "intellect",
@@ -1747,13 +1751,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.81,
+     "v": 3.85,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.77,
+     "v": 4.81,
      "p": 1
     },
     {
@@ -1855,7 +1859,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 132,
+   "questsDone": 133,
    "history": [
     [
      1796833497004,
@@ -1868,10 +1872,16 @@
      20.4,
      0,
      0
+    ],
+    [
+     1796858065245,
+     20.68,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 0.37,
+    "levels": 0.65,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -3921,11 +3931,11 @@
    "name": "Dala",
    "surname": "Huun",
    "fullName": "Dala Huun",
-   "level": 58,
-   "experience": 88287,
-   "xpToLevel": 202300,
-   "xpPct": 43.64,
-   "levelProgress": 58.44,
+   "level": 59,
+   "experience": 85849,
+   "xpToLevel": 209800,
+   "xpPct": 40.92,
+   "levelProgress": 59.41,
    "className": "Shaman",
    "classId": 7,
    "race": "Orc",
@@ -3934,7 +3944,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796748949000,
+   "lastLogin": 1796857441000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -3973,7 +3983,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 70",
+      "dur": "Durability 46 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -4022,46 +4032,41 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9411,
-     "name": "Rockshard Pauldrons",
+     "itemId": 275737,
+     "name": "Hermit's Pauldron",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "209 Armor",
+      "armor": "270 Armor",
       "stats": [
        {
-        "s": "+13 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+3 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+12 Spell Power",
+        "s": "+13 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+6 Spirit",
+        "s": "+26 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+13 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 70",
-      "sell": 9491,
+      "dur": "Durability 43 / 70",
+      "sell": 23588,
       "desc": ""
      }
     },
@@ -4137,7 +4142,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 100",
+      "dur": "Durability 61 / 100",
       "sell": 16857,
       "desc": ""
      }
@@ -4200,7 +4205,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 18 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 3268,
       "desc": ""
      }
@@ -4251,7 +4256,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 18 / 40",
+      "dur": "Durability 28 / 40",
       "sell": 9541,
       "desc": ""
      }
@@ -4297,7 +4302,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 18 / 40",
+      "dur": "Durability 28 / 40",
       "sell": 7697,
       "desc": ""
      }
@@ -4333,7 +4338,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 90",
+      "dur": "Durability 59 / 90",
       "sell": 10802,
       "desc": "",
       "set": {
@@ -4430,7 +4435,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 27 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 16153,
       "desc": ""
      }
@@ -4587,7 +4592,6 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Weighted +8",
       "Windfury 3"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
@@ -4603,7 +4607,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 47 / 100",
+      "dur": "Durability 69 / 100",
       "sell": 35053,
       "desc": "",
       "weapon": {
@@ -4651,7 +4655,7 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 12
+      "points": 13
      },
      {
       "name": "Enhancement",
@@ -4662,7 +4666,7 @@
       "points": 5
      }
     ],
-    "split": "12/32/5",
+    "split": "13/32/5",
     "main": "Enhancement"
    },
    "professions": {
@@ -4671,7 +4675,7 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 112
+      "recipes": 113
      },
      {
       "name": "Skinning",
@@ -4712,62 +4716,62 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3514
+     "v": 3584
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3422
+     "v": 3261
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 160
+     "v": 158
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 87
+     "v": 88
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 173
+     "v": 175
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 149
+     "v": 136
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 152
+     "v": 161
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1896
+     "v": 1959
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 629
+     "v": 612
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 64
+     "v": 62
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 86
+     "v": 54
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.59,
+     "v": 12.57,
      "p": 1
     },
     {
@@ -4779,25 +4783,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.41,
+     "v": 11.15,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.01,
+     "v": 11.95,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 4.64,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.68,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -4820,44 +4824,44 @@
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 2006,
+      "v": 2265,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 7301,
+      "v": 7560,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 5898,
+      "v": 6157,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2127,
+      "v": 2712,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 130,
+      "v": 392,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ratchet",
-      "standing": "Friendly",
-      "v": 5930,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 192,
+      "max": 12000,
+      "tier": 5
      }
     ]
    },
@@ -4873,9 +4877,9 @@
    "collections": {
     "mounts": 2,
     "pets": 4,
-    "toys": 3
+    "toys": 2
    },
-   "questsDone": 945,
+   "questsDone": 987,
    "history": [
     [
      1795570780222,
@@ -5092,10 +5096,16 @@
      58.44,
      0,
      4
+    ],
+    [
+     1796858065245,
+     59.41,
+     0,
+     4
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.97,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
