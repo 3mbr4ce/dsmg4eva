@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796851597927,
+ "generatedAt": 1796853266600,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -12269,7 +12269,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796791775000,
+   "lastLogin": 1796852453000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12413,7 +12413,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Armor +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132656.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -12459,7 +12461,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "ROBE",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +2"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132648.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12525,7 +12529,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +3"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12998,13 +13004,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 263412,
-     "name": "Totem of Charged Flames",
-     "quality": "UNCOMMON",
+     "itemId": 249398,
+     "name": "Polished Driftwood Icon",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RELIC",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134919.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/310733.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -13013,12 +13019,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Reduces the mana cost of Flame Shock and Lightning Bolt by 5 Mana."
+       "Equip: Allows 8% of your Mana regeneration to continue while casting."
       ],
-      "req": "",
+      "req": "Requires Level 20",
       "reqClass": "Classes: Shaman",
       "dur": "",
-      "sell": 69,
+      "sell": 499,
       "desc": ""
      }
     }
@@ -13050,10 +13056,10 @@
    "professions": {
     "primaries": [
      {
-      "name": "Enchanting",
-      "skill": 37,
+      "name": "Alchemy",
+      "skill": 1,
       "max": 75,
-      "recipes": 6
+      "recipes": 3
      },
      {
       "name": "Herbalism",
@@ -13088,7 +13094,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3175
+     "v": 3250
     },
     {
      "k": "power",
@@ -13108,7 +13114,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 145
+     "v": 150
     },
     {
      "k": "intellect",
@@ -13123,7 +13129,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1305
+     "v": 1315
     },
     {
      "k": "attack_power",
@@ -13191,7 +13197,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
       "name": "Ironforge",
@@ -13251,7 +13257,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 870
+   "questsDone": 872
   },
   {
    "friend": "Gareth",
