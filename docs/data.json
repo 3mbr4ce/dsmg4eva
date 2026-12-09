@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796842441181,
+ "generatedAt": 1796845224770,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -9648,52 +9648,52 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796830820000,
+   "lastLogin": 1796844470000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 13404,
-     "name": "Mask of the Unforgiven",
+     "itemId": 12587,
+     "name": "Eye of Rend",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133148.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "132 Armor",
+      "armor": "143 Armor",
       "stats": [
        {
-        "s": "+13 Stamina",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Defense",
+        "s": "+17 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+20 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+14 Critical Strike",
+        "s": "+21 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 52",
+      "req": "Requires Level 58",
       "reqClass": "",
       "dur": "Durability 60 / 60",
-      "sell": 16004,
+      "sell": 21651,
       "desc": ""
      }
     },
@@ -9769,15 +9769,15 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (4/8)",
+       "name": "Shadowcraft Armor (3/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Shadowcraft Boots",
@@ -9818,8 +9818,8 @@
          "on": true
         },
         {
-         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -9874,7 +9874,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Attack Power +10 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -9892,7 +9894,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 78 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9978,15 +9980,15 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (4/8)",
+       "name": "Shadowcraft Armor (3/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Shadowcraft Boots",
@@ -10027,8 +10029,8 @@
          "on": true
         },
         {
-         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -10080,7 +10082,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -10107,106 +10109,42 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 16713,
-     "name": "Shadowcraft Belt",
-     "quality": "RARE",
+     "itemId": 272395,
+     "name": "Assassin's Waistguard",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132515.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "93 Armor",
+      "armor": "104 Armor",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+21 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+11 Spirit",
+        "s": "+20 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "Durability 35 / 35",
-      "sell": 11369,
-      "desc": "",
-      "set": {
-       "name": "Shadowcraft Armor (4/8)",
-       "items": [
-        {
-         "n": "Shadowcraft Belt",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Boots",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Bracers",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Tunic",
-         "eq": false
-        },
-        {
-         "n": "Shadowcraft Spaulders",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Pants",
-         "eq": false
-        },
-        {
-         "n": "Shadowcraft Gloves",
-         "eq": false
-        },
-        {
-         "n": "Shadowcraft Cap",
-         "eq": false
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: +30 Attack Power.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Rogue",
+      "dur": "Durability 40 / 40",
+      "sell": 50000,
+      "desc": ""
      }
     },
     {
@@ -10247,7 +10185,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 71 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -10307,15 +10245,15 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (4/8)",
+       "name": "Shadowcraft Armor (3/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Shadowcraft Boots",
@@ -10356,8 +10294,8 @@
          "on": true
         },
         {
-         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -10535,7 +10473,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -10571,7 +10509,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 54 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10607,7 +10545,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 71 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -10689,7 +10627,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3463
+     "v": 3538
     },
     {
      "k": "power",
@@ -10699,17 +10637,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 84
+     "v": 90
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 261
+     "v": 268
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 148
+     "v": 153
     },
     {
      "k": "intellect",
@@ -10719,22 +10657,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 61
+     "v": 50
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1553
+     "v": 1629
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 681
+     "v": 704
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 798
+     "v": 822
     },
     {
      "k": "spell_power",
@@ -10744,31 +10682,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.54,
+     "v": 19.29,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.5,
+     "v": 10,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.5,
+     "v": 10,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.01,
+     "v": 18.25,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5,
+     "v": 4.76,
      "p": 1
     },
     {
@@ -10798,42 +10736,42 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 673,
+      "v": 842,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9913,
+      "v": 10121,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6478,
+      "v": 6569,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3445,
+      "v": 3614,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5607,
+      "v": 5659,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 5175,
+      "v": 5227,
       "max": 6000,
       "tier": 4
      }
@@ -10841,11 +10779,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 12,
+    "count": 13,
     "recent": [
+     "Master Spelunker",
      "Novice Spelunker",
-     "Experienced Spelunker",
-     "Master Rogue"
+     "Experienced Spelunker"
     ]
    },
    "collections": {
@@ -10853,7 +10791,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 984
+   "questsDone": 989
   },
   {
    "friend": "Panzer",
