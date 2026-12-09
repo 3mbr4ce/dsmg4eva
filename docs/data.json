@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796787362472,
+ "generatedAt": 1796790861715,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8172,7 +8172,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796779909000,
+   "lastLogin": 1796790629000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8216,7 +8216,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 28 / 60",
+      "dur": "Durability 23 / 60",
       "sell": 16004,
       "desc": ""
      }
@@ -8260,22 +8260,22 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 17749,
-     "name": "Phytoskin Spaulders",
+     "itemId": 16708,
+     "name": "Shadowcraft Spaulders",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "111 Armor",
+      "armor": "127 Armor",
       "stats": [
        {
-        "s": "+15 Agility",
+        "s": "+22 Agility",
         "neg": false,
         "eq": false
        },
@@ -8285,17 +8285,76 @@
         "eq": false
        },
        {
-        "s": "+10 Nature Resistance",
+        "s": "+2 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 46",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 34 / 60",
-      "sell": 11282,
-      "desc": ""
+      "dur": "Durability 59 / 60",
+      "sell": 18703,
+      "desc": "",
+      "set": {
+       "name": "Shadowcraft Armor (4/8)",
+       "items": [
+        {
+         "n": "Shadowcraft Belt",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Boots",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Bracers",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Tunic",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Spaulders",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Pants",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Gloves",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Cap",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: +30 Attack Power.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -8357,7 +8416,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 76 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -8443,11 +8502,11 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 20 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Shadowcraft Armor (4/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -8467,7 +8526,7 @@
         },
         {
          "n": "Shadowcraft Spaulders",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Pants",
@@ -8492,8 +8551,8 @@
          "on": true
         },
         {
-         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -8545,7 +8604,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8610,11 +8669,11 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
+      "dur": "Durability 17 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Shadowcraft Armor (4/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -8634,7 +8693,7 @@
         },
         {
          "n": "Shadowcraft Spaulders",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Pants",
@@ -8659,8 +8718,8 @@
          "on": true
         },
         {
-         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -8712,7 +8771,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 40 / 75",
+      "dur": "Durability 33 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8772,11 +8831,11 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Shadowcraft Armor (4/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -8796,7 +8855,7 @@
         },
         {
          "n": "Shadowcraft Spaulders",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Shadowcraft Pants",
@@ -8821,8 +8880,8 @@
          "on": true
         },
         {
-         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
@@ -8975,7 +9034,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Crippling Poison II"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9000,7 +9061,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 24 / 65",
+      "dur": "Durability 15 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9036,7 +9097,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 14 / 65",
+      "dur": "Durability 3 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9169,7 +9230,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 269
+     "v": 276
     },
     {
      "k": "stamina",
@@ -9189,17 +9250,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1553
+     "v": 1583
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 663
+     "v": 670
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 788
+     "v": 802
     },
     {
      "k": "spell_power",
@@ -9209,7 +9270,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.82,
+     "v": 18.06,
      "p": 1
     },
     {
@@ -9227,13 +9288,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.8,
+     "v": 19.32,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.24,
+     "v": 5.28,
      "p": 1
     },
     {
@@ -9318,7 +9379,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 984
+   "questsDone": 981
   },
   {
    "friend": "Panzer",
