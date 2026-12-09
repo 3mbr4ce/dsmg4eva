@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796780524973,
+ "generatedAt": 1796787362472,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -11743,7 +11743,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796691213000,
+   "lastLogin": 1796786486000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11782,7 +11782,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -11795,7 +11795,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Strength +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133280.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11884,7 +11886,7 @@
          "eq": false
         },
         {
-         "n": "Gauntlets of Heroism",
+         "n": "Handguards of Heroism",
          "eq": true
         },
         {
@@ -11941,7 +11943,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 Agility"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11977,113 +11981,49 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 16726,
-     "name": "Lightforge Breastplate",
+     "itemId": 13394,
+     "name": "Skul's Cold Embrace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: +10 Stamina"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Plate",
-      "armor": "657 Armor",
+      "armor": "627 Armor",
       "stats": [
        {
-        "s": "+16 Intellect",
+        "s": "+19 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Strength",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+21 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Critical Strike",
+        "s": "+6 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+8 Spirit",
+        "s": "+10 Frost Resistance",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 135 / 135",
-      "sell": 40307,
-      "desc": "",
-      "set": {
-       "name": "Lightforge Armor (1/8)",
-       "items": [
-        {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Bracers",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Breastplate",
-         "eq": true
-        },
-        {
-         "n": "Lightforge Gauntlets",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Legplates",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Spaulders",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Helm",
-         "eq": false
-        }
-       ],
-       "effects": [
-        {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
-        },
-        {
-         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 134 / 135",
+      "sell": 34819,
+      "desc": ""
      }
     },
     {
@@ -12144,7 +12084,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +9"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12172,7 +12114,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -12180,12 +12122,14 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 226861,
-     "name": "Gauntlets of Heroism",
+     "itemId": 226870,
+     "name": "Handguards of Heroism",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Strength +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12195,17 +12139,22 @@
       "armor": "393 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+11 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Stamina",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+5 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Dodge",
         "neg": false,
         "eq": true
        }
@@ -12213,8 +12162,8 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
-      "sell": 18303,
+      "dur": "Durability 54 / 55",
+      "sell": 17581,
       "desc": "",
       "set": {
        "name": "Battlegear of Heroism (4/8)",
@@ -12228,7 +12177,7 @@
          "eq": false
         },
         {
-         "n": "Gauntlets of Heroism",
+         "n": "Handguards of Heroism",
          "eq": true
         },
         {
@@ -12280,38 +12229,41 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 276742,
-     "name": "Girdle of Extracted Answers",
-     "quality": "RARE",
+     "itemId": 272403,
+     "name": "Valiant's Waistguard",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "313 Armor",
+      "armor": "385 Armor",
       "stats": [
        {
-        "s": "+12 Strength",
+        "s": "+24 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Stamina",
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        }
       ],
-      "spells": [
-       "Equip: Deals 22 to 33 Physical damage every time you block."
-      ],
-      "req": "Requires Level 48",
-      "reqClass": "",
-      "dur": "Durability 45 / 45",
-      "sell": 11334,
+      "spells": [],
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 55 / 55",
+      "sell": 50000,
       "desc": ""
      }
     },
@@ -12323,7 +12275,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +5 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12376,7 +12330,7 @@
          "eq": false
         },
         {
-         "n": "Gauntlets of Heroism",
+         "n": "Handguards of Heroism",
          "eq": true
         },
         {
@@ -12433,7 +12387,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Speed Increase"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12481,7 +12437,7 @@
          "eq": false
         },
         {
-         "n": "Gauntlets of Heroism",
+         "n": "Handguards of Heroism",
          "eq": true
         },
         {
@@ -12681,41 +12637,48 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 22317,
-     "name": "Lefty's Brass Knuckle",
+     "itemId": 280022,
+     "name": "Scaleguard Scimitar",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
+     "enchants": [
+      "Enchanted: Crusader"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Fist Weapon",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+12 Agility",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Strength",
+        "s": "+14 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+12 Block Value",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
-      "sell": 52093,
+      "dur": "Durability 88 / 90",
+      "sell": 57156,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 78 Damage",
-       "speed": "Speed 1.50",
-       "dps": "(40.0 damage per second)"
+       "dmg": "63 - 119 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(41.4 damage per second)"
       }
      }
     },
@@ -12872,7 +12835,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6149
+     "v": 6569
     },
     {
      "k": "power",
@@ -12882,42 +12845,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 246
+     "v": 254
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 112
+     "v": 129
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 316
+     "v": 344
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 46
+     "v": 30
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 69
+     "v": 60
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6165
+     "v": 6241
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 748
+     "v": 778
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 360
+     "v": 408
     },
     {
      "k": "spell_power",
@@ -12927,37 +12890,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.02,
+     "v": 13.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.1,
+     "v": 8.45,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 2.5,
+     "v": 1,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.2,
+     "v": 8.42,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.6,
+     "v": 10.04,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 11.8,
+     "v": 12.24,
      "p": 1
     },
     {
@@ -13023,11 +12986,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 27,
+    "count": 28,
     "recent": [
+     "Journeyman Enchanter",
      "Artisan Engineer",
-     "Novice Druid",
-     "Explore Darkshore"
+     "Novice Druid"
     ]
    },
    "collections": {
@@ -19423,7 +19386,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796778802000,
+   "lastLogin": 1796787213000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19599,7 +19562,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -19892,7 +19855,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20395,7 +20358,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8810,
+    "hk": 8812,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -20622,7 +20585,7 @@
    "collections": {
     "mounts": 4,
     "pets": 7,
-    "toys": 3
+    "toys": 2
    },
    "questsDone": 1356
   }
