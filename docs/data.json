@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796849659460,
+ "generatedAt": 1796850955865,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -10869,7 +10869,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796760601000,
+   "lastLogin": 1796849841000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10923,7 +10923,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 29417,
       "desc": "",
       "set": {
@@ -11071,7 +11071,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 27948,
       "desc": "",
       "set": {
@@ -11226,7 +11226,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 138 / 140",
+      "dur": "Durability 140 / 140",
       "sell": 39487,
       "desc": "",
       "set": {
@@ -11445,7 +11445,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14925,
       "desc": "",
       "set": {
@@ -11555,7 +11555,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Shaman",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18479,
       "desc": "",
       "set": {
@@ -11657,7 +11657,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 99 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 42548,
       "desc": ""
      }
@@ -11968,7 +11968,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 117 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -12016,18 +12016,18 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 16
+      "points": 17
      },
      {
       "name": "Enhancement",
-      "points": 31
+      "points": 26
      },
      {
       "name": "Restoration",
-      "points": 4
+      "points": 8
      }
     ],
-    "split": "16/31/4",
+    "split": "17/26/8",
     "main": "Enhancement"
    },
    "professions": {
@@ -12156,7 +12156,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 0,
+     "v": 5,
      "p": 1
     },
     {
@@ -13270,7 +13270,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796809202000,
+   "lastLogin": 1796850158000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13309,7 +13309,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 56 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -13398,7 +13398,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 57 / 80",
       "sell": 50000,
       "desc": "",
       "set": {
@@ -13548,7 +13548,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 134 / 135",
+      "dur": "Durability 91 / 135",
       "sell": 34819,
       "desc": ""
      }
@@ -13641,7 +13641,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -13689,7 +13689,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 42 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -13789,7 +13789,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 38 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13842,7 +13842,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 70 / 100",
       "sell": 45802,
       "desc": "",
       "set": {
@@ -13949,7 +13949,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 54 / 75",
       "sell": 34496,
       "desc": "",
       "set": {
@@ -14164,48 +14164,35 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 280022,
-     "name": "Scaleguard Scimitar",
+     "itemId": 13952,
+     "name": "Iceblade Hacker",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "WEAPONMAINHAND",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132394.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
+      "inv": "Main Hand",
+      "sub": "Axe",
       "armor": "",
-      "stats": [
-       {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+12 Block Value",
-        "neg": false,
-        "eq": true
-       }
+      "stats": [],
+      "spells": [
+       "Equip: Melee attacks with this weapon deal 41 Frost damage.",
+       "Chance on hit: Deal an additional 74 to 137 Frost damage and slow movement speed by 50% for 5 sec."
       ],
-      "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
-      "sell": 57156,
+      "dur": "Durability 61 / 90",
+      "sell": 54840,
       "desc": "",
       "weapon": {
-       "dmg": "63 - 119 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(41.4 damage per second)"
+       "dmg": "16 - 66 Damage",
+       "speed": "Speed 2.00",
+       "dps": "(20.4 damage per second)"
       }
      }
     },
@@ -14244,7 +14231,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 69 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -14280,7 +14267,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 181 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -14293,7 +14280,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 695,
+    "hk": 697,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -14362,7 +14349,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6569
+     "v": 6449
     },
     {
      "k": "power",
@@ -14382,7 +14369,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 344
+     "v": 336
     },
     {
      "k": "intellect",
@@ -14402,12 +14389,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 778
+     "v": 764
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 408
+     "v": 394
     },
     {
      "k": "spell_power",
