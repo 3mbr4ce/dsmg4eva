@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796853266600,
+ "generatedAt": 1796854536230,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -42,11 +42,11 @@
    "name": "Sir",
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
-   "level": 42,
-   "experience": 24172,
-   "xpToLevel": 101000,
-   "xpPct": 23.93,
-   "levelProgress": 42.24,
+   "level": 43,
+   "experience": 2148,
+   "xpToLevel": 106300,
+   "xpPct": 2.02,
+   "levelProgress": 43.02,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796766953000,
+   "lastLogin": 1796853787000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -361,7 +361,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -404,7 +404,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -440,7 +440,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2636,
       "desc": ""
      }
@@ -483,7 +483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -526,7 +526,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -681,7 +681,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -775,7 +775,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 234 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -788,7 +788,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1788,
+    "hk": 1800,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -796,10 +796,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 33
+      "points": 34
      }
     ],
-    "split": "33",
+    "split": "34",
     "main": "Combat"
    },
    "professions": {
@@ -822,7 +822,7 @@
       "name": "Cooking",
       "skill": 225,
       "max": 300,
-      "recipes": 27
+      "recipes": 28
      },
      {
       "name": "Fishing",
@@ -849,7 +849,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3175
+     "v": 3225
     },
     {
      "k": "power",
@@ -859,42 +859,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 76
+     "v": 77
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 156
+     "v": 158
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 179
+     "v": 180
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 27
+     "v": 16
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 62
+     "v": 52
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1091
+     "v": 1095
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 359
+     "v": 364
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 397
+     "v": 402
     },
     {
      "k": "spell_power",
@@ -904,13 +904,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.05,
+     "v": 7.87,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.33,
+     "v": 7.03,
      "p": 1
     },
     {
@@ -922,13 +922,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.03,
+     "v": 15.73,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.6,
+     "v": 10.52,
      "p": 1
     },
     {
@@ -958,28 +958,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 8296,
+      "v": 8317,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 2108,
+      "v": 2193,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 132,
+      "v": 153,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 5471,
+      "v": 5492,
       "max": 6000,
       "tier": 4
      },
@@ -993,7 +993,7 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 186,
+      "v": 441,
       "max": 6000,
       "tier": 4
      }
@@ -1013,7 +1013,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 466,
+   "questsDone": 485,
    "history": [
     [
      1795570780222,
@@ -1110,12 +1110,18 @@
      42.24,
      0,
      1788
+    ],
+    [
+     1796854536229,
+     43.02,
+     0,
+     1800
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.78,
     "ilvl": 0,
-    "hk": 0,
+    "hk": 12,
     "rank": 0
    },
    "ding60At": null
