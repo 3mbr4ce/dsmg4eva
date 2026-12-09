@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796840319854,
+ "generatedAt": 1796841033625,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -8517,7 +8517,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796770831000,
+   "lastLogin": 1796841023000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8666,7 +8666,7 @@
        }
       ],
       "spells": [
-       "Equip: When struck in combat, inflicts 0 Physical damage to the attacker."
+       "Equip: When struck in combat, inflicts 3 Physical damage to the attacker."
       ],
       "req": "",
       "reqClass": "",
@@ -9098,7 +9098,7 @@
          "on": false
         },
         {
-         "s": "(3) Set: Grants your melee attacks a chance to wound the target, causing them to Bleed for 17 damage over 10 sec.",
+         "s": "(3) Set: Grants your melee attacks a chance to wound the target, causing them to Bleed for 70 damage over 10 sec.",
          "on": false
         },
         {
@@ -9455,7 +9455,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3134
+     "v": 4364
     },
     {
      "k": "power",
@@ -9465,42 +9465,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 174
+     "v": 262
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 71
+     "v": 135
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 115
+     "v": 197
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 20
+     "v": 43
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 23
+     "v": 57
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 589
+     "v": 2483
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 680
+     "v": 856
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 354
+     "v": 482
     },
     {
      "k": "spell_power",
@@ -9510,13 +9510,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.11,
+     "v": 20.31,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9,
+     "v": 9.75,
      "p": 1
     },
     {
@@ -9528,7 +9528,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.87,
+     "v": 8.07,
      "p": 1
     },
     {
@@ -9558,7 +9558,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 19,
     "top": [
      {
       "name": "Darnassus",
