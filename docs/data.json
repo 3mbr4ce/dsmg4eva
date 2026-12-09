@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796823700896,
+ "generatedAt": 1796830913247,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -8182,7 +8182,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796790629000,
+   "lastLogin": 1796830820000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8226,7 +8226,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 23 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 16004,
       "desc": ""
      }
@@ -8234,13 +8234,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 18381,
-     "name": "Evil Eye Pendant",
+     "itemId": 15411,
+     "name": "Mark of Fordring",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133884.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8249,21 +8249,21 @@
       "armor": "",
       "stats": [
        {
-        "s": "+15 Agility",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+7 Defense",
+        "s": "+26 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 21936,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -8303,7 +8303,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
@@ -8426,7 +8426,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 76 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -8512,7 +8512,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 19 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -8614,7 +8614,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8679,7 +8679,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 17 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -8781,7 +8781,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 33 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8841,7 +8841,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 39 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9044,9 +9044,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Crippling Poison II"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9071,7 +9069,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 15 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9107,7 +9105,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 3 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9143,7 +9141,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -9240,7 +9238,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 276
+     "v": 261
     },
     {
      "k": "stamina",
@@ -9260,17 +9258,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1583
+     "v": 1553
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 670
+     "v": 681
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 802
+     "v": 798
     },
     {
      "k": "spell_power",
@@ -9280,31 +9278,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.06,
+     "v": 18.54,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.5,
+     "v": 9.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 8.5,
+     "v": 9.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.32,
+     "v": 18.01,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 5,
      "p": 1
     },
     {
@@ -9389,7 +9387,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 981
+   "questsDone": 984
   },
   {
    "friend": "Panzer",
