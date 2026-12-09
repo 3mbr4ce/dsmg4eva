@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796778911385,
+ "generatedAt": 1796780524973,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-02T07",
@@ -8172,7 +8172,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796778411000,
+   "lastLogin": 1796779909000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8334,38 +8334,31 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 8175,
-     "name": "Nightscape Tunic",
+     "itemId": 10264,
+     "name": "Adventurer's Tunic of Power",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "113 Armor",
+      "armor": "165 Armor",
       "stats": [
        {
-        "s": "+15 Agility",
+        "s": "+58 Attack Power",
         "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Stamina",
-        "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 36",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 34 / 85",
-      "sell": 3881,
+      "dur": "Durability 85 / 85",
+      "sell": 26729,
       "desc": ""
      }
     },
@@ -8552,7 +8545,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 25 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8982,9 +8975,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison VI (215 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9009,7 +9000,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 25 / 65",
+      "dur": "Durability 24 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9027,9 +9018,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison VI (237 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9165,7 +9154,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3628
+     "v": 3463
     },
     {
      "k": "power",
@@ -9180,12 +9169,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 284
+     "v": 269
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 159
+     "v": 148
     },
     {
      "k": "intellect",
@@ -9200,17 +9189,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1571
+     "v": 1553
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 620
+     "v": 663
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 760
+     "v": 788
     },
     {
      "k": "spell_power",
@@ -9220,7 +9209,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.34,
+     "v": 17.82,
      "p": 1
     },
     {
@@ -9238,7 +9227,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.84,
+     "v": 18.8,
      "p": 1
     },
     {
@@ -14150,7 +14139,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796778423000,
+   "lastLogin": 1796780223000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14340,7 +14329,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 69 / 80",
+      "dur": "Durability 67 / 80",
       "sell": 12364,
       "desc": ""
      }
@@ -14419,7 +14408,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 99 / 115",
+      "dur": "Durability 98 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14732,7 +14721,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 39 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14832,7 +14821,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 85 / 100",
+      "dur": "Durability 84 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -15246,7 +15235,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 199
+     "v": 215
     },
     {
      "k": "melee_crit",
@@ -15360,7 +15349,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1344
+   "questsDone": 1345
   },
   {
    "friend": "Zewazi",
