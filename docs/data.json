@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796854536230,
+ "generatedAt": 1796855139439,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -13287,7 +13287,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796850158000,
+   "lastLogin": 1796854594000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13326,7 +13326,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 56 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -13415,7 +13415,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 57 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 50000,
       "desc": "",
       "set": {
@@ -13525,29 +13525,34 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 13394,
-     "name": "Skul's Cold Embrace",
-     "quality": "RARE",
+     "itemId": 12895,
+     "name": "Breastplate of the Chromatic Flight",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
       "Enchanted: +10 Stamina"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132637.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132744.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Plate",
-      "armor": "627 Armor",
+      "armor": "706 Armor",
       "stats": [
        {
-        "s": "+19 Strength",
+        "s": "+15 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
+        "s": "+20 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+27 Stamina",
         "neg": false,
         "eq": false
        },
@@ -13557,16 +13562,16 @@
         "eq": true
        },
        {
-        "s": "+10 Frost Resistance",
+        "s": "+10 Fire Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 91 / 135",
-      "sell": 34819,
+      "dur": "Durability 165 / 165",
+      "sell": 51184,
       "desc": ""
      }
     },
@@ -13658,7 +13663,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -13706,7 +13711,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 42 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -13806,7 +13811,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 38 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13859,7 +13864,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 70 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 45802,
       "desc": "",
       "set": {
@@ -13966,7 +13971,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 34496,
       "desc": "",
       "set": {
@@ -14203,7 +14208,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 61 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -14248,7 +14253,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 69 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -14284,7 +14289,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 181 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -14305,7 +14310,7 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 4
+      "points": 2
      },
      {
       "name": "Fury",
@@ -14313,10 +14318,10 @@
      },
      {
       "name": "Protection",
-      "points": 31
+      "points": 33
      }
     ],
-    "split": "4/16/31",
+    "split": "2/16/33",
     "main": "Protection"
    },
    "professions": {
@@ -14366,7 +14371,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6449
+     "v": 6554
     },
     {
      "k": "power",
@@ -14376,17 +14381,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 254
+     "v": 255
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 129
+     "v": 144
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 336
+     "v": 343
     },
     {
      "k": "intellect",
@@ -14401,17 +14406,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6241
+     "v": 6350
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 764
+     "v": 766
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 394
+     "v": 424
     },
     {
      "k": "spell_power",
@@ -14421,13 +14426,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 13.45,
+     "v": 14.2,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.45,
+     "v": 9.2,
      "p": 1
     },
     {
@@ -14439,13 +14444,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.42,
+     "v": 9.17,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.04,
+     "v": 8.04,
      "p": 1
     },
     {
@@ -14529,7 +14534,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1242
+   "questsDone": 1246
   },
   {
    "friend": "Gareth",
