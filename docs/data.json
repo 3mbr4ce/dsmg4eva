@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796841033625,
+ "generatedAt": 1796842441181,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1878,10 +1878,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 42,
-   "experience": 19271,
+   "experience": 23171,
    "xpToLevel": 101000,
-   "xpPct": 19.08,
-   "levelProgress": 42.19,
+   "xpPct": 22.94,
+   "levelProgress": 42.23,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1890,7 +1890,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796823392000,
+   "lastLogin": 1796842412000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1949,7 +1949,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -2031,7 +2031,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 7063,
       "desc": ""
      }
@@ -2115,7 +2115,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 70 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2176,7 +2176,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 4390,
       "desc": ""
      }
@@ -2219,7 +2219,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 4273,
       "desc": ""
      }
@@ -2255,7 +2255,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -2293,7 +2293,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 59 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -2331,7 +2331,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -2500,7 +2500,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 86 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2548,7 +2548,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 81 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2597,7 +2597,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1075,
+    "hk": 1091,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2615,7 +2615,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 279,
+      "skill": 280,
       "max": 300,
       "recipes": 13
      },
@@ -2641,9 +2641,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 225,
-      "max": 225,
-      "recipes": 14
+      "skill": 254,
+      "max": 300,
+      "recipes": 15
      }
     ]
    },
@@ -2713,7 +2713,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.6,
+     "v": 8.64,
      "p": 1
     },
     {
@@ -2822,7 +2822,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 419,
+   "questsDone": 420,
    "history": [
     [
      1795570780222,
@@ -2991,12 +2991,18 @@
      42.19,
      0,
      1075
+    ],
+    [
+     1796842441180,
+     42.23,
+     0,
+     1091
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.04,
     "ilvl": 0,
-    "hk": 10,
+    "hk": 26,
     "rank": 0
    },
    "ding60At": null
