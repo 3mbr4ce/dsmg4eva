@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796850955865,
+ "generatedAt": 1796851597927,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -7405,7 +7405,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796846480000,
+   "lastLogin": 1796851466000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7441,32 +7441,37 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
+     "itemId": 13359,
+     "name": "Crown of Tyranny",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133071.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
-      "sub": "Plate",
-      "armor": "534 Armor",
+      "sub": "Mail",
+      "armor": "301 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+25 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Hit",
+        "s": "+40 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "-10 Spirit",
         "neg": false,
         "eq": true
        }
@@ -7474,8 +7479,8 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
-      "sell": 30173,
+      "dur": "Durability 70 / 70",
+      "sell": 26027,
       "desc": ""
      }
     },
@@ -7832,46 +7837,40 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 18366,
-     "name": "Gordok's Handguards",
+     "itemId": 18722,
+     "name": "Death Grips",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg",
+     "enchants": [
+      "Enchanted: Agility +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "392 Armor",
+      "armor": "404 Armor",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "",
+      "spells": [
+       "Equip: Immune to Disarm."
+      ],
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 17509,
+      "sell": 19303,
       "desc": ""
      }
     },
@@ -8145,33 +8144,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 8164,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 13965,
      "name": "Blackhand's Breadth",
      "quality": "RARE",
@@ -8194,6 +8166,39 @@
       "reqClass": "",
       "dur": "",
       "sell": 23033,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 11815,
+     "name": "Hand of Justice",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
+      "reqClass": "",
+      "dur": "",
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -8272,13 +8277,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 19107,
-     "name": "Bloodseeker",
+     "itemId": 18738,
+     "name": "Carapace Spine Crossbow",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135536.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8287,33 +8292,33 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+5 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Strength",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "Durability 75 / 75",
-      "sell": 44171,
+      "sell": 39171,
       "desc": "",
       "weapon": {
-       "dmg": "85 - 128 Damage",
+       "dmg": "82 - 124 Damage",
        "speed": "Speed 3.30",
-       "dps": "(32.3 damage per second)"
+       "dps": "(31.2 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1512,
+    "hk": 1514,
     "rank": 4,
     "rankName": "Master Sergeant"
    },
@@ -8382,7 +8387,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5789
+     "v": 5804
     },
     {
      "k": "power",
@@ -8392,17 +8397,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 242
+     "v": 231
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 132
+     "v": 140
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 292
+     "v": 293
     },
     {
      "k": "intellect",
@@ -8412,22 +8417,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 75
+     "v": 56
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6357
+     "v": 6152
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 752
+     "v": 782
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 412
+     "v": 480
     },
     {
      "k": "spell_power",
@@ -8437,13 +8442,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.1,
+     "v": 18.5,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.98,
+     "v": 10.46,
      "p": 1
     },
     {
@@ -8455,7 +8460,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.68,
+     "v": 8.08,
      "p": 1
     },
     {
@@ -8545,7 +8550,7 @@
     "pets": 9,
     "toys": 3
    },
-   "questsDone": 1356
+   "questsDone": 1357
   },
   {
    "friend": "Ash",
