@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796858065245,
+ "generatedAt": 1796864746909,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -15636,7 +15636,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796836367000,
+   "lastLogin": 1796864609000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15685,7 +15685,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 70 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15793,22 +15793,22 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 250578,
-     "name": "Warder's Pauldrons",
-     "quality": "RARE",
+     "itemId": 14552,
+     "name": "Stockade Pauldrons",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135034.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "375 Armor",
+      "armor": "472 Armor",
       "stats": [
        {
-        "s": "+13 Stamina",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
@@ -15818,16 +15818,16 @@
         "eq": true
        },
        {
-        "s": "+9 Spell Power",
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 42",
+      "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 69 / 80",
-      "sell": 12364,
+      "dur": "Durability 85 / 100",
+      "sell": 15378,
       "desc": ""
      }
     },
@@ -15905,7 +15905,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 102 / 115",
+      "dur": "Durability 95 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -16113,7 +16113,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 47 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16218,7 +16218,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16318,7 +16318,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 85 / 100",
+      "dur": "Durability 89 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -16361,7 +16361,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -16486,13 +16486,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16501,18 +16501,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Critical Strike",
+        "s": "+13 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 24705,
       "desc": ""
      }
     },
@@ -16524,7 +16524,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Revelation"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135312.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16542,7 +16544,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 75 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -16590,7 +16592,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 87 / 100",
+      "dur": "Durability 81 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16684,7 +16686,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4926
+     "v": 5031
     },
     {
      "k": "power",
@@ -16704,7 +16706,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 255
+     "v": 262
     },
     {
      "k": "intellect",
@@ -16719,7 +16721,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6157
+     "v": 6260
     },
     {
      "k": "attack_power",
@@ -16734,42 +16736,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 215
+     "v": 194
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.64,
+     "v": 12.14,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.68,
+     "v": 5.18,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.2,
+     "v": 13.7,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.34,
+     "v": 7.86,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.95,
+     "v": 9.47,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.2,
+     "v": 8.72,
      "p": 1
     },
     {
@@ -16793,14 +16795,14 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 7050,
+      "v": 7125,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 5996,
+      "v": 6015,
       "max": 21000,
       "tier": 6
      },
@@ -16814,21 +16816,21 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 10416,
+      "v": 10441,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9590,
+      "v": 9608,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 6098,
+      "v": 6117,
       "max": 12000,
       "tier": 5
      }
@@ -16848,7 +16850,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1362
+   "questsDone": 1391
   },
   {
    "friend": "Zewazi",
@@ -19169,11 +19171,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 42,
-   "experience": 41961,
-   "xpToLevel": 101000,
-   "xpPct": 41.55,
-   "levelProgress": 42.42,
+   "level": 43,
+   "experience": 34144,
+   "xpToLevel": 106300,
+   "xpPct": 32.12,
+   "levelProgress": 43.32,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -19182,7 +19184,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796775039000,
+   "lastLogin": 1796863539000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19246,7 +19248,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 25 / 50",
       "sell": 2922,
       "desc": ""
      }
@@ -19318,7 +19320,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 23 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -19380,7 +19382,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 45 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -19466,7 +19468,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19502,7 +19504,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 2406,
       "desc": ""
      }
@@ -19543,7 +19545,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 19 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19584,7 +19586,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 44 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -19615,7 +19617,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 21 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19725,6 +19727,33 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9347,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 6829,
@@ -19755,7 +19784,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 52 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19791,7 +19820,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 49 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19832,7 +19861,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 46 / 70",
       "sell": 3020,
       "desc": "",
       "weapon": {
@@ -19845,7 +19874,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 360,
+    "hk": 380,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19853,10 +19882,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 33
+      "points": 34
      }
     ],
-    "split": "33",
+    "split": "34",
     "main": "Combat"
    },
    "professions": {
@@ -19906,7 +19935,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2095
+     "v": 2145
     },
     {
      "k": "power",
@@ -19916,17 +19945,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 64
+     "v": 65
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 142
+     "v": 144
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 107
+     "v": 108
     },
     {
      "k": "intellect",
@@ -19936,22 +19965,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 42
+     "v": 43
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 983
+     "v": 987
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 471
+     "v": 476
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 507
+     "v": 512
     },
     {
      "k": "spell_power",
@@ -19961,13 +19990,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.43,
+     "v": 7.31,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0.95,
+     "v": 0.91,
      "p": 1
     },
     {
@@ -19979,13 +20008,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.67,
+     "v": 15.45,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.72,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -20014,28 +20043,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 6828,
+      "v": 7072,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 6691,
+      "v": 6860,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 2972,
+      "v": 3572,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 692,
+      "v": 861,
       "max": 12000,
       "tier": 5
      },
@@ -20049,7 +20078,7 @@
      {
       "name": "Booty Bay",
       "standing": "Neutral",
-      "v": 2617,
+      "v": 2692,
       "max": 3000,
       "tier": 3
      }
@@ -20069,7 +20098,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 520
+   "questsDone": 543
   },
   {
    "friend": "Tryi",
@@ -20080,11 +20109,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 42,
-   "experience": 47889,
-   "xpToLevel": 101000,
-   "xpPct": 47.41,
-   "levelProgress": 42.47,
+   "level": 43,
+   "experience": 36288,
+   "xpToLevel": 106300,
+   "xpPct": 34.14,
+   "levelProgress": 43.34,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -20093,7 +20122,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796697707000,
+   "lastLogin": 1796863875000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20127,7 +20156,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 2922,
       "desc": ""
      }
@@ -20214,7 +20243,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -20291,7 +20320,7 @@
       "spells": [],
       "req": "Requires Level 33",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 2738,
       "desc": ""
      }
@@ -20352,7 +20381,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 3062,
       "desc": ""
      }
@@ -20388,7 +20417,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3596,
       "desc": ""
      }
@@ -20424,7 +20453,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 3294,
       "desc": ""
      }
@@ -20465,7 +20494,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 69 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -20501,7 +20530,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 5436,
       "desc": ""
      }
@@ -20611,6 +20640,33 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9347,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 7723,
@@ -20646,7 +20702,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 22504,
       "desc": "",
       "weapon": {
@@ -20686,7 +20742,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 413,
+    "hk": 440,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20695,9 +20751,13 @@
      {
       "name": "Feral Combat",
       "points": 33
+     },
+     {
+      "name": "Restoration",
+      "points": 1
      }
     ],
-    "split": "33",
+    "split": "33/1",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20735,47 +20795,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2251
+     "v": 2299
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1909
+     "v": 1954
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 107
+     "v": 108
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 135
+     "v": 136
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 119
+     "v": 120
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 86
+     "v": 88
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 76
+     "v": 77
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 938
+     "v": 940
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 200
+     "v": 202
     },
     {
      "k": "ranged_attack_power",
@@ -20790,25 +20850,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.64,
+     "v": 6.55,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.08,
+     "v": 1.79,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.93,
+     "v": 3.95,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.48,
+     "v": 15.31,
      "p": 1
     },
     {
@@ -20843,28 +20903,28 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 7060,
+      "v": 7166,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 6785,
+      "v": 6966,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 3060,
+      "v": 3410,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 761,
+      "v": 867,
       "max": 12000,
       "tier": 5
      },
@@ -20876,9 +20936,9 @@
       "tier": 4
      },
      {
-      "name": "Cenarion Circle",
+      "name": "Booty Bay",
       "standing": "Neutral",
-      "v": 2625,
+      "v": 2690,
       "max": 3000,
       "tier": 3
      }
@@ -20898,7 +20958,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 527
+   "questsDone": 547
   },
   {
    "friend": "Daytona",
