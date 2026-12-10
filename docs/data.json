@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796926768922,
+ "generatedAt": 1796928373731,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -8550,8 +8550,8 @@
    "gender": "FEMALE",
    "faction": "ALLIANCE",
    "ruleset": "PvP",
-   "achievementPoints": 0,
-   "lastLogin": 1796855238000,
+   "achievementPoints": 1,
+   "lastLogin": 1796928153000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9544,13 +9544,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.31,
+     "v": 20.51,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.75,
+     "v": 9.83,
      "p": 1
     },
     {
@@ -9639,12 +9639,12 @@
     ]
    },
    "achievements": {
-    "points": 0,
-    "count": 18,
+    "points": 1,
+    "count": 19,
     "recent": [
+     "Conqueror of the Lair",
      "Artisan Engineer",
-     "Novice Spelunker",
-     "Explore Burning Steppes"
+     "Novice Spelunker"
     ]
    },
    "collections": {
@@ -9652,7 +9652,7 @@
     "pets": 6,
     "toys": 1
    },
-   "questsDone": 1181
+   "questsDone": 1183
   },
   {
    "friend": "Ash",
@@ -9675,10 +9675,40 @@
    "gender": "MALE",
    "faction": "ALLIANCE",
    "ruleset": "PvP",
-   "achievementPoints": 0,
-   "lastLogin": 1796911896000,
+   "achievementPoints": 1,
+   "lastLogin": 1796928325000,
    "apiItemLevel": 0,
    "gear": [
+    {
+     "slot": "AMMO",
+     "slotName": "Ammo",
+     "itemId": 3030,
+     "name": "Razor Arrow",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "AMMO",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Ammo",
+      "sub": "Arrow",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "Requires Level 25",
+      "reqClass": "",
+      "dur": "",
+      "sell": 0,
+      "desc": "",
+      "weapon": {
+       "dmg": "Adds 7.5 damage per second",
+       "speed": "",
+       "dps": ""
+      }
+     }
+    },
     {
      "slot": "HEAD",
      "slotName": "Head",
@@ -9720,7 +9750,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 55 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9799,7 +9829,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 55 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
@@ -9924,7 +9954,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 80 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -10010,7 +10040,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -10112,7 +10142,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -10172,7 +10202,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -10215,7 +10245,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -10277,7 +10307,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -10481,8 +10511,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison VI (230 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -10508,7 +10537,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -10527,8 +10556,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Deadly Poison IV (213 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -10547,7 +10575,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10560,36 +10588,51 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 18680,
-     "name": "Ancient Bone Bow",
-     "quality": "RARE",
+     "itemId": 228165,
+     "name": "Dragonslayer's Javelin",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "RANGED",
+     "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135496.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Ranged",
-      "sub": "Bow",
+      "inv": "Thrown",
+      "sub": "Thrown",
       "armor": "",
       "stats": [
        {
-        "s": "+11 Agility",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Attack Power Vs Dragonkin",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
-      "sell": 39171,
+      "dur": "Durability 285 / 285",
+      "sell": 63484,
       "desc": "",
       "weapon": {
-       "dmg": "61 - 114 Damage",
-       "speed": "Speed 2.80",
-       "dps": "(31.2 damage per second)"
+       "dmg": "77 - 144 Damage",
+       "speed": "Speed 2.60",
+       "dps": "(42.5 damage per second)"
       }
      }
     }
@@ -10642,7 +10685,7 @@
      },
      {
       "name": "Fishing",
-      "skill": 219,
+      "skill": 225,
       "max": 225,
       "recipes": 2
      },
@@ -10665,7 +10708,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3538
+     "v": 3658
     },
     {
      "k": "power",
@@ -10680,12 +10723,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 273
+     "v": 262
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 153
+     "v": 161
     },
     {
      "k": "intellect",
@@ -10700,17 +10743,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1639
+     "v": 1617
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 709
+     "v": 710
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 832
+     "v": 822
     },
     {
      "k": "spell_power",
@@ -10720,25 +10763,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.46,
+     "v": 19.58,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10,
+     "v": 16.9,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10,
+     "v": 10.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.6,
+     "v": 17.84,
      "p": 1
     },
     {
@@ -10816,12 +10859,12 @@
     ]
    },
    "achievements": {
-    "points": 0,
-    "count": 13,
+    "points": 1,
+    "count": 14,
     "recent": [
+     "Conqueror of the Lair",
      "Master Spelunker",
-     "Novice Spelunker",
-     "Experienced Spelunker"
+     "Novice Spelunker"
     ]
    },
    "collections": {
@@ -12247,8 +12290,8 @@
    "gender": "MALE",
    "faction": "ALLIANCE",
    "ruleset": "PvP",
-   "achievementPoints": 0,
-   "lastLogin": 1796852453000,
+   "achievementPoints": 1,
+   "lastLogin": 1796928055000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12287,7 +12330,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -12379,7 +12422,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 61 / 70",
       "sell": 9491,
       "desc": ""
      }
@@ -12470,7 +12513,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 61 / 70",
       "sell": 15791,
       "desc": ""
      }
@@ -12509,7 +12552,7 @@
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [
-      "Enchanted: Stamina +3"
+      "Enchanted: Stamina +7"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg",
      "tt": {
@@ -12543,7 +12586,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 8512,
       "desc": ""
      }
@@ -12594,7 +12637,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 14211,
       "desc": "",
       "set": {
@@ -12704,7 +12747,7 @@
       "spells": [],
       "req": "Requires Level 51",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 12046,
       "desc": ""
      }
@@ -12750,7 +12793,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 67 / 75",
       "sell": 23686,
       "desc": ""
      }
@@ -12796,7 +12839,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 51 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12970,7 +13013,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 65286,
       "desc": "",
       "weapon": {
@@ -13018,27 +13061,27 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 31
+      "points": 32
      },
      {
       "name": "Enhancement",
-      "points": 9
+      "points": 8
      },
      {
       "name": "Restoration",
       "points": 11
      }
     ],
-    "split": "31/9/11",
+    "split": "32/8/11",
     "main": "Elemental Combat"
    },
    "professions": {
     "primaries": [
      {
       "name": "Alchemy",
-      "skill": 1,
-      "max": 75,
-      "recipes": 3
+      "skill": 300,
+      "max": 300,
+      "recipes": 37
      },
      {
       "name": "Herbalism",
@@ -13073,12 +13116,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3250
+     "v": 3310
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 5140
+     "v": 5065
     },
     {
      "k": "strength",
@@ -13093,12 +13136,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 150
+     "v": 154
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 260
+     "v": 255
     },
     {
      "k": "spirit",
@@ -13140,13 +13183,13 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.19,
+     "v": 13.11,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.97,
+     "v": 4.01,
      "p": 1
     },
     {
@@ -13158,7 +13201,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.48,
+     "v": 4.52,
      "p": 1
     },
     {
@@ -13181,28 +13224,28 @@
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8651,
+      "v": 8703,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8410,
+      "v": 8620,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3806,
+      "v": 3858,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3530,
+      "v": 3582,
       "max": 12000,
       "tier": 5
      },
@@ -13223,12 +13266,12 @@
     ]
    },
    "achievements": {
-    "points": 0,
-    "count": 8,
+    "points": 1,
+    "count": 12,
     "recent": [
-     "Master Shaman",
-     "Explore Mount Hyjal",
-     "Explore Moonglade"
+     "Conqueror of the Lair",
+     "Artisan Alchemist",
+     "Expert Alchemist"
     ]
    },
    "collections": {
@@ -13236,7 +13279,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 872
+   "questsDone": 875
   },
   {
    "friend": "Gareth",
