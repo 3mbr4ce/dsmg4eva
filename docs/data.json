@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796879924939,
+ "generatedAt": 1796882086348,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -20984,7 +20984,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796787213000,
+   "lastLogin": 1796881735000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -21032,11 +21032,11 @@
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "name": "Lieutenant Commander's Sanctuary (4/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Footwraps",
@@ -21160,15 +21160,15 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "name": "Lieutenant Commander's Sanctuary (4/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Footwraps",
@@ -21301,11 +21301,11 @@
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "name": "Lieutenant Commander's Sanctuary (4/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Footwraps",
@@ -21343,6 +21343,33 @@
         }
        ]
       }
+     }
+    },
+    {
+     "slot": "SHIRT",
+     "slotName": "Shirt",
+     "itemId": 221316,
+     "name": "Premo's Poise-Demanding Uniform",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "BODY",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Shirt",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Focus."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 7137,
+      "desc": ""
      }
     },
     {
@@ -21416,85 +21443,90 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 272709,
-     "name": "Premier Beasthide Gloves",
-     "quality": "RARE",
+     "itemId": 272757,
+     "name": "Premier Lieutenant Commander's Beasthide Gauntlets",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Lotus Claw"
+      "Enchanted: Agility +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Leather",
-      "armor": "106 Armor",
+      "armor": "123 Armor",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+16 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
+        "s": "+26 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+40 Bonus Armor",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [
        "Equip: Increases your effective stealth detection level by 2."
       ],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "name": "Field Marshal's Sanctuary (2/6)",
        "items": [
         {
-         "n": "Premier Beasthide Gloves",
+         "n": "Premier Lieutenant Commander's Beasthide Gauntlets",
          "eq": true
         },
         {
-         "n": "Premier Beasthide Footwraps",
+         "n": "Premier Knight-Champion's Beasthide Boots",
+         "eq": true
+        },
+        {
+         "n": "Premier Marshal's Beasthide Legguards",
          "eq": false
         },
         {
-         "n": "Premier Beasthide Leggings",
-         "eq": true
+         "n": "Premier Field Marshal's Beasthide Breastplate",
+         "eq": false
         },
         {
-         "n": "Premier Beasthide Tunic",
-         "eq": true
+         "n": "Premier Marshal's Beasthide Spaulders",
+         "eq": false
         },
         {
-         "n": "Premier Beasthide Epaulets",
-         "eq": true
-        },
-        {
-         "n": "Premier Beasthide Shroud",
-         "eq": true
+         "n": "Premier Field Marshal's Beasthide Helmet",
+         "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +40 Attack Power.",
+         "s": "Set: +20 Stamina.",
          "on": true
         },
         {
-         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
-         "on": true
+         "s": "(3) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": false
         },
         {
-         "s": "(6) Set: +20 Stamina.",
+         "s": "(6) Set: +40 Attack Power.",
          "on": false
         }
        ]
@@ -21594,11 +21626,11 @@
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (5/6)",
+       "name": "Lieutenant Commander's Sanctuary (4/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Footwraps",
@@ -21685,11 +21717,11 @@
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Field Marshal's Sanctuary (1/6)",
+       "name": "Field Marshal's Sanctuary (2/6)",
        "items": [
         {
          "n": "Premier Lieutenant Commander's Beasthide Gauntlets",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Knight-Champion's Beasthide Boots",
@@ -21714,8 +21746,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +20 Stamina.",
-         "on": false
+         "s": "Set: +20 Stamina.",
+         "on": true
         },
         {
          "s": "(3) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
@@ -21819,33 +21851,28 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 270275,
-     "name": "Cleansed Vilebranch Medallion",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Hit",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9540,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -21956,9 +21983,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 8812,
-    "rank": 9,
-    "rankName": "Knight-Champion"
+    "hk": 9930,
+    "rank": 10,
+    "rankName": "Lieutenant Commander"
    },
    "spec": {
     "trees": [
@@ -21980,7 +22007,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 46
+      "recipes": 81
      },
      {
       "name": "Herbalism",
@@ -22021,7 +22048,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6168
+     "v": 6558
     },
     {
      "k": "power",
@@ -22031,17 +22058,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 199
+     "v": 205
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 186
+     "v": 200
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 331
+     "v": 357
     },
     {
      "k": "intellect",
@@ -22056,17 +22083,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1506
+     "v": 1591
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 446
+     "v": 444
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 68
+     "v": 54
     },
     {
      "k": "spell_power",
@@ -22076,13 +22103,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.94,
+     "v": 10.68,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3.5,
+     "v": 4.5,
      "p": 1
     },
     {
@@ -22094,7 +22121,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.68,
+     "v": 16.38,
      "p": 1
     },
     {
@@ -22122,7 +22149,7 @@
      "p": 1
     }
    ],
-   "title": "Knight-Champion Daytona",
+   "title": "Lieutenant Commander Daytona",
    "titleCount": 1,
    "reputations": {
     "total": 23,
@@ -22137,28 +22164,28 @@
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 4261,
+      "v": 4426,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 3487,
+      "v": 3899,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 707,
+      "v": 1120,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6325,
+      "v": 6490,
       "max": 12000,
       "tier": 5
      },
@@ -22173,19 +22200,19 @@
    },
    "achievements": {
     "points": 0,
-    "count": 27,
+    "count": 29,
     "recent": [
-     "Artisan Alchemist",
-     "Explore Mulgore",
-     "Artisan Leatherworker"
+     "Explore Deadwind Pass",
+     "Rank 10",
+     "Artisan Alchemist"
     ]
    },
    "collections": {
     "mounts": 4,
-    "pets": 7,
-    "toys": 2
+    "pets": 8,
+    "toys": 3
    },
-   "questsDone": 1356
+   "questsDone": 1369
   }
  ]
 }
