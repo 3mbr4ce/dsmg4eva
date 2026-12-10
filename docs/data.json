@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796865900107,
+ "generatedAt": 1796867262208,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -9711,7 +9711,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796855355000,
+   "lastLogin": 1796866467000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9768,7 +9768,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -9832,7 +9834,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 56 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
@@ -9957,7 +9959,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 78 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -10043,7 +10045,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -10145,7 +10147,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -10248,7 +10250,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -10310,7 +10312,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 41 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -10514,7 +10516,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Instant Poison VI (230 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -10540,7 +10543,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 56 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -10559,7 +10562,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Deadly Poison IV (213 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -10578,7 +10582,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 54 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10614,7 +10618,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -10627,7 +10631,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 922,
+    "hk": 925,
     "rank": 1,
     "rankName": "Private"
    },
@@ -10711,7 +10715,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 268
+     "v": 273
     },
     {
      "k": "stamina",
@@ -10731,17 +10735,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1629
+     "v": 1639
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 704
+     "v": 709
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 822
+     "v": 832
     },
     {
      "k": "spell_power",
@@ -10751,7 +10755,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.29,
+     "v": 19.46,
      "p": 1
     },
     {
@@ -10769,7 +10773,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.25,
+     "v": 18.6,
      "p": 1
     },
     {
@@ -10800,7 +10804,7 @@
    "title": "Private Peep",
    "titleCount": 1,
    "reputations": {
-    "total": 23,
+    "total": 24,
     "top": [
      {
       "name": "Stormwind",
@@ -10860,7 +10864,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 989
+   "questsDone": 990
   },
   {
    "friend": "Panzer",
