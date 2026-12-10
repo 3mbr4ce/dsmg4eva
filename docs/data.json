@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796867262208,
+ "generatedAt": 1796870728710,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -13295,7 +13295,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796854594000,
+   "lastLogin": 1796869920000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13334,7 +13334,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 76 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -13423,7 +13423,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 77 / 80",
       "sell": 50000,
       "desc": "",
       "set": {
@@ -13578,7 +13578,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 162 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -13819,7 +13819,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13872,7 +13872,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 91 / 100",
       "sell": 45802,
       "desc": "",
       "set": {
@@ -13979,7 +13979,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 72 / 75",
       "sell": 34496,
       "desc": "",
       "set": {
@@ -14133,28 +14133,43 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 17902,
+     "name": "Stormpike Insignia Rank 4",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133431.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+12 Dodge",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+18 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Frost Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Returns you to the sanctuary of Dun Baldar. (2 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -14216,7 +14231,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 86 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -14261,7 +14276,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -14297,7 +14312,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 237 / 240",
       "sell": 18370,
       "desc": "",
       "weapon": {
@@ -14310,7 +14325,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 697,
+    "hk": 783,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -14434,13 +14449,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.2,
+     "v": 13.2,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.2,
+     "v": 8.2,
      "p": 1
     },
     {
@@ -14452,7 +14467,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.17,
+     "v": 10.09,
      "p": 1
     },
     {
@@ -14482,7 +14497,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormwind",
@@ -14494,7 +14509,7 @@
      {
       "name": "Stormpike Guard",
       "standing": "Revered",
-      "v": 4917,
+      "v": 7107,
       "max": 21000,
       "tier": 6
      },
@@ -14542,7 +14557,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1246
+   "questsDone": 1247
   },
   {
    "friend": "Gareth",
