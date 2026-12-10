@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796920150128,
+ "generatedAt": 1796923003318,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1898,10 +1898,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 42,
-   "experience": 98066,
+   "experience": 100204,
    "xpToLevel": 101000,
-   "xpPct": 97.1,
-   "levelProgress": 42.97,
+   "xpPct": 99.21,
+   "levelProgress": 42.99,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1910,7 +1910,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796865166000,
+   "lastLogin": 1796922078000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1969,7 +1969,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -2051,7 +2051,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 7063,
       "desc": ""
      }
@@ -2135,7 +2135,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 83 / 85",
+      "dur": "Durability 75 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2239,7 +2239,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 4273,
       "desc": ""
      }
@@ -2275,7 +2275,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -2313,7 +2313,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -2351,7 +2351,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -2501,7 +2501,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -2520,7 +2521,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 83 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2539,7 +2540,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -2568,7 +2570,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 85 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2617,7 +2619,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1119,
+    "hk": 1130,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2635,7 +2637,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 281,
+      "skill": 285,
       "max": 300,
       "recipes": 13
      },
@@ -3023,12 +3025,18 @@
      42.97,
      0,
      1119
+    ],
+    [
+     1796923003317,
+     42.99,
+     0,
+     1130
     ]
    ],
    "weekly": {
-    "levels": 0.78,
+    "levels": 0.8,
     "ilvl": 0,
-    "hk": 54,
+    "hk": 65,
     "rank": 0
    },
    "ding60At": null
