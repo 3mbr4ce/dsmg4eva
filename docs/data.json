@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796966372418,
+ "generatedAt": 1796975650931,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -15655,7 +15655,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796949966000,
+   "lastLogin": 1796975334000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15704,7 +15704,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 61 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15845,7 +15845,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 85 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15926,7 +15926,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 99 / 115",
+      "dur": "Durability 115 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -16026,7 +16026,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16138,7 +16138,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 48 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16243,7 +16243,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16345,7 +16345,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 84 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -16388,7 +16388,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -16513,27 +16513,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19812,
-     "name": "Rune of the Dawn",
+     "itemId": 272440,
+     "name": "Defender's Grip Stabilizer",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+      "stats": [
+       {
+        "s": "+13 Defense",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+      ],
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 24705,
       "desc": ""
      }
     },
@@ -16565,7 +16571,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 69 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -16613,7 +16619,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 73 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16780,19 +16786,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.46,
+     "v": 8.98,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.31,
+     "v": 9.83,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.56,
+     "v": 9.08,
      "p": 1
     },
     {
@@ -16837,7 +16843,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 533,
+      "v": 583,
       "max": 21000,
       "tier": 6
      },
