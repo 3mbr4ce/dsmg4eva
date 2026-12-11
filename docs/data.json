@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797005915266,
+ "generatedAt": 1797007550430,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -3079,6 +3079,858 @@
   {
    "friend": "Ruler",
    "isMain": true,
+   "slug": "ruler-shiroune",
+   "input": "Ruler-Shiroune",
+   "id": 10305070,
+   "name": "Ruler",
+   "surname": "Shiroune",
+   "fullName": "Ruler Shiroune",
+   "level": 29,
+   "experience": 12540,
+   "xpToLevel": 44300,
+   "xpPct": 28.31,
+   "levelProgress": 29.28,
+   "className": "Warrior",
+   "classId": 1,
+   "race": "Orc",
+   "raceId": 2,
+   "gender": "MALE",
+   "faction": "HORDE",
+   "ruleset": "PvP",
+   "achievementPoints": 0,
+   "lastLogin": 1794326947000,
+   "apiItemLevel": 22,
+   "gear": [
+    {
+     "slot": "AMMO",
+     "slotName": "Ammo",
+     "itemId": 2515,
+     "name": "Sharp Arrow",
+     "quality": "COMMON",
+     "ilvl": 15,
+     "inventoryType": "AMMO",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Ammo",
+      "sub": "Arrow",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "Requires Level 10",
+      "reqClass": "",
+      "dur": "",
+      "sell": 0,
+      "desc": "",
+      "weapon": {
+       "dmg": "Adds 3.5 damage per second",
+       "speed": "",
+       "dps": ""
+      }
+     }
+    },
+    {
+     "slot": "HEAD",
+     "slotName": "Head",
+     "itemId": 250528,
+     "name": "Veteran's Silvered Chain Helm",
+     "quality": "RARE",
+     "ilvl": 25,
+     "inventoryType": "HEAD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133141.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Head",
+      "sub": "Mail",
+      "armor": "163 Armor",
+      "stats": [
+       {
+        "s": "+10 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 20",
+      "reqClass": "",
+      "dur": "Durability 65 / 65",
+      "sell": 1439,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "SHOULDER",
+     "slotName": "Shoulders",
+     "itemId": 3840,
+     "name": "Green Iron Shoulders",
+     "quality": "UNCOMMON",
+     "ilvl": 32,
+     "inventoryType": "SHOULDER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135040.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Shoulder",
+      "sub": "Mail",
+      "armor": "153 Armor",
+      "stats": [
+       {
+        "s": "+4 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 27",
+      "reqClass": "",
+      "dur": "Durability 60 / 60",
+      "sell": 2571,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "BACK",
+     "slotName": "Back",
+     "itemId": 9867,
+     "name": "Renegade Cloak of Strength",
+     "quality": "UNCOMMON",
+     "ilvl": 33,
+     "inventoryType": "CLOAK",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Back",
+      "sub": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+       {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 28",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1778,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "CHEST",
+     "slotName": "Chest",
+     "itemId": 2870,
+     "name": "Shining Silver Breastplate",
+     "quality": "RARE",
+     "ilvl": 29,
+     "inventoryType": "CHEST",
+     "enchants": [
+      "Enchanted: Attack Power +4 and Armor +16"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132750.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Chest",
+      "sub": "Mail",
+      "armor": "214 Armor",
+      "stats": [
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 24",
+      "reqClass": "",
+      "dur": "Durability 120 / 120",
+      "sell": 2935,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "SHIRT",
+     "slotName": "Shirt",
+     "itemId": 6125,
+     "name": "Brawler's Harness",
+     "quality": "COMMON",
+     "ilvl": 1,
+     "inventoryType": "BODY",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Shirt",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "WRIST",
+     "slotName": "Wrist",
+     "itemId": 286981,
+     "name": "Death Bindings",
+     "quality": "RARE",
+     "ilvl": 21,
+     "inventoryType": "WRIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132605.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Wrist",
+      "sub": "Mail",
+      "armor": "82 Armor",
+      "stats": [
+       {
+        "s": "+5 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+2 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 16",
+      "reqClass": "",
+      "dur": "Durability 35 / 35",
+      "sell": 585,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "HANDS",
+     "slotName": "Hands",
+     "itemId": 6906,
+     "name": "Algae Fists",
+     "quality": "RARE",
+     "ilvl": 28,
+     "inventoryType": "HAND",
+     "enchants": [
+      "Enchanted: Stamina +2 and Armor +16"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Hands",
+      "sub": "Mail",
+      "armor": "132 Armor",
+      "stats": [
+       {
+        "s": "+8 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Nature Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 23",
+      "reqClass": "",
+      "dur": "Durability 40 / 40",
+      "sell": 1336,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "WAIST",
+     "slotName": "Waist",
+     "itemId": 6460,
+     "name": "Cobrahn's Grasp",
+     "quality": "RARE",
+     "ilvl": 22,
+     "inventoryType": "WAIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Waist",
+      "sub": "Mail",
+      "armor": "107 Armor",
+      "stats": [
+       {
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 17",
+      "reqClass": "",
+      "dur": "Durability 35 / 35",
+      "sell": 677,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "LEGS",
+     "slotName": "Legs",
+     "itemId": 250523,
+     "name": "Veteran's Silvered Chain Leggings",
+     "quality": "RARE",
+     "ilvl": 30,
+     "inventoryType": "LEGS",
+     "enchants": [
+      "Enchanted: Attack Power +4 and Armor +16"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134657.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Legs",
+      "sub": "Mail",
+      "armor": "191 Armor",
+      "stats": [
+       {
+        "s": "+7 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 25",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 3340,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 271211,
+     "name": "Vilewalkers",
+     "quality": "RARE",
+     "ilvl": 22,
+     "inventoryType": "FEET",
+     "enchants": [
+      "Enchanted: Attack Power +4 and Armor +16"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132551.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Mail",
+      "armor": "131 Armor",
+      "stats": [
+       {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 17",
+      "reqClass": "",
+      "dur": "Durability 50 / 50",
+      "sell": 970,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_1",
+     "slotName": "Ring 1",
+     "itemId": 6414,
+     "name": "Seal of Sylvanas",
+     "quality": "RARE",
+     "ilvl": 29,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1960,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 17694,
+     "name": "Band of the Fist",
+     "quality": "UNCOMMON",
+     "ilvl": 28,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+4 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Strength",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1485,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "MAIN_HAND",
+     "slotName": "Main Hand",
+     "itemId": 16886,
+     "name": "Outlaw Sabre",
+     "quality": "RARE",
+     "ilvl": 32,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+16 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 6522,
+      "desc": "",
+      "weapon": {
+       "dmg": "38 - 72 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(20.4 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 7002,
+     "name": "Arctic Buckler",
+     "quality": "RARE",
+     "ilvl": 29,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Iron Spike (8-12)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "642 Armor",
+      "stats": [
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Frost Resistance",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 3136,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "RANGED",
+     "slotName": "Ranged",
+     "itemId": 285282,
+     "name": "Jagged Knives of the Bear",
+     "quality": "UNCOMMON",
+     "ilvl": 18,
+     "inventoryType": "THROWN",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Thrown",
+      "sub": "Thrown",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+1 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+1 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 13",
+      "reqClass": "",
+      "dur": "Durability 200 / 200",
+      "sell": 821,
+      "desc": "",
+      "weapon": {
+       "dmg": "10 - 19 Damage",
+       "speed": "Speed 1.80",
+       "dps": "(8.1 damage per second)"
+      }
+     }
+    }
+   ],
+   "itemLevel": 26.2,
+   "pvp": {
+    "hk": 168,
+    "rank": 0,
+    "rankName": "Unranked"
+   },
+   "spec": {
+    "trees": [
+     {
+      "name": "Protection",
+      "points": 20
+     }
+    ],
+    "split": "20",
+    "main": "Protection"
+   },
+   "professions": {
+    "primaries": [
+     {
+      "name": "Mining",
+      "skill": 141,
+      "max": 225,
+      "recipes": 8
+     },
+     {
+      "name": "Blacksmithing",
+      "skill": 185,
+      "max": 225,
+      "recipes": 70
+     }
+    ],
+    "secondaries": [
+     {
+      "name": "Cooking",
+      "skill": 13,
+      "max": 75,
+      "recipes": 5
+     },
+     {
+      "name": "Fishing",
+      "skill": 18,
+      "max": 75,
+      "recipes": 1
+     },
+     {
+      "name": "First Aid",
+      "skill": 167,
+      "max": 225,
+      "recipes": 10
+     }
+    ]
+   },
+   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/ruler-shiroune",
+   "media": {
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-main-sd-raw.png"
+   },
+   "stats": [
+    {
+     "k": "health",
+     "label": "Health",
+     "v": 1338
+    },
+    {
+     "k": "power",
+     "label": "Rage",
+     "v": 100
+    },
+    {
+     "k": "strength",
+     "label": "Strength",
+     "v": 141
+    },
+    {
+     "k": "agility",
+     "label": "Agility",
+     "v": 54
+    },
+    {
+     "k": "stamina",
+     "label": "Stamina",
+     "v": 117
+    },
+    {
+     "k": "intellect",
+     "label": "Intellect",
+     "v": 21
+    },
+    {
+     "k": "spirit",
+     "label": "Spirit",
+     "v": 38
+    },
+    {
+     "k": "armor",
+     "label": "Armor",
+     "v": 2010
+    },
+    {
+     "k": "attack_power",
+     "label": "Attack power",
+     "v": 383
+    },
+    {
+     "k": "ranged_attack_power",
+     "label": "Ranged attack power",
+     "v": 151
+    },
+    {
+     "k": "spell_power",
+     "label": "Spell power",
+     "v": 0
+    },
+    {
+     "k": "melee_crit",
+     "label": "Melee crit",
+     "v": 5.24,
+     "p": 1
+    },
+    {
+     "k": "ranged_crit",
+     "label": "Ranged crit",
+     "v": 0.52,
+     "p": 1
+    },
+    {
+     "k": "spell_crit",
+     "label": "Spell crit",
+     "v": 0,
+     "p": 1
+    },
+    {
+     "k": "dodge",
+     "label": "Dodge",
+     "v": 5.52,
+     "p": 1
+    },
+    {
+     "k": "parry",
+     "label": "Parry",
+     "v": 5.12,
+     "p": 1
+    },
+    {
+     "k": "block",
+     "label": "Block",
+     "v": 10.12,
+     "p": 1
+    },
+    {
+     "k": "melee_haste",
+     "label": "Melee haste",
+     "v": 0,
+     "p": 1
+    },
+    {
+     "k": "spell_haste",
+     "label": "Spell haste",
+     "v": 0,
+     "p": 1
+    }
+   ],
+   "titleCount": 0,
+   "reputations": {
+    "total": 13,
+    "top": [
+     {
+      "name": "Orgrimmar",
+      "standing": "Honored",
+      "v": 2825,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Darkspear Trolls",
+      "standing": "Honored",
+      "v": 93,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Thunder Bluff",
+      "standing": "Friendly",
+      "v": 3343,
+      "max": 6000,
+      "tier": 4
+     },
+     {
+      "name": "Undercity",
+      "standing": "Friendly",
+      "v": 1481,
+      "max": 6000,
+      "tier": 4
+     },
+     {
+      "name": "Ratchet",
+      "standing": "Neutral",
+      "v": 2504,
+      "max": 3000,
+      "tier": 3
+     },
+     {
+      "name": "Durotar Supply and Logistics",
+      "standing": "Neutral",
+      "v": 2000,
+      "max": 3000,
+      "tier": 3
+     }
+    ]
+   },
+   "achievements": {
+    "points": 0,
+    "count": 2,
+    "recent": [
+     "Journeyman Blacksmith",
+     "Novice Warrior"
+    ]
+   },
+   "collections": {
+    "mounts": 0,
+    "pets": 0,
+    "toys": 1
+   },
+   "questsDone": 208,
+   "history": [
+    [
+     1797007550429,
+     29.28,
+     26.2,
+     168
+    ]
+   ],
+   "weekly": {
+    "levels": 0,
+    "ilvl": 0,
+    "hk": 0,
+    "rank": 0
+   },
+   "ding60At": null
+  },
+  {
+   "friend": "Ruler",
+   "isMain": false,
    "slug": "ruler-unbann",
    "input": "Ruler-Unbann",
    "id": 62111966,
@@ -5180,388 +6032,291 @@
   {
    "friend": "Lungen",
    "isMain": true,
-   "slug": "sire-mahj",
-   "input": "Sire-Mahj",
-   "id": 168496002,
-   "name": "Sire",
-   "surname": "Mahj",
-   "fullName": "Sire Mahj",
-   "level": 22,
-   "experience": 17762,
-   "xpToLevel": 27300,
-   "xpPct": 65.06,
-   "levelProgress": 22.65,
-   "className": "Warlock",
-   "classId": 9,
-   "race": "Troll",
-   "raceId": 8,
-   "gender": "MALE",
+   "slug": "mahj-li",
+   "input": "Mahj-Li",
+   "id": 194740365,
+   "name": "Mahj",
+   "surname": "Li",
+   "fullName": "Mahj Li",
+   "level": 13,
+   "experience": 4673,
+   "xpToLevel": 11400,
+   "xpPct": 40.99,
+   "levelProgress": 13.41,
+   "className": "Rogue",
+   "classId": 4,
+   "race": "Undead",
+   "raceId": 5,
+   "gender": "FEMALE",
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796848436000,
+   "lastLogin": 1797004976000,
    "apiItemLevel": 0,
    "gear": [
     {
-     "slot": "SHOULDER",
-     "slotName": "Shoulders",
-     "itemId": 4314,
-     "name": "Double-Stitched Woolen Shoulders",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "SHOULDER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Shoulder",
-      "sub": "Cloth",
-      "armor": "27 Armor",
-      "stats": [
-       {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Spell Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 17",
-      "reqClass": "",
-      "dur": "Durability 35 / 35",
-      "sell": 331,
-      "desc": ""
-     }
-    },
-    {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 15519,
-     "name": "Spiked Chain Cloak of Stamina",
+     "itemId": 286744,
+     "name": "Thrice-Stitched Flesh",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [
-      "Enchanted: Armor +10"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133759.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "18 Armor",
+      "armor": "12 Armor",
       "stats": [
        {
-        "s": "+4 Stamina",
+        "s": "+1 Agility",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 18",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 607,
+      "sell": 151,
       "desc": ""
      }
     },
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 14369,
-     "name": "Mystic's Wrap",
+     "itemId": 281284,
+     "name": "Howlhide Vest",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Stamina +3"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135017.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132760.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
-      "sub": "Cloth",
-      "armor": "37 Armor",
+      "sub": "Leather",
+      "armor": "58 Armor",
       "stats": [
        {
-        "s": "+7 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+3 Agility",
+        "s": "+2 Agility",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 18",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
-      "sell": 809,
+      "dur": "Durability 49 / 55",
+      "sell": 155,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "SHIRT",
+     "slotName": "Shirt",
+     "itemId": 2105,
+     "name": "Thug Shirt",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "BODY",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135018.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Shirt",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1,
       "desc": ""
      }
     },
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 9768,
-     "name": "Greenweave Bracers of Stamina",
+     "itemId": 6556,
+     "name": "Bard's Bracers of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [
-      "Enchanted: Stamina +3"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
-      "sub": "Cloth",
-      "armor": "15 Armor",
+      "sub": "Leather",
+      "armor": "30 Armor",
       "stats": [
        {
-        "s": "+4 Stamina",
+        "s": "+2 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 16",
+      "req": "Requires Level 10",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
-      "sell": 317,
+      "dur": "Durability 19 / 20",
+      "sell": 174,
       "desc": ""
      }
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 12977,
-     "name": "Magefist Gloves",
-     "quality": "RARE",
+     "itemId": 4239,
+     "name": "Embossed Leather Gloves",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
-      "sub": "Cloth",
-      "armor": "23 Armor",
+      "sub": "Leather",
+      "armor": "41 Armor",
       "stats": [
        {
-        "s": "+5 Intellect",
+        "s": "+1 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Stamina",
+        "s": "+1 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+4 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 15",
+      "req": "Requires Level 8",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
-      "sell": 355,
+      "dur": "Durability 14 / 20",
+      "sell": 71,
       "desc": ""
      }
     },
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 2911,
-     "name": "Keller's Girdle",
-     "quality": "RARE",
+     "itemId": 277001,
+     "name": "Cloudy Gustwoven Belt",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7731370.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
-      "sub": "Cloth",
-      "armor": "23 Armor",
+      "sub": "Leather",
+      "armor": "31 Armor",
       "stats": [
        {
-        "s": "+8 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+3 Stamina",
+        "s": "+1 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 18",
+      "req": "Requires Level 5",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
-      "sell": 524,
+      "dur": "Durability 16 / 20",
+      "sell": 62,
       "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 14171,
-     "name": "Buccaneer's Pants of Stamina",
+     "itemId": 7280,
+     "name": "Rugged Leather Pants",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
-      "sub": "Cloth",
-      "armor": "31 Armor",
+      "sub": "Leather",
+      "armor": "51 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+1 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 17",
+      "req": "Requires Level 6",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
-      "sell": 738,
+      "dur": "Durability 34 / 40",
+      "sell": 162,
       "desc": ""
      }
     },
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 9767,
-     "name": "Greenweave Sandals of Stamina",
+     "itemId": 2309,
+     "name": "Embossed Leather Boots",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Feet",
-      "sub": "Cloth",
-      "armor": "25 Armor",
+      "sub": "Leather",
+      "armor": "48 Armor",
       "stats": [
        {
-        "s": "+6 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 18",
-      "reqClass": "",
-      "dur": "Durability 30 / 30",
-      "sell": 616,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_1",
-     "slotName": "Ring 1",
-     "itemId": 11967,
-     "name": "Zircon Band of Nature Protection",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133349.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+3 Stamina",
+        "s": "+2 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Nature Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 18",
-      "reqClass": "",
-      "dur": "",
-      "sell": 1087,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
-     "itemId": 11982,
-     "name": "Viridian Band of the Whale",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+3 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+3 Spirit",
+        "s": "+2 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 18",
+      "req": "Requires Level 10",
       "reqClass": "",
-      "dur": "",
-      "sell": 1062,
+      "dur": "Durability 29 / 30",
+      "sell": 217,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 3184,
-     "name": "Hook Dagger of Magic",
+     "itemId": 2140,
+     "name": "Carving Knife of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Fiery Weapon"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -5571,126 +6326,116 @@
       "armor": "",
       "stats": [
        {
-        "s": "+3 Intellect",
+        "s": "+1 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+14 Spell Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 15",
+      "req": "Requires Level 6",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 1394,
+      "dur": "Durability 26 / 30",
+      "sell": 323,
       "desc": "",
       "weapon": {
-       "dmg": "7 - 13 Damage",
-       "speed": "Speed 1.50",
-       "dps": "(6.7 damage per second)"
+       "dmg": "6 - 13 Damage",
+       "speed": "Speed 1.60",
+       "dps": "(5.9 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 15912,
-     "name": "Buccaneer's Orb of Stamina",
+     "itemId": 727,
+     "name": "Notched Shortsword of Power",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "HOLDABLE",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135467.jpg",
+     "inventoryType": "WEAPON",
+     "enchants": [
+      "Enchanted: Fiery Weapon"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135274.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
-      "inv": "Held In Off-hand",
-      "sub": "Miscellaneous",
+      "inv": "One-Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 18",
-      "reqClass": "",
-      "dur": "",
-      "sell": 1148,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "RANGED",
-     "slotName": "Ranged",
-     "itemId": 11288,
-     "name": "Greater Magic Wand",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "RANGEDRIGHT",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Ranged",
-      "sub": "Wand",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+2 Spell Power",
+        "s": "+2 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 13",
+      "req": "Requires Level 5",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
-      "sell": 200,
+      "dur": "Durability 22 / 40",
+      "sell": 244,
       "desc": "",
       "weapon": {
-       "dmg": "22 - 41 Arcane Damage",
-       "speed": "Speed 1.80",
-       "dps": "(17.5 damage per second)"
+       "dmg": "8 - 15 Damage",
+       "speed": "Speed 2.10",
+       "dps": "(5.5 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "RANGED",
+     "slotName": "Ranged",
+     "itemId": 2947,
+     "name": "Small Throwing Knife",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "THROWN",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135426.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Thrown",
+      "sub": "Thrown",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "Durability 178 / 200",
+      "sell": 8,
+      "desc": "",
+      "weapon": {
+       "dmg": "1 - 3 Damage",
+       "speed": "Speed 2.00",
+       "dps": "(1 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 4,
+    "hk": 0,
     "rank": 0,
     "rankName": "Unranked"
    },
    "spec": {
     "trees": [
      {
-      "name": "Demonology",
-      "points": 13
+      "name": "Subtlety",
+      "points": 4
      }
     ],
-    "split": "13",
-    "main": "Demonology"
+    "split": "4",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
      {
-      "name": "Tailoring",
-      "skill": 27,
+      "name": "Mining",
+      "skill": 45,
       "max": 75,
-      "recipes": 6
-     },
-     {
-      "name": "Enchanting",
-      "skill": 103,
-      "max": 150,
-      "recipes": 18
+      "recipes": 3
      }
     ],
     "secondaries": [
@@ -5702,97 +6447,97 @@
      },
      {
       "name": "First Aid",
-      "skill": 75,
+      "skill": 47,
       "max": 75,
-      "recipes": 5
+      "recipes": 2
      }
     ]
    },
-   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/sire-mahj",
+   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/mahj-li",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/141/194740365-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/141/194740365-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6942/141/194740365-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/141/194740365-main-sd-raw.png"
    },
    "stats": [
     {
      "k": "health",
      "label": "Health",
-     "v": 1348
+     "v": 439
     },
     {
      "k": "power",
-     "label": "Mana",
-     "v": 1286
+     "label": "Energy",
+     "v": 100
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 28
+     "v": 29
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 33
+     "v": 41
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 93
+     "v": 38
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 65
+     "v": 20
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 55
+     "v": 29
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 275
+     "v": 353
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 18
+     "v": 78
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 0
+     "v": 77
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 20
+     "v": 2
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 2.94,
+     "v": 8.42,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.26,
+     "v": 6.18,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.9,
+     "v": 0,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.9,
+     "v": 16.76,
      "p": 1
     },
     {
@@ -5822,47 +6567,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 11,
+    "total": 6,
     "top": [
-     {
-      "name": "Orgrimmar",
-      "standing": "Honored",
-      "v": 2486,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "Darkspear Trolls",
-      "standing": "Honored",
-      "v": 1122,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "Thunder Bluff",
-      "standing": "Friendly",
-      "v": 2582,
-      "max": 6000,
-      "tier": 4
-     },
      {
       "name": "Undercity",
       "standing": "Friendly",
-      "v": 541,
+      "v": 4872,
       "max": 6000,
       "tier": 4
+     },
+     {
+      "name": "Orgrimmar",
+      "standing": "Neutral",
+      "v": 2406,
+      "max": 3000,
+      "tier": 3
+     },
+     {
+      "name": "Darkspear Trolls",
+      "standing": "Neutral",
+      "v": 2368,
+      "max": 3000,
+      "tier": 3
      },
      {
       "name": "Ratchet",
-      "standing": "Friendly",
-      "v": 264,
-      "max": 6000,
-      "tier": 4
+      "standing": "Neutral",
+      "v": 800,
+      "max": 3000,
+      "tier": 3
      },
      {
-      "name": "Durotar Supply and Logistics",
+      "name": "Argent Dawn",
       "standing": "Neutral",
-      "v": 2000,
+      "v": 650,
+      "max": 3000,
+      "tier": 3
+     },
+     {
+      "name": "Thunder Bluff",
+      "standing": "Neutral",
+      "v": 568,
       "max": 3000,
       "tier": 3
      }
@@ -5882,23 +6627,17 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 190,
+   "questsDone": 86,
    "history": [
     [
-     1796836620559,
-     22.29,
+     1797007550429,
+     13.41,
      0,
-     4
-    ],
-    [
-     1796846047604,
-     22.65,
-     0,
-     4
+     0
     ]
    ],
    "weekly": {
-    "levels": 0.36,
+    "levels": 0,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -6925,6 +7664,734 @@
    ],
    "weekly": {
     "levels": 0,
+    "ilvl": 0,
+    "hk": 0,
+    "rank": 0
+   },
+   "ding60At": null
+  },
+  {
+   "friend": "Lungen",
+   "isMain": false,
+   "slug": "sire-mahj",
+   "input": "Sire-Mahj",
+   "id": 168496002,
+   "name": "Sire",
+   "surname": "Mahj",
+   "fullName": "Sire Mahj",
+   "level": 22,
+   "experience": 17762,
+   "xpToLevel": 27300,
+   "xpPct": 65.06,
+   "levelProgress": 22.65,
+   "className": "Warlock",
+   "classId": 9,
+   "race": "Troll",
+   "raceId": 8,
+   "gender": "MALE",
+   "faction": "HORDE",
+   "ruleset": "PvP",
+   "achievementPoints": 0,
+   "lastLogin": 1796848436000,
+   "apiItemLevel": 0,
+   "gear": [
+    {
+     "slot": "SHOULDER",
+     "slotName": "Shoulders",
+     "itemId": 4314,
+     "name": "Double-Stitched Woolen Shoulders",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "SHOULDER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Shoulder",
+      "sub": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 17",
+      "reqClass": "",
+      "dur": "Durability 35 / 35",
+      "sell": 331,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "BACK",
+     "slotName": "Back",
+     "itemId": 15519,
+     "name": "Spiked Chain Cloak of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "CLOAK",
+     "enchants": [
+      "Enchanted: Armor +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Back",
+      "sub": "Cloth",
+      "armor": "18 Armor",
+      "stats": [
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "",
+      "sell": 607,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "CHEST",
+     "slotName": "Chest",
+     "itemId": 14369,
+     "name": "Mystic's Wrap",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "CHEST",
+     "enchants": [
+      "Enchanted: Stamina +3"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135017.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Chest",
+      "sub": "Cloth",
+      "armor": "37 Armor",
+      "stats": [
+       {
+        "s": "+7 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "Durability 65 / 65",
+      "sell": 809,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "WRIST",
+     "slotName": "Wrist",
+     "itemId": 9768,
+     "name": "Greenweave Bracers of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "WRIST",
+     "enchants": [
+      "Enchanted: Stamina +3"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Wrist",
+      "sub": "Cloth",
+      "armor": "15 Armor",
+      "stats": [
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 16",
+      "reqClass": "",
+      "dur": "Durability 20 / 20",
+      "sell": 317,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "HANDS",
+     "slotName": "Hands",
+     "itemId": 12977,
+     "name": "Magefist Gloves",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "HAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Hands",
+      "sub": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+       {
+        "s": "+5 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 15",
+      "reqClass": "",
+      "dur": "Durability 20 / 20",
+      "sell": 355,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "WAIST",
+     "slotName": "Waist",
+     "itemId": 2911,
+     "name": "Keller's Girdle",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WAIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Waist",
+      "sub": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+       {
+        "s": "+8 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "Durability 20 / 20",
+      "sell": 524,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "LEGS",
+     "slotName": "Legs",
+     "itemId": 14171,
+     "name": "Buccaneer's Pants of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "LEGS",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Legs",
+      "sub": "Cloth",
+      "armor": "31 Armor",
+      "stats": [
+       {
+        "s": "+7 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 17",
+      "reqClass": "",
+      "dur": "Durability 44 / 45",
+      "sell": 738,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 9767,
+     "name": "Greenweave Sandals of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Cloth",
+      "armor": "25 Armor",
+      "stats": [
+       {
+        "s": "+6 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "Durability 30 / 30",
+      "sell": 616,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_1",
+     "slotName": "Ring 1",
+     "itemId": 11967,
+     "name": "Zircon Band of Nature Protection",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133349.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+3 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Nature Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1087,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 11982,
+     "name": "Viridian Band of the Whale",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+3 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1062,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "MAIN_HAND",
+     "slotName": "Main Hand",
+     "itemId": 3184,
+     "name": "Hook Dagger of Magic",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Dagger",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+3 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 15",
+      "reqClass": "",
+      "dur": "Durability 40 / 40",
+      "sell": 1394,
+      "desc": "",
+      "weapon": {
+       "dmg": "7 - 13 Damage",
+       "speed": "Speed 1.50",
+       "dps": "(6.7 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 15912,
+     "name": "Buccaneer's Orb of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "HOLDABLE",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135467.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Held In Off-hand",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 18",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1148,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "RANGED",
+     "slotName": "Ranged",
+     "itemId": 11288,
+     "name": "Greater Magic Wand",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "RANGEDRIGHT",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135144.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Ranged",
+      "sub": "Wand",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+2 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 13",
+      "reqClass": "",
+      "dur": "Durability 44 / 45",
+      "sell": 200,
+      "desc": "",
+      "weapon": {
+       "dmg": "22 - 41 Arcane Damage",
+       "speed": "Speed 1.80",
+       "dps": "(17.5 damage per second)"
+      }
+     }
+    }
+   ],
+   "itemLevel": 0,
+   "pvp": {
+    "hk": 4,
+    "rank": 0,
+    "rankName": "Unranked"
+   },
+   "spec": {
+    "trees": [
+     {
+      "name": "Demonology",
+      "points": 13
+     }
+    ],
+    "split": "13",
+    "main": "Demonology"
+   },
+   "professions": {
+    "primaries": [
+     {
+      "name": "Tailoring",
+      "skill": 27,
+      "max": 75,
+      "recipes": 6
+     },
+     {
+      "name": "Enchanting",
+      "skill": 103,
+      "max": 150,
+      "recipes": 18
+     }
+    ],
+    "secondaries": [
+     {
+      "name": "Cooking",
+      "skill": 1,
+      "max": 75,
+      "recipes": 4
+     },
+     {
+      "name": "First Aid",
+      "skill": 75,
+      "max": 75,
+      "recipes": 5
+     }
+    ]
+   },
+   "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/sire-mahj",
+   "media": {
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6942/130/168496002-main-sd-raw.png"
+   },
+   "stats": [
+    {
+     "k": "health",
+     "label": "Health",
+     "v": 1348
+    },
+    {
+     "k": "power",
+     "label": "Mana",
+     "v": 1286
+    },
+    {
+     "k": "strength",
+     "label": "Strength",
+     "v": 28
+    },
+    {
+     "k": "agility",
+     "label": "Agility",
+     "v": 33
+    },
+    {
+     "k": "stamina",
+     "label": "Stamina",
+     "v": 93
+    },
+    {
+     "k": "intellect",
+     "label": "Intellect",
+     "v": 65
+    },
+    {
+     "k": "spirit",
+     "label": "Spirit",
+     "v": 55
+    },
+    {
+     "k": "armor",
+     "label": "Armor",
+     "v": 275
+    },
+    {
+     "k": "attack_power",
+     "label": "Attack power",
+     "v": 18
+    },
+    {
+     "k": "ranged_attack_power",
+     "label": "Ranged attack power",
+     "v": 0
+    },
+    {
+     "k": "spell_power",
+     "label": "Spell power",
+     "v": 20
+    },
+    {
+     "k": "melee_crit",
+     "label": "Melee crit",
+     "v": 2.94,
+     "p": 1
+    },
+    {
+     "k": "ranged_crit",
+     "label": "Ranged crit",
+     "v": 5.26,
+     "p": 1
+    },
+    {
+     "k": "spell_crit",
+     "label": "Spell crit",
+     "v": 4.9,
+     "p": 1
+    },
+    {
+     "k": "dodge",
+     "label": "Dodge",
+     "v": 4.9,
+     "p": 1
+    },
+    {
+     "k": "parry",
+     "label": "Parry",
+     "v": 0,
+     "p": 1
+    },
+    {
+     "k": "block",
+     "label": "Block",
+     "v": 0,
+     "p": 1
+    },
+    {
+     "k": "melee_haste",
+     "label": "Melee haste",
+     "v": 0,
+     "p": 1
+    },
+    {
+     "k": "spell_haste",
+     "label": "Spell haste",
+     "v": 0,
+     "p": 1
+    }
+   ],
+   "titleCount": 0,
+   "reputations": {
+    "total": 11,
+    "top": [
+     {
+      "name": "Orgrimmar",
+      "standing": "Honored",
+      "v": 2486,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Darkspear Trolls",
+      "standing": "Honored",
+      "v": 1122,
+      "max": 12000,
+      "tier": 5
+     },
+     {
+      "name": "Thunder Bluff",
+      "standing": "Friendly",
+      "v": 2582,
+      "max": 6000,
+      "tier": 4
+     },
+     {
+      "name": "Undercity",
+      "standing": "Friendly",
+      "v": 541,
+      "max": 6000,
+      "tier": 4
+     },
+     {
+      "name": "Ratchet",
+      "standing": "Friendly",
+      "v": 264,
+      "max": 6000,
+      "tier": 4
+     },
+     {
+      "name": "Durotar Supply and Logistics",
+      "standing": "Neutral",
+      "v": 2000,
+      "max": 3000,
+      "tier": 3
+     }
+    ]
+   },
+   "achievements": {
+    "points": 0,
+    "count": 10,
+    "recent": [
+     "Explore Swamp of Sorrows",
+     "Explore Durotar",
+     "Rank 3"
+    ]
+   },
+   "collections": {
+    "mounts": 1,
+    "pets": 1,
+    "toys": 0
+   },
+   "questsDone": 190,
+   "history": [
+    [
+     1796836620559,
+     22.29,
+     0,
+     4
+    ],
+    [
+     1796846047604,
+     22.65,
+     0,
+     4
+    ]
+   ],
+   "weekly": {
+    "levels": 0.36,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
