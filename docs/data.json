@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796980715699,
+ "generatedAt": 1796993269171,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1135,11 +1135,11 @@
    "name": "Billy",
    "surname": "Madbadchilly",
    "fullName": "Billy Madbadchilly",
-   "level": 20,
-   "experience": 15862,
-   "xpToLevel": 23200,
-   "xpPct": 68.37,
-   "levelProgress": 20.68,
+   "level": 21,
+   "experience": 7726,
+   "xpToLevel": 25200,
+   "xpPct": 30.66,
+   "levelProgress": 21.31,
    "className": "Mage",
    "classId": 8,
    "race": "Undead",
@@ -1148,7 +1148,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796857549000,
+   "lastLogin": 1796992340000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1182,7 +1182,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 425,
       "desc": ""
      }
@@ -1190,64 +1190,74 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 6564,
-     "name": "Shimmering Cloak of Intellect",
+     "itemId": 15526,
+     "name": "Sentry's Cape of the Eagle",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133767.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "17 Armor",
+      "armor": "19 Armor",
       "stats": [
        {
-        "s": "+4 Intellect",
+        "s": "+3 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 16",
+      "req": "Requires Level 19",
       "reqClass": "",
       "dur": "",
-      "sell": 512,
+      "sell": 704,
       "desc": ""
      }
     },
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 6567,
-     "name": "Shimmering Armor of Intellect",
+     "itemId": 14163,
+     "name": "Pagan Wraps of the Eagle",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "CHEST",
+     "inventoryType": "ROBE",
      "enchants": [
-      "Enchanted: Stamina +2"
+      "Enchanted: Stamina +3 and Armor +24"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135012.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Chest",
       "sub": "Cloth",
-      "armor": "39 Armor",
+      "armor": "40 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+6 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 20",
+      "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
-      "sell": 1036,
+      "dur": "Durability 61 / 65",
+      "sell": 1168,
       "desc": ""
      }
     },
@@ -1304,7 +1314,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
+      "dur": "Durability 15 / 20",
       "sell": 295,
       "desc": ""
      }
@@ -1312,72 +1322,74 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 14162,
-     "name": "Pagan Mitts of Intellect",
+     "itemId": 9795,
+     "name": "Ivycloth Gloves of the Eagle",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg",
+     "enchants": [
+      "Enchanted: Stamina +3 and Armor +24"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132961.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
       "sub": "Cloth",
-      "armor": "23 Armor",
+      "armor": "25 Armor",
       "stats": [
        {
-        "s": "+6 Intellect",
+        "s": "+5 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 18",
+      "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
-      "sell": 445,
+      "dur": "Durability 23 / 25",
+      "sell": 626,
       "desc": ""
      }
     },
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 14164,
-     "name": "Pagan Belt of the Sorcerer",
+     "itemId": 9799,
+     "name": "Ivycloth Sash of the Eagle",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Cloth",
-      "armor": "20 Armor",
+      "armor": "22 Armor",
       "stats": [
        {
-        "s": "+4 Intellect",
+        "s": "+5 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+2 Stamina",
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+2 Spell Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 16",
+      "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 20 / 20",
-      "sell": 312,
+      "dur": "Durability 21 / 25",
+      "sell": 635,
       "desc": ""
      }
     },
@@ -1389,7 +1401,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +3 and Armor +24"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134589.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1417,7 +1431,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 676,
       "desc": ""
      }
@@ -1430,7 +1444,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +3 and Armor +24"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132540.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1453,7 +1469,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 699,
       "desc": ""
      }
@@ -1649,10 +1665,10 @@
     "trees": [
      {
       "name": "Frost",
-      "points": 11
+      "points": 12
      }
     ],
-    "split": "11",
+    "split": "12",
     "main": "Frost"
    },
    "professions": {
@@ -1665,7 +1681,7 @@
      },
      {
       "name": "Enchanting",
-      "skill": 25,
+      "skill": 29,
       "max": 75,
       "recipes": 6
      }
@@ -1696,47 +1712,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 742
+     "v": 1162
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1396
+     "v": 1245
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 21
+     "v": 14
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 22
+     "v": 14
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 51
+     "v": 78
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 87
+     "v": 76
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 53
+     "v": 54
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 242
+     "v": 329
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 11
+     "v": 4
     },
     {
      "k": "ranged_attack_power",
@@ -1746,30 +1762,30 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 26
+     "v": 24
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.85,
+     "v": 3.25,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.81,
+     "v": 4.05,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.36,
+     "v": 4.54,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.81,
+     "v": 4.17,
      "p": 1
     },
     {
@@ -1804,7 +1820,7 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 875,
+      "v": 1025,
       "max": 12000,
       "tier": 5
      },
@@ -1859,7 +1875,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 133,
+   "questsDone": 134,
    "history": [
     [
      1796833497004,
@@ -1878,10 +1894,16 @@
      20.68,
      0,
      0
+    ],
+    [
+     1796993269171,
+     21.31,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 0.65,
+    "levels": 1.28,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
