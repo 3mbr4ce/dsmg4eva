@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797027356629,
+ "generatedAt": 1797028785438,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1931,11 +1931,11 @@
    "name": "Blue",
    "surname": "Embrace",
    "fullName": "Blue Embrace",
-   "level": 42,
-   "experience": 100204,
-   "xpToLevel": 101000,
-   "xpPct": 99.21,
-   "levelProgress": 42.99,
+   "level": 43,
+   "experience": 93100,
+   "xpToLevel": 106300,
+   "xpPct": 87.58,
+   "levelProgress": 43.88,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1944,19 +1944,19 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797009970000,
+   "lastLogin": 1797028542000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 3033,
-     "name": "Solid Shot",
+     "itemId": 11284,
+     "name": "Accurate Slugs",
      "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132383.jpg",
      "tt": {
       "bind": "",
       "unique": "",
@@ -1965,13 +1965,13 @@
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 25",
+      "req": "Requires Level 40",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 1,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 7.5 damage per second",
+       "dmg": "Adds 13 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -2003,7 +2003,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 40 / 50",
+      "dur": "Durability 34 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -2085,7 +2085,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 35 / 50",
       "sell": 7063,
       "desc": ""
      }
@@ -2169,7 +2169,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 66 / 85",
+      "dur": "Durability 56 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2230,7 +2230,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 4390,
       "desc": ""
      }
@@ -2273,7 +2273,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 25 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 4273,
       "desc": ""
      }
@@ -2309,7 +2309,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 25 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -2347,7 +2347,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 46 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -2385,7 +2385,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 26 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -2560,7 +2560,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -2599,7 +2599,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 81 / 90",
+      "dur": "Durability 78 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2648,7 +2648,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1141,
+    "hk": 1170,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2656,10 +2656,10 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 33
+      "points": 34
      }
     ],
-    "split": "33",
+    "split": "34",
     "main": "Subtlety"
    },
    "professions": {
@@ -2709,7 +2709,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3430
+     "v": 3480
     },
     {
      "k": "power",
@@ -2719,17 +2719,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 77
+     "v": 78
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 170
+     "v": 172
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 196
+     "v": 197
     },
     {
      "k": "intellect",
@@ -2739,22 +2739,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 56
+     "v": 57
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1249
+     "v": 1253
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 358
+     "v": 363
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 409
+     "v": 414
     },
     {
      "k": "spell_power",
@@ -2764,13 +2764,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.46,
+     "v": 8.7,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.06,
+     "v": 1.78,
      "p": 1
     },
     {
@@ -2782,13 +2782,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.94,
+     "v": 17.61,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.04,
+     "v": 4.96,
      "p": 1
     },
     {
@@ -2813,7 +2813,7 @@
    "title": "Grunt Blue",
    "titleCount": 1,
    "reputations": {
-    "total": 16,
+    "total": 17,
     "top": [
      {
       "name": "Undercity",
@@ -2873,7 +2873,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 437,
+   "questsDone": 461,
    "history": [
     [
      1795570780222,
@@ -3072,12 +3072,18 @@
      42.99,
      0,
      1141
+    ],
+    [
+     1797028785438,
+     43.88,
+     0,
+     1170
     ]
    ],
    "weekly": {
-    "levels": 0.8,
+    "levels": 1.69,
     "ilvl": 0,
-    "hk": 76,
+    "hk": 105,
     "rank": 0
    },
    "ding60At": null
@@ -12465,7 +12471,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797017706000,
+   "lastLogin": 1797028282000,
    "apiItemLevel": 0,
    "gear": [
     {
