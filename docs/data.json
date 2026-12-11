@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796951107122,
+ "generatedAt": 1796959249826,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1910,7 +1910,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796944951000,
+   "lastLogin": 1796958041000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2135,7 +2135,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 69 / 85",
+      "dur": "Durability 66 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2563,7 +2563,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 82 / 90",
+      "dur": "Durability 81 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2612,7 +2612,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1139,
+    "hk": 1141,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2630,7 +2630,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 285,
+      "skill": 286,
       "max": 300,
       "recipes": 13
      },
@@ -2728,7 +2728,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.42,
+     "v": 8.46,
      "p": 1
     },
     {
@@ -3030,12 +3030,18 @@
      42.99,
      0,
      1139
+    ],
+    [
+     1796959249825,
+     42.99,
+     0,
+     1141
     ]
    ],
    "weekly": {
     "levels": 0.8,
     "ilvl": 0,
-    "hk": 74,
+    "hk": 76,
     "rank": 0
    },
    "ding60At": null
