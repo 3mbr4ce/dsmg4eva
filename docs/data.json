@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796961305690,
+ "generatedAt": 1796964849354,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -19192,11 +19192,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 44,
-   "experience": 18244,
-   "xpToLevel": 111800,
-   "xpPct": 16.32,
-   "levelProgress": 44.16,
+   "level": 45,
+   "experience": 57402,
+   "xpToLevel": 117500,
+   "xpPct": 48.85,
+   "levelProgress": 45.49,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -19205,7 +19205,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796949946000,
+   "lastLogin": 1796964836000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19269,7 +19269,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 2922,
       "desc": ""
      }
@@ -19341,7 +19341,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -19385,7 +19385,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -19403,7 +19405,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -19464,7 +19466,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19500,7 +19502,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 2406,
       "desc": ""
      }
@@ -19541,7 +19543,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19582,7 +19584,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 71 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -19595,7 +19597,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -19613,7 +19617,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19621,13 +19625,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 270053,
-     "name": "Ring of Ruin",
-     "quality": "UNCOMMON",
+     "itemId": 9533,
+     "name": "Masons Fraternity Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -19636,12 +19640,12 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Strength",
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
        }
@@ -19650,7 +19654,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2144,
+      "sell": 10483,
       "desc": ""
      }
     },
@@ -19752,41 +19756,40 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 6829,
-     "name": "Sword of Serenity",
+     "itemId": 9478,
+     "name": "Ripsaw",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135328.jpg",
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [
+      "Instant Poison III (66 |4Charge:Charges;)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Sword",
+      "inv": "Main Hand",
+      "sub": "Axe",
       "armor": "",
       "stats": [
        {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Spirit",
+        "s": "+10 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "",
+      "spells": [
+       "Chance on hit: Wounds the target for 70 Physical damage."
+      ],
+      "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 18003,
+      "dur": "Durability 89 / 90",
+      "sell": 28042,
       "desc": "",
       "weapon": {
-       "dmg": "46 - 86 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(30 damage per second)"
+       "dmg": "63 - 117 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(33.3 damage per second)"
       }
      }
     },
@@ -19816,7 +19819,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 84 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19829,48 +19832,48 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 2098,
-     "name": "Double-barreled Shotgun",
-     "quality": "RARE",
+     "itemId": 17687,
+     "name": "Master Hunter's Rifle",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135617.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135614.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Ranged",
       "sub": "Gun",
       "armor": "",
       "stats": [
        {
-        "s": "+3 Agility",
+        "s": "+4 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Strength",
+        "s": "+4 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 22",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
-      "sell": 3020,
+      "dur": "Durability 65 / 65",
+      "sell": 9937,
       "desc": "",
       "weapon": {
-       "dmg": "21 - 40 Damage",
-       "speed": "Speed 2.30",
-       "dps": "(13.3 damage per second)"
+       "dmg": "35 - 66 Damage",
+       "speed": "Speed 2.60",
+       "dps": "(19.4 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 427,
+    "hk": 447,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19878,10 +19881,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 35
+      "points": 36
      }
     ],
-    "split": "35",
+    "split": "36",
     "main": "Combat"
    },
    "professions": {
@@ -19894,8 +19897,8 @@
      },
      {
       "name": "Herbalism",
-      "skill": 225,
-      "max": 225,
+      "skill": 230,
+      "max": 300,
       "recipes": 4
      }
     ],
@@ -19914,7 +19917,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 235,
+      "skill": 245,
       "max": 300,
       "recipes": 13
      }
@@ -19931,7 +19934,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2196
+     "v": 2308
     },
     {
      "k": "power",
@@ -19941,17 +19944,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 66
+     "v": 65
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 147
+     "v": 158
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 109
+     "v": 114
     },
     {
      "k": "intellect",
@@ -19961,22 +19964,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 43
+     "v": 40
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 993
+     "v": 1079
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 482
+     "v": 504
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 519
+     "v": 552
     },
     {
      "k": "spell_power",
@@ -19986,13 +19989,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.24,
+     "v": 7.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0.76,
+     "v": 0.95,
      "p": 1
     },
     {
@@ -20004,13 +20007,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.31,
+     "v": 15.98,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.68,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -20039,28 +20042,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 7435,
+      "v": 7835,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 6978,
+      "v": 7072,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 3691,
+      "v": 3785,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 961,
+      "v": 1055,
       "max": 12000,
       "tier": 5
      },
@@ -20074,7 +20077,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 1597,
+      "v": 2700,
       "max": 6000,
       "tier": 4
      }
@@ -20082,11 +20085,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 7,
+    "count": 8,
     "recent": [
+     "Experienced Rogue",
      "Explore Alterac Mountains",
-     "Explore Westfall",
-     "Novice Mage"
+     "Explore Westfall"
     ]
    },
    "collections": {
@@ -20094,7 +20097,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 580
+   "questsDone": 610
   },
   {
    "friend": "Tryi",
