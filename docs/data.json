@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796964849354,
+ "generatedAt": 1796966372418,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -12289,7 +12289,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1796940266000,
+   "lastLogin": 1796965393000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12382,46 +12382,46 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9411,
-     "name": "Rockshard Pauldrons",
-     "quality": "RARE",
+     "itemId": 278431,
+     "name": "Pauldrons of the Hollow God",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135045.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "209 Armor",
+      "armor": "312 Armor",
       "stats": [
        {
-        "s": "+13 Intellect",
+        "s": "+21 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Strength",
+        "s": "+15 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+15 Hit",
+        "neg": false,
+        "eq": true
        },
        {
         "s": "+12 Spell Power",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+6 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 49 / 70",
-      "sell": 9491,
+      "dur": "Durability 85 / 85",
+      "sell": 39530,
       "desc": ""
      }
     },
@@ -13116,17 +13116,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3310
+     "v": 3535
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 5065
+     "v": 5185
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 101
+     "v": 98
     },
     {
      "k": "agility",
@@ -13136,27 +13136,27 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 154
+     "v": 169
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 255
+     "v": 263
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 164
+     "v": 158
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1315
+     "v": 1418
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 302
+     "v": 296
     },
     {
      "k": "ranged_attack_power",
@@ -13183,7 +13183,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.11,
+     "v": 13.24,
      "p": 1
     },
     {
@@ -20108,11 +20108,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 44,
-   "experience": 32862,
-   "xpToLevel": 111800,
-   "xpPct": 29.39,
-   "levelProgress": 44.29,
+   "level": 45,
+   "experience": 92350,
+   "xpToLevel": 117500,
+   "xpPct": 78.6,
+   "levelProgress": 45.79,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -20121,7 +20121,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796879223000,
+   "lastLogin": 1796964908000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20155,7 +20155,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 26 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 2922,
       "desc": ""
      }
@@ -20242,7 +20242,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 31 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 2609,
       "desc": ""
      }
@@ -20291,7 +20291,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -20319,7 +20321,7 @@
       "spells": [],
       "req": "Requires Level 33",
       "reqClass": "",
-      "dur": "Durability 53 / 85",
+      "dur": "Durability 59 / 85",
       "sell": 2738,
       "desc": ""
      }
@@ -20380,7 +20382,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 25 / 30",
       "sell": 3062,
       "desc": ""
      }
@@ -20416,7 +20418,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 3596,
       "desc": ""
      }
@@ -20452,7 +20454,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 3294,
       "desc": ""
      }
@@ -20495,7 +20497,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 49 / 75",
+      "dur": "Durability 64 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -20531,7 +20533,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 4393,
       "desc": ""
      }
@@ -20539,41 +20541,36 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 11972,
-     "name": "Carnelian Loop of the Beast",
-     "quality": "UNCOMMON",
+     "itemId": 9533,
+     "name": "Masons Fraternity Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 35",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 4649,
+      "sell": 10483,
       "desc": ""
      }
     },
@@ -20616,13 +20613,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20631,13 +20628,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+       "Equip: Increases mount speed by 3%."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
+      "sell": 9347,
+      "desc": ""
      }
     },
     {
@@ -20703,7 +20700,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 68 / 100",
+      "dur": "Durability 81 / 100",
       "sell": 22504,
       "desc": "",
       "weapon": {
@@ -20743,7 +20740,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 492,
+    "hk": 510,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20755,10 +20752,10 @@
      },
      {
       "name": "Restoration",
-      "points": 4
+      "points": 5
      }
     ],
-    "split": "31/4",
+    "split": "31/5",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20796,47 +20793,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2343
+     "v": 2423
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2104
+     "v": 2164
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 111
+     "v": 108
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 135
+     "v": 146
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 120
+     "v": 123
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 96
+     "v": 99
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 79
+     "v": 81
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 958
+     "v": 1012
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 208
+     "v": 202
     },
     {
      "k": "ranged_attack_power",
@@ -20851,25 +20848,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.2,
+     "v": 6.51,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.36,
+     "v": 1.59,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.08,
+     "v": 4.1,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.12,
+     "v": 13.51,
      "p": 1
     },
     {
@@ -20904,28 +20901,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 7528,
+      "v": 7903,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 7372,
+      "v": 7466,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 3766,
+      "v": 3860,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 1055,
+      "v": 1148,
       "max": 12000,
       "tier": 5
      },
@@ -20939,7 +20936,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 1495,
+      "v": 2722,
       "max": 6000,
       "tier": 4
      }
@@ -20947,11 +20944,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 12,
+    "count": 14,
     "recent": [
-     "Explore Alterac Mountains",
-     "Explore Redridge Mountains",
-     "Novice Paladin"
+     "Experienced Druid",
+     "Explore Swamp of Sorrows",
+     "Explore Alterac Mountains"
     ]
    },
    "collections": {
@@ -20959,7 +20956,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 586
+   "questsDone": 620
   },
   {
    "friend": "Daytona",
