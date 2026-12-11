@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797014019080,
+ "generatedAt": 1797016493724,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -17152,7 +17152,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796975334000,
+   "lastLogin": 1797015671000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17201,7 +17201,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -17342,7 +17342,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -17423,7 +17423,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 114 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -17635,7 +17635,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -17842,7 +17842,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -17885,7 +17885,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -18010,71 +18010,59 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 272440,
-     "name": "Defender's Grip Stabilizer",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 24705,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17719,
-     "name": "Inventor's Focal Sword",
+     "itemId": 22332,
+     "name": "Blade of Necromancy",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Enchanted: Revelation"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135312.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135326.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Main Hand",
       "sub": "Sword",
       "armor": "",
-      "stats": [
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
+      "stats": [],
+      "spells": [
+       "Equip: Killing a non-trivial enemy has a chance to raise a Skeleton from their corpse for 2 min."
       ],
-      "spells": [],
-      "req": "Requires Level 48",
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "Durability 90 / 90",
-      "sell": 33714,
+      "sell": 54840,
       "desc": "",
       "weapon": {
-       "dmg": "36 - 67 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(23.4 damage per second)"
+       "dmg": "28 - 53 Damage",
+       "speed": "Speed 1.50",
+       "dps": "(27.0 damage per second)"
       }
      }
     },
@@ -18151,7 +18139,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 614,
+    "hk": 615,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -18260,42 +18248,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 199
+     "v": 211
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.9,
+     "v": 11.9,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.06,
+     "v": 5.06,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.7,
+     "v": 12.7,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.98,
+     "v": 8.46,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.83,
+     "v": 9.31,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 9.08,
+     "v": 8.56,
      "p": 1
     },
     {
@@ -18340,7 +18328,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 583,
+      "v": 1483,
       "max": 21000,
       "tier": 6
      },
@@ -18362,11 +18350,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 37,
+    "count": 38,
     "recent": [
+     "Explore Eastern Plaguelands",
      "Master Spelunker",
-     "Explore Winterspring",
-     "Field of Honor: Week 4"
+     "Explore Winterspring"
     ]
    },
    "collections": {
@@ -18374,7 +18362,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1400
+   "questsDone": 1401
   },
   {
    "friend": "Zewazi",
