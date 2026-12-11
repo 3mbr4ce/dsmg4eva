@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797029054976,
+ "generatedAt": 1797029684934,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -42,11 +42,11 @@
    "name": "Sir",
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
-   "level": 43,
-   "experience": 43883,
-   "xpToLevel": 106300,
-   "xpPct": 41.28,
-   "levelProgress": 43.41,
+   "level": 44,
+   "experience": 79,
+   "xpToLevel": 111800,
+   "xpPct": 0.07,
+   "levelProgress": 44,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797022255000,
+   "lastLogin": 1797029204000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 79 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -361,7 +361,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -404,7 +404,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -483,7 +483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -526,7 +526,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -681,7 +681,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -729,7 +729,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -775,7 +775,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 238 / 240",
+      "dur": "Durability 239 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -788,7 +788,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1819,
+    "hk": 1829,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -796,10 +796,10 @@
     "trees": [
      {
       "name": "Combat",
-      "points": 34
+      "points": 35
      }
     ],
-    "split": "34",
+    "split": "35",
     "main": "Combat"
    },
    "professions": {
@@ -849,7 +849,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3225
+     "v": 3276
     },
     {
      "k": "power",
@@ -859,22 +859,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 77
+     "v": 78
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 158
+     "v": 161
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 180
+     "v": 181
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 27
+     "v": 28
     },
     {
      "k": "spirit",
@@ -884,17 +884,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1095
+     "v": 1101
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 364
+     "v": 370
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 402
+     "v": 409
     },
     {
      "k": "spell_power",
@@ -904,13 +904,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.03,
+     "v": 7.82,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.03,
+     "v": 6.86,
      "p": 1
     },
     {
@@ -922,13 +922,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.85,
+     "v": 15.54,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.64,
+     "v": 10.52,
      "p": 1
     },
     {
@@ -953,7 +953,7 @@
    "title": "Sergeant Sir",
    "titleCount": 1,
    "reputations": {
-    "total": 15,
+    "total": 16,
     "top": [
      {
       "name": "Undercity",
@@ -1013,7 +1013,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 490,
+   "questsDone": 508,
    "history": [
     [
      1795570780222,
@@ -1122,12 +1122,18 @@
      43.41,
      0,
      1819
+    ],
+    [
+     1797029684933,
+     44,
+     0,
+     1829
     ]
    ],
    "weekly": {
-    "levels": 1.17,
+    "levels": 1.76,
     "ilvl": 0,
-    "hk": 31,
+    "hk": 41,
     "rank": 0
    },
    "ding60At": null
