@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1796946896575,
+ "generatedAt": 1796951107122,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -13297,7 +13297,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1796945173000,
+   "lastLogin": 1796949660000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13580,7 +13580,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 164 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -13673,7 +13673,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 19303,
       "desc": ""
      }
@@ -13821,7 +13821,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13981,7 +13981,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 34496,
       "desc": "",
       "set": {
@@ -14048,13 +14048,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 17713,
-     "name": "Blackstone Ring",
-     "quality": "RARE",
+     "itemId": 19325,
+     "name": "Don Julio's Band",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14063,7 +14063,7 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
@@ -14073,16 +14073,21 @@
         "eq": true
        },
        {
-        "s": "+20 Attack Power",
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 49",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 14295,
+      "sell": 188888,
       "desc": ""
      }
     },
@@ -14231,33 +14236,36 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 278216,
-     "name": "Bulwark of Lost Seasons",
+     "itemId": 19321,
+     "name": "The Immovable Object",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7956963.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,468 Armor",
+      "armor": "2,291 Armor",
       "stats": [
        {
-        "s": "+12 Defense",
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+25 Block Value",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Deals 1 to 113 damage whenever you block. Damage range and school change with the Season."
-      ],
+      "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
       "dur": "Durability 120 / 120",
-      "sell": 52737,
+      "sell": 159059,
       "desc": ""
      }
     },
@@ -14374,7 +14382,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6554
+     "v": 6824
     },
     {
      "k": "power",
@@ -14394,7 +14402,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 343
+     "v": 361
     },
     {
      "k": "intellect",
@@ -14409,17 +14417,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6761
+     "v": 6584
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 738
+     "v": 732
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 424
+     "v": 418
     },
     {
      "k": "spell_power",
@@ -14429,37 +14437,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.2,
+     "v": 15.2,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.2,
+     "v": 10.2,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 1,
+     "v": 2,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.65,
+     "v": 9.17,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.52,
+     "v": 8.04,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 11.52,
+     "v": 11.04,
      "p": 1
     },
     {
@@ -14477,7 +14485,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 22,
+    "total": 21,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -15641,7 +15649,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796919631000,
+   "lastLogin": 1796949966000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15690,7 +15698,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 61 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15831,7 +15839,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 85 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15844,7 +15852,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 Agility"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15910,7 +15920,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 99 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -15975,7 +15985,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +9"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16008,7 +16020,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16080,7 +16092,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Agility +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16118,7 +16132,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 48 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16223,7 +16237,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16295,7 +16309,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Spell Power +5 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16323,7 +16339,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 84 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -16366,7 +16382,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 49 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -16491,33 +16507,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 272440,
-     "name": "Defender's Grip Stabilizer",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 24705,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -16549,7 +16559,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 69 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -16597,7 +16607,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 73 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16632,7 +16642,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 612,
+    "hk": 614,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -16706,7 +16716,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 68
+     "v": 83
     },
     {
      "k": "stamina",
@@ -16726,7 +16736,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6260
+     "v": 6324
     },
     {
      "k": "attack_power",
@@ -16741,18 +16751,18 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 194
+     "v": 199
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.14,
+     "v": 12.9,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.26,
+     "v": 6.06,
      "p": 1
     },
     {
@@ -16764,19 +16774,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.86,
+     "v": 8.46,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.47,
+     "v": 9.31,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.72,
+     "v": 8.56,
      "p": 1
     },
     {
@@ -16821,7 +16831,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 233,
+      "v": 533,
       "max": 21000,
       "tier": 6
      },
@@ -16847,7 +16857,7 @@
     "recent": [
      "Master Spelunker",
      "Explore Winterspring",
-     "Rank 3"
+     "Field of Honor: Week 4"
     ]
    },
    "collections": {
@@ -16855,7 +16865,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1395
+   "questsDone": 1400
   },
   {
    "friend": "Zewazi",
@@ -19189,7 +19199,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796879229000,
+   "lastLogin": 1796949946000,
    "apiItemLevel": 0,
    "gear": [
     {
