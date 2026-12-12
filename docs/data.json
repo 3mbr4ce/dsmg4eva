@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797111589995,
+ "generatedAt": 1797112465729,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5164,11 +5164,11 @@
    "name": "Mahj",
    "surname": "Li",
    "fullName": "Mahj Li",
-   "level": 18,
-   "experience": 15051,
-   "xpToLevel": 19400,
-   "xpPct": 77.58,
-   "levelProgress": 18.78,
+   "level": 19,
+   "experience": 9913,
+   "xpToLevel": 21300,
+   "xpPct": 46.54,
+   "levelProgress": 19.47,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5177,7 +5177,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797093995000,
+   "lastLogin": 1797112238000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5247,7 +5247,7 @@
       "spells": [],
       "req": "Requires Level 17",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 82 / 90",
       "sell": 1077,
       "desc": ""
      }
@@ -5308,7 +5308,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 23 / 25",
+      "dur": "Durability 22 / 25",
       "sell": 614,
       "desc": ""
      }
@@ -5316,36 +5316,36 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 9780,
-     "name": "Bandit Gloves of Shadow Protection",
+     "itemId": 3314,
+     "name": "Ceremonial Leather Gloves",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132952.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
       "sub": "Leather",
-      "armor": "48 Armor",
+      "armor": "43 Armor",
       "stats": [
        {
-        "s": "+3 Stamina",
+        "s": "+2 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Shadow Resistance",
+        "s": "+2 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 15",
+      "req": "Requires Level 10",
       "reqClass": "",
-      "dur": "Durability 22 / 25",
-      "sell": 369,
+      "dur": "Durability 18 / 20",
+      "sell": 171,
       "desc": ""
      }
     },
@@ -5380,7 +5380,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 21 / 25",
+      "dur": "Durability 19 / 25",
       "sell": 315,
       "desc": ""
      }
@@ -5416,7 +5416,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 35 / 50",
+      "dur": "Durability 34 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5447,7 +5447,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 20 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5557,7 +5557,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5589,7 +5589,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 2447,
       "desc": "",
       "weapon": {
@@ -5642,23 +5642,23 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 9
+      "points": 10
      }
     ],
-    "split": "9",
+    "split": "10",
     "main": "Subtlety"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 64,
+      "skill": 71,
       "max": 75,
       "recipes": 3
      },
      {
       "name": "Engineering",
-      "skill": 1,
+      "skill": 45,
       "max": 75,
       "recipes": 3
      }
@@ -5672,7 +5672,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 64,
+      "skill": 75,
       "max": 75,
       "recipes": 4
      }
@@ -5689,7 +5689,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 745
+     "v": 721
     },
     {
      "k": "power",
@@ -5699,17 +5699,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 33
+     "v": 36
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 70
+     "v": 74
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 55
+     "v": 52
     },
     {
      "k": "intellect",
@@ -5719,22 +5719,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 40
+     "v": 41
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 493
+     "v": 496
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 119
+     "v": 128
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 138
+     "v": 147
     },
     {
      "k": "spell_power",
@@ -5750,7 +5750,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.3,
+     "v": 5.98,
      "p": 1
     },
     {
@@ -5768,7 +5768,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -5797,42 +5797,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1045,
+      "v": 1157,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 571,
+      "v": 1021,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 121,
+      "v": 233,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Neutral",
-      "v": 1414,
+      "v": 1705,
       "max": 3000,
       "tier": 3
      },
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 1096,
+      "v": 1208,
       "max": 3000,
       "tier": 3
      },
      {
       "name": "Everlook",
       "standing": "Neutral",
-      "v": 807,
+      "v": 952,
       "max": 3000,
       "tier": 3
      }
@@ -5852,7 +5852,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 127,
+   "questsDone": 135,
    "history": [
     [
      1797007550429,
@@ -5913,10 +5913,16 @@
      18.78,
      0,
      0
+    ],
+    [
+     1797112465728,
+     19.47,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 5.37,
+    "levels": 6.06,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -7612,7 +7618,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797110943000,
+   "lastLogin": 1797112358000,
    "apiItemLevel": 0,
    "gear": [
     {
