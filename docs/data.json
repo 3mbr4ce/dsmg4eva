@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797035954867,
+ "generatedAt": 1797038520711,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -20155,7 +20155,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797012413000,
+   "lastLogin": 1797038035000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20331,7 +20331,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20468,7 +20468,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20606,7 +20606,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -20793,7 +20793,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 72 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20884,7 +20884,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -21333,6 +21333,13 @@
       "tier": 7
      },
      {
+      "name": "Azeroth Commerce Authority",
+      "standing": "Revered",
+      "v": 13780,
+      "max": 21000,
+      "tier": 6
+     },
+     {
       "name": "Darnassus",
       "standing": "Revered",
       "v": 4426,
@@ -21354,13 +21361,6 @@
       "tier": 6
      },
      {
-      "name": "Azeroth Commerce Authority",
-      "standing": "Revered",
-      "v": 1047,
-      "max": 21000,
-      "tier": 6
-     },
-     {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
       "v": 6490,
@@ -21371,11 +21371,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 29,
+    "count": 31,
     "recent": [
-     "Explore Deadwind Pass",
-     "Rank 10",
-     "Artisan Alchemist"
+     "Explore Riverglades",
+     "Explore Badlands",
+     "Explore Deadwind Pass"
     ]
    },
    "collections": {
@@ -21383,7 +21383,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1409
+   "questsDone": 1459
   }
  ]
 }
