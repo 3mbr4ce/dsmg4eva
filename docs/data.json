@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797089949264,
+ "generatedAt": 1797092217918,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5159,10 +5159,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 18,
-   "experience": 6693,
+   "experience": 8241,
    "xpToLevel": 19400,
-   "xpPct": 34.5,
-   "levelProgress": 18.35,
+   "xpPct": 42.48,
+   "levelProgress": 18.42,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5171,7 +5171,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797089555000,
+   "lastLogin": 1797091087000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5241,7 +5241,7 @@
       "spells": [],
       "req": "Requires Level 17",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 1077,
       "desc": ""
      }
@@ -5410,7 +5410,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 39 / 50",
+      "dur": "Durability 37 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5712,7 +5712,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 493
+     "v": 205
     },
     {
      "k": "attack_power",
@@ -5732,7 +5732,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.46,
+     "v": 9.54,
      "p": 1
     },
     {
@@ -5750,13 +5750,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.28,
+     "v": 19.32,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.56,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -5785,28 +5785,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 970,
+      "v": 1020,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 271,
+      "v": 471,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 46,
+      "v": 96,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 1021,
+      "v": 1071,
       "max": 3000,
       "tier": 3
      },
@@ -5840,7 +5840,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 118,
+   "questsDone": 120,
    "history": [
     [
      1797007550429,
@@ -5883,10 +5883,16 @@
      18.35,
      0,
      0
+    ],
+    [
+     1797092217918,
+     18.42,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 4.94,
+    "levels": 5.01,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
