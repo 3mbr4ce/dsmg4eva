@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797038520711,
+ "generatedAt": 1797042124442,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -14827,7 +14827,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797015671000,
+   "lastLogin": 1797041066000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14876,7 +14876,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15017,7 +15017,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 98 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15098,7 +15098,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 114 / 115",
+      "dur": "Durability 115 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -15310,7 +15310,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15517,7 +15517,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -15560,7 +15560,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -15685,27 +15685,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19812,
-     "name": "Rune of the Dawn",
-     "quality": "RARE",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -15814,7 +15820,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 615,
+    "hk": 616,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -15923,24 +15929,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 211
+     "v": 235
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.9,
+     "v": 12.4,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.06,
+     "v": 5.56,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.7,
+     "v": 13.2,
      "p": 1
     },
     {
@@ -15977,19 +15983,19 @@
    "title": "Sergeant Ryan",
    "titleCount": 1,
    "reputations": {
-    "total": 24,
+    "total": 25,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 7125,
+      "v": 7175,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 6015,
+      "v": 6027,
       "max": 21000,
       "tier": 6
      },
@@ -16010,14 +16016,14 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9608,
+      "v": 9621,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 6117,
+      "v": 6130,
       "max": 12000,
       "tier": 5
      }
@@ -16025,11 +16031,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 38,
+    "count": 39,
     "recent": [
+     "Explore Mount Hyjal",
      "Explore Eastern Plaguelands",
-     "Master Spelunker",
-     "Explore Winterspring"
+     "Master Spelunker"
     ]
    },
    "collections": {
@@ -16037,7 +16043,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1401
+   "questsDone": 1423
   },
   {
    "friend": "Zewazi",
