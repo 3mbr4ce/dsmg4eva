@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797095624089,
+ "generatedAt": 1797098047950,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -6472,7 +6472,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797074816000,
+   "lastLogin": 1797097892000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7237,33 +7237,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 280065,
-     "name": "Behemoth Bones",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+34 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 20962,
+      "sell": 100000,
       "desc": ""
      }
     },
@@ -7276,7 +7270,8 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -7456,12 +7451,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 822
+     "v": 788
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 502
+     "v": 468
     },
     {
      "k": "spell_power",
@@ -7519,7 +7514,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 23,
+    "total": 24,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -7567,11 +7562,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 24,
+    "count": 25,
     "recent": [
+     "Explore Mount Hyjal",
      "Conqueror of the Lair",
-     "Explore Eastern Plaguelands",
-     "Master Spelunker"
+     "Explore Eastern Plaguelands"
     ]
    },
    "collections": {
@@ -7579,7 +7574,7 @@
     "pets": 9,
     "toys": 2
    },
-   "questsDone": 1375
+   "questsDone": 1397
   },
   {
    "friend": "Ash",
