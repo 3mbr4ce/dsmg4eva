@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797078123550,
+ "generatedAt": 1797081304612,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -14602,7 +14602,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797041066000,
+   "lastLogin": 1797080956000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14651,7 +14651,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 60 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -14792,7 +14792,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 82 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -14873,7 +14873,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 83 / 115",
       "sell": 11586,
       "desc": ""
      }
@@ -14973,7 +14973,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15085,7 +15085,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 41 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15190,7 +15190,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -15292,7 +15292,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 77 / 100",
       "sell": 40307,
       "desc": ""
      }
@@ -15335,7 +15335,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 50 / 65",
       "sell": 15979,
       "desc": ""
      }
@@ -15460,33 +15460,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -15512,7 +15506,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 58 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -15560,7 +15554,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 67 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -15623,7 +15617,7 @@
      },
      {
       "name": "Blacksmithing",
-      "skill": 287,
+      "skill": 297,
       "max": 300,
       "recipes": 177
      }
@@ -15631,9 +15625,9 @@
     "secondaries": [
      {
       "name": "Cooking",
-      "skill": 284,
+      "skill": 300,
       "max": 300,
-      "recipes": 69
+      "recipes": 70
      },
      {
       "name": "Fishing",
@@ -15704,24 +15698,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 235
+     "v": 211
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.4,
+     "v": 11.9,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.56,
+     "v": 5.06,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.2,
+     "v": 12.7,
      "p": 1
     },
     {
@@ -15784,7 +15778,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 1483,
+      "v": 2133,
       "max": 21000,
       "tier": 6
      },
@@ -15818,7 +15812,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1423
+   "questsDone": 1438
   },
   {
    "friend": "Zewazi",
