@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797086410722,
+ "generatedAt": 1797089949264,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5159,10 +5159,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 18,
-   "experience": 5341,
+   "experience": 6693,
    "xpToLevel": 19400,
-   "xpPct": 27.53,
-   "levelProgress": 18.28,
+   "xpPct": 34.5,
+   "levelProgress": 18.35,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5171,7 +5171,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797086046000,
+   "lastLogin": 1797089555000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5441,7 +5441,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 27 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5646,7 +5646,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 58,
+      "skill": 59,
       "max": 75,
       "recipes": 3
      }
@@ -5732,7 +5732,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.38,
+     "v": 9.46,
      "p": 1
     },
     {
@@ -5750,13 +5750,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.2,
+     "v": 19.28,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.48,
+     "v": 4.56,
      "p": 1
     },
     {
@@ -5792,16 +5792,16 @@
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 121,
+      "v": 271,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
-      "standing": "Neutral",
-      "v": 2896,
-      "max": 3000,
-      "tier": 3
+      "standing": "Friendly",
+      "v": 46,
+      "max": 6000,
+      "tier": 4
      },
      {
       "name": "Thunder Bluff",
@@ -5840,7 +5840,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 116,
+   "questsDone": 118,
    "history": [
     [
      1797007550429,
@@ -5877,10 +5877,16 @@
      18.28,
      0,
      0
+    ],
+    [
+     1797089949263,
+     18.35,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 4.87,
+    "levels": 4.94,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
