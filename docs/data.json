@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797092217918,
+ "generatedAt": 1797093607688,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5159,10 +5159,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 18,
-   "experience": 8241,
+   "experience": 9427,
    "xpToLevel": 19400,
-   "xpPct": 42.48,
-   "levelProgress": 18.42,
+   "xpPct": 48.59,
+   "levelProgress": 18.49,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5171,7 +5171,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797091087000,
+   "lastLogin": 1797093135000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5302,7 +5302,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 25 / 25",
+      "dur": "Durability 24 / 25",
       "sell": 614,
       "desc": ""
      }
@@ -5410,7 +5410,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
+      "dur": "Durability 36 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5551,7 +5551,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5646,7 +5646,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 59,
+      "skill": 60,
+      "max": 75,
+      "recipes": 3
+     },
+     {
+      "name": "Engineering",
+      "skill": 1,
       "max": 75,
       "recipes": 3
      }
@@ -5712,7 +5718,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 205
+     "v": 493
     },
     {
      "k": "attack_power",
@@ -5732,7 +5738,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.54,
+     "v": 9.62,
      "p": 1
     },
     {
@@ -5750,13 +5756,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.32,
+     "v": 19.36,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.6,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -5889,10 +5895,16 @@
      18.42,
      0,
      0
+    ],
+    [
+     1797093607687,
+     18.49,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 5.01,
+    "levels": 5.08,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
