@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797093607688,
+ "generatedAt": 1797094444174,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5159,10 +5159,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 18,
-   "experience": 9427,
+   "experience": 15051,
    "xpToLevel": 19400,
-   "xpPct": 48.59,
-   "levelProgress": 18.49,
+   "xpPct": 77.58,
+   "levelProgress": 18.78,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5171,7 +5171,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797093135000,
+   "lastLogin": 1797093995000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5302,7 +5302,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 25",
+      "dur": "Durability 23 / 25",
       "sell": 614,
       "desc": ""
      }
@@ -5410,7 +5410,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 36 / 50",
+      "dur": "Durability 35 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5441,7 +5441,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 26 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5551,7 +5551,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5583,7 +5583,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 2447,
       "desc": "",
       "weapon": {
@@ -5646,7 +5646,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 60,
+      "skill": 64,
       "max": 75,
       "recipes": 3
      },
@@ -5738,7 +5738,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.62,
+     "v": 9.7,
      "p": 1
     },
     {
@@ -5756,13 +5756,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.36,
+     "v": 19.4,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.64,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -5786,47 +5786,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 6,
+    "total": 10,
     "top": [
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1020,
+      "v": 1045,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 471,
+      "v": 571,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 96,
+      "v": 121,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Thunder Bluff",
-      "standing": "Neutral",
-      "v": 1071,
-      "max": 3000,
-      "tier": 3
-     },
-     {
       "name": "Ratchet",
       "standing": "Neutral",
-      "v": 800,
+      "v": 1414,
       "max": 3000,
       "tier": 3
      },
      {
-      "name": "Argent Dawn",
+      "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 650,
+      "v": 1096,
+      "max": 3000,
+      "tier": 3
+     },
+     {
+      "name": "Everlook",
+      "standing": "Neutral",
+      "v": 807,
       "max": 3000,
       "tier": 3
      }
@@ -5846,7 +5846,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 120,
+   "questsDone": 127,
    "history": [
     [
      1797007550429,
@@ -5901,10 +5901,16 @@
      18.49,
      0,
      0
+    ],
+    [
+     1797094444173,
+     18.78,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 5.08,
+    "levels": 5.37,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
