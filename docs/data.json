@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797100315236,
+ "generatedAt": 1797101668398,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1145,10 +1145,10 @@
    "surname": "Madbadchilly",
    "fullName": "Billy Madbadchilly",
    "level": 22,
-   "experience": 249,
+   "experience": 24499,
    "xpToLevel": 27300,
-   "xpPct": 0.91,
-   "levelProgress": 22.01,
+   "xpPct": 89.74,
+   "levelProgress": 22.9,
    "className": "Mage",
    "classId": 8,
    "race": "Undead",
@@ -1157,7 +1157,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797029703000,
+   "lastLogin": 1797101647000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1191,7 +1191,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 8 / 40",
       "sell": 425,
       "desc": ""
      }
@@ -1265,7 +1265,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 29 / 65",
       "sell": 1168,
       "desc": ""
      }
@@ -1323,7 +1323,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 19 / 20",
+      "dur": "Durability 7 / 20",
       "sell": 295,
       "desc": ""
      }
@@ -1361,7 +1361,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 22 / 25",
+      "dur": "Durability 12 / 25",
       "sell": 626,
       "desc": ""
      }
@@ -1397,7 +1397,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 22 / 25",
+      "dur": "Durability 9 / 25",
       "sell": 635,
       "desc": ""
      }
@@ -1440,7 +1440,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 20 / 45",
       "sell": 676,
       "desc": ""
      }
@@ -1478,7 +1478,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 699,
       "desc": ""
      }
@@ -1558,7 +1558,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Iceknife"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1581,7 +1583,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 29 / 45",
       "sell": 2473,
       "desc": "",
       "weapon": {
@@ -1653,7 +1655,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 26 / 40",
       "sell": 1081,
       "desc": "",
       "weapon": {
@@ -1690,7 +1692,7 @@
      },
      {
       "name": "Enchanting",
-      "skill": 32,
+      "skill": 37,
       "max": 75,
       "recipes": 6
      }
@@ -1776,13 +1778,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.77,
+     "v": 3.93,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.61,
+     "v": 4.77,
      "p": 1
     },
     {
@@ -1794,7 +1796,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.65,
+     "v": 4.85,
      "p": 1
     },
     {
@@ -1915,10 +1917,16 @@
      22.01,
      0,
      0
+    ],
+    [
+     1797101668398,
+     22.9,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 1.98,
+    "levels": 2.87,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
