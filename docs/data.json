@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797116038594,
+ "generatedAt": 1797117995394,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -12552,7 +12552,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797086322000,
+   "lastLogin": 1797117598000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -13395,13 +13395,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 17774,
+     "name": "Mark of the Chosen",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -13410,13 +13410,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 8164,
       "desc": ""
      }
     },
@@ -13491,38 +13490,33 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
+     "itemId": 278216,
+     "name": "Bulwark of Lost Seasons",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Stamina +9"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7956963.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,291 Armor",
+      "armor": "2,468 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+25 Block Value",
+        "s": "+12 Defense",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
+      "spells": [
+       "Equip: Deals 1 to 113 damage whenever you block. Damage range and school change with the Season."
+      ],
       "req": "Requires Level 60",
       "reqClass": "",
       "dur": "Durability 120 / 120",
-      "sell": 159059,
+      "sell": 52737,
       "desc": ""
      }
     },
@@ -13570,7 +13564,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 993,
+    "hk": 997,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -13604,7 +13598,7 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 79
+      "recipes": 80
      }
     ],
     "secondaries": [
@@ -13639,7 +13633,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6959
+     "v": 6614
     },
     {
      "k": "power",
@@ -13659,7 +13653,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 370
+     "v": 347
     },
     {
      "k": "intellect",
@@ -13674,7 +13668,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6584
+     "v": 6761
     },
     {
      "k": "attack_power",
@@ -13694,13 +13688,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.2,
+     "v": 14.2,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.2,
+     "v": 9.2,
      "p": 1
     },
     {
@@ -13712,19 +13706,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.17,
+     "v": 9.65,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.04,
+     "v": 8.52,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 11.04,
+     "v": 11.52,
      "p": 1
     },
     {
@@ -13802,7 +13796,7 @@
     "pets": 4,
     "toys": 4
    },
-   "questsDone": 1251
+   "questsDone": 1257
   },
   {
    "friend": "Gareth",
@@ -13813,11 +13807,11 @@
    "name": "Chasida",
    "surname": "Shieldsworn",
    "fullName": "Chasida Shieldsworn",
-   "level": 54,
-   "experience": 22995,
-   "xpToLevel": 173900,
-   "xpPct": 13.22,
-   "levelProgress": 54.13,
+   "level": 55,
+   "experience": 118465,
+   "xpToLevel": 180800,
+   "xpPct": 65.52,
+   "levelProgress": 55.66,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -13826,7 +13820,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797023950000,
+   "lastLogin": 1797117631000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14274,41 +14268,41 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 9968,
-     "name": "Embossed Plate Girdle of the Knight",
-     "quality": "UNCOMMON",
+     "itemId": 10798,
+     "name": "Atal'alarion's Tusk Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "191 Armor",
+      "armor": "302 Armor",
       "stats": [
        {
-        "s": "+5 Strength",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Spell Power",
+        "s": "+8 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 2695,
+      "dur": "Durability 45 / 45",
+      "sell": 10562,
       "desc": ""
      }
     },
@@ -14517,28 +14511,34 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
-     "quality": "UNCOMMON",
+     "itemId": 20512,
+     "name": "Sanctified Orb",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134123.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+15 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+       "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)"
       ],
       "req": "",
-      "reqClass": "",
+      "reqClass": "Classes: Paladin",
       "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
+      "sell": 12722,
+      "desc": ""
      }
     },
     {
@@ -14630,7 +14630,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 11,
+    "hk": 12,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -14641,11 +14641,15 @@
       "points": 14
      },
      {
+      "name": "Protection",
+      "points": 1
+     },
+     {
       "name": "Retribution",
       "points": 31
      }
     ],
-    "split": "14/31",
+    "split": "14/1/31",
     "main": "Retribution"
    },
    "professions": {
@@ -14658,7 +14662,7 @@
      },
      {
       "name": "Blacksmithing",
-      "skill": 225,
+      "skill": 226,
       "max": 300,
       "recipes": 45
      }
@@ -14695,22 +14699,22 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4037
+     "v": 4076
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2015
+     "v": 2072
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 204
+     "v": 221
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 64
+     "v": 65
     },
     {
      "k": "stamina",
@@ -14720,22 +14724,22 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 62
+     "v": 64
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 87
+     "v": 89
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3031
+     "v": 3144
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 582
+     "v": 619
     },
     {
      "k": "ranged_attack_power",
@@ -14745,12 +14749,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 73
+     "v": 84
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.46,
+     "v": 10.54,
      "p": 1
     },
     {
@@ -14768,19 +14772,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.44,
+     "v": 4.36,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.05,
+     "v": 6.01,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.12,
+     "v": 5.08,
      "p": 1
     },
     {
@@ -14803,28 +14807,28 @@
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 11395,
+      "v": 11685,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8328,
+      "v": 8701,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5705,
+      "v": 5863,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 4996,
+      "v": 5286,
       "max": 12000,
       "tier": 5
      },
@@ -14858,7 +14862,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 858
+   "questsDone": 886
   },
   {
    "friend": "Gareth",
