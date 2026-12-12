@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797115170141,
+ "generatedAt": 1797116038594,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5180,10 +5180,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 19,
-   "experience": 9913,
+   "experience": 19488,
    "xpToLevel": 21300,
-   "xpPct": 46.54,
-   "levelProgress": 19.47,
+   "xpPct": 91.49,
+   "levelProgress": 19.91,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5192,7 +5192,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797112238000,
+   "lastLogin": 1797115230000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5262,7 +5262,7 @@
       "spells": [],
       "req": "Requires Level 17",
       "reqClass": "",
-      "dur": "Durability 82 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 1077,
       "desc": ""
      }
@@ -5331,8 +5331,8 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 3314,
-     "name": "Ceremonial Leather Gloves",
+     "itemId": 14564,
+     "name": "Prospector's Mitts",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
@@ -5343,7 +5343,7 @@
       "unique": "",
       "inv": "Hands",
       "sub": "Leather",
-      "armor": "43 Armor",
+      "armor": "47 Armor",
       "stats": [
        {
         "s": "+2 Agility",
@@ -5351,16 +5351,16 @@
         "eq": false
        },
        {
-        "s": "+2 Strength",
+        "s": "+3 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 10",
+      "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 18 / 20",
-      "sell": 171,
+      "dur": "Durability 25 / 25",
+      "sell": 304,
       "desc": ""
      }
     },
@@ -5462,7 +5462,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 20 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5572,7 +5572,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5714,7 +5714,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 36
+     "v": 37
     },
     {
      "k": "agility",
@@ -5739,12 +5739,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 496
+     "v": 500
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 128
+     "v": 129
     },
     {
      "k": "ranged_attack_power",
@@ -5777,13 +5777,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 19.4,
+     "v": 19.44,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.92,
+     "v": 4.96,
      "p": 1
     },
     {
@@ -5812,42 +5812,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1157,
+      "v": 1276,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 1021,
+      "v": 1365,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 233,
+      "v": 352,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Neutral",
-      "v": 1705,
+      "v": 2155,
       "max": 3000,
       "tier": 3
      },
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 1208,
+      "v": 1383,
       "max": 3000,
       "tier": 3
      },
      {
       "name": "Everlook",
       "standing": "Neutral",
-      "v": 952,
+      "v": 1177,
       "max": 3000,
       "tier": 3
      }
@@ -5867,7 +5867,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 135,
+   "questsDone": 142,
    "history": [
     [
      1797007550429,
@@ -5934,10 +5934,16 @@
      19.47,
      0,
      0
+    ],
+    [
+     1797116038594,
+     19.91,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 6.06,
+    "levels": 6.5,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
