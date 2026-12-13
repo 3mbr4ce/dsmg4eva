@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797197973440,
+ "generatedAt": 1797200105898,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 45,
-   "experience": 14659,
+   "experience": 31226,
    "xpToLevel": 117500,
-   "xpPct": 12.48,
-   "levelProgress": 45.12,
+   "xpPct": 26.58,
+   "levelProgress": 45.27,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797172289000,
+   "lastLogin": 1797199164000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 32 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 36 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 83 / 85",
+      "dur": "Durability 60 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -361,7 +361,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -404,7 +404,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -440,7 +440,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 2636,
       "desc": ""
      }
@@ -483,7 +483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 54 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -526,7 +526,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 33 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -661,7 +661,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -685,7 +686,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 49 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -704,7 +705,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -723,7 +725,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 67 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -769,7 +771,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 179 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -782,7 +784,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1847,
+    "hk": 1869,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -804,7 +806,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 257,
+      "skill": 258,
       "max": 300,
       "recipes": 12
      },
@@ -820,7 +822,7 @@
       "name": "Cooking",
       "skill": 225,
       "max": 300,
-      "recipes": 28
+      "recipes": 29
      },
      {
       "name": "Fishing",
@@ -902,7 +904,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.47,
+     "v": 7.55,
      "p": 1
     },
     {
@@ -951,7 +953,7 @@
    "title": "Sergeant Sir",
    "titleCount": 1,
    "reputations": {
-    "total": 16,
+    "total": 17,
     "top": [
      {
       "name": "Undercity",
@@ -984,7 +986,7 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 974,
+      "v": 1086,
       "max": 6000,
       "tier": 4
      },
@@ -999,11 +1001,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 11,
+    "count": 12,
     "recent": [
+     "Explore Riverglades",
      "Experienced Rogue",
-     "Explore Swamp of Sorrows",
-     "Explore Durotar"
+     "Explore Swamp of Sorrows"
     ]
    },
    "collections": {
@@ -1011,7 +1013,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 537,
+   "questsDone": 543,
    "history": [
     [
      1795570780222,
@@ -1144,12 +1146,18 @@
      45.12,
      0,
      1847
+    ],
+    [
+     1797200105897,
+     45.27,
+     0,
+     1869
     ]
    ],
    "weekly": {
-    "levels": 2.88,
+    "levels": 3.03,
     "ilvl": 0,
-    "hk": 59,
+    "hk": 81,
     "rank": 0
    },
    "ding60At": null
@@ -5200,10 +5208,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 22,
-   "experience": 1128,
+   "experience": 19353,
    "xpToLevel": 27300,
-   "xpPct": 4.13,
-   "levelProgress": 22.04,
+   "xpPct": 70.89,
+   "levelProgress": 22.71,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5212,7 +5220,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797194435000,
+   "lastLogin": 1797199097000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5235,7 +5243,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 163,
       "desc": ""
      }
@@ -5307,7 +5315,7 @@
       "spells": [],
       "req": "Requires Level 17",
       "reqClass": "",
-      "dur": "Durability 17 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 1077,
       "desc": ""
      }
@@ -5368,7 +5376,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 6 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 614,
       "desc": ""
      }
@@ -5404,7 +5412,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 6 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 304,
       "desc": ""
      }
@@ -5440,7 +5448,7 @@
       "spells": [],
       "req": "Requires Level 20",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 703,
       "desc": ""
      }
@@ -5476,7 +5484,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 6 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5507,7 +5515,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 9 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5593,8 +5601,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison (1 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
      "tt": {
@@ -5618,7 +5625,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 9 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5636,9 +5643,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison (31 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -5656,7 +5661,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 3012,
       "desc": "",
       "weapon": {
@@ -5688,7 +5693,7 @@
       ],
       "req": "Requires Level 13",
       "reqClass": "",
-      "dur": "Durability 11 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 920,
       "desc": "",
       "weapon": {
@@ -5719,13 +5724,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 81,
+      "skill": 92,
       "max": 150,
-      "recipes": 5
+      "recipes": 6
      },
      {
       "name": "Engineering",
-      "skill": 46,
+      "skill": 56,
       "max": 75,
       "recipes": 6
      }
@@ -5739,9 +5744,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 75,
-      "max": 75,
-      "recipes": 4
+      "skill": 111,
+      "max": 150,
+      "recipes": 9
      }
     ]
    },
@@ -5864,42 +5869,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 1635,
+      "v": 1903,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 2417,
+      "v": 3098,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 711,
+      "v": 1130,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 135,
+      "v": 185,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 1975,
+      "v": 2487,
       "max": 3000,
       "tier": 3
      },
      {
       "name": "Everlook",
       "standing": "Neutral",
-      "v": 1667,
+      "v": 1692,
       "max": 3000,
       "tier": 3
      }
@@ -5907,11 +5912,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 11,
+    "count": 12,
     "recent": [
+     "Explore Riverglades",
      "Experienced Rogue",
-     "Explore Swamp of Sorrows",
-     "Explore Durotar"
+     "Explore Swamp of Sorrows"
     ]
    },
    "collections": {
@@ -5919,7 +5924,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 171,
+   "questsDone": 184,
    "history": [
     [
      1797007550429,
@@ -6034,10 +6039,16 @@
      22.04,
      0,
      0
+    ],
+    [
+     1797200105897,
+     22.71,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 8.63,
+    "levels": 9.3,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -15095,7 +15106,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797180399000,
+   "lastLogin": 1797199525000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15144,7 +15155,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 18 / 80",
+      "dur": "Durability 77 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15285,7 +15296,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 32 / 100",
+      "dur": "Durability 94 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15381,7 +15392,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 165",
+      "dur": "Durability 158 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -15481,15 +15492,15 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 18 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15504,8 +15515,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
          "n": "Soulforge Shoulders",
@@ -15530,12 +15541,12 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
@@ -15593,15 +15604,15 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 20 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15616,8 +15627,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
          "n": "Soulforge Shoulders",
@@ -15642,12 +15653,12 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
@@ -15698,15 +15709,15 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 21 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15721,8 +15732,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
          "n": "Soulforge Shoulders",
@@ -15747,12 +15758,12 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
          "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
@@ -15765,8 +15776,8 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 22328,
-     "name": "Legplates of Vigilance",
+     "itemId": 226988,
+     "name": "Soulforge Legguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
@@ -15779,53 +15790,15 @@
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "575 Armor",
+      "armor": "601 Armor",
       "stats": [
        {
-        "s": "+22 Stamina",
+        "s": "+16 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Hit",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 34 / 100",
-      "sell": 40307,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FEET",
-     "slotName": "Feet",
-     "itemId": 250563,
-     "name": "Warder's Sabatons",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Spell Power +5 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/457760.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Feet",
-      "sub": "Plate",
-      "armor": "376 Armor",
-      "stats": [
-       {
-        "s": "+13 Stamina",
+        "s": "+24 Stamina",
         "neg": false,
         "eq": false
        },
@@ -15835,17 +15808,188 @@
         "eq": true
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+16 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Block Value",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 47",
-      "reqClass": "",
-      "dur": "Durability 21 / 65",
-      "sell": 15979,
-      "desc": ""
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 94 / 100",
+      "sell": 47002,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (5/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 226991,
+     "name": "Soulforge Sabatons",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [
+      "Enchanted: Spell Power +6 and Armor +40"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Plate",
+      "armor": "470 Armor",
+      "stats": [
+       {
+        "s": "+12 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+26 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 72 / 75",
+      "sell": 35389,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (5/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -16006,7 +16150,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Crusader"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135326.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -16020,7 +16166,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 2 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -16068,7 +16214,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 8 / 100",
+      "dur": "Durability 88 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16162,12 +16308,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5436
+     "v": 5661
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3212
+     "v": 3632
     },
     {
      "k": "strength",
@@ -16182,12 +16328,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 289
+     "v": 304
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 132
+     "v": 160
     },
     {
      "k": "spirit",
@@ -16197,7 +16343,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6639
+     "v": 6776
     },
     {
      "k": "attack_power",
@@ -16212,7 +16358,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 197
+     "v": 208
     },
     {
      "k": "melee_crit",
@@ -16223,31 +16369,31 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.82,
+     "v": 5.9,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.7,
+     "v": 13.17,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.98,
+     "v": 9.5,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.07,
+     "v": 9.59,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 9.32,
+     "v": 8.84,
      "p": 1
     },
     {
@@ -16278,7 +16424,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 6408,
+      "v": 6708,
       "max": 21000,
       "tier": 6
      },
@@ -16326,7 +16472,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1442
+   "questsDone": 1478
   },
   {
    "friend": "Zewazi",
