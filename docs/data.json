@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797162871931,
+ "generatedAt": 1797164516572,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5184,10 +5184,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 21,
-   "experience": 2807,
+   "experience": 4847,
    "xpToLevel": 25200,
-   "xpPct": 11.14,
-   "levelProgress": 21.11,
+   "xpPct": 19.23,
+   "levelProgress": 21.19,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5196,7 +5196,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797162377000,
+   "lastLogin": 1797163896000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5266,7 +5266,7 @@
       "spells": [],
       "req": "Requires Level 17",
       "reqClass": "",
-      "dur": "Durability 75 / 90",
+      "dur": "Durability 44 / 90",
       "sell": 1077,
       "desc": ""
      }
@@ -5327,7 +5327,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 19 / 25",
+      "dur": "Durability 11 / 25",
       "sell": 614,
       "desc": ""
      }
@@ -5363,7 +5363,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 25 / 25",
+      "dur": "Durability 17 / 25",
       "sell": 304,
       "desc": ""
      }
@@ -5399,7 +5399,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 13 / 25",
+      "dur": "Durability 4 / 25",
       "sell": 315,
       "desc": ""
      }
@@ -5435,7 +5435,7 @@
       "spells": [],
       "req": "Requires Level 14",
       "reqClass": "",
-      "dur": "Durability 30 / 50",
+      "dur": "Durability 13 / 50",
       "sell": 599,
       "desc": ""
      }
@@ -5466,7 +5466,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 15 / 35",
+      "dur": "Durability 4 / 35",
       "sell": 307,
       "desc": ""
      }
@@ -5576,7 +5576,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
+      "dur": "Durability 17 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5604,11 +5604,11 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Poisons target for 2 Nature damage every 1 sec for 10 sec."
+       "Chance on hit: Poisons target for 0 Nature damage every 1 sec for 10 sec."
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 34 / 65",
       "sell": 2447,
       "desc": "",
       "weapon": {
@@ -5636,11 +5636,11 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Wounds the target for 14 Physical damage."
+       "Chance on hit: Wounds the target for 3 Physical damage."
       ],
       "req": "Requires Level 13",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 28 / 50",
       "sell": 920,
       "desc": "",
       "weapon": {
@@ -5708,7 +5708,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 776
+     "v": 371
     },
     {
      "k": "power",
@@ -5718,42 +5718,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 38
+     "v": 11
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 77
+     "v": 40
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 54
+     "v": 27
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 22
+     "v": 5
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 42
+     "v": 17
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 506
+     "v": 108
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 137
+     "v": 73
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 155
+     "v": 81
     },
     {
      "k": "spell_power",
@@ -5763,13 +5763,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.8,
+     "v": 4.53,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.8,
+     "v": 0.49,
      "p": 1
     },
     {
@@ -5781,13 +5781,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.63,
+     "v": 9.1,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.72,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -5837,7 +5837,7 @@
      {
       "name": "Ratchet",
       "standing": "Neutral",
-      "v": 2659,
+      "v": 2664,
       "max": 3000,
       "tier": 3
      },
@@ -5851,7 +5851,7 @@
      {
       "name": "Everlook",
       "standing": "Neutral",
-      "v": 1429,
+      "v": 1432,
       "max": 3000,
       "tier": 3
      }
@@ -5871,7 +5871,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 155,
+   "questsDone": 157,
    "history": [
     [
      1797007550429,
@@ -5956,10 +5956,16 @@
      21.11,
      0,
      0
+    ],
+    [
+     1797164516571,
+     21.19,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 7.7,
+    "levels": 7.78,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -6521,7 +6527,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797158117000,
+   "lastLogin": 1797164347000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6595,7 +6601,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 67 / 70",
       "sell": 26027,
       "desc": ""
      }
@@ -6674,7 +6680,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 70 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -6801,7 +6807,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 147 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -6879,7 +6885,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -7025,7 +7031,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 48 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7078,7 +7084,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 91 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7121,7 +7127,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 59 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7340,7 +7346,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 113 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7574,35 +7580,35 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 6293,
+      "v": 6371,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 1997,
+      "v": 2017,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 1370,
+      "v": 1390,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6534,
+      "v": 6553,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 4884,
+      "v": 4915,
       "max": 12000,
       "tier": 5
      }
@@ -7622,7 +7628,7 @@
     "pets": 9,
     "toys": 2
    },
-   "questsDone": 1397
+   "questsDone": 1411
   },
   {
    "friend": "Ash",
@@ -7654,7 +7660,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797112358000,
+   "lastLogin": 1797164407000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8010,75 +8016,37 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 280061,
-     "name": "Spike Crested Bracers",
+     "itemId": 226865,
+     "name": "Wristguards of Heroism",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [
-      "Enchanted: Strength +9"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132607.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "274 Armor",
+      "armor": "296 Armor",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+20 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "",
-      "dur": "Durability 45 / 45",
-      "sell": 17311,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "HANDS",
-     "slotName": "Hands",
-     "itemId": 226861,
-     "name": "Gauntlets of Heroism",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "HAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Hands",
-      "sub": "Plate",
-      "armor": "393 Armor",
-      "stats": [
-       {
-        "s": "+18 Strength",
+        "s": "+8 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Stamina",
+        "s": "+16 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+3 Defense",
         "neg": false,
         "eq": true
        }
@@ -8086,11 +8054,11 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
-      "sell": 18303,
+      "dur": "Durability 45 / 45",
+      "sell": 23332,
       "desc": "",
       "set": {
-       "name": "Battlegear of Heroism (1/8)",
+       "name": "Battlegear of Heroism (2/8)",
        "items": [
         {
          "n": "Boots of Heroism",
@@ -8101,7 +8069,7 @@
          "eq": false
         },
         {
-         "n": "Gauntlets of Heroism",
+         "n": "Handguards of Heroism",
          "eq": true
         },
         {
@@ -8121,14 +8089,119 @@
          "eq": false
         },
         {
-         "n": "Wrists of Heroism",
-         "eq": false
+         "n": "Wristguards of Heroism",
+         "eq": true
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "(3) Set: Restores 15 health per 5 sec.",
          "on": false
+        },
+        {
+         "s": "(4) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": false
+        },
+        {
+         "s": "(5) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: +20 Strength.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "HANDS",
+     "slotName": "Hands",
+     "itemId": 226870,
+     "name": "Handguards of Heroism",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "HAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Hands",
+      "sub": "Plate",
+      "armor": "393 Armor",
+      "stats": [
+       {
+        "s": "+11 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+20 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Dodge",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 55 / 55",
+      "sell": 17581,
+      "desc": "",
+      "set": {
+       "name": "Battlegear of Heroism (2/8)",
+       "items": [
+        {
+         "n": "Boots of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Chest of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Handguards of Heroism",
+         "eq": true
+        },
+        {
+         "n": "Helm of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Legs of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Shoulders of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Waist of Heroism",
+         "eq": false
+        },
+        {
+         "n": "Wristguards of Heroism",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
         },
         {
          "s": "(3) Set: Restores 15 health per 5 sec.",
@@ -8751,7 +8824,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5219
+     "v": 5399
     },
     {
      "k": "power",
@@ -8761,17 +8834,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 290
+     "v": 282
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 176
+     "v": 179
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 254
+     "v": 266
     },
     {
      "k": "intellect",
@@ -8786,17 +8859,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5611
+     "v": 5639
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 838
+     "v": 802
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 490
+     "v": 476
     },
     {
      "k": "spell_power",
@@ -8806,37 +8879,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.8,
+     "v": 18.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11,
+     "v": 10.15,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5,
+     "v": 4,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.2,
+     "v": 11.6,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.4,
+     "v": 9.72,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 12.4,
+     "v": 12.72,
      "p": 1
     },
     {
