@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797158393449,
+ "generatedAt": 1797160464086,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -11543,7 +11543,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797118313000,
+   "lastLogin": 1797160289000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11582,7 +11582,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 36 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11674,7 +11674,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 65 / 85",
+      "dur": "Durability 59 / 85",
       "sell": 39530,
       "desc": ""
      }
@@ -11682,41 +11682,41 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 10249,
-     "name": "Master's Cloak of the Sorcerer",
-     "quality": "UNCOMMON",
+     "itemId": 272411,
+     "name": "Arcanoweave Cloak",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "39 Armor",
+      "armor": "46 Armor",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Stamina",
+        "s": "+10 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+6 Spell Power",
+        "s": "+16 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 13435,
+      "sell": 16460,
       "desc": ""
      }
     },
@@ -11758,7 +11758,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 44 / 70",
+      "dur": "Durability 49 / 70",
       "sell": 15791,
       "desc": ""
      }
@@ -11834,7 +11834,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 31 / 40",
+      "dur": "Durability 24 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -11944,7 +11944,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 30 / 40",
+      "dur": "Durability 25 / 40",
       "sell": 14211,
       "desc": "",
       "set": {
@@ -12049,7 +12049,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 31 / 40",
+      "dur": "Durability 28 / 40",
       "sell": 15668,
       "desc": ""
      }
@@ -12095,7 +12095,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 59 / 75",
+      "dur": "Durability 49 / 75",
       "sell": 23686,
       "desc": ""
      }
@@ -12141,7 +12141,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 45 / 60",
+      "dur": "Durability 41 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12292,9 +12292,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Flametongue 5"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12322,7 +12320,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 100",
+      "dur": "Durability 70 / 100",
       "sell": 62594,
       "desc": "",
       "weapon": {
@@ -12425,12 +12423,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3700
+     "v": 3610
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 5110
+     "v": 5050
     },
     {
      "k": "strength",
@@ -12445,12 +12443,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 180
+     "v": 174
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 258
+     "v": 254
     },
     {
      "k": "spirit",
@@ -12460,7 +12458,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1529
+     "v": 1536
     },
     {
      "k": "attack_power",
@@ -12475,7 +12473,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 251
+     "v": 261
     },
     {
      "k": "melee_crit",
@@ -12492,7 +12490,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.16,
+     "v": 14.09,
      "p": 1
     },
     {
@@ -12528,33 +12526,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 19,
     "top": [
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8853,
+      "v": 8891,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8657,
+      "v": 8807,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3896,
+      "v": 3933,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3620,
+      "v": 3657,
       "max": 12000,
       "tier": 5
      },
@@ -12588,7 +12586,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 878
+   "questsDone": 883
   },
   {
    "friend": "Gareth",
