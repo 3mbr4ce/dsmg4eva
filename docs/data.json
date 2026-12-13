@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797195259423,
+ "generatedAt": 1797196451035,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -7732,7 +7732,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797194125000,
+   "lastLogin": 1797196330000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7806,7 +7806,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 72 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -7944,7 +7944,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 71 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -8030,7 +8030,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 105 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8126,7 +8126,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 23332,
       "desc": "",
       "set": {
@@ -8231,7 +8231,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -8331,7 +8331,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 47 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8382,7 +8382,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36560,
       "desc": "",
       "set": {
@@ -8487,7 +8487,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -8664,27 +8664,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19141,
-     "name": "Luffa",
-     "quality": "UNCOMMON",
+     "itemId": 11815,
+     "name": "Hand of Justice",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -8697,8 +8703,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
      "tt": {
@@ -8727,7 +8732,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 82 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8773,7 +8778,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 86 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -8931,12 +8936,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 790
+     "v": 802
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 464
+     "v": 476
     },
     {
      "k": "spell_power",
@@ -8952,7 +8957,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.47,
+     "v": 10.51,
      "p": 1
     },
     {
