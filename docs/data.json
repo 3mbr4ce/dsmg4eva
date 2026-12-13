@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797184456299,
+ "generatedAt": 1797185914020,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -7688,7 +7688,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797184045000,
+   "lastLogin": 1797185073000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7762,7 +7762,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 70 / 80",
+      "dur": "Durability 68 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -7900,7 +7900,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 74 / 80",
+      "dur": "Durability 73 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7986,7 +7986,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 101 / 120",
+      "dur": "Durability 99 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8187,7 +8187,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 51 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -8287,7 +8287,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 51 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8338,7 +8338,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 92 / 100",
+      "dur": "Durability 91 / 100",
       "sell": 36560,
       "desc": "",
       "set": {
@@ -8443,7 +8443,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -8625,13 +8625,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19141,
-     "name": "Luffa",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8640,12 +8640,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -8658,7 +8659,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
      "tt": {
@@ -8687,7 +8689,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 90",
+      "dur": "Durability 66 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8733,7 +8735,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 89 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -8906,13 +8908,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.95,
+     "v": 18.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.23,
+     "v": 10.23,
      "p": 1
     },
     {
@@ -11653,7 +11655,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797160289000,
+   "lastLogin": 1797185515000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12478,18 +12480,18 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 31
+      "points": 35
      },
      {
       "name": "Enhancement",
-      "points": 9
+      "points": 5
      },
      {
       "name": "Restoration",
       "points": 11
      }
     ],
-    "split": "31/9/11",
+    "split": "35/5/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -12538,7 +12540,7 @@
     {
      "k": "power",
      "label": "Mana",
-     "v": 5050
+     "v": 4780
     },
     {
      "k": "strength",
@@ -12558,7 +12560,7 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 254
+     "v": 236
     },
     {
      "k": "spirit",
@@ -12583,7 +12585,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 261
+     "v": 245
     },
     {
      "k": "melee_crit",
@@ -12600,7 +12602,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.09,
+     "v": 13.79,
      "p": 1
     },
     {
@@ -12696,7 +12698,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 883
+   "questsDone": 885
   },
   {
    "friend": "Gareth",
