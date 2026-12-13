@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797139057475,
+ "generatedAt": 1797147736691,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -18425,10 +18425,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 47,
-   "experience": 48093,
+   "experience": 112666,
    "xpToLevel": 129100,
-   "xpPct": 37.25,
-   "levelProgress": 47.37,
+   "xpPct": 87.27,
+   "levelProgress": 47.87,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18437,7 +18437,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797138474000,
+   "lastLogin": 1797147010000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18506,7 +18506,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 21 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -18578,7 +18578,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 8 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -18642,7 +18642,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 24 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -18703,7 +18703,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 20 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -18743,7 +18743,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -18784,7 +18784,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 7 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -18827,7 +18827,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 31 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -18860,7 +18860,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 10 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19004,7 +19004,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (100 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19024,7 +19026,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 39 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19042,7 +19044,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (106 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19060,7 +19064,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19101,7 +19105,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 231 / 240",
+      "dur": "Durability 233 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19114,7 +19118,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 463,
+    "hk": 514,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19142,7 +19146,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 239,
+      "skill": 247,
       "max": 300,
       "recipes": 4
      }
@@ -19234,13 +19238,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.08,
+     "v": 8.24,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.72,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -19252,13 +19256,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.19,
+     "v": 14.31,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.64,
+     "v": 10.76,
      "p": 1
     },
     {
@@ -19287,28 +19291,28 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 8991,
+      "v": 9091,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 8966,
+      "v": 8991,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 5516,
+      "v": 5541,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 2017,
+      "v": 2042,
       "max": 12000,
       "tier": 5
      },
@@ -19322,7 +19326,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2800,
+      "v": 3172,
       "max": 6000,
       "tier": 4
      }
@@ -19342,7 +19346,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 656
+   "questsDone": 665
   },
   {
    "friend": "Tryi",
@@ -19353,11 +19357,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 47,
-   "experience": 82099,
-   "xpToLevel": 129100,
-   "xpPct": 63.59,
-   "levelProgress": 47.64,
+   "level": 48,
+   "experience": 11056,
+   "xpToLevel": 135100,
+   "xpPct": 8.18,
+   "levelProgress": 48.08,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19366,7 +19370,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797138715000,
+   "lastLogin": 1797147016000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19395,7 +19399,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19536,7 +19540,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 76 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19597,7 +19601,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3062,
       "desc": ""
      }
@@ -19637,7 +19641,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19716,7 +19720,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
+      "dur": "Durability 72 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -19916,7 +19920,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 28889,
       "desc": "",
       "weapon": {
@@ -19956,7 +19960,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 526,
+    "hk": 577,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19968,10 +19972,10 @@
      },
      {
       "name": "Restoration",
-      "points": 7
+      "points": 8
      }
     ],
-    "split": "31/7",
+    "split": "31/8",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20009,47 +20013,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1946
+     "v": 1999
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1984
+     "v": 2029
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 176
+     "v": 177
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 155
+     "v": 156
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 87
+     "v": 88
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 84
+     "v": 86
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 84
+     "v": 86
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1174
+     "v": 1176
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 332
+     "v": 334
     },
     {
      "k": "ranged_attack_power",
@@ -20064,25 +20068,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.63,
+     "v": 6.34,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.63,
+     "v": 1.34,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.66,
+     "v": 3.67,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.91,
+     "v": 13.66,
      "p": 1
     },
     {
@@ -20152,7 +20156,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 2822,
+      "v": 3195,
       "max": 6000,
       "tier": 4
      }
@@ -20172,7 +20176,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 669
+   "questsDone": 676
   },
   {
    "friend": "Daytona",
