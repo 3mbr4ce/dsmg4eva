@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797200105898,
+ "generatedAt": 1797204356732,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -14027,11 +14027,11 @@
    "name": "Chasida",
    "surname": "Shieldsworn",
    "fullName": "Chasida Shieldsworn",
-   "level": 55,
-   "experience": 118465,
-   "xpToLevel": 180800,
-   "xpPct": 65.52,
-   "levelProgress": 55.66,
+   "level": 57,
+   "experience": 73225,
+   "xpToLevel": 195000,
+   "xpPct": 37.55,
+   "levelProgress": 57.38,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -14040,7 +14040,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797117631000,
+   "lastLogin": 1797203811000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14204,7 +14204,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 10647,
       "desc": "",
       "set": {
@@ -14255,22 +14255,22 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 277205,
-     "name": "Cloak of the Divine Storm",
+     "itemId": 11623,
+     "name": "Spritecaster Cape",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133756.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "26 Armor",
+      "armor": "37 Armor",
       "stats": [
        {
-        "s": "+5 Strength",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
@@ -14280,16 +14280,21 @@
         "eq": false
        },
        {
-        "s": "+8 Holy Damage",
+        "s": "+14 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 47",
       "reqClass": "",
       "dur": "",
-      "sell": 2592,
+      "sell": 9541,
       "desc": ""
      }
     },
@@ -14364,43 +14369,41 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 14834,
-     "name": "Tyrant's Armguards",
-     "quality": "UNCOMMON",
+     "itemId": 22205,
+     "name": "Black Steel Bindings",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [
-      "Enchanted: Strength +7"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132612.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "167 Armor",
+      "armor": "261 Armor",
       "stats": [
        {
-        "s": "+4 Strength",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Spirit",
+        "s": "+10 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 2777,
+      "dur": "Durability 45 / 45",
+      "sell": 14982,
       "desc": ""
      }
     },
@@ -14613,36 +14616,41 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 9637,
-     "name": "Shinkicker Boots",
-     "quality": "UNCOMMON",
+     "itemId": 12021,
+     "name": "Shieldplate Sabatons",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132588.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132582.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Plate",
-      "armor": "300 Armor",
+      "armor": "390 Armor",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+15 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+9 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
-      "sell": 4749,
+      "dur": "Durability 65 / 65",
+      "sell": 18726,
       "desc": ""
      }
     },
@@ -14690,13 +14698,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 276899,
-     "name": "Knucklebound Thimble",
+     "itemId": 12548,
+     "name": "Magni's Will",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14705,17 +14713,17 @@
       "armor": "",
       "stats": [
        {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
         "s": "+8 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+50 Bonus Armor",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
@@ -14724,7 +14732,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 4399,
+      "sell": 19896,
       "desc": ""
      }
     },
@@ -14862,21 +14870,21 @@
      },
      {
       "name": "Protection",
-      "points": 1
+      "points": 3
      },
      {
       "name": "Retribution",
       "points": 31
      }
     ],
-    "split": "14/1/31",
+    "split": "14/3/31",
     "main": "Retribution"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 251,
+      "skill": 258,
       "max": 300,
       "recipes": 13
      },
@@ -14919,17 +14927,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4076
+     "v": 4482
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2072
+     "v": 2291
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 221
+     "v": 228
     },
     {
      "k": "agility",
@@ -14939,27 +14947,27 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 213
+     "v": 234
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 64
+     "v": 75
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 89
+     "v": 102
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3144
+     "v": 3289
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 619
+     "v": 639
     },
     {
      "k": "ranged_attack_power",
@@ -14969,42 +14977,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 84
+     "v": 105
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.54,
+     "v": 11.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0.5,
+     "v": 1.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.17,
+     "v": 12.34,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.36,
+     "v": 4.4,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.01,
+     "v": 6.13,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.08,
+     "v": 5.2,
      "p": 1
     },
     {
@@ -15026,29 +15034,29 @@
     "top": [
      {
       "name": "Stormwind",
-      "standing": "Honored",
-      "v": 11685,
-      "max": 12000,
-      "tier": 5
+      "standing": "Revered",
+      "v": 622,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8701,
+      "v": 9488,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5863,
+      "v": 6388,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5286,
+      "v": 5661,
       "max": 12000,
       "tier": 5
      },
@@ -15082,7 +15090,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 886
+   "questsDone": 913
   },
   {
    "friend": "Gareth",
