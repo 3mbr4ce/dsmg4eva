@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797183585576,
+ "generatedAt": 1797184456299,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -7688,7 +7688,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797183098000,
+   "lastLogin": 1797184045000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7762,7 +7762,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 73 / 80",
+      "dur": "Durability 70 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -7900,7 +7900,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 76 / 80",
+      "dur": "Durability 74 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7986,7 +7986,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 104 / 120",
+      "dur": "Durability 101 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8082,7 +8082,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 23332,
       "desc": "",
       "set": {
@@ -8287,7 +8287,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 51 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8443,7 +8443,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
@@ -8625,13 +8625,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 19141,
+     "name": "Luffa",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8640,13 +8640,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -8659,8 +8658,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
      "tt": {
@@ -8689,7 +8687,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 68 / 90",
+      "dur": "Durability 67 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8735,7 +8733,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 91 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -8908,13 +8906,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.95,
+     "v": 17.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.23,
+     "v": 9.23,
      "p": 1
     },
     {
