@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797210489249,
+ "generatedAt": 1797212058017,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -15114,7 +15114,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797199525000,
+   "lastLogin": 1797211840000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15163,7 +15163,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -15304,7 +15304,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 94 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15400,7 +15400,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 158 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -15500,7 +15500,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15717,7 +15717,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -15829,7 +15829,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 94 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -15936,7 +15936,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 72 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16120,33 +16120,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 272440,
-     "name": "Defender's Grip Stabilizer",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 24705,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -16174,7 +16168,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -16222,7 +16216,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 88 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16389,19 +16383,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 9.5,
+     "v": 8.98,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.59,
+     "v": 9.07,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.84,
+     "v": 8.32,
      "p": 1
     },
     {
@@ -16432,7 +16426,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 6708,
+      "v": 6933,
       "max": 21000,
       "tier": 6
      },
@@ -16468,11 +16462,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 39,
+    "count": 40,
     "recent": [
+     "Explore Hillsbrad Foothills",
      "Explore Mount Hyjal",
-     "Explore Eastern Plaguelands",
-     "Master Spelunker"
+     "Explore Eastern Plaguelands"
     ]
    },
    "collections": {
@@ -16480,7 +16474,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1478
+   "questsDone": 1479
   },
   {
    "friend": "Zewazi",
