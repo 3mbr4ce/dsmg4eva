@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797280036156,
+ "generatedAt": 1797283599167,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1970,10 +1970,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 45,
-   "experience": 1582,
+   "experience": 35791,
    "xpToLevel": 117500,
-   "xpPct": 1.35,
-   "levelProgress": 45.01,
+   "xpPct": 30.46,
+   "levelProgress": 45.3,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1982,7 +1982,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797178240000,
+   "lastLogin": 1797283122000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2041,7 +2041,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -2123,7 +2123,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 7063,
       "desc": ""
      }
@@ -2207,7 +2207,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 76 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2268,7 +2268,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 4390,
       "desc": ""
      }
@@ -2347,7 +2347,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -2385,7 +2385,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -2423,7 +2423,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -2472,41 +2472,41 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 11999,
-     "name": "Lodestone Hoop of the Beast",
-     "quality": "UNCOMMON",
+     "itemId": 275044,
+     "name": "Bloodsport Band",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Strength",
+        "s": "+22 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+8 Stamina",
+        "s": "+5 Health Per 5 Sec.",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 5538,
+      "sell": 7915,
       "desc": ""
      }
     },
@@ -2597,7 +2597,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -2635,7 +2635,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -2684,7 +2684,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1183,
+    "hk": 1200,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2749,7 +2749,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3583
+     "v": 3553
     },
     {
      "k": "power",
@@ -2759,17 +2759,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 81
+     "v": 77
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 177
+     "v": 172
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 199
+     "v": 197
     },
     {
      "k": "intellect",
@@ -2784,17 +2784,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1263
+     "v": 1253
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 375
+     "v": 388
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 426
+     "v": 438
     },
     {
      "k": "spell_power",
@@ -2804,13 +2804,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.31,
+     "v": 8.19,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.19,
+     "v": 0.95,
      "p": 1
     },
     {
@@ -2822,13 +2822,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.86,
+     "v": 16.42,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -2886,7 +2886,7 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 932,
+      "v": 982,
       "max": 6000,
       "tier": 4
      },
@@ -2913,7 +2913,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 488,
+   "questsDone": 495,
    "history": [
     [
      1795570780222,
@@ -3130,12 +3130,18 @@
      45.01,
      0,
      1183
+    ],
+    [
+     1797283599167,
+     45.3,
+     0,
+     1200
     ]
    ],
    "weekly": {
-    "levels": 2.82,
+    "levels": 3.11,
     "ilvl": 0,
-    "hk": 118,
+    "hk": 135,
     "rank": 0
    },
    "ding60At": null
@@ -16280,19 +16286,19 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797276281000,
+   "lastLogin": 1797283220000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 18042,
-     "name": "Thorium Headed Arrow",
-     "quality": "UNCOMMON",
+     "itemId": 11285,
+     "name": "Jagged Arrow",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
      "tt": {
       "bind": "",
       "unique": "",
@@ -16301,13 +16307,13 @@
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 52",
+      "req": "Requires Level 40",
       "reqClass": "",
       "dur": "",
-      "sell": 10,
+      "sell": 2,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 17.5 damage per second",
+       "dmg": "Adds 13 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -16356,7 +16362,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 47 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -16494,7 +16500,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 38 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -16641,7 +16647,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 78 / 140",
+      "dur": "Durability 140 / 140",
       "sell": 38763,
       "desc": "",
       "set": {
@@ -16773,7 +16779,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 23 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -16875,7 +16881,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 24 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 14922,
       "desc": ""
      }
@@ -16916,7 +16922,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -16961,7 +16967,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 50 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 16825,
       "desc": ""
      }
@@ -17004,7 +17010,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 33 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -17195,7 +17201,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 59 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -17238,7 +17244,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
