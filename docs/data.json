@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797266479882,
+ "generatedAt": 1797268532869,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -4014,7 +4014,7 @@
    "faction": "HORDE",
    "ruleset": "Normal",
    "achievementPoints": 0,
-   "lastLogin": 1796925531000,
+   "lastLogin": 1797267697000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -4053,7 +4053,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 69 / 70",
       "sell": 17122,
       "desc": ""
      }
@@ -4061,13 +4061,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 4112,
-     "name": "Choker of the High Shaman",
-     "quality": "UNCOMMON",
+     "itemId": 19159,
+     "name": "Woven Ivy Necklace",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134196.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -4076,89 +4076,58 @@
       "armor": "",
       "stats": [
        {
-        "s": "+5 Intellect",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Spirit",
+        "s": "+6 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
+       },
+       {
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 4182,
+      "sell": 21141,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9411,
-     "name": "Rockshard Pauldrons",
+     "itemId": 275737,
+     "name": "Hermit's Pauldron",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135033.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135042.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "209 Armor",
+      "armor": "270 Armor",
       "stats": [
        {
-        "s": "+13 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+3 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+12 Spell Power",
+        "s": "+13 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+6 Spirit",
+        "s": "+26 Attack Power",
         "neg": false,
         "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 41",
-      "reqClass": "",
-      "dur": "Durability 70 / 70",
-      "sell": 9491,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "BACK",
-     "slotName": "Back",
-     "itemId": 9660,
-     "name": "Stargazer Cloak",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "CLOAK",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133760.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Back",
-      "sub": "Cloth",
-      "armor": "28 Armor",
-      "stats": [
+       },
        {
-        "s": "+10 Spirit",
+        "s": "+13 Spirit",
         "neg": false,
         "eq": true
        }
@@ -4166,54 +4135,85 @@
       "spells": [],
       "req": "",
       "reqClass": "",
+      "dur": "Durability 69 / 70",
+      "sell": 23588,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "BACK",
+     "slotName": "Back",
+     "itemId": 11930,
+     "name": "The Emperor's New Cape",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "CLOAK",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Back",
+      "sub": "Cloth",
+      "armor": "43 Armor",
+      "stats": [
+       {
+        "s": "+8 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+16 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 55",
+      "reqClass": "",
       "dur": "",
-      "sell": 4227,
+      "sell": 14588,
       "desc": ""
      }
     },
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 9469,
-     "name": "Gahz'rilla Scale Armor",
-     "quality": "RARE",
+     "itemId": 12049,
+     "name": "Splintsteel Armor",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132628.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132638.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Mail",
-      "armor": "290 Armor",
+      "armor": "288 Armor",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Spell Damage",
+        "s": "+14 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+33 Spell Healing",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+16 Spirit",
+        "s": "+12 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
-      "sell": 14696,
+      "dur": "Durability 96 / 100",
+      "sell": 16857,
       "desc": ""
      }
     },
@@ -4247,78 +4247,42 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 11765,
-     "name": "Pyremail Wristguards of the Owl",
+     "itemId": 13135,
+     "name": "Lordly Armguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Wrist",
-      "sub": "Mail",
-      "armor": "148 Armor",
-      "stats": [
-       {
-        "s": "+9 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Fire Resistance",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Spirit",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 52",
-      "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 12769,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "HANDS",
-     "slotName": "Hands",
-     "itemId": 16676,
-     "name": "Beaststalker's Gloves",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "HAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
-      "inv": "Hands",
+      "inv": "Wrist",
       "sub": "Mail",
-      "armor": "218 Armor",
+      "armor": "153 Armor",
       "stats": [
        {
-        "s": "+10 Intellect",
+        "s": "+7 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Agility",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Spirit",
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Spirit",
         "neg": false,
         "eq": true
        }
@@ -4326,161 +4290,112 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 14211,
-      "desc": "",
-      "set": {
-       "name": "Beaststalker Armor (1/8)",
-       "items": [
-        {
-         "n": "Beaststalker's Belt",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Boots",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Bindings",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Cap",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Tunic",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Pants",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Mantle",
-         "eq": false
-        },
-        {
-         "n": "Beaststalker's Gloves",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
-        },
-        {
-         "s": "(3) Set: +30 Attack Power.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 39 / 40",
+      "sell": 14001,
+      "desc": ""
      }
     },
     {
-     "slot": "WAIST",
-     "slotName": "Waist",
-     "itemId": 274997,
-     "name": "Chain of Binding",
+     "slot": "HANDS",
+     "slotName": "Hands",
+     "itemId": 13963,
+     "name": "Voone's Vice Grips",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "WAIST",
+     "inventoryType": "HAND",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132514.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Waist",
+      "inv": "Hands",
       "sub": "Mail",
-      "armor": "152 Armor",
+      "armor": "221 Armor",
       "stats": [
+       {
+        "s": "+9 Agility",
+        "neg": false,
+        "eq": false
+       },
        {
         "s": "+15 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Spell Power",
+        "s": "+15 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 39",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
-      "sell": 5216,
+      "dur": "Durability 39 / 40",
+      "sell": 14922,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "WAIST",
+     "slotName": "Waist",
+     "itemId": 12634,
+     "name": "Chiselbrand Girdle",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WAIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132502.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Waist",
+      "sub": "Mail",
+      "armor": "199 Armor",
+      "stats": [
+       {
+        "s": "+6 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+44 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 55",
+      "reqClass": "",
+      "dur": "Durability 38 / 40",
+      "sell": 14922,
       "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 6903,
-     "name": "Gaze Dreamer Pants",
+     "itemId": 10330,
+     "name": "Scarlet Leggings",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134583.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
-      "sub": "Cloth",
-      "armor": "40 Armor",
-      "stats": [
-       {
-        "s": "+12 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 23",
-      "reqClass": "",
-      "dur": "Durability 60 / 60",
-      "sell": 1782,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FEET",
-     "slotName": "Feet",
-     "itemId": 22240,
-     "name": "Greaves of Withering Despair",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "FEET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132547.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Feet",
       "sub": "Mail",
-      "armor": "218 Armor",
+      "armor": "236 Armor",
       "stats": [
        {
-        "s": "+10 Intellect",
+        "s": "+21 Strength",
         "neg": false,
         "eq": false
        },
@@ -4488,36 +4403,123 @@
         "s": "+10 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+10 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+11 Spell Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 48",
+      "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
-      "sell": 15239,
+      "dur": "Durability 88 / 90",
+      "sell": 10802,
+      "desc": "",
+      "set": {
+       "name": "Chain of the Scarlet Crusade (1/6)",
+       "items": [
+        {
+         "n": "Scarlet Belt",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Boots",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Chestpiece",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Scarlet Leggings",
+         "eq": true
+        },
+        {
+         "n": "Scarlet Wristguards",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Shadow Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +30 Attack Power against Undead.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Improves your chance to hit by 1.0%.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 10846,
+     "name": "Bloodshot Greaves",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Mail",
+      "armor": "221 Armor",
+      "stats": [
+       {
+        "s": "+13 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 49",
+      "reqClass": "",
+      "dur": "Durability 58 / 60",
+      "sell": 16153,
       "desc": ""
      }
     },
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 270081,
-     "name": "Purified Ring",
+     "itemId": 275044,
+     "name": "Bloodsport Band",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -4526,12 +4528,17 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Intellect",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Spell Power",
+        "s": "+22 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+5 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
@@ -4540,48 +4547,43 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 7376,
+      "sell": 7915,
       "desc": ""
      }
     },
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 275738,
-     "name": "Jereman's Bauble",
-     "quality": "RARE",
+     "itemId": 12002,
+     "name": "Marble Circle of the Gorilla",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133358.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+11 Intellect",
+        "s": "+9 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Spell Power",
+        "s": "+9 Strength",
         "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
-        "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
       "dur": "",
-      "sell": 20952,
+      "sell": 6322,
       "desc": ""
      }
     },
@@ -4621,13 +4623,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 20503,
-     "name": "Enamored Water Spirit",
-     "quality": "RARE",
+     "itemId": 19120,
+     "name": "Rune of the Guard Captain",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135463.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134420.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -4636,31 +4638,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+4 Mana Regeneration per 5 sec",
+        "s": "+7 Hit",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+15 Frost Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [
-       "Use: Summons a Mana Spring Totem for 24 sec, restoring 33 Mana every 2 sec to party members within 30 yards. (10 Min Cooldown)"
+       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
-      "reqClass": "Classes: Shaman",
+      "reqClass": "",
       "dur": "",
-      "sell": 12722,
+      "sell": 10002,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17743,
-     "name": "Resurgence Rod",
+     "itemId": 9477,
+     "name": "The Chief's Enforcer",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
@@ -4672,28 +4669,19 @@
       "inv": "Two-Hand",
       "sub": "Staff",
       "armor": "",
-      "stats": [
-       {
-        "s": "+11 Mana Regeneration per 5 sec",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+11 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       }
+      "stats": [],
+      "spells": [
+       "Chance on hit: Deal 294 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
       ],
-      "spells": [],
-      "req": "",
+      "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 42142,
+      "dur": "Durability 99 / 100",
+      "sell": 35053,
       "desc": "",
       "weapon": {
-       "dmg": "103 - 156 Damage",
-       "speed": "Speed 3.80",
-       "dps": "(34.1 damage per second)"
+       "dmg": "118 - 178 Damage",
+       "speed": "Speed 3.40",
+       "dps": "(43.5 damage per second)"
       }
      }
     },
@@ -4796,62 +4784,62 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3130
+     "v": 3940
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3970
+     "v": 3310
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 94
+     "v": 148
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 74
+     "v": 99
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 142
+     "v": 196
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 182
+     "v": 138
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 195
+     "v": 159
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1717
+     "v": 2095
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 470
+     "v": 640
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 0
+     "v": 106
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 177
+     "v": 49
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.68,
+     "v": 12.07,
      "p": 1
     },
     {
@@ -4863,25 +4851,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10.88,
+     "v": 10.13,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.94,
+     "v": 12.25,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.48,
+     "v": 4.52,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 4.48,
+     "v": 4.52,
      "p": 1
     },
     {
@@ -4899,33 +4887,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 17,
     "top": [
      {
       "name": "Orgrimmar",
       "standing": "Revered",
-      "v": 2515,
+      "v": 2615,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 7622,
+      "v": 7647,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 6220,
+      "v": 6245,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2775,
+      "v": 2800,
       "max": 12000,
       "tier": 5
      },
@@ -4959,7 +4947,7 @@
     "pets": 5,
     "toys": 2
    },
-   "questsDone": 994,
+   "questsDone": 995,
    "history": [
     [
      1795570780222,
@@ -7743,7 +7731,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797265834000,
+   "lastLogin": 1797268151000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7779,42 +7767,106 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 12640,
-     "name": "Lionheart Helm",
-     "quality": "EPIC",
+     "itemId": 16731,
+     "name": "Helm of Valor",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133070.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "565 Armor",
+      "armor": "526 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Hit",
+        "s": "+15 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+28 Critical Strike",
+        "s": "+27 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 21894,
-      "desc": ""
+      "dur": "Durability 80 / 80",
+      "sell": 28736,
+      "desc": "",
+      "set": {
+       "name": "Battlegear of Valor (3/8)",
+       "items": [
+        {
+         "n": "Belt of Valor",
+         "eq": false
+        },
+        {
+         "n": "Boots of Valor",
+         "eq": true
+        },
+        {
+         "n": "Bracers of Valor",
+         "eq": false
+        },
+        {
+         "n": "Breastplate of Valor",
+         "eq": false
+        },
+        {
+         "n": "Gauntlets of Valor",
+         "eq": false
+        },
+        {
+         "n": "Helm of Valor",
+         "eq": true
+        },
+        {
+         "n": "Legplates of Valor",
+         "eq": true
+        },
+        {
+         "n": "Spaulders of Valor",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: +15 Strength.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -7891,7 +7943,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 71 / 80",
       "sell": 16666,
       "desc": ""
      }
@@ -7977,7 +8029,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 106 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8073,7 +8125,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 23332,
       "desc": "",
       "set": {
@@ -8178,7 +8230,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -8278,7 +8330,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 49 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8329,11 +8381,11 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 88 / 100",
       "sell": 36560,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (2/8)",
+       "name": "Battlegear of Valor (3/8)",
        "items": [
         {
          "n": "Belt of Valor",
@@ -8357,7 +8409,7 @@
         },
         {
          "n": "Helm of Valor",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Legplates of Valor",
@@ -8374,8 +8426,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: +15 Strength.",
-         "on": false
+         "s": "Set: +15 Strength.",
+         "on": true
         },
         {
          "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
@@ -8434,11 +8486,11 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 24823,
       "desc": "",
       "set": {
-       "name": "Battlegear of Valor (2/8)",
+       "name": "Battlegear of Valor (3/8)",
        "items": [
         {
          "n": "Belt of Valor",
@@ -8462,7 +8514,7 @@
         },
         {
          "n": "Helm of Valor",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Legplates of Valor",
@@ -8479,8 +8531,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: +15 Strength.",
-         "on": false
+         "s": "Set: +15 Strength.",
+         "on": true
         },
         {
          "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
@@ -8583,13 +8635,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 19141,
+     "name": "Luffa",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8598,13 +8650,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -8650,7 +8701,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135344.jpg",
      "tt": {
@@ -8679,7 +8731,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 78 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8725,7 +8777,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 82 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -8761,7 +8813,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -8782,15 +8834,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 17
+      "points": 4
      },
      {
       "name": "Fury",
-      "points": 34
+      "points": 15
+     },
+     {
+      "name": "Protection",
+      "points": 32
      }
     ],
-    "split": "17/34",
-    "main": "Fury"
+    "split": "4/15/32",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
@@ -8839,7 +8895,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4994
+     "v": 5399
     },
     {
      "k": "power",
@@ -8849,17 +8905,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 270
+     "v": 282
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 170
+     "v": 179
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 239
+     "v": 266
     },
     {
      "k": "intellect",
@@ -8874,17 +8930,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5660
+     "v": 5639
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 778
+     "v": 802
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 458
+     "v": 476
     },
     {
      "k": "spell_power",
@@ -8894,37 +8950,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.5,
+     "v": 17.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12.06,
+     "v": 9.55,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 4,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 10.83,
+     "v": 11.6,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.4,
+     "v": 9.72,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.4,
+     "v": 12.72,
      "p": 1
     },
     {
