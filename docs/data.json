@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797290123205,
+ "generatedAt": 1797291633673,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -18711,11 +18711,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 47,
-   "experience": 112666,
-   "xpToLevel": 129100,
-   "xpPct": 87.27,
-   "levelProgress": 47.87,
+   "level": 48,
+   "experience": 17719,
+   "xpToLevel": 135100,
+   "xpPct": 13.12,
+   "levelProgress": 48.13,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18724,7 +18724,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797147010000,
+   "lastLogin": 1797291013000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18793,7 +18793,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 31 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -18865,7 +18865,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 36 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -18929,33 +18929,8 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 57 / 85",
       "sell": 8002,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "SHIRT",
-     "slotName": "Shirt",
-     "itemId": 2576,
-     "name": "White Linen Shirt",
-     "quality": "COMMON",
-     "ilvl": 0,
-     "inventoryType": "BODY",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135030.jpg",
-     "tt": {
-      "bind": "",
-      "unique": "",
-      "inv": "Shirt",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 75,
       "desc": ""
      }
     },
@@ -18990,7 +18965,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19030,7 +19005,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 33 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19071,7 +19046,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19114,7 +19089,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -19147,7 +19122,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 30 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19232,6 +19207,39 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
+     "itemId": 275009,
+     "name": "Emblem of Slamming",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133793.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+14 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Use: Stuns target and yourself for 3 sec. Ogres are Stunned for 5 sec and refund 50% of the cooldown. (15 Min Cooldown)"
+      ],
+      "req": "Requires Level 42",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9401,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
      "itemId": 11122,
      "name": "Carrot on a Stick",
      "quality": "UNCOMMON",
@@ -19257,33 +19265,6 @@
      }
     },
     {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 2820,
-     "name": "Nifty Stopwatch",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 9347,
-      "desc": ""
-     }
-    },
-    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 9478,
@@ -19292,7 +19273,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Instant Poison IV (100 |4Charge:Charges;)"
+      "Sharpened +8",
+      "Instant Poison IV (51 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
@@ -19313,7 +19295,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 69 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19332,7 +19314,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison IV (106 |4Charge:Charges;)"
+      "Sharpened +8",
+      "Instant Poison IV (93 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -19351,7 +19334,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 72 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19392,7 +19375,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 233 / 240",
+      "dur": "Durability 194 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19405,7 +19388,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 514,
+    "hk": 526,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19413,14 +19396,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 1
+      "points": 2
      },
      {
       "name": "Combat",
       "points": 37
      }
     ],
-    "split": "1/37",
+    "split": "2/37",
     "main": "Combat"
    },
    "professions": {
@@ -19470,7 +19453,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2745
+     "v": 2800
     },
     {
      "k": "power",
@@ -19480,17 +19463,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 72
+     "v": 73
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 147
+     "v": 149
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 138
+     "v": 139
     },
     {
      "k": "intellect",
@@ -19500,22 +19483,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 41
+     "v": 42
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1190
+     "v": 1194
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 529
+     "v": 548
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 557
+     "v": 576
     },
     {
      "k": "spell_power",
@@ -19525,25 +19508,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.24,
+     "v": 9.16,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.8,
+     "v": 6.13,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 1.5,
+     "v": 2.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.31,
+     "v": 14.18,
      "p": 1
     },
     {
@@ -19573,7 +19556,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 13,
+    "total": 14,
     "top": [
      {
       "name": "Darnassus",
@@ -19613,7 +19596,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 3172,
+      "v": 3422,
       "max": 6000,
       "tier": 4
      }
@@ -19621,11 +19604,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 8,
+    "count": 9,
     "recent": [
+     "Experienced Spelunker",
      "Experienced Rogue",
-     "Explore Alterac Mountains",
-     "Explore Westfall"
+     "Explore Alterac Mountains"
     ]
    },
    "collections": {
@@ -19645,10 +19628,10 @@
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
    "level": 48,
-   "experience": 16055,
+   "experience": 42001,
    "xpToLevel": 135100,
-   "xpPct": 11.88,
-   "levelProgress": 48.12,
+   "xpPct": 31.09,
+   "levelProgress": 48.31,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19657,7 +19640,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797225459000,
+   "lastLogin": 1797291068000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19686,7 +19669,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19748,7 +19731,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -19827,7 +19810,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 71 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19888,7 +19871,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 3062,
       "desc": ""
      }
@@ -19928,7 +19911,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19964,7 +19947,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 6669,
       "desc": ""
      }
@@ -20007,7 +19990,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -20045,7 +20028,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 4393,
       "desc": ""
      }
@@ -20207,7 +20190,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 72 / 85",
       "sell": 28889,
       "desc": "",
       "weapon": {
@@ -20247,7 +20230,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 577,
+    "hk": 587,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20283,8 +20266,8 @@
     "secondaries": [
      {
       "name": "First Aid",
-      "skill": 225,
-      "max": 225,
+      "skill": 250,
+      "max": 300,
       "recipes": 14
      }
     ]
@@ -20355,7 +20338,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.34,
+     "v": 6.42,
      "p": 1
     },
     {
@@ -20373,7 +20356,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.7,
+     "v": 13.74,
      "p": 1
     },
     {
@@ -20403,7 +20386,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 13,
+    "total": 14,
     "top": [
      {
       "name": "Darnassus",
@@ -20443,7 +20426,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 3227,
+      "v": 3275,
       "max": 6000,
       "tier": 4
      }
@@ -20451,11 +20434,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 14,
+    "count": 15,
     "recent": [
+     "Experienced Spelunker",
      "Experienced Druid",
-     "Explore Swamp of Sorrows",
-     "Explore Alterac Mountains"
+     "Explore Swamp of Sorrows"
     ]
    },
    "collections": {
@@ -20463,7 +20446,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 676
+   "questsDone": 677
   },
   {
    "friend": "Daytona",
