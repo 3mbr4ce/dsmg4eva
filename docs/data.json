@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797283599167,
+ "generatedAt": 1797284416927,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5201,11 +5201,11 @@
    "name": "Mahj",
    "surname": "Li",
    "fullName": "Mahj Li",
-   "level": 23,
-   "experience": 21167,
-   "xpToLevel": 29400,
-   "xpPct": 72,
-   "levelProgress": 23.72,
+   "level": 24,
+   "experience": 5075,
+   "xpToLevel": 31700,
+   "xpPct": 16.01,
+   "levelProgress": 24.16,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5214,7 +5214,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797279691000,
+   "lastLogin": 1797284165000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5243,7 +5243,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 1306,
       "desc": ""
      }
@@ -5325,7 +5325,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 64 / 85",
+      "dur": "Durability 59 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5391,7 +5391,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 729,
       "desc": ""
      }
@@ -5432,7 +5432,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 22 / 30",
+      "dur": "Durability 19 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5463,7 +5463,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 955,
       "desc": ""
      }
@@ -5504,7 +5504,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 48 / 65",
+      "dur": "Durability 44 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5545,7 +5545,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 30 / 40",
+      "dur": "Durability 29 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5630,6 +5630,44 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
+     "itemId": 2819,
+     "name": "Cross Dagger of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [
+      "Instant Poison (25 |4Charge:Charges;)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Dagger",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 23",
+      "reqClass": "",
+      "dur": "Durability 34 / 50",
+      "sell": 3830,
+      "desc": "",
+      "weapon": {
+       "dmg": "13 - 25 Damage",
+       "speed": "Speed 1.30",
+       "dps": "(14.6 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
      "itemId": 251485,
      "name": "Edward's Knife",
      "quality": "UNCOMMON",
@@ -5637,7 +5675,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (45 |4Charge:Charges;)"
+      "Instant Poison (38 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
      "tt": {
@@ -5661,51 +5699,13 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 45",
+      "dur": "Durability 28 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
        "dmg": "13 - 26 Damage",
        "speed": "Speed 1.60",
        "dps": "(12.2 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 2819,
-     "name": "Cross Dagger of Stamina",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison (47 |4Charge:Charges;)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Dagger",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 23",
-      "reqClass": "",
-      "dur": "Durability 38 / 50",
-      "sell": 3830,
-      "desc": "",
-      "weapon": {
-       "dmg": "13 - 25 Damage",
-       "speed": "Speed 1.30",
-       "dps": "(14.6 damage per second)"
       }
      }
     },
@@ -5727,7 +5727,7 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Wounds the target for 3 Physical damage."
+       "Chance on hit: Wounds the target for 14 Physical damage."
       ],
       "req": "Requires Level 13",
       "reqClass": "",
@@ -5752,10 +5752,10 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 14
+      "points": 15
      }
     ],
-    "split": "14",
+    "split": "15",
     "main": "Subtlety"
    },
    "professions": {
@@ -5782,7 +5782,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 118,
+      "skill": 123,
       "max": 150,
       "recipes": 9
      }
@@ -5799,7 +5799,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1030
+     "v": 1491
     },
     {
      "k": "power",
@@ -5809,42 +5809,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 11
+     "v": 40
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 32
+     "v": 72
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 69
+     "v": 98
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 5
+     "v": 23
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 8
+     "v": 34
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 132
+     "v": 606
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 107
+     "v": 178
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 105
+     "v": 186
     },
     {
      "k": "spell_power",
@@ -5854,13 +5854,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.33,
+     "v": 7.19,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0,
+     "v": 2.51,
      "p": 1
     },
     {
@@ -5872,13 +5872,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6.62,
+     "v": 14.38,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.84,
      "p": 1
     },
     {
@@ -5907,21 +5907,21 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2341,
+      "v": 2441,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 3348,
+      "v": 3373,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 1267,
+      "v": 1292,
       "max": 6000,
       "tier": 4
      },
@@ -5935,7 +5935,7 @@
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 2625,
+      "v": 2650,
       "max": 3000,
       "tier": 3
      },
@@ -5962,7 +5962,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 190,
+   "questsDone": 191,
    "history": [
     [
      1797007550429,
@@ -6089,10 +6089,16 @@
      23.72,
      0,
      0
+    ],
+    [
+     1797284416926,
+     24.16,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 10.31,
+    "levels": 10.75,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -8846,7 +8852,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797276219000,
+   "lastLogin": 1797283790000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8920,7 +8926,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 22 / 60",
+      "dur": "Durability 28 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -8999,7 +9005,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 19 / 60",
+      "dur": "Durability 32 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
@@ -9124,7 +9130,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 44 / 85",
+      "dur": "Durability 42 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9210,7 +9216,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 17 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9312,7 +9318,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 18 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9372,7 +9378,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 22 / 40",
+      "dur": "Durability 18 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9415,7 +9421,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 31 / 75",
+      "dur": "Durability 33 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9477,7 +9483,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 22 / 50",
+      "dur": "Durability 25 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9683,8 +9689,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader",
-      "Weighted +8",
-      "Instant Poison VI (201 |4Charge:Charges;)"
+      "Instant Poison VI (243 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -9710,7 +9715,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 23 / 65",
+      "dur": "Durability 33 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9730,8 +9735,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader",
-      "Sharpened +8",
-      "Instant Poison VI (228 |4Charge:Charges;)"
+      "Instant Poison VI (242 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -9750,7 +9754,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 5 / 65",
+      "dur": "Durability 26 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9778,7 +9782,7 @@
       "armor": "",
       "stats": [
        {
-        "s": "+8 Stamina",
+        "s": "+4 Stamina",
         "neg": false,
         "eq": false
        },
@@ -9793,7 +9797,7 @@
         "eq": true
        },
        {
-        "s": "+12 Attack Power Vs Dragonkin",
+        "s": "+27 Attack Power Vs Dragonkin",
         "neg": false,
         "eq": true
        }
@@ -9801,13 +9805,13 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 181 / 285",
+      "dur": "Durability 146 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
-       "dmg": "77 - 144 Damage",
+       "dmg": "84 - 157 Damage",
        "speed": "Speed 2.60",
-       "dps": "(42.5 damage per second)"
+       "dps": "(46.3 damage per second)"
       }
      }
     }
@@ -9944,7 +9948,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 18.46,
+     "v": 18.78,
      "p": 1
     },
     {
@@ -10047,7 +10051,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 997
+   "questsDone": 998
   },
   {
    "friend": "Panzer",
