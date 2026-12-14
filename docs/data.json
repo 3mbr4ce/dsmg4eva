@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797291633673,
+ "generatedAt": 1797292438293,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -15202,118 +15202,49 @@
    "gender": "MALE",
    "faction": "ALLIANCE",
    "ruleset": "PvP",
-   "achievementPoints": 0,
-   "lastLogin": 1797273334000,
+   "achievementPoints": 1,
+   "lastLogin": 1797292339000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 16727,
-     "name": "Lightforge Helm",
+     "itemId": 12952,
+     "name": "Gyth's Skull of Fire Resistance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "526 Armor",
+      "armor": "509 Armor",
       "stats": [
-       {
-        "s": "+13 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Strength",
-        "neg": false,
-        "eq": false
-       },
        {
         "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Mana Regeneration per 5 sec",
+        "s": "+9 Defense",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+15 Fire Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 72 / 80",
-      "sell": 28736,
-      "desc": "",
-      "set": {
-       "name": "Lightforge Armor (1/8)",
-       "items": [
-        {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Bracers",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Breastplate",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Gauntlets",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Legplates",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Spaulders",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Helm",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
-        },
-        {
-         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 74 / 80",
+      "sell": 26064,
+      "desc": ""
      }
     },
     {
@@ -15393,7 +15324,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 94 / 100",
+      "dur": "Durability 95 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15489,7 +15420,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 159 / 165",
+      "dur": "Durability 155 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -15589,7 +15520,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15701,7 +15632,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 51 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15918,7 +15849,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16025,7 +15956,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 71 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16263,7 +16194,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 85 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -16311,7 +16242,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 86 / 100",
+      "dur": "Durability 95 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16376,7 +16307,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 185
+      "recipes": 186
      }
     ],
     "secondaries": [
@@ -16410,17 +16341,17 @@
     {
      "k": "power",
      "label": "Mana",
-     "v": 3632
+     "v": 3437
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 141
+     "v": 127
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 98
+     "v": 91
     },
     {
      "k": "stamina",
@@ -16430,7 +16361,7 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 160
+     "v": 147
     },
     {
      "k": "spirit",
@@ -16440,12 +16371,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6776
+     "v": 6744
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 442
+     "v": 414
     },
     {
      "k": "ranged_attack_power",
@@ -16460,19 +16391,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 13.16,
+     "v": 12.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.48,
+     "v": 6.12,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.67,
+     "v": 13.45,
      "p": 1
     },
     {
@@ -16484,13 +16415,13 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.07,
+     "v": 9.43,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.32,
+     "v": 8.68,
      "p": 1
     },
     {
@@ -16556,12 +16487,12 @@
     ]
    },
    "achievements": {
-    "points": 0,
-    "count": 42,
+    "points": 1,
+    "count": 43,
     "recent": [
+     "Conqueror of the Lair",
      "Explore Silithus",
-     "Artisan Blacksmith",
-     "Explore Hillsbrad Foothills"
+     "Artisan Blacksmith"
     ]
    },
    "collections": {
@@ -16569,7 +16500,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1497
+   "questsDone": 1520
   },
   {
    "friend": "Zewazi",
