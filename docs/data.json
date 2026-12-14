@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797215078187,
+ "generatedAt": 1797216378157,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -20392,7 +20392,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797122290000,
+   "lastLogin": 1797215414000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20436,11 +20436,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 40 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (3/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -20452,7 +20452,7 @@
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -20473,8 +20473,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
-         "on": true
+         "s": "(4) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": false
         },
         {
          "s": "(6) Set: +20 Stamina.",
@@ -20568,11 +20568,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 35 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (3/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -20584,7 +20584,7 @@
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -20605,8 +20605,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
-         "on": true
+         "s": "(4) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": false
         },
         {
          "s": "(6) Set: +20 Stamina.",
@@ -20705,11 +20705,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 67 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
+       "name": "Lieutenant Commander's Sanctuary (3/6)",
        "items": [
         {
          "n": "Premier Beasthide Gloves",
@@ -20721,7 +20721,7 @@
         },
         {
          "n": "Premier Beasthide Leggings",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Beasthide Tunic",
@@ -20742,8 +20742,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
-         "on": true
+         "s": "(4) Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
+         "on": false
         },
         {
          "s": "(6) Set: +20 Stamina.",
@@ -20843,7 +20843,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 25 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -20857,7 +20857,7 @@
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Lotus Claw"
+      "Enchanted: Agility +10"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132955.jpg",
      "tt": {
@@ -20893,7 +20893,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": "",
       "set": {
@@ -20982,7 +20982,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 28 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 0,
       "desc": ""
      }
@@ -20990,92 +20990,44 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 272731,
-     "name": "Premier Beasthide Leggings",
+     "itemId": 15065,
+     "name": "Warbear Woolies",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
       "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "148 Armor",
+      "armor": "142 Armor",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+18 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Strength",
+        "s": "+28 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+26 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+6 Dodge",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "Classes: Druid",
-      "dur": "Durability 67 / 75",
-      "sell": 0,
-      "desc": "",
-      "set": {
-       "name": "Lieutenant Commander's Sanctuary (4/6)",
-       "items": [
-        {
-         "n": "Premier Beasthide Gloves",
-         "eq": false
-        },
-        {
-         "n": "Premier Beasthide Footwraps",
-         "eq": false
-        },
-        {
-         "n": "Premier Beasthide Leggings",
-         "eq": true
-        },
-        {
-         "n": "Premier Beasthide Tunic",
-         "eq": true
-        },
-        {
-         "n": "Premier Beasthide Epaulets",
-         "eq": true
-        },
-        {
-         "n": "Premier Beasthide Shroud",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        },
-        {
-         "s": "Set: Increases your movement speed by 15% while in Bear, Cat, or Travel Form.  Only active outdoors.",
-         "on": true
-        },
-        {
-         "s": "(6) Set: +20 Stamina.",
-         "on": false
-        }
-       ]
-      }
+      "req": "Requires Level 52",
+      "reqClass": "",
+      "dur": "Durability 75 / 75",
+      "sell": 22233,
+      "desc": ""
      }
     },
     {
@@ -21121,7 +21073,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Druid",
-      "dur": "Durability 39 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 0,
       "desc": "",
       "set": {
@@ -21287,27 +21239,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 270275,
+     "name": "Cleansed Vilebranch Medallion",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133792.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Hit",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+       "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 9540,
       "desc": ""
      }
     },
@@ -21351,7 +21309,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 86 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 312980,
       "desc": "",
       "weapon": {
@@ -21391,22 +21349,26 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 10685,
+    "hk": 10688,
     "rank": 11,
     "rankName": "Commander"
    },
    "spec": {
     "trees": [
      {
+      "name": "Balance",
+      "points": 9
+     },
+     {
       "name": "Feral Combat",
-      "points": 35
+      "points": 32
      },
      {
       "name": "Restoration",
-      "points": 16
+      "points": 10
      }
     ],
-    "split": "35/16",
+    "split": "9/32/10",
     "main": "Feral Combat"
    },
    "professions": {
@@ -21456,7 +21418,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6588
+     "v": 6378
     },
     {
      "k": "power",
@@ -21466,17 +21428,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 205
+     "v": 221
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 190
+     "v": 213
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 359
+     "v": 345
     },
     {
      "k": "intellect",
@@ -21491,17 +21453,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1571
+     "v": 1611
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 444
+     "v": 518
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 54
+     "v": 96
     },
     {
      "k": "spell_power",
@@ -21511,25 +21473,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.18,
+     "v": 15.93,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.5,
+     "v": 8.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.69,
+     "v": 11.69,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.88,
+     "v": 16.55,
      "p": 1
     },
     {
@@ -21560,7 +21522,7 @@
    "title": "Commander Daytona",
    "titleCount": 1,
    "reputations": {
-    "total": 23,
+    "total": 24,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -21620,7 +21582,7 @@
     "pets": 8,
     "toys": 3
    },
-   "questsDone": 1459
+   "questsDone": 1460
   }
  ]
 }
