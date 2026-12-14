@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797285231835,
+ "generatedAt": 1797286572992,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 45,
-   "experience": 31226,
+   "experience": 101173,
    "xpToLevel": 117500,
-   "xpPct": 26.58,
-   "levelProgress": 45.27,
+   "xpPct": 86.1,
+   "levelProgress": 45.86,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797199164000,
+   "lastLogin": 1797285395000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 32 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -206,7 +206,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 36 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 5542,
       "desc": ""
      }
@@ -275,7 +275,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 60 / 85",
+      "dur": "Durability 77 / 85",
       "sell": 3881,
       "desc": ""
      }
@@ -361,7 +361,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 26 / 35",
+      "dur": "Durability 34 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -404,7 +404,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 3721,
       "desc": ""
      }
@@ -440,7 +440,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2636,
       "desc": ""
      }
@@ -483,7 +483,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 54 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -526,7 +526,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -661,8 +661,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -686,7 +685,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -705,8 +704,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -725,7 +723,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 67 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -771,7 +769,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 179 / 240",
+      "dur": "Durability 237 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -784,7 +782,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1869,
+    "hk": 1882,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -822,7 +820,7 @@
       "name": "Cooking",
       "skill": 225,
       "max": 300,
-      "recipes": 29
+      "recipes": 30
      },
      {
       "name": "Fishing",
@@ -904,7 +902,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.55,
+     "v": 7.83,
      "p": 1
     },
     {
@@ -922,13 +920,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.83,
+     "v": 15.87,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.6,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -986,14 +984,14 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1086,
+      "v": 1571,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Warsong Outriders",
+      "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 920,
+      "v": 1251,
       "max": 6000,
       "tier": 4
      }
@@ -1013,7 +1011,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 543,
+   "questsDone": 559,
    "history": [
     [
      1795570780222,
@@ -1152,12 +1150,18 @@
      45.27,
      0,
      1869
+    ],
+    [
+     1797286572991,
+     45.86,
+     0,
+     1882
     ]
    ],
    "weekly": {
-    "levels": 3.03,
+    "levels": 3.62,
     "ilvl": 0,
-    "hk": 81,
+    "hk": 94,
     "rank": 0
    },
    "ding60At": null
@@ -1970,10 +1974,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 45,
-   "experience": 35791,
+   "experience": 73951,
    "xpToLevel": 117500,
-   "xpPct": 30.46,
-   "levelProgress": 45.3,
+   "xpPct": 62.94,
+   "levelProgress": 45.63,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1982,7 +1986,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797283122000,
+   "lastLogin": 1797285390000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2041,7 +2045,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 6897,
       "desc": ""
      }
@@ -2207,7 +2211,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 76 / 85",
+      "dur": "Durability 74 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2423,7 +2427,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 39 / 45",
       "sell": 6434,
       "desc": ""
      }
@@ -2597,7 +2601,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 52 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -2684,7 +2688,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1200,
+    "hk": 1204,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2804,7 +2808,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.19,
+     "v": 8.27,
      "p": 1
     },
     {
@@ -2822,13 +2826,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.42,
+     "v": 16.5,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -2886,14 +2890,14 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 982,
+      "v": 1412,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 830,
+      "v": 1157,
       "max": 6000,
       "tier": 4
      }
@@ -2913,7 +2917,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 495,
+   "questsDone": 504,
    "history": [
     [
      1795570780222,
@@ -3136,12 +3140,18 @@
      45.3,
      0,
      1200
+    ],
+    [
+     1797286572991,
+     45.63,
+     0,
+     1204
     ]
    ],
    "weekly": {
-    "levels": 3.11,
+    "levels": 3.44,
     "ilvl": 0,
-    "hk": 135,
+    "hk": 139,
     "rank": 0
    },
    "ding60At": null
