@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797216378157,
+ "generatedAt": 1797220078254,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -9094,7 +9094,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797023947000,
+   "lastLogin": 1797219799000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9168,7 +9168,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 56 / 60",
+      "dur": "Durability 43 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9247,7 +9247,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 55 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 18703,
       "desc": "",
       "set": {
@@ -9372,7 +9372,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 69 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9458,7 +9458,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9560,7 +9560,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9620,7 +9620,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 33 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9663,7 +9663,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 69 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9725,7 +9725,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9869,13 +9869,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 19141,
-     "name": "Luffa",
-     "quality": "UNCOMMON",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132911.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -9884,12 +9884,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects. (5 Min Cooldown)"
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -9955,7 +9956,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 46 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9993,7 +9994,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 25 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10044,7 +10045,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 284 / 285",
+      "dur": "Durability 267 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -10057,7 +10058,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 925,
+    "hk": 931,
     "rank": 1,
     "rankName": "Private"
    },
@@ -10181,13 +10182,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.58,
+     "v": 20.58,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 16.94,
+     "v": 17.94,
      "p": 1
     },
     {
@@ -10199,13 +10200,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.84,
+     "v": 17.88,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -10235,28 +10236,28 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 842,
+      "v": 1058,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 10121,
+      "v": 10337,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6569,
+      "v": 6785,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 3614,
+      "v": 3830,
       "max": 12000,
       "tier": 5
      },
@@ -10290,7 +10291,7 @@
     "pets": 1,
     "toys": 1
    },
-   "questsDone": 996
+   "questsDone": 997
   },
   {
    "friend": "Panzer",
@@ -20392,7 +20393,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797215414000,
+   "lastLogin": 1797218714000,
    "apiItemLevel": 0,
    "gear": [
     {
