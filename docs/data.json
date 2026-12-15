@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797372978183,
+ "generatedAt": 1797373738366,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -1175,11 +1175,11 @@
    "name": "Billy",
    "surname": "Madbadchilly",
    "fullName": "Billy Madbadchilly",
-   "level": 22,
-   "experience": 24499,
-   "xpToLevel": 27300,
-   "xpPct": 89.74,
-   "levelProgress": 22.9,
+   "level": 24,
+   "experience": 265,
+   "xpToLevel": 31700,
+   "xpPct": 0.84,
+   "levelProgress": 24.01,
    "className": "Mage",
    "classId": 8,
    "race": "Undead",
@@ -1188,7 +1188,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797101647000,
+   "lastLogin": 1797373399000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1222,7 +1222,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 8 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 425,
       "desc": ""
      }
@@ -1296,7 +1296,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 29 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 1168,
       "desc": ""
      }
@@ -1354,7 +1354,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 7 / 20",
+      "dur": "Durability 20 / 20",
       "sell": 295,
       "desc": ""
      }
@@ -1392,7 +1392,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 12 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 626,
       "desc": ""
      }
@@ -1428,7 +1428,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 9 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 635,
       "desc": ""
      }
@@ -1471,7 +1471,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 20 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 676,
       "desc": ""
      }
@@ -1509,7 +1509,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 12 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 699,
       "desc": ""
      }
@@ -1589,9 +1589,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Iceknife"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135637.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -1614,7 +1612,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 29 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 2473,
       "desc": "",
       "weapon": {
@@ -1686,7 +1684,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 26 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 1081,
       "desc": "",
       "weapon": {
@@ -1707,10 +1705,10 @@
     "trees": [
      {
       "name": "Frost",
-      "points": 13
+      "points": 15
      }
     ],
-    "split": "13",
+    "split": "15",
     "main": "Frost"
    },
    "professions": {
@@ -1754,12 +1752,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1182
+     "v": 1218
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1425
+     "v": 1518
     },
     {
      "k": "strength",
@@ -1769,27 +1767,27 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 22
+     "v": 23
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 79
+     "v": 80
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 86
+     "v": 89
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 56
+     "v": 59
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 345
+     "v": 347
     },
     {
      "k": "attack_power",
@@ -1809,25 +1807,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 3.93,
+     "v": 3.78,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.77,
+     "v": 4.62,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.84,
+     "v": 4.61,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.85,
+     "v": 4.62,
      "p": 1
     },
     {
@@ -1905,11 +1903,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 10,
+    "count": 12,
     "recent": [
-     "Explore Swamp of Sorrows",
-     "Explore Durotar",
-     "Rank 3"
+     "Explore Riverglades",
+     "Experienced Rogue",
+     "Explore Swamp of Sorrows"
     ]
    },
    "collections": {
@@ -1954,10 +1952,16 @@
      22.9,
      0,
      0
+    ],
+    [
+     1797373738366,
+     24.01,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 2.87,
+    "levels": 3.98,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -8840,7 +8844,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797362864000,
+   "lastLogin": 1797373301000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8914,7 +8918,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 47 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9003,7 +9007,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 40 / 70",
       "sell": 41826,
       "desc": "",
       "set": {
@@ -9120,7 +9124,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 68 / 85",
+      "dur": "Durability 56 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9181,7 +9185,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 25 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9283,7 +9287,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 26 / 35",
+      "dur": "Durability 20 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9343,7 +9347,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 30 / 40",
+      "dur": "Durability 27 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9386,7 +9390,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 56 / 75",
+      "dur": "Durability 49 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9448,7 +9452,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
+      "dur": "Durability 33 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9653,7 +9657,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Instant Poison VI (230 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -9679,7 +9684,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 32 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9698,7 +9703,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Deadly Poison IV (220 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -9717,7 +9723,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 43 / 65",
+      "dur": "Durability 36 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9768,7 +9774,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 250 / 285",
+      "dur": "Durability 200 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -9789,15 +9795,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 35
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "16/35",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -9811,7 +9821,7 @@
       "name": "Skinning",
       "skill": 300,
       "max": 300,
-      "recipes": 2
+      "recipes": 3
      }
     ],
     "secondaries": [
@@ -9851,7 +9861,7 @@
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
@@ -9901,7 +9911,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 26.48,
+     "v": 21.48,
      "p": 1
     },
     {
@@ -9913,7 +9923,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 16.5,
+     "v": 11.5,
      "p": 1
     },
     {
@@ -9925,7 +9935,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.84,
+     "v": 4.84,
      "p": 1
     },
     {
