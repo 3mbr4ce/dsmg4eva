@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797324466099,
+ "generatedAt": 1797331285423,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -15176,7 +15176,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797292339000,
+   "lastLogin": 1797330929000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15215,7 +15215,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 80",
+      "dur": "Durability 78 / 80",
       "sell": 26064,
       "desc": ""
      }
@@ -15297,7 +15297,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15393,7 +15393,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 155 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 51184,
       "desc": ""
      }
@@ -15493,7 +15493,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15605,7 +15605,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 51 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15710,7 +15710,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -15822,7 +15822,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -15929,7 +15929,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16167,7 +16167,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -16180,15 +16180,15 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 12602,
-     "name": "Draconian Deflector",
+     "itemId": 22336,
+     "name": "Draconian Aegis of the Legion",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134966.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16202,20 +16202,20 @@
         "eq": false
        },
        {
-        "s": "+10 Defense",
+        "s": "+18 Spell Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+8 Fire Resistance",
+        "s": "+9 Spell Damage Vs Dragonkin",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16280,7 +16280,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 186
+      "recipes": 193
      }
     ],
     "secondaries": [
@@ -16288,7 +16288,7 @@
       "name": "Cooking",
       "skill": 300,
       "max": 300,
-      "recipes": 71
+      "recipes": 73
      },
      {
       "name": "Fishing",
@@ -16359,7 +16359,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 232
+     "v": 234
     },
     {
      "k": "melee_crit",
@@ -16382,19 +16382,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.98,
+     "v": 8.58,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.43,
+     "v": 9.03,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.68,
+     "v": 8.28,
      "p": 1
     },
     {
@@ -16413,7 +16413,7 @@
    "title": "Sergeant Ryan",
    "titleCount": 1,
    "reputations": {
-    "total": 25,
+    "total": 26,
     "top": [
      {
       "name": "Argent Dawn",
@@ -16473,7 +16473,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1520
+   "questsDone": 1525
   },
   {
    "friend": "Zewazi",
