@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797365797117,
+ "generatedAt": 1797366549324,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -14896,47 +14896,49 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797330929000,
+   "lastLogin": 1797366329000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 12952,
-     "name": "Gyth's Skull of Fire Resistance",
+     "itemId": 250597,
+     "name": "Enriched Thorium Helm",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133125.jpg",
+     "enchants": [
+      "Enchanted: HP +150"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133078.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "509 Armor",
+      "armor": "534 Armor",
       "stats": [
        {
-        "s": "+20 Stamina",
+        "s": "+21 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Defense",
+        "s": "+8 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+15 Fire Resistance",
+        "s": "+23 Spell Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
-      "sell": 26064,
+      "dur": "Durability 80 / 80",
+      "sell": 31277,
       "desc": ""
      }
     },
@@ -15017,7 +15019,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15325,7 +15327,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15970,7 +15972,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 623,
+    "hk": 625,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -16000,7 +16002,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 193
+      "recipes": 196
      }
     ],
     "secondaries": [
@@ -16029,7 +16031,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5661
+     "v": 5826
     },
     {
      "k": "power",
@@ -16049,7 +16051,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 304
+     "v": 305
     },
     {
      "k": "intellect",
@@ -16064,7 +16066,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6744
+     "v": 6770
     },
     {
      "k": "attack_power",
@@ -16079,7 +16081,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 234
+     "v": 257
     },
     {
      "k": "melee_crit",
@@ -16090,7 +16092,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.12,
+     "v": 6.2,
      "p": 1
     },
     {
@@ -16102,19 +16104,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.58,
+     "v": 8.54,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.03,
+     "v": 8.99,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.28,
+     "v": 8.24,
      "p": 1
     },
     {
@@ -16133,12 +16135,12 @@
    "title": "Sergeant Ryan",
    "titleCount": 1,
    "reputations": {
-    "total": 26,
+    "total": 25,
     "top": [
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 7183,
+      "v": 7408,
       "max": 21000,
       "tier": 6
      },
@@ -16181,11 +16183,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 43,
+    "count": 44,
     "recent": [
+     "Explore Azshara",
      "Conqueror of the Lair",
-     "Explore Silithus",
-     "Artisan Blacksmith"
+     "Explore Silithus"
     ]
    },
    "collections": {
@@ -16193,7 +16195,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1525
+   "questsDone": 1531
   },
   {
    "friend": "Zewazi",
