@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797367300478,
+ "generatedAt": 1797368035380,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -5212,10 +5212,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 24,
-   "experience": 5075,
+   "experience": 16576,
    "xpToLevel": 31700,
-   "xpPct": 16.01,
-   "levelProgress": 24.16,
+   "xpPct": 52.29,
+   "levelProgress": 24.52,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5224,9 +5224,45 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797284165000,
+   "lastLogin": 1797367934000,
    "apiItemLevel": 0,
    "gear": [
+    {
+     "slot": "HEAD",
+     "slotName": "Head",
+     "itemId": 7048,
+     "name": "Azure Silk Hood",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "HEAD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133131.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Head",
+      "sub": "Cloth",
+      "armor": "34 Armor",
+      "stats": [
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Frost Damage",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 24",
+      "reqClass": "",
+      "dur": "Durability 45 / 45",
+      "sell": 745,
+      "desc": ""
+     }
+    },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
@@ -5253,7 +5289,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 32 / 50",
+      "dur": "Durability 31 / 50",
       "sell": 1306,
       "desc": ""
      }
@@ -5335,7 +5371,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 59 / 85",
+      "dur": "Durability 55 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5473,7 +5509,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 22 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 955,
       "desc": ""
      }
@@ -5555,7 +5591,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 29 / 40",
+      "dur": "Durability 28 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5645,9 +5681,7 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison (25 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -5665,7 +5699,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 34 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 3830,
       "desc": "",
       "weapon": {
@@ -5684,8 +5718,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison (38 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
      "tt": {
@@ -5709,7 +5742,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 28 / 45",
+      "dur": "Durability 27 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5772,15 +5805,15 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 95,
+      "skill": 111,
       "max": 150,
       "recipes": 6
      },
      {
       "name": "Engineering",
-      "skill": 56,
-      "max": 75,
-      "recipes": 6
+      "skill": 119,
+      "max": 150,
+      "recipes": 22
      }
     ],
     "secondaries": [
@@ -5792,9 +5825,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 123,
+      "skill": 134,
       "max": 150,
-      "recipes": 9
+      "recipes": 11
      }
     ]
    },
@@ -5809,7 +5842,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1491
+     "v": 1611
     },
     {
      "k": "power",
@@ -5829,7 +5862,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 98
+     "v": 106
     },
     {
      "k": "intellect",
@@ -5844,7 +5877,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 606
+     "v": 640
     },
     {
      "k": "attack_power",
@@ -5864,7 +5897,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.19,
+     "v": 7.23,
      "p": 1
     },
     {
@@ -5882,13 +5915,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.38,
+     "v": 14.46,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -5917,21 +5950,21 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2441,
+      "v": 2691,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 3373,
+      "v": 3436,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 1292,
+      "v": 1355,
       "max": 6000,
       "tier": 4
      },
@@ -5945,7 +5978,7 @@
      {
       "name": "Thunder Bluff",
       "standing": "Neutral",
-      "v": 2650,
+      "v": 2712,
       "max": 3000,
       "tier": 3
      },
@@ -5972,7 +6005,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 191,
+   "questsDone": 193,
    "history": [
     [
      1797007550429,
@@ -6105,10 +6138,16 @@
      24.16,
      0,
      0
+    ],
+    [
+     1797368035380,
+     24.52,
+     0,
+     0
     ]
    ],
    "weekly": {
-    "levels": 10.75,
+    "levels": 11.11,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
