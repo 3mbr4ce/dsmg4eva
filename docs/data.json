@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797359745873,
+ "generatedAt": 1797363615457,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -8849,34 +8849,34 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797355724000,
+   "lastLogin": 1797362864000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 3030,
-     "name": "Razor Arrow",
-     "quality": "COMMON",
+     "itemId": 13377,
+     "name": "Miniature Cannon Balls",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg",
      "tt": {
-      "bind": "",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Ammo",
-      "sub": "Arrow",
+      "sub": "Bullet",
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 25",
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 7,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 7.5 damage per second",
+       "dmg": "Adds 20.5 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -8923,7 +8923,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 51 / 60",
+      "dur": "Durability 47 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -8969,97 +8969,99 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 16708,
-     "name": "Shadowcraft Spaulders",
-     "quality": "RARE",
+     "itemId": 280876,
+     "name": "Grimstitch Spaulders",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135038.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7583594.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "127 Armor",
+      "armor": "157 Armor",
       "stats": [
        {
-        "s": "+22 Agility",
+        "s": "+19 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
+        "s": "+13 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+2 Hit",
+        "s": "+18 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+8 Nature Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "",
-      "dur": "Durability 56 / 60",
-      "sell": 18703,
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Rogue",
+      "dur": "Durability 70 / 70",
+      "sell": 41826,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Grimstitch Armor (1/6)",
        "items": [
         {
-         "n": "Shadowcraft Belt",
+         "n": "Grimstitch Mask",
          "eq": false
         },
         {
-         "n": "Shadowcraft Boots",
+         "n": "Grimstitch Spaulders",
          "eq": true
         },
         {
-         "n": "Shadowcraft Bracers",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Tunic",
+         "n": "Grimstitch Chestpiece",
          "eq": false
         },
         {
-         "n": "Shadowcraft Spaulders",
-         "eq": true
-        },
-        {
-         "n": "Shadowcraft Pants",
+         "n": "Grimstitch Gloves",
          "eq": false
         },
         {
-         "n": "Shadowcraft Gloves",
+         "n": "Grimstitch Pants",
          "eq": false
         },
         {
-         "n": "Shadowcraft Cap",
+         "n": "Grimstitch Boots",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: +30 Attack Power.",
-         "on": true
-        },
-        {
-         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "s": "(2) Set: Improves your chance to hit by 1.0%.",
          "on": false
         },
         {
-         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "s": "(3) Set: Reduces the cooldown of your Kidney Shot ability by 3 sec.",
          "on": false
         },
         {
-         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "s": "(4) Set: Increases Attack Power against Humanoids by 36.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: +24 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Reduces the cost of your Eviscerate and Death Mark abilities by 5 Energy.",
          "on": false
         }
        ]
@@ -9127,7 +9129,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 79 / 85",
+      "dur": "Durability 68 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9188,11 +9190,11 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 25 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Shadowcraft Armor (2/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -9212,7 +9214,7 @@
         },
         {
          "n": "Shadowcraft Spaulders",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Shadowcraft Pants",
@@ -9233,8 +9235,8 @@
          "on": true
         },
         {
-         "s": "Set: +30 Attack Power.",
-         "on": true
+         "s": "(3) Set: +30 Attack Power.",
+         "on": false
         },
         {
          "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
@@ -9290,7 +9292,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 31 / 35",
+      "dur": "Durability 26 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9350,7 +9352,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 34 / 40",
+      "dur": "Durability 30 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9393,7 +9395,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 64 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9455,11 +9457,11 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 37 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
-       "name": "Shadowcraft Armor (3/8)",
+       "name": "Shadowcraft Armor (2/8)",
        "items": [
         {
          "n": "Shadowcraft Belt",
@@ -9479,7 +9481,7 @@
         },
         {
          "n": "Shadowcraft Spaulders",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Shadowcraft Pants",
@@ -9500,8 +9502,8 @@
          "on": true
         },
         {
-         "s": "Set: +30 Attack Power.",
-         "on": true
+         "s": "(3) Set: +30 Attack Power.",
+         "on": false
         },
         {
          "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
@@ -9660,8 +9662,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison VI (202 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -9687,7 +9688,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 54 / 65",
+      "dur": "Durability 49 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9706,8 +9707,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison VI (220 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -9726,7 +9726,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 53 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9777,7 +9777,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 267 / 285",
+      "dur": "Durability 250 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -9855,7 +9855,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3598
+     "v": 3733
     },
     {
      "k": "power",
@@ -9865,17 +9865,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 90
+     "v": 103
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 262
+     "v": 259
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 157
+     "v": 166
     },
     {
      "k": "intellect",
@@ -9890,17 +9890,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1617
+     "v": 1641
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 710
+     "v": 690
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 822
+     "v": 786
     },
     {
      "k": "spell_power",
@@ -9910,25 +9910,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 25.58,
+     "v": 26.48,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 18.82,
+     "v": 19.72,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 15.5,
+     "v": 16.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.92,
+     "v": 17.71,
      "p": 1
     },
     {
@@ -9991,10 +9991,10 @@
      },
      {
       "name": "Argent Dawn",
-      "standing": "Friendly",
-      "v": 5670,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 53,
+      "max": 12000,
+      "tier": 5
      },
      {
       "name": "Booty Bay",
