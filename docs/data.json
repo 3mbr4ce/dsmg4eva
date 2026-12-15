@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797369341784,
+ "generatedAt": 1797370064064,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -6709,7 +6709,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797363613000,
+   "lastLogin": 1797369908000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7376,28 +7376,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -7431,86 +7436,40 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 19104,
-     "name": "Stormstrike Hammer",
-     "quality": "RARE",
+     "itemId": 647,
+     "name": "Destiny",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
+      "inv": "Two-Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 64227,
-      "desc": "",
-      "weapon": {
-       "dmg": "80 - 150 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(42.6 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 22322,
-     "name": "The Jaw Breaker",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power Vs Humanoids",
-        "neg": false,
-        "eq": true
-       }
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
       ],
-      "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 52229,
-      "desc": "Not edible",
+      "dur": "Durability 120 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
-       "dmg": "45 - 84 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(40.3 damage per second)"
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
       }
      }
     },
@@ -7633,7 +7592,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 278
+     "v": 273
     },
     {
      "k": "agility",
@@ -7663,12 +7622,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 830
+     "v": 826
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 438
+     "v": 444
     },
     {
      "k": "spell_power",
@@ -7678,19 +7637,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 23.1,
+     "v": 21.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.18,
+     "v": 13.22,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10,
+     "v": 9,
      "p": 1
     },
     {
@@ -7738,28 +7697,28 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 6371,
+      "v": 6761,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 2017,
+      "v": 2173,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 1390,
+      "v": 1780,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6553,
+      "v": 6709,
       "max": 12000,
       "tier": 5
      },
@@ -7784,9 +7743,9 @@
    "collections": {
     "mounts": 3,
     "pets": 10,
-    "toys": 2
+    "toys": 3
    },
-   "questsDone": 1421
+   "questsDone": 1422
   },
   {
    "friend": "Ash",
@@ -11470,7 +11429,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797349314000,
+   "lastLogin": 1797369960000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11509,7 +11468,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11601,7 +11560,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 83 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -11685,7 +11644,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 63 / 70",
       "sell": 15791,
       "desc": ""
      }
@@ -11761,7 +11720,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -11981,7 +11940,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12081,7 +12040,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 85 / 90",
       "sell": 33639,
       "desc": ""
      }
@@ -12127,7 +12086,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 57 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12466,7 +12425,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.5,
+     "v": 7.52,
      "p": 1
     },
     {
@@ -12484,7 +12443,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.86,
+     "v": 3.9,
      "p": 1
     },
     {
@@ -12496,7 +12455,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.72,
+     "v": 4.76,
      "p": 1
     },
     {
