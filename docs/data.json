@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797462672482,
+ "generatedAt": 1797464341759,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6736,7 +6736,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797462551000,
+   "lastLogin": 1797463558000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7507,33 +7507,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 280065,
-     "name": "Behemoth Bones",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+34 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 20962,
+      "sell": 100000,
       "desc": ""
      }
     },
@@ -7726,12 +7720,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 856
+     "v": 822
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 508
+     "v": 474
     },
     {
      "k": "spell_power",
@@ -8938,7 +8932,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797458314000,
+   "lastLogin": 1797464043000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9012,7 +9006,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 39 / 60",
+      "dur": "Durability 21 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9101,7 +9095,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 47 / 70",
+      "dur": "Durability 25 / 70",
       "sell": 41826,
       "desc": "",
       "set": {
@@ -9218,7 +9212,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 63 / 85",
+      "dur": "Durability 34 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9279,7 +9273,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 14 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9381,7 +9375,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 25 / 35",
+      "dur": "Durability 16 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9441,7 +9435,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 28 / 40",
+      "dur": "Durability 15 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9484,7 +9478,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 54 / 75",
+      "dur": "Durability 31 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9546,7 +9540,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 33 / 50",
+      "dur": "Durability 18 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9733,7 +9727,7 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Chance on hit to deal 69 to 81 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
+       "Equip: Chance on hit to deal 17 to 21 Arcane damage. Deals 2 times as much damage to Naga and Satyrs."
       ],
       "req": "",
       "reqClass": "",
@@ -9745,17 +9739,16 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 280068,
-     "name": "Bloody Claws of Attack",
-     "quality": "RARE",
+     "itemId": 278220,
+     "name": "Stormwraith's Talon",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader",
-      "Weighted +8",
-      "Instant Poison VI (218 |4Charge:Charges;)"
+      "Instant Poison VI (209 |4Charge:Charges;)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816732.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -9764,28 +9757,36 @@
       "armor": "",
       "stats": [
        {
+        "s": "+6 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
         "s": "+7 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+8 Attack Power",
+        "s": "+11 Expertise",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increased Fist Weapons +1."
-      ],
-      "req": "Requires Level 56",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 47 / 65",
-      "sell": 54365,
+      "dur": "Durability 53 / 75",
+      "sell": 109620,
       "desc": "",
       "weapon": {
-       "dmg": "73 - 136 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(40.2 damage per second)"
+       "dmg": "75 - 141 Damage",
+       "speed": "Speed 2.10",
+       "dps": "(51.4 damage per second)"
       }
      }
     },
@@ -9799,8 +9800,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader",
-      "Sharpened +8",
-      "Deadly Poison IV (195 |4Charge:Charges;)"
+      "Instant Poison VI (214 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -9819,7 +9819,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 43 / 65",
+      "dur": "Durability 22 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9870,7 +9870,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 219 / 285",
+      "dur": "Durability 131 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -9891,19 +9891,15 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 12
+      "points": 16
      },
      {
       "name": "Combat",
-      "points": 8
-     },
-     {
-      "name": "Subtlety",
-      "points": 31
+      "points": 35
      }
     ],
-    "split": "12/8/31",
-    "main": "Subtlety"
+    "split": "16/35",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -9952,52 +9948,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3733
+     "v": 3058
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 105
+     "v": 115
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 103
+     "v": 46
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 259
+     "v": 165
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 166
+     "v": 121
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 38
+     "v": 9
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 50
+     "v": 12
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1641
+     "v": 363
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 690
+     "v": 531
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 786
+     "v": 590
     },
     {
      "k": "spell_power",
@@ -10007,31 +10003,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.48,
+     "v": 23.19,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 19.72,
+     "v": 16.47,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.5,
+     "v": 16.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.71,
+     "v": 11.23,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 6.84,
      "p": 1
     },
     {
@@ -10089,7 +10085,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 53,
+      "v": 193,
       "max": 12000,
       "tier": 5
      },
