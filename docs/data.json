@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797459073351,
+ "generatedAt": 1797459865404,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6736,7 +6736,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797458327000,
+   "lastLogin": 1797459673000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6772,43 +6772,46 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 12640,
-     "name": "Lionheart Helm",
-     "quality": "EPIC",
+     "itemId": 13359,
+     "name": "Crown of Tyranny",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [
-      "Enchanted: Attack Speed +1%"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133071.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
-      "sub": "Plate",
-      "armor": "565 Armor",
+      "sub": "Mail",
+      "armor": "301 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+25 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Hit",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+28 Critical Strike",
+        "s": "+40 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "-10 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 75 / 100",
-      "sell": 21894,
+      "dur": "Durability 70 / 70",
+      "sell": 26027,
       "desc": ""
      }
     },
@@ -7053,106 +7056,153 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 12936,
-     "name": "Battleborn Armbraces",
+     "itemId": 16735,
+     "name": "Bracers of Valor",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [
-      "Enchanted: Strength +9"
+      "Enchanted: Strength +7"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "287 Armor",
+      "armor": "261 Armor",
       "stats": [
        {
-        "s": "+10 Hit",
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+2 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
+        "s": "+2 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 33 / 45",
-      "sell": 20269,
-      "desc": ""
+      "dur": "Durability 45 / 45",
+      "sell": 14982,
+      "desc": "",
+      "set": {
+       "name": "Battlegear of Valor (1/8)",
+       "items": [
+        {
+         "n": "Belt of Valor",
+         "eq": false
+        },
+        {
+         "n": "Boots of Valor",
+         "eq": false
+        },
+        {
+         "n": "Bracers of Valor",
+         "eq": true
+        },
+        {
+         "n": "Breastplate of Valor",
+         "eq": false
+        },
+        {
+         "n": "Gauntlets of Valor",
+         "eq": false
+        },
+        {
+         "n": "Helm of Valor",
+         "eq": false
+        },
+        {
+         "n": "Legplates of Valor",
+         "eq": false
+        },
+        {
+         "n": "Spaulders of Valor",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +15 Strength.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 15063,
-     "name": "Devilsaur Gauntlets",
+     "itemId": 18722,
+     "name": "Death Grips",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Haste +1%"
+      "Enchanted: Agility +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
-      "sub": "Leather",
-      "armor": "103 Armor",
+      "sub": "Plate",
+      "armor": "404 Armor",
       "stats": [
        {
-        "s": "+9 Stamina",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+28 Attack Power",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 53",
+      "spells": [
+       "Equip: Immune to Disarm."
+      ],
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 25 / 35",
-      "sell": 11701,
-      "desc": "",
-      "set": {
-       "name": "Devilsaur Armor (2/2)",
-       "items": [
-        {
-         "n": "Devilsaur Leggings",
-         "eq": true
-        },
-        {
-         "n": "Devilsaur Gauntlets",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: Improves your chance to hit by 2.0%.",
-         "on": true
-        }
-       ]
-      }
+      "dur": "Durability 45 / 45",
+      "sell": 19303,
+      "desc": ""
      }
     },
     {
@@ -7199,24 +7249,34 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 15062,
-     "name": "Devilsaur Leggings",
+     "itemId": 18380,
+     "name": "Eldritch Reinforced Legplates",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Attack Speed +1%"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
-      "sub": "Leather",
-      "armor": "148 Armor",
+      "sub": "Plate",
+      "armor": "566 Armor",
       "stats": [
        {
-        "s": "+12 Stamina",
+        "s": "+9 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+15 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
@@ -7226,36 +7286,17 @@
         "eq": true
        },
        {
-        "s": "+46 Attack Power",
+        "s": "+8 Arcane Resistance",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 53 / 75",
-      "sell": 25709,
-      "desc": "",
-      "set": {
-       "name": "Devilsaur Armor (2/2)",
-       "items": [
-        {
-         "n": "Devilsaur Leggings",
-         "eq": true
-        },
-        {
-         "n": "Devilsaur Gauntlets",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: Improves your chance to hit by 2.0%.",
-         "on": true
-        }
-       ]
-      }
+      "dur": "Durability 100 / 100",
+      "sell": 38388,
+      "desc": ""
      }
     },
     {
@@ -7439,46 +7480,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
-      ],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "",
-      "sell": 18047,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7487,13 +7495,45 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 280065,
+     "name": "Behemoth Bones",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133718.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+34 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530.  (5 Min Cooldown)"
+      ],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "",
+      "sell": 20962,
       "desc": ""
      }
     },
@@ -7527,7 +7567,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 87 / 120",
+      "dur": "Durability 86 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7540,13 +7580,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 19107,
-     "name": "Bloodseeker",
+     "itemId": 18738,
+     "name": "Carapace Spine Crossbow",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135536.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7555,33 +7595,33 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+5 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Strength",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 57 / 75",
-      "sell": 44171,
+      "dur": "Durability 75 / 75",
+      "sell": 39171,
       "desc": "",
       "weapon": {
-       "dmg": "85 - 128 Damage",
+       "dmg": "82 - 124 Damage",
        "speed": "Speed 3.30",
-       "dps": "(32.3 damage per second)"
+       "dps": "(31.2 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1528,
+    "hk": 1532,
     "rank": 4,
     "rankName": "Master Sergeant"
    },
@@ -7646,7 +7686,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4889
+     "v": 5669
     },
     {
      "k": "power",
@@ -7656,42 +7696,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 241
+     "v": 257
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 132
+     "v": 143
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 232
+     "v": 284
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 33
+     "v": 42
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 55
+     "v": 40
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3437
+     "v": 3928
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 836
+     "v": 856
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 498
+     "v": 508
     },
     {
      "k": "spell_power",
@@ -7701,49 +7741,49 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.6,
+     "v": 19.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14.76,
+     "v": 11.31,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10,
+     "v": 7,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.6,
+     "v": 8.23,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5,
+     "v": 5.08,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5,
+     "v": 5.08,
      "p": 1
     },
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 3.03,
+     "v": 0,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 1,
+     "v": 0,
      "p": 1
     }
    ],
@@ -11496,7 +11536,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797396856000,
+   "lastLogin": 1797459332000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11535,7 +11575,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11627,7 +11667,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 83 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -11676,43 +11716,50 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 15824,
-     "name": "Astoria Robes",
-     "quality": "UNCOMMON",
+     "itemId": 278236,
+     "name": "Robe of Withered Boughs",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "ROBE",
      "enchants": [
-      "Enchanted: Stamina +2"
+      "Enchanted: Spell Power +6 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132648.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132683.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Cloth",
-      "armor": "76 Armor",
+      "armor": "100 Armor",
       "stats": [
        {
-        "s": "+20 Intellect",
+        "s": "+12 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Spell Power",
+        "s": "+11 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+20 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+10 Spirit",
+        "s": "+30 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "",
+      "spells": [
+       "Equip: Reduces the hit chance of Root and Snare effects against you by 15%."
+      ],
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 63 / 70",
-      "sell": 15791,
+      "dur": "Durability 100 / 100",
+      "sell": 33851,
       "desc": ""
      }
     },
@@ -11787,7 +11834,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 39 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -12007,7 +12054,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12079,7 +12126,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Spell Power +6 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -12107,7 +12156,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33639,
       "desc": ""
      }
@@ -12153,7 +12202,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 57 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12299,49 +12348,91 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 276397,
-     "name": "Hand of the Zealous",
-     "quality": "RARE",
+     "itemId": 278209,
+     "name": "Bandalar's Grasp",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
+     "inventoryType": "WEAPON",
      "enchants": [
+      "Enchanted: Revelation",
       "Flametongue 5"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133489.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Mace",
+      "inv": "One-Hand",
+      "sub": "Fist Weapon",
       "armor": "",
       "stats": [
        {
-        "s": "+16 Intellect",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+22 Stamina",
+        "s": "+11 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+26 Spell Damage Vs Demons",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 62594,
+      "dur": "Durability 75 / 75",
+      "sell": 113207,
       "desc": "",
       "weapon": {
-       "dmg": "113 - 170 Damage",
-       "speed": "Speed 3.70",
-       "dps": "(38.2 damage per second)"
+       "dmg": "62 - 116 Damage",
+       "speed": "Speed 2.60",
+       "dps": "(34.2 damage per second)"
       }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 13205,
+     "name": "Rhombeard Protector",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,089 Armor",
+      "stats": [
+       {
+        "s": "+14 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+12 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+7 Spirit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 33426,
+      "desc": ""
      }
     },
     {
@@ -12402,7 +12493,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 37
+      "recipes": 38
      },
      {
       "name": "Herbalism",
@@ -12437,12 +12528,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3385
+     "v": 3280
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4900
+     "v": 4750
     },
     {
      "k": "strength",
@@ -12457,22 +12548,22 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 159
+     "v": 152
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 244
+     "v": 234
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 162
+     "v": 159
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1558
+     "v": 3751
     },
     {
      "k": "attack_power",
@@ -12487,24 +12578,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 278
+     "v": 352
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.52,
+     "v": 6.5,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.5,
+     "v": 6.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.92,
+     "v": 13.75,
      "p": 1
     },
     {
@@ -12600,7 +12691,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 882
+   "questsDone": 883
   },
   {
    "friend": "Gareth",
@@ -12624,7 +12715,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797452499000,
+   "lastLogin": 1797459629000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12665,7 +12756,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 33 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -12759,7 +12850,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 14 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 20620,
       "desc": ""
      }
@@ -12845,7 +12936,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 40 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -12938,7 +13029,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 18 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 20269,
       "desc": ""
      }
@@ -12981,7 +13072,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 12 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -13041,7 +13132,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 23 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -13084,7 +13175,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 27 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -13146,7 +13237,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 25 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 35267,
       "desc": "",
       "set": {
@@ -13328,33 +13419,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -13367,7 +13452,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Critical +2%"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
      "tt": {
@@ -13386,7 +13472,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 28 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 64227,
       "desc": "",
       "weapon": {
@@ -13405,7 +13491,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132415.jpg",
      "tt": {
@@ -13434,7 +13521,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 18 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 54231,
       "desc": "",
       "weapon": {
@@ -13475,7 +13562,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 33 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -13593,12 +13680,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 868
+     "v": 856
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 486
+     "v": 474
     },
     {
      "k": "spell_power",
@@ -13608,7 +13695,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.85,
+     "v": 24.85,
      "p": 1
     },
     {
@@ -16137,34 +16224,34 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797446071000,
+   "lastLogin": 1797459566000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 18042,
-     "name": "Thorium Headed Arrow",
-     "quality": "UNCOMMON",
+     "itemId": 12654,
+     "name": "Doomshot",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132169.jpg",
      "tt": {
-      "bind": "",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Ammo",
       "sub": "Arrow",
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 52",
+      "req": "Requires Level 54",
       "reqClass": "",
       "dur": "",
-      "sell": 10,
+      "sell": 62,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 17.5 damage per second",
+       "dmg": "Adds 20 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -16213,7 +16300,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 76 / 85",
+      "dur": "Durability 65 / 85",
       "sell": 29312,
       "desc": "",
       "set": {
@@ -16351,7 +16438,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 62 / 70",
+      "dur": "Durability 55 / 70",
       "sell": 27739,
       "desc": "",
       "set": {
@@ -16498,7 +16585,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 124 / 140",
+      "dur": "Durability 106 / 140",
       "sell": 38763,
       "desc": "",
       "set": {
@@ -16630,7 +16717,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 31 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -16732,7 +16819,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 30 / 40",
       "sell": 14922,
       "desc": ""
      }
@@ -16773,7 +16860,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 40 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -16818,7 +16905,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 80 / 90",
+      "dur": "Durability 71 / 90",
       "sell": 16825,
       "desc": ""
      }
@@ -16861,7 +16948,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 54 / 60",
+      "dur": "Durability 46 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -17052,7 +17139,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 100",
+      "dur": "Durability 77 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -17095,7 +17182,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 66 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -17232,7 +17319,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 16.56,
+     "v": 16.6,
      "p": 1
     },
     {
