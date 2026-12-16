@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797442748304,
+ "generatedAt": 1797444857759,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -1978,10 +1978,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 45,
-   "experience": 73951,
+   "experience": 74731,
    "xpToLevel": 117500,
-   "xpPct": 62.94,
-   "levelProgress": 45.63,
+   "xpPct": 63.6,
+   "levelProgress": 45.64,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -1990,7 +1990,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797377901000,
+   "lastLogin": 1797443691000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2215,7 +2215,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2355,7 +2355,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 4935,
       "desc": ""
      }
@@ -3150,10 +3150,16 @@
      45.63,
      0,
      1204
+    ],
+    [
+     1797444857758,
+     45.64,
+     0,
+     1204
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.01,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
