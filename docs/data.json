@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797446323999,
+ "generatedAt": 1797447237248,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -7812,7 +7812,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797439849000,
+   "lastLogin": 1797446689000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7883,7 +7883,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -7960,7 +7960,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 19638,
       "desc": ""
      }
@@ -8046,7 +8046,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8285,7 +8285,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 72 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8496,38 +8496,32 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 19104,
-     "name": "Stormstrike Hammer",
-     "quality": "RARE",
+     "itemId": 17068,
+     "name": "Deathbringer",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Mace",
+      "sub": "Axe",
       "armor": "",
-      "stats": [
-       {
-        "s": "+15 Strength",
-        "neg": false,
-        "eq": false
-       }
+      "stats": [],
+      "spells": [
+       "Chance on hit: Sends a shadowy bolt at the enemy, causing 105 to 175 Shadow damage."
       ],
-      "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 64227,
+      "dur": "Durability 105 / 105",
+      "sell": 108032,
       "desc": "",
       "weapon": {
-       "dmg": "80 - 150 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(42.6 damage per second)"
+       "dmg": "104 - 195 Damage",
+       "speed": "Speed 2.90",
+       "dps": "(51.6 damage per second)"
       }
      }
     },
@@ -8569,7 +8563,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 52229,
       "desc": "",
       "weapon": {
@@ -8698,7 +8692,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 243
+     "v": 228
     },
     {
      "k": "agility",
@@ -8728,7 +8722,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 842
+     "v": 812
     },
     {
      "k": "ranged_attack_power",
@@ -8743,7 +8737,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.55,
+     "v": 17.15,
      "p": 1
     },
     {
