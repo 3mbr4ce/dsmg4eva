@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797378054488,
+ "generatedAt": 1797381198867,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-09T07",
@@ -12567,47 +12567,49 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797289894000,
+   "lastLogin": 1797379773000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
-     "quality": "RARE",
+     "itemId": 12640,
+     "name": "Lionheart Helm",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "enchants": [
+      "Enchanted: Attack Speed +1%"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "534 Armor",
+      "armor": "565 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+20 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Hit",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
-      "sell": 30173,
+      "dur": "Durability 100 / 100",
+      "sell": 21894,
       "desc": ""
      }
     },
@@ -13643,7 +13645,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6329
+     "v": 5984
     },
     {
      "k": "power",
@@ -13653,7 +13655,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 281
+     "v": 284
     },
     {
      "k": "agility",
@@ -13663,7 +13665,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 328
+     "v": 305
     },
     {
      "k": "intellect",
@@ -13678,12 +13680,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4188
+     "v": 4219
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 812
+     "v": 818
     },
     {
      "k": "ranged_attack_power",
@@ -13698,19 +13700,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.85,
+     "v": 19.85,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12.85,
+     "v": 14.85,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.5,
+     "v": 7.5,
      "p": 1
     },
     {
@@ -13734,7 +13736,7 @@
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
@@ -18477,10 +18479,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 48,
-   "experience": 64223,
+   "experience": 83200,
    "xpToLevel": 135100,
-   "xpPct": 47.54,
-   "levelProgress": 48.48,
+   "xpPct": 61.58,
+   "levelProgress": 48.62,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18489,7 +18491,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797371741000,
+   "lastLogin": 1797380427000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18525,27 +18527,41 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 9978,
-     "name": "Gahz'ridian Detector",
-     "quality": "COMMON",
+     "itemId": 10073,
+     "name": "Righteous Helmet of the Bandit",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133151.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg",
      "tt": {
-      "bind": "Quest Item",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
-      "sub": "Quest",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Nearby Gahz'ridian appears on the minimap."
+      "sub": "Leather",
+      "armor": "111 Armor",
+      "stats": [
+       {
+        "s": "+7 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+16 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+18 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [],
+      "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "",
-      "sell": 0,
+      "dur": "Durability 27 / 50",
+      "sell": 9858,
       "desc": ""
      }
     },
@@ -18616,7 +18632,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 16 / 50",
+      "dur": "Durability 27 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -18680,7 +18696,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 24 / 85",
+      "dur": "Durability 50 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -18716,7 +18732,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 16 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -18756,7 +18772,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 14 / 35",
+      "dur": "Durability 23 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -18797,7 +18813,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 2 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -18840,7 +18856,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 26 / 75",
+      "dur": "Durability 42 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -18873,7 +18889,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 10 / 45",
+      "dur": "Durability 26 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19023,9 +19039,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Instant Poison IV (110 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19045,7 +19059,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 40 / 90",
+      "dur": "Durability 53 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19063,9 +19077,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison IV (119 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19083,7 +19095,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 90",
+      "dur": "Durability 53 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19124,7 +19136,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 121 / 240",
+      "dur": "Durability 142 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19137,7 +19149,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 541,
+    "hk": 579,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19165,7 +19177,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 254,
+      "skill": 257,
       "max": 300,
       "recipes": 4
      }
@@ -19202,7 +19214,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2575
+     "v": 2815
     },
     {
      "k": "power",
@@ -19217,12 +19229,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 143
+     "v": 150
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 124
+     "v": 140
     },
     {
      "k": "intellect",
@@ -19237,17 +19249,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1079
+     "v": 1204
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 526
+     "v": 551
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 548
+     "v": 580
     },
     {
      "k": "spell_power",
@@ -19257,13 +19269,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.94,
+     "v": 9.25,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.22,
+     "v": 6.57,
      "p": 1
     },
     {
@@ -19275,13 +19287,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.76,
+     "v": 14.44,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.88,
+     "v": 10.92,
      "p": 1
     },
     {
@@ -19345,7 +19357,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 3942,
+      "v": 3960,
       "max": 6000,
       "tier": 4
      }
@@ -19377,9 +19389,9 @@
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
    "level": 48,
-   "experience": 69830,
+   "experience": 70005,
    "xpToLevel": 135100,
-   "xpPct": 51.69,
+   "xpPct": 51.82,
    "levelProgress": 48.52,
    "className": "Druid",
    "classId": 11,
@@ -19389,7 +19401,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797377548000,
+   "lastLogin": 1797380398000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19418,7 +19430,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 24 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19480,7 +19492,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 41 / 50",
+      "dur": "Durability 29 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -19559,7 +19571,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 72 / 85",
+      "dur": "Durability 52 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19620,7 +19632,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 3062,
       "desc": ""
      }
@@ -19660,7 +19672,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 22 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19696,7 +19708,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 17 / 30",
       "sell": 6669,
       "desc": ""
      }
@@ -19739,7 +19751,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 75",
+      "dur": "Durability 45 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -19777,7 +19789,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 31 / 45",
+      "dur": "Durability 29 / 45",
       "sell": 4393,
       "desc": ""
      }
@@ -19821,13 +19833,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 270053,
-     "name": "Ring of Ruin",
-     "quality": "UNCOMMON",
+     "itemId": 274642,
+     "name": "Blood Ritual Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -19836,21 +19848,21 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+13 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Strength",
+        "s": "+3 Defense",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 43",
       "reqClass": "",
       "dur": "",
-      "sell": 2144,
+      "sell": 9607,
       "desc": ""
      }
     },
@@ -19939,7 +19951,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 82 / 85",
+      "dur": "Durability 53 / 85",
       "sell": 28889,
       "desc": "",
       "weapon": {
@@ -19979,7 +19991,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 597,
+    "hk": 624,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20032,7 +20044,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1999
+     "v": 2194
     },
     {
      "k": "power",
@@ -20042,17 +20054,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 177
+     "v": 173
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 156
+     "v": 150
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 88
+     "v": 101
     },
     {
      "k": "intellect",
@@ -20067,12 +20079,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1176
+     "v": 1164
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 334
+     "v": 326
     },
     {
      "k": "ranged_attack_power",
@@ -20087,13 +20099,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.42,
+     "v": 6.04,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.34,
+     "v": 0.96,
      "p": 1
     },
     {
@@ -20105,7 +20117,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.82,
+     "v": 13.55,
      "p": 1
     },
     {
