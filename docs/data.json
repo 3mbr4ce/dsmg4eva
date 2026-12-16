@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797452701616,
+ "generatedAt": 1797457120848,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5223,11 +5223,11 @@
    "name": "Mahj",
    "surname": "Li",
    "fullName": "Mahj Li",
-   "level": 24,
-   "experience": 16576,
-   "xpToLevel": 31700,
-   "xpPct": 52.29,
-   "levelProgress": 24.52,
+   "level": 25,
+   "experience": 6978,
+   "xpToLevel": 34000,
+   "xpPct": 20.52,
+   "levelProgress": 25.21,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5236,7 +5236,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797367934000,
+   "lastLogin": 1797456731000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5270,7 +5270,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 28 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5301,7 +5301,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 31 / 50",
+      "dur": "Durability 14 / 50",
       "sell": 1306,
       "desc": ""
      }
@@ -5383,7 +5383,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 55 / 85",
+      "dur": "Durability 18 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5449,7 +5449,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 22 / 30",
+      "dur": "Durability 11 / 30",
       "sell": 729,
       "desc": ""
      }
@@ -5490,7 +5490,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 7 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5521,7 +5521,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 10 / 30",
       "sell": 955,
       "desc": ""
      }
@@ -5562,7 +5562,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 44 / 65",
+      "dur": "Durability 18 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5603,7 +5603,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 28 / 40",
+      "dur": "Durability 13 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5711,7 +5711,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 32 / 50",
+      "dur": "Durability 11 / 50",
       "sell": 3830,
       "desc": "",
       "weapon": {
@@ -5754,7 +5754,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 27 / 45",
+      "dur": "Durability 6 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5767,39 +5767,48 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 272999,
-     "name": "Barbaric Crossbow",
-     "quality": "RARE",
+     "itemId": 287064,
+     "name": "Beastculler's Knife",
+     "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "RANGEDRIGHT",
+     "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135531.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Ranged",
-      "sub": "Crossbow",
+      "inv": "Thrown",
+      "sub": "Thrown",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Wounds the target for 14 Physical damage."
+      "stats": [
+       {
+        "s": "+1 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Attack Power Vs Beasts",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 13",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 50",
-      "sell": 920,
+      "dur": "Durability 126 / 200",
+      "sell": 1594,
       "desc": "",
       "weapon": {
-       "dmg": "15 - 23 Damage",
-       "speed": "Speed 2.00",
-       "dps": "(9.5 damage per second)"
+       "dmg": "11 - 22 Damage",
+       "speed": "Speed 1.60",
+       "dps": "(10.3 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 0,
+    "hk": 3,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5807,25 +5816,25 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 15
+      "points": 16
      }
     ],
-    "split": "15",
+    "split": "16",
     "main": "Subtlety"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 111,
+      "skill": 114,
       "max": 150,
       "recipes": 6
      },
      {
       "name": "Engineering",
-      "skill": 119,
+      "skill": 120,
       "max": 150,
-      "recipes": 22
+      "recipes": 23
      }
     ],
     "secondaries": [
@@ -5837,7 +5846,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 134,
+      "skill": 140,
       "max": 150,
       "recipes": 11
      }
@@ -5854,7 +5863,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1611
+     "v": 1643
     },
     {
      "k": "power",
@@ -5864,17 +5873,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 40
+     "v": 41
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 72
+     "v": 75
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 106
+     "v": 107
     },
     {
      "k": "intellect",
@@ -5884,22 +5893,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 34
+     "v": 35
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 640
+     "v": 646
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 178
+     "v": 184
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 186
+     "v": 193
     },
     {
      "k": "spell_power",
@@ -5909,13 +5918,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.23,
+     "v": 6.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.51,
+     "v": 2.58,
      "p": 1
     },
     {
@@ -5927,13 +5936,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.46,
+     "v": 14.05,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.92,
+     "v": 4.76,
      "p": 1
     },
     {
@@ -5962,21 +5971,21 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2691,
+      "v": 2841,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 3436,
+      "v": 3867,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 1355,
+      "v": 1505,
       "max": 6000,
       "tier": 4
      },
@@ -5989,10 +5998,10 @@
      },
      {
       "name": "Thunder Bluff",
-      "standing": "Neutral",
-      "v": 2712,
-      "max": 3000,
-      "tier": 3
+      "standing": "Friendly",
+      "v": 31,
+      "max": 6000,
+      "tier": 4
      },
      {
       "name": "Everlook",
@@ -6017,7 +6026,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 193,
+   "questsDone": 198,
    "history": [
     [
      1797007550429,
@@ -6156,12 +6165,18 @@
      24.52,
      0,
      0
+    ],
+    [
+     1797457120848,
+     25.21,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.69,
     "ilvl": 0,
-    "hk": 0,
+    "hk": 3,
     "rank": 0
    },
    "ding60At": null
