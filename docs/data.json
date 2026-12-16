@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797457120848,
+ "generatedAt": 1797459073351,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6736,7 +6736,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797446114000,
+   "lastLogin": 1797458327000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6807,7 +6807,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 75 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -6886,7 +6886,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 57 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7020,7 +7020,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 123 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7088,7 +7088,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 33 / 45",
       "sell": 20269,
       "desc": ""
      }
@@ -7131,7 +7131,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 25 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -7191,7 +7191,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 42 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7234,7 +7234,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 53 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -7296,7 +7296,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 49 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7347,13 +7347,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 12548,
-     "name": "Magni's Will",
-     "quality": "RARE",
+     "itemId": 278311,
+     "name": "Ring of Last Light",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133376.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7362,14 +7362,19 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+8 Hit",
+        "neg": false,
+        "eq": true
        },
        {
         "s": "+14 Critical Strike",
@@ -7378,10 +7383,10 @@
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 19896,
+      "sell": 33215,
       "desc": ""
      }
     },
@@ -7434,40 +7439,46 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 18047,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19287,
-     "name": "Darkmoon Card: Heroism",
-     "quality": "EPIC",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7476,12 +7487,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 100000,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -7515,7 +7527,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 87 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7556,7 +7568,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 57 / 75",
       "sell": 44171,
       "desc": "",
       "weapon": {
@@ -7634,7 +7646,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4859
+     "v": 4889
     },
     {
      "k": "power",
@@ -7644,7 +7656,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 236
+     "v": 241
     },
     {
      "k": "agility",
@@ -7654,7 +7666,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 230
+     "v": 232
     },
     {
      "k": "intellect",
@@ -7674,12 +7686,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 814
+     "v": 836
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 486
+     "v": 498
     },
     {
      "k": "spell_power",
@@ -7689,13 +7701,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.6,
+     "v": 22.6,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.76,
+     "v": 14.76,
      "p": 1
     },
     {
@@ -7797,7 +7809,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1418
+   "questsDone": 1419
   },
   {
    "friend": "Ash",
@@ -8886,7 +8898,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797451724000,
+   "lastLogin": 1797458314000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8960,7 +8972,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 49 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9049,7 +9061,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 61 / 70",
+      "dur": "Durability 47 / 70",
       "sell": 41826,
       "desc": "",
       "set": {
@@ -9166,7 +9178,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 72 / 85",
+      "dur": "Durability 63 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9227,7 +9239,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9329,7 +9341,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 25 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9389,7 +9401,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 28 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9432,7 +9444,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 62 / 75",
+      "dur": "Durability 54 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9494,7 +9506,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 41 / 50",
+      "dur": "Durability 33 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -9699,7 +9711,9 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Weighted +8",
+      "Instant Poison VI (218 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134294.jpg",
      "tt": {
@@ -9725,7 +9739,7 @@
       ],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 55 / 65",
+      "dur": "Durability 47 / 65",
       "sell": 54365,
       "desc": "",
       "weapon": {
@@ -9744,7 +9758,9 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8",
+      "Deadly Poison IV (195 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -9763,7 +9779,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -9814,7 +9830,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 267 / 285",
+      "dur": "Durability 219 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -10060,7 +10076,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 994
+   "questsDone": 995
   },
   {
    "friend": "Panzer",
@@ -10084,7 +10100,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797439563000,
+   "lastLogin": 1797458912000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11152,6 +11168,7 @@
      "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader",
+      "Shadow Oil",
       "Windfury 4"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
@@ -11223,7 +11240,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1036,
+    "hk": 1038,
     "rank": 0,
     "rankName": "Unranked"
    },
