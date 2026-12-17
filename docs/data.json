@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797524044806,
+ "generatedAt": 1797525613592,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6740,7 +6740,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797522518000,
+   "lastLogin": 1797524833000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7539,87 +7539,41 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 22322,
-     "name": "The Jaw Breaker",
-     "quality": "RARE",
+     "itemId": 647,
+     "name": "Destiny",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
+      "inv": "Two-Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power Vs Humanoids",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 56",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 52229,
-      "desc": "Not edible",
-      "weapon": {
-       "dmg": "45 - 84 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(40.3 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,291 Armor",
-      "stats": [
-       {
-        "s": "+14 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+25 Block Value",
-        "neg": false,
-        "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
+      ],
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "Durability 120 / 120",
-      "sell": 159059,
-      "desc": ""
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "weapon": {
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
+      }
      }
     },
     {
@@ -7731,7 +7685,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5879
+     "v": 5669
     },
     {
      "k": "power",
@@ -7741,7 +7695,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 247
+     "v": 257
     },
     {
      "k": "agility",
@@ -7751,7 +7705,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 298
+     "v": 284
     },
     {
      "k": "intellect",
@@ -7766,17 +7720,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6219
+     "v": 3928
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 808
+     "v": 822
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 480
+     "v": 474
     },
     {
      "k": "spell_power",
@@ -7786,19 +7740,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.15,
+     "v": 20.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.59,
+     "v": 12.59,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 8,
+     "v": 7,
      "p": 1
     },
     {
