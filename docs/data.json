@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797518389244,
+ "generatedAt": 1797522833210,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6740,7 +6740,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797517504000,
+   "lastLogin": 1797522518000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6814,7 +6814,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 59 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 26027,
       "desc": ""
      }
@@ -6893,7 +6893,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7027,7 +7027,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 142 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7105,7 +7105,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -7172,46 +7172,40 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 18366,
-     "name": "Gordok's Handguards",
+     "itemId": 18722,
+     "name": "Death Grips",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg",
+     "enchants": [
+      "Enchanted: Agility +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "392 Armor",
+      "armor": "404 Armor",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spirit",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "",
+      "spells": [
+       "Equip: Immune to Disarm."
+      ],
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 17509,
+      "sell": 19303,
       "desc": ""
      }
     },
@@ -7251,7 +7245,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7304,7 +7298,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 83 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7347,7 +7341,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7490,33 +7484,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13209,
-     "name": "Seal of the Dawn",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 0,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 13965,
      "name": "Blackhand's Breadth",
      "quality": "RARE",
@@ -7539,6 +7506,33 @@
       "reqClass": "",
       "dur": "",
       "sell": 23033,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+      ],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "",
+      "sell": 100000,
       "desc": ""
      }
     },
@@ -7580,7 +7574,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 89 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 52229,
       "desc": "Not edible",
       "weapon": {
@@ -7623,7 +7617,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 159059,
       "desc": ""
      }
@@ -7659,7 +7653,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 69 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -7737,7 +7731,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6029
+     "v": 5879
     },
     {
      "k": "power",
@@ -7747,17 +7741,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 235
+     "v": 247
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 133
+     "v": 143
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 308
+     "v": 298
     },
     {
      "k": "intellect",
@@ -7767,22 +7761,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 49
+     "v": 40
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6187
+     "v": 6219
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 784
+     "v": 808
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 460
+     "v": 480
     },
     {
      "k": "spell_power",
@@ -7792,25 +7786,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.65,
+     "v": 21.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.93,
+     "v": 13.59,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9,
+     "v": 8,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.73,
+     "v": 8.23,
      "p": 1
     },
     {
@@ -7880,7 +7874,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 5940,
+      "v": 6138,
       "max": 12000,
       "tier": 5
      }
