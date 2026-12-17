@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797464341759,
+ "generatedAt": 1797467398246,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -1990,7 +1990,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797452162000,
+   "lastLogin": 1797465628000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2393,7 +2393,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 9382,
       "desc": ""
      }
@@ -2581,8 +2581,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2625,8 +2624,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -2694,7 +2692,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1204,
+    "hk": 1209,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2911,11 +2909,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 6,
+    "count": 8,
     "recent": [
-     "Experienced Rogue",
-     "Explore Tirisfal Glades",
-     "Novice Spelunker"
+     "Journeyman Alchemist",
+     "Novice Mage",
+     "Experienced Rogue"
     ]
    },
    "collections": {
@@ -3158,12 +3156,18 @@
      45.64,
      0,
      1204
+    ],
+    [
+     1797467398246,
+     45.64,
+     0,
+     1209
     ]
    ],
    "weekly": {
     "levels": 0.01,
     "ilvl": 0,
-    "hk": 0,
+    "hk": 5,
     "rank": 0
    },
    "ding60At": null
