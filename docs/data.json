@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797515628203,
+ "generatedAt": 1797518389244,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6740,7 +6740,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797510835000,
+   "lastLogin": 1797517504000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6814,7 +6814,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 67 / 70",
+      "dur": "Durability 59 / 70",
       "sell": 26027,
       "desc": ""
      }
@@ -6893,7 +6893,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 56 / 80",
+      "dur": "Durability 65 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7027,7 +7027,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 116 / 165",
+      "dur": "Durability 142 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7105,7 +7105,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -7172,40 +7172,46 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 18722,
-     "name": "Death Grips",
+     "itemId": 18366,
+     "name": "Gordok's Handguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Agility +10"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132943.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "404 Armor",
+      "armor": "392 Armor",
       "stats": [
        {
-        "s": "+22 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Hit",
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Spirit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Immune to Disarm."
-      ],
-      "req": "Requires Level 57",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
-      "sell": 19303,
+      "dur": "Durability 45 / 45",
+      "sell": 17509,
       "desc": ""
      }
     },
@@ -7245,7 +7251,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 39 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7298,7 +7304,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 98 / 100",
+      "dur": "Durability 83 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7341,7 +7347,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 47 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7484,13 +7490,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7499,25 +7505,25 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19287,
-     "name": "Darkmoon Card: Heroism",
-     "quality": "EPIC",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7526,53 +7532,100 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 100000,
+      "sell": 23033,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 647,
-     "name": "Destiny",
-     "quality": "EPIC",
+     "itemId": 22322,
+     "name": "The Jaw Breaker",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
+     "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Sword",
+      "inv": "One-Hand",
+      "sub": "Mace",
       "armor": "",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+6 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Attack Power Vs Humanoids",
+        "neg": false,
+        "eq": true
        }
       ],
-      "spells": [
-       "Chance on hit: Increases Strength by 200 for 12 sec."
-      ],
-      "req": "Requires Level 52",
+      "spells": [],
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 86 / 120",
-      "sell": 70024,
-      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "dur": "Durability 89 / 90",
+      "sell": 52229,
+      "desc": "Not edible",
       "weapon": {
-       "dmg": "155 - 233 Damage",
-       "speed": "Speed 3.60",
-       "dps": "(53.9 damage per second)"
+       "dmg": "45 - 84 Damage",
+       "speed": "Speed 1.60",
+       "dps": "(40.3 damage per second)"
       }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Thorium Spike (20-30)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,291 Armor",
+      "stats": [
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+25 Block Value",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "Durability 105 / 120",
+      "sell": 159059,
+      "desc": ""
      }
     },
     {
@@ -7606,7 +7659,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -7684,7 +7737,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5669
+     "v": 6029
     },
     {
      "k": "power",
@@ -7694,17 +7747,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 257
+     "v": 235
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 143
+     "v": 133
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 284
+     "v": 308
     },
     {
      "k": "intellect",
@@ -7714,22 +7767,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 40
+     "v": 49
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3928
+     "v": 6187
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 822
+     "v": 784
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 474
+     "v": 460
     },
     {
      "k": "spell_power",
@@ -7739,25 +7792,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 19.15,
+     "v": 21.65,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.31,
+     "v": 13.93,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7,
+     "v": 9,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.23,
+     "v": 7.73,
      "p": 1
     },
     {
@@ -7827,7 +7880,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 4915,
+      "v": 5940,
       "max": 12000,
       "tier": 5
      }
@@ -7847,7 +7900,7 @@
     "pets": 10,
     "toys": 3
    },
-   "questsDone": 1433
+   "questsDone": 1443
   },
   {
    "friend": "Ash",
