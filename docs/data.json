@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797513291087,
+ "generatedAt": 1797515628203,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -10140,119 +10140,111 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797458912000,
+   "lastLogin": 1797514861000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 227021,
-     "name": "Face of The Five Thunders",
+     "itemId": 280957,
+     "name": "Spiritcaller Crown",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133072.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672672.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Mail",
-      "armor": "314 Armor",
+      "armor": "362 Armor",
       "stats": [
        {
-        "s": "+17 Intellect",
+        "s": "+13 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Strength",
+        "s": "+21 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Stamina",
+        "s": "+22 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+8 Expertise",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+2 Mana Regeneration per 5 sec",
+        "s": "+21 Spell Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+10 Nature Resistance",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Shaman",
       "dur": "Durability 85 / 85",
-      "sell": 29417,
+      "sell": 46843,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Spiritcaller's Rage (1/6)",
        "items": [
         {
-         "n": "Treads of The Five Thunders",
+         "n": "Spiritcaller Crown",
          "eq": true
         },
         {
-         "n": "Chain of The Five Thunders",
-         "eq": true
-        },
-        {
-         "n": "Fists of The Five Thunders",
-         "eq": true
-        },
-        {
-         "n": "Face of The Five Thunders",
-         "eq": true
-        },
-        {
-         "n": "Legs of The Five Thunders",
+         "n": "Spiritcaller Spaulders",
          "eq": false
         },
         {
-         "n": "Spaulders of The Five Thunders",
-         "eq": true
+         "n": "Spiritcaller Armor",
+         "eq": false
         },
         {
-         "n": "Girdle of The Five Thunders",
-         "eq": true
+         "n": "Spiritcaller Grips",
+         "eq": false
         },
         {
-         "n": "Bands of The Five Thunders",
-         "eq": true
+         "n": "Spiritcaller Leggings",
+         "eq": false
+        },
+        {
+         "n": "Spiritcaller Treads",
+         "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
+         "s": "(2) Set: Increases your attack speed and casting speed by 1%.",
+         "on": false
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(3) Set: Increases the radius of effect of your beneficial Air and Earth totems by 10 yds.",
+         "on": false
         },
         {
-         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": true
+         "s": "(4) Set: Increases Attack Power against Elementals by 36.",
+         "on": false
         },
         {
-         "s": "Set: When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: +24 Attack Power.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(5) Set: Reduces the cooldown of your Stormstrike ability by 0.5 sec.",
+         "on": false
         }
        ]
       }
@@ -10346,7 +10338,7 @@
       "sell": 27948,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -10361,8 +10353,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -10501,7 +10493,7 @@
       "sell": 39487,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -10516,8 +10508,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -10608,7 +10600,7 @@
       "sell": 18409,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -10623,8 +10615,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -10720,7 +10712,7 @@
       "sell": 14925,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -10735,8 +10727,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -10830,7 +10822,7 @@
       "sell": 18479,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -10845,8 +10837,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -10985,7 +10977,7 @@
       "sell": 29639,
       "desc": "",
       "set": {
-       "name": "The Five Thunders (7/8)",
+       "name": "The Five Thunders (6/8)",
        "items": [
         {
          "n": "Treads of The Five Thunders",
@@ -11000,8 +10992,8 @@
          "eq": true
         },
         {
-         "n": "Face of The Five Thunders",
-         "eq": true
+         "n": "Helm of The Five Thunders",
+         "eq": false
         },
         {
          "n": "Legs of The Five Thunders",
@@ -11208,7 +11200,6 @@
      "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader",
-      "Shadow Oil",
       "Windfury 4"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133050.jpg",
@@ -11280,7 +11271,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1038,
+    "hk": 1043,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -11349,17 +11340,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4390
+     "v": 4465
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4165
+     "v": 4090
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 233
+     "v": 238
     },
     {
      "k": "agility",
@@ -11369,12 +11360,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 226
+     "v": 231
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 195
+     "v": 190
     },
     {
      "k": "spirit",
@@ -11384,12 +11375,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2401
+     "v": 2449
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 813
+     "v": 818
     },
     {
      "k": "ranged_attack_power",
@@ -11399,24 +11390,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 219
+     "v": 225
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.8,
+     "v": 17.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14,
+     "v": 13,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 19.6,
+     "v": 18.51,
      "p": 1
     },
     {
