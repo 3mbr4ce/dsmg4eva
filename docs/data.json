@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797589490324,
+ "generatedAt": 1797591234298,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 46,
-   "experience": 67581,
+   "experience": 71810,
    "xpToLevel": 123200,
-   "xpPct": 54.85,
-   "levelProgress": 46.55,
+   "xpPct": 58.29,
+   "levelProgress": 46.58,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797549300000,
+   "lastLogin": 1797590941000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -351,7 +351,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 5335,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 72 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -689,8 +689,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -768,7 +767,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1904,
+    "hk": 1906,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -790,7 +789,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 259,
+      "skill": 265,
       "max": 300,
       "recipes": 12
      },
@@ -888,7 +887,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.53,
+     "v": 12.57,
      "p": 1
     },
     {
@@ -1148,12 +1147,18 @@
      46.55,
      0,
      1904
+    ],
+    [
+     1797591234297,
+     46.58,
+     0,
+     1906
     ]
    ],
    "weekly": {
-    "levels": 0.69,
+    "levels": 0.72,
     "ilvl": 0,
-    "hk": 22,
+    "hk": 24,
     "rank": 0
    },
    "ding60At": null
