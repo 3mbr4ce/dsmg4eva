@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797622758470,
+ "generatedAt": 1797623660939,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -7923,7 +7923,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797622305000,
+   "lastLogin": 1797623473000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7997,7 +7997,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 58 / 80",
+      "dur": "Durability 57 / 80",
       "sell": 28736,
       "desc": "",
       "set": {
@@ -8221,7 +8221,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 97 / 120",
+      "dur": "Durability 96 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8422,7 +8422,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 41 / 55",
+      "dur": "Durability 40 / 55",
       "sell": 17581,
       "desc": "",
       "set": {
@@ -8522,7 +8522,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 44 / 55",
+      "dur": "Durability 43 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8827,28 +8827,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -8950,7 +8955,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 66 / 100",
+      "dur": "Durability 64 / 100",
       "sell": 31707,
       "desc": ""
      }
@@ -9108,12 +9113,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 772
+     "v": 784
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 446
+     "v": 458
     },
     {
      "k": "spell_power",
@@ -9123,13 +9128,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.22,
+     "v": 17.26,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.38,
+     "v": 9.38,
      "p": 1
     },
     {
