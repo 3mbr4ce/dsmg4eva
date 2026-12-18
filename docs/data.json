@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797556490931,
+ "generatedAt": 1797557141547,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -15072,7 +15072,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797523029000,
+   "lastLogin": 1797556549000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15113,7 +15113,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 70 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 31277,
       "desc": ""
      }
@@ -15195,7 +15195,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15246,54 +15246,113 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 12895,
-     "name": "Breastplate of the Chromatic Flight",
+     "itemId": 226992,
+     "name": "Soulforge Chestguards",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Spell Power +5 and Armor +32"
+      "Enchanted: Defense +4 and Stamina +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132744.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Plate",
-      "armor": "706 Armor",
+      "armor": "684 Armor",
       "stats": [
        {
-        "s": "+15 Agility",
+        "s": "+18 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Strength",
+        "s": "+29 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+27 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Defense",
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+10 Fire Resistance",
+        "s": "+12 Expertise",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+14 Spell Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "",
-      "reqClass": "",
-      "dur": "Durability 158 / 165",
-      "sell": 51184,
-      "desc": ""
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 164 / 165",
+      "sell": 47447,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -15391,19 +15450,19 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (5/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
@@ -15448,8 +15507,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15503,19 +15562,19 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (5/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
@@ -15560,8 +15619,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15608,19 +15667,19 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (5/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
@@ -15665,8 +15724,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15720,19 +15779,19 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 92 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (5/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
@@ -15777,8 +15836,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15827,19 +15886,19 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (5/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
@@ -15884,8 +15943,8 @@
          "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -16065,7 +16124,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -16113,7 +16172,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 86 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16207,32 +16266,32 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5826
+     "v": 6006
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3437
+     "v": 3707
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 127
+     "v": 107
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 91
+     "v": 76
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 305
+     "v": 317
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 147
+     "v": 165
     },
     {
      "k": "spirit",
@@ -16242,12 +16301,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6770
+     "v": 6683
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 414
+     "v": 374
     },
     {
      "k": "ranged_attack_power",
@@ -16257,42 +16316,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 273
+     "v": 305
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.8,
+     "v": 12.05,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.2,
+     "v": 5.49,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.45,
+     "v": 13.76,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.54,
+     "v": 7.91,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.99,
+     "v": 9.11,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.24,
+     "v": 8.36,
      "p": 1
     },
     {
@@ -16311,7 +16370,7 @@
    "title": "Sergeant Ryan",
    "titleCount": 1,
    "reputations": {
-    "total": 26,
+    "total": 27,
     "top": [
      {
       "name": "Argent Dawn",
@@ -16359,11 +16418,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 54,
+    "count": 61,
     "recent": [
-     "Explore Tirisfal Glades",
-     "Explore Silverpine Forest",
-     "Explore Deadwind Pass"
+     "Lord Valthalak Laid to Rest",
+     "Explore Eastern Kingdoms",
+     "Explore Dun Morogh"
     ]
    },
    "collections": {
@@ -16371,7 +16430,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1537
+   "questsDone": 1557
   },
   {
    "friend": "Zewazi",
