@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797624735179,
+ "generatedAt": 1797627230362,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5282,10 +5282,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 26,
-   "experience": 1896,
+   "experience": 11245,
    "xpToLevel": 36400,
-   "xpPct": 5.21,
-   "levelProgress": 26.05,
+   "xpPct": 30.89,
+   "levelProgress": 26.31,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5294,7 +5294,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797544601000,
+   "lastLogin": 1797626913000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5328,7 +5328,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5359,7 +5359,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 1306,
       "desc": ""
      }
@@ -5441,7 +5441,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5507,7 +5507,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 729,
       "desc": ""
      }
@@ -5620,7 +5620,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5752,7 +5752,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison (60 |4Charge:Charges;)"
+      "Instant Poison (23 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
      "tt": {
@@ -5771,7 +5771,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 3830,
       "desc": "",
       "weapon": {
@@ -5791,7 +5791,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (59 |4Charge:Charges;)"
+      "Instant Poison (47 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
      "tt": {
@@ -5815,7 +5815,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 2285,
       "desc": "",
       "weapon": {
@@ -5887,7 +5887,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 119,
+      "skill": 120,
       "max": 150,
       "recipes": 6
      },
@@ -5979,7 +5979,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.76,
+     "v": 6.96,
      "p": 1
     },
     {
@@ -5997,13 +5997,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.72,
+     "v": 13.8,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.72,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6032,28 +6032,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 2910,
+      "v": 2941,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 3936,
+      "v": 3967,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 1573,
+      "v": 1605,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 306,
+      "v": 431,
       "max": 6000,
       "tier": 4
      },
@@ -6087,7 +6087,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 205,
+   "questsDone": 211,
    "history": [
     [
      1797007550429,
@@ -6238,10 +6238,16 @@
      26.05,
      0,
      3
+    ],
+    [
+     1797627230361,
+     26.31,
+     0,
+     3
     ]
    ],
    "weekly": {
-    "levels": 1.53,
+    "levels": 1.79,
     "ilvl": 0,
     "hk": 3,
     "rank": 0
