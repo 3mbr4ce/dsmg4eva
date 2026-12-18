@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797634432428,
+ "generatedAt": 1797636257823,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -1989,10 +1989,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 46,
-   "experience": 64586,
+   "experience": 103499,
    "xpToLevel": 123200,
-   "xpPct": 52.42,
-   "levelProgress": 46.52,
+   "xpPct": 84.01,
+   "levelProgress": 46.84,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -2001,7 +2001,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797612070000,
+   "lastLogin": 1797635884000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2070,7 +2070,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 9692,
       "desc": ""
      }
@@ -2152,7 +2152,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 8530,
       "desc": ""
      }
@@ -2236,7 +2236,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 83 / 85",
+      "dur": "Durability 54 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2302,7 +2302,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 5583,
       "desc": ""
      }
@@ -2345,7 +2345,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -2386,7 +2386,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 18 / 30",
       "sell": 5193,
       "desc": ""
      }
@@ -2429,7 +2429,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 40 / 65",
       "sell": 12125,
       "desc": ""
      }
@@ -2472,7 +2472,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 26 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2628,7 +2628,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2639,11 +2640,11 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
+       "Chance on hit: Blasts a target for 14 Fire damage and increases Fire damage done to target by 10 for 30 sec."
       ],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 39 / 65",
       "sell": 30005,
       "desc": "",
       "weapon": {
@@ -2662,7 +2663,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2686,7 +2688,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 47 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -2727,7 +2729,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 176 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2740,7 +2742,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1234,
+    "hk": 1251,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2768,8 +2770,8 @@
      },
      {
       "name": "Herbalism",
-      "skill": 206,
-      "max": 225,
+      "skill": 207,
+      "max": 300,
       "recipes": 4
      }
     ],
@@ -2805,7 +2807,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3786
+     "v": 3111
     },
     {
      "k": "power",
@@ -2815,42 +2817,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 76
+     "v": 30
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 154
+     "v": 82
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 210
+     "v": 165
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 28
+     "v": 7
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 59
+     "v": 24
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1255
+     "v": 278
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 447
+     "v": 329
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 479
+     "v": 335
     },
     {
      "k": "spell_power",
@@ -2860,13 +2862,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.61,
+     "v": 9.33,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.13,
+     "v": 5.5,
      "p": 1
     },
     {
@@ -2878,13 +2880,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.28,
+     "v": 7.61,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -2914,42 +2916,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7470,
+      "v": 7476,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 833,
+      "v": 858,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4687,
+      "v": 4693,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3931,
+      "v": 3937,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1650,
+      "v": 1890,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 1395,
+      "v": 1635,
       "max": 6000,
       "tier": 4
      }
@@ -2969,7 +2971,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 521,
+   "questsDone": 526,
    "history": [
     [
      1795570780222,
@@ -3222,12 +3224,18 @@
      46.52,
      0,
      1234
+    ],
+    [
+     1797636257822,
+     46.84,
+     0,
+     1251
     ]
    ],
    "weekly": {
-    "levels": 0.89,
+    "levels": 1.21,
     "ilvl": 0,
-    "hk": 30,
+    "hk": 47,
     "rank": 0
    },
    "ding60At": null
