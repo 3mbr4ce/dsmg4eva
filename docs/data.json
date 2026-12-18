@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797610434359,
+ "generatedAt": 1797612849168,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -1995,7 +1995,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797550143000,
+   "lastLogin": 1797612070000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2230,7 +2230,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 83 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2423,7 +2423,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 12125,
       "desc": ""
      }
@@ -2622,8 +2622,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison IV (108 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2657,8 +2656,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison IV (118 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2736,7 +2734,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1232,
+    "hk": 1234,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -3212,12 +3210,18 @@
      46.52,
      0,
      1232
+    ],
+    [
+     1797612849167,
+     46.52,
+     0,
+     1234
     ]
    ],
    "weekly": {
     "levels": 0.89,
     "ilvl": 0,
-    "hk": 28,
+    "hk": 30,
     "rank": 0
    },
    "ding60At": null
