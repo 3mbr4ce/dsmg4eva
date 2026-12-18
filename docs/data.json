@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797596263812,
+ "generatedAt": 1797605633406,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 46,
-   "experience": 71810,
+   "experience": 81690,
    "xpToLevel": 123200,
-   "xpPct": 58.29,
-   "levelProgress": 46.58,
+   "xpPct": 66.31,
+   "levelProgress": 46.66,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797590941000,
+   "lastLogin": 1797605053000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 81 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -351,7 +351,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 5335,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 72 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -646,7 +646,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -670,7 +671,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -689,7 +690,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -767,7 +769,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1906,
+    "hk": 1916,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -789,15 +791,15 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 265,
+      "skill": 275,
       "max": 300,
-      "recipes": 12
+      "recipes": 14
      },
      {
       "name": "Engineering",
       "skill": 241,
       "max": 300,
-      "recipes": 60
+      "recipes": 61
      }
     ],
     "secondaries": [
@@ -809,7 +811,7 @@
      },
      {
       "name": "Fishing",
-      "skill": 174,
+      "skill": 183,
       "max": 225,
       "recipes": 2
      },
@@ -905,13 +907,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.89,
+     "v": 14.97,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.52,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -969,14 +971,14 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1596,
+      "v": 1601,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 1276,
+      "v": 1286,
       "max": 6000,
       "tier": 4
      }
@@ -996,7 +998,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 570,
+   "questsDone": 571,
    "history": [
     [
      1795570780222,
@@ -1153,12 +1155,18 @@
      46.58,
      0,
      1906
+    ],
+    [
+     1797605633406,
+     46.66,
+     0,
+     1916
     ]
    ],
    "weekly": {
-    "levels": 0.72,
+    "levels": 0.8,
     "ilvl": 0,
-    "hk": 24,
+    "hk": 34,
     "rank": 0
    },
    "ding60At": null
