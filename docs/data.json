@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797693050087,
+ "generatedAt": 1797694745023,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5304,10 +5304,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 27,
-   "experience": 10249,
+   "experience": 20361,
    "xpToLevel": 38900,
-   "xpPct": 26.35,
-   "levelProgress": 27.26,
+   "xpPct": 52.34,
+   "levelProgress": 27.52,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5316,7 +5316,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797684790000,
+   "lastLogin": 1797694659000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5350,7 +5350,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 25 / 45",
+      "dur": "Durability 24 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5519,7 +5519,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 54 / 85",
+      "dur": "Durability 51 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5626,7 +5626,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 20 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5708,7 +5708,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 39 / 65",
+      "dur": "Durability 37 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5749,7 +5749,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 25 / 40",
+      "dur": "Durability 24 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5826,7 +5826,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Instant Poison (60 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5841,7 +5841,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5861,7 +5861,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (40 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5917,7 +5917,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 143 / 200",
+      "dur": "Durability 142 / 200",
       "sell": 1594,
       "desc": "",
       "weapon": {
@@ -5948,7 +5948,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 122,
+      "skill": 128,
       "max": 150,
       "recipes": 6
      },
@@ -5969,7 +5969,7 @@
      {
       "name": "First Aid",
       "skill": 150,
-      "max": 150,
+      "max": 225,
       "recipes": 11
      }
     ]
@@ -6040,13 +6040,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.98,
+     "v": 7.02,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.5,
+     "v": 2.54,
      "p": 1
     },
     {
@@ -6058,13 +6058,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.87,
+     "v": 13.91,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -6093,28 +6093,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 3060,
+      "v": 3116,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 4292,
+      "v": 4348,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 1873,
+      "v": 1930,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 550,
+      "v": 825,
       "max": 6000,
       "tier": 4
      },
@@ -6148,7 +6148,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 218,
+   "questsDone": 222,
    "history": [
     [
      1797007550429,
@@ -6341,10 +6341,16 @@
      27.26,
      0,
      6
+    ],
+    [
+     1797694745023,
+     27.52,
+     0,
+     6
     ]
    ],
    "weekly": {
-    "levels": 2.74,
+    "levels": 3,
     "ilvl": 0,
     "hk": 6,
     "rank": 0
@@ -6906,7 +6912,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797690477000,
+   "lastLogin": 1797694471000,
    "apiItemLevel": 0,
    "gear": [
     {
