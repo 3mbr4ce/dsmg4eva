@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797709144819,
+ "generatedAt": 1797710025027,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -15381,7 +15381,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797679784000,
+   "lastLogin": 1797709684000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15604,7 +15604,7 @@
       "sell": 47447,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
@@ -15623,8 +15623,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
-         "eq": true
+         "n": "Soulforge Legs",
+         "eq": false
         },
         {
          "n": "Soulforge Shoulders",
@@ -15657,8 +15657,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15763,7 +15763,7 @@
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
@@ -15782,8 +15782,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
-         "eq": true
+         "n": "Soulforge Legs",
+         "eq": false
         },
         {
          "n": "Soulforge Shoulders",
@@ -15816,8 +15816,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15875,7 +15875,7 @@
       "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
@@ -15894,8 +15894,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
-         "eq": true
+         "n": "Soulforge Legs",
+         "eq": false
         },
         {
          "n": "Soulforge Shoulders",
@@ -15928,8 +15928,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15980,7 +15980,7 @@
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
@@ -15999,8 +15999,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
-         "eq": true
+         "n": "Soulforge Legs",
+         "eq": false
         },
         {
          "n": "Soulforge Shoulders",
@@ -16033,8 +16033,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -16043,8 +16043,8 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 226988,
-     "name": "Soulforge Legguards",
+     "itemId": 22328,
+     "name": "Legplates of Vigilance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
@@ -16057,99 +16057,30 @@
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "601 Armor",
+      "armor": "575 Armor",
       "stats": [
        {
-        "s": "+16 Intellect",
+        "s": "+22 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+24 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Defense",
+        "s": "+15 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+16 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+14 Block Value",
+        "s": "+10 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
-      "reqClass": "Classes: Paladin",
+      "req": "Requires Level 58",
+      "reqClass": "",
       "dur": "Durability 100 / 100",
-      "sell": 47002,
-      "desc": "",
-      "set": {
-       "name": "Soulforge Armor (6/8)",
-       "items": [
-        {
-         "n": "Soulforge Sabatons",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Chestguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Handguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Helm",
-         "eq": false
-        },
-        {
-         "n": "Soulforge Legguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Shoulders",
-         "eq": false
-        },
-        {
-         "n": "Soulforge Waistguard",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Wristguards",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
-        }
-       ]
-      }
+      "sell": 40307,
+      "desc": ""
      }
     },
     {
@@ -16199,7 +16130,7 @@
       "sell": 35389,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (5/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
@@ -16218,8 +16149,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
-         "eq": true
+         "n": "Soulforge Legs",
+         "eq": false
         },
         {
          "n": "Soulforge Shoulders",
@@ -16252,8 +16183,8 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -16451,43 +16382,38 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 22336,
-     "name": "Draconian Aegis of the Legion",
-     "quality": "RARE",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,153 Armor",
+      "armor": "2,291 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spell Damage Vs Dragonkin",
+        "s": "+25 Block Value",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 36852,
+      "dur": "Durability 120 / 120",
+      "sell": 159059,
       "desc": ""
      }
     },
@@ -16580,12 +16506,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6456
+     "v": 6531
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3707
+     "v": 3467
     },
     {
      "k": "strength",
@@ -16600,12 +16526,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 347
+     "v": 352
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 165
+     "v": 149
     },
     {
      "k": "spirit",
@@ -16615,7 +16541,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6587
+     "v": 6705
     },
     {
      "k": "attack_power",
@@ -16630,7 +16556,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 283
+     "v": 226
     },
     {
      "k": "melee_crit",
@@ -16647,25 +16573,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.76,
+     "v": 13.49,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.88,
+     "v": 8.12,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.59,
+     "v": 9.83,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 8.84,
+     "v": 9.08,
      "p": 1
     },
     {
