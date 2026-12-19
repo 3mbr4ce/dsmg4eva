@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797674031679,
+ "generatedAt": 1797679435794,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797674020000,
+   "lastLogin": 1797678749000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 76 / 85",
+      "dur": "Durability 75 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -646,8 +646,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -671,7 +670,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 58 / 65",
+      "dur": "Durability 56 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -690,8 +689,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -5312,7 +5310,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797674018000,
+   "lastLogin": 1797678965000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5352,33 +5350,89 @@
      }
     },
     {
+     "slot": "NECK",
+     "slotName": "Neck",
+     "itemId": 12047,
+     "name": "Spectral Necklace of the Physician",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "NECK",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Neck",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+2 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+1 Spell Damage",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+4 Spell Healing",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 25",
+      "reqClass": "",
+      "dur": "",
+      "sell": 4996,
+      "desc": ""
+     }
+    },
+    {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 7352,
-     "name": "Earthen Leather Shoulders",
+     "itemId": 9834,
+     "name": "Scaled Leather Shoulders of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "67 Armor",
+      "armor": "73 Armor",
       "stats": [
+       {
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
        {
         "s": "+7 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+7 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 22",
+      "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 35 / 50",
-      "sell": 1306,
+      "dur": "Durability 50 / 50",
+      "sell": 2074,
       "desc": ""
      }
     },
@@ -5574,41 +5628,41 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 16659,
-     "name": "Deftkin Belt",
+     "itemId": 7406,
+     "name": "Infiltrator Cord of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132498.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "50 Armor",
+      "armor": "54 Armor",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Attack Power",
+        "s": "+7 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 27",
       "reqClass": "",
       "dur": "Durability 30 / 30",
-      "sell": 856,
+      "sell": 1372,
       "desc": ""
      }
     },
@@ -5697,44 +5751,8 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 11965,
-     "name": "Quartz Ring of the Monkey",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+2 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+2 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 15",
-      "reqClass": "",
-      "dur": "",
-      "sell": 464,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
      "itemId": 11995,
-     "name": "Ivory Band of the Champion",
+     "name": "Ivory Band of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
@@ -5748,19 +5766,9 @@
       "armor": "",
       "stats": [
        {
-        "s": "+2 Strength",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+1 Defense",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
@@ -5772,6 +5780,37 @@
      }
     },
     {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 11969,
+     "name": "Jacinth Circle of Stamina",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+6 Stamina",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 24",
+      "reqClass": "",
+      "dur": "",
+      "sell": 1721,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 6681,
@@ -5779,7 +5818,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Fiery Weapon"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -5806,38 +5847,34 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 2819,
-     "name": "Cross Dagger of Stamina",
-     "quality": "UNCOMMON",
+     "itemId": 6681,
+     "name": "Thornspike",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison (47 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
       "sub": "Dagger",
       "armor": "",
-      "stats": [
-       {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       }
+      "stats": [],
+      "spells": [
+       "Chance on hit: Hurl spikes at the target, dealing 45 Physical damage and jumping to 1 additional nearby enemy. Each jump reduces the damage by 50%."
       ],
-      "spells": [],
-      "req": "Requires Level 23",
+      "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 38 / 50",
-      "sell": 3830,
+      "dur": "Durability 65 / 65",
+      "sell": 6522,
       "desc": "",
       "weapon": {
-       "dmg": "13 - 25 Damage",
-       "speed": "Speed 1.30",
-       "dps": "(14.6 damage per second)"
+       "dmg": "24 - 46 Damage",
+       "speed": "Speed 1.70",
+       "dps": "(20.6 damage per second)"
       }
      }
     },
@@ -5940,7 +5977,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1605
+     "v": 1755
     },
     {
      "k": "power",
@@ -5950,7 +5987,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 43
+     "v": 41
     },
     {
      "k": "agility",
@@ -5960,12 +5997,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 102
+     "v": 112
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 23
+     "v": 25
     },
     {
      "k": "spirit",
@@ -5975,7 +6012,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 655
+     "v": 665
     },
     {
      "k": "attack_power",
@@ -5985,12 +6022,12 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 217
+     "v": 219
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 0
+     "v": 1
     },
     {
      "k": "melee_crit",
@@ -6013,13 +6050,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.79,
+     "v": 13.75,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.72,
      "p": 1
     },
     {
