@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797637146970,
+ "generatedAt": 1797641159448,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -15127,7 +15127,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797556549000,
+   "lastLogin": 1797640654000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15250,7 +15250,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15346,7 +15346,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 164 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15722,7 +15722,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16192,43 +16192,36 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 22336,
-     "name": "Draconian Aegis of the Legion",
-     "quality": "RARE",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,153 Armor",
+      "armor": "2,291 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spell Damage Vs Dragonkin",
+        "s": "+25 Block Value",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 36852,
+      "dur": "Durability 120 / 120",
+      "sell": 159059,
       "desc": ""
      }
     },
@@ -16262,7 +16255,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 704,
+    "hk": 3694,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -16321,7 +16314,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6006
+     "v": 6111
     },
     {
      "k": "power",
@@ -16341,7 +16334,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 317
+     "v": 324
     },
     {
      "k": "intellect",
@@ -16356,7 +16349,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6683
+     "v": 6829
     },
     {
      "k": "attack_power",
@@ -16371,7 +16364,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 305
+     "v": 287
     },
     {
      "k": "melee_crit",
@@ -16425,8 +16418,22 @@
    "title": "Sergeant Ryan",
    "titleCount": 1,
    "reputations": {
-    "total": 27,
+    "total": 26,
     "top": [
+     {
+      "name": "Stormpike Guard",
+      "standing": "Exalted",
+      "v": 296,
+      "max": 1000,
+      "tier": 7
+     },
+     {
+      "name": "Stormwind",
+      "standing": "Revered",
+      "v": 7490,
+      "max": 21000,
+      "tier": 6
+     },
      {
       "name": "Argent Dawn",
       "standing": "Revered",
@@ -16435,16 +16442,9 @@
       "tier": 6
      },
      {
-      "name": "Stormwind",
-      "standing": "Revered",
-      "v": 7200,
-      "max": 21000,
-      "tier": 6
-     },
-     {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 6127,
+      "v": 7287,
       "max": 21000,
       "tier": 6
      },
@@ -16458,14 +16458,7 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9646,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "Darnassus",
-      "standing": "Honored",
-      "v": 6155,
+      "v": 9936,
       "max": 12000,
       "tier": 5
      }
@@ -16473,11 +16466,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 61,
+    "count": 62,
     "recent": [
+     "Master of Alterac Valley",
      "Lord Valthalak Laid to Rest",
-     "Explore Eastern Kingdoms",
-     "Explore Dun Morogh"
+     "Explore Eastern Kingdoms"
     ]
    },
    "collections": {
@@ -16485,7 +16478,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1557
+   "questsDone": 1572
   },
   {
    "friend": "Zewazi",
