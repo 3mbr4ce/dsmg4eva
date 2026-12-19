@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797641159448,
+ "generatedAt": 1797642844635,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -2001,7 +2001,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797635884000,
+   "lastLogin": 1797642404000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2152,7 +2152,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 32 / 50",
+      "dur": "Durability 30 / 50",
       "sell": 8530,
       "desc": ""
      }
@@ -2236,7 +2236,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 54 / 85",
+      "dur": "Durability 53 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2640,7 +2640,7 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Blasts a target for 14 Fire damage and increases Fire damage done to target by 10 for 30 sec."
+       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
       ],
       "req": "Requires Level 46",
       "reqClass": "",
@@ -2729,7 +2729,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 176 / 240",
+      "dur": "Durability 174 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2742,7 +2742,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1251,
+    "hk": 1253,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2807,7 +2807,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3111
+     "v": 3786
     },
     {
      "k": "power",
@@ -2817,42 +2817,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 30
+     "v": 76
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 82
+     "v": 154
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 165
+     "v": 210
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 7
+     "v": 28
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 24
+     "v": 59
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 278
+     "v": 1255
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 329
+     "v": 447
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 335
+     "v": 479
     },
     {
      "k": "spell_power",
@@ -2862,13 +2862,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.33,
+     "v": 12.73,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.5,
+     "v": 8.13,
      "p": 1
     },
     {
@@ -2880,7 +2880,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.61,
+     "v": 14.4,
      "p": 1
     },
     {
@@ -3230,12 +3230,18 @@
      46.84,
      0,
      1251
+    ],
+    [
+     1797642844635,
+     46.84,
+     0,
+     1253
     ]
    ],
    "weekly": {
     "levels": 1.21,
     "ilvl": 0,
-    "hk": 47,
+    "hk": 49,
     "rank": 0
    },
    "ding60At": null
