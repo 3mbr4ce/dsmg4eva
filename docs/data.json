@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797673117030,
+ "generatedAt": 1797674031679,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797672506000,
+   "lastLogin": 1797674020000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 79 / 85",
+      "dur": "Durability 76 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 36 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -710,7 +710,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -5312,7 +5312,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797672502000,
+   "lastLogin": 1797674018000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5377,7 +5377,7 @@
       "spells": [],
       "req": "Requires Level 22",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
+      "dur": "Durability 35 / 50",
       "sell": 1306,
       "desc": ""
      }
@@ -5459,7 +5459,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 60 / 85",
+      "dur": "Durability 59 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5774,13 +5774,45 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
+     "itemId": 6681,
+     "name": "Thornspike",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Dagger",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Chance on hit: Hurl spikes at the target, dealing 45 Physical damage and jumping to 1 additional nearby enemy. Each jump reduces the damage by 50%."
+      ],
+      "req": "Requires Level 27",
+      "reqClass": "",
+      "dur": "Durability 65 / 65",
+      "sell": 6522,
+      "desc": "",
+      "weapon": {
+       "dmg": "24 - 46 Damage",
+       "speed": "Speed 1.70",
+       "dps": "(20.6 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
      "itemId": 2819,
      "name": "Cross Dagger of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison (56 |4Charge:Charges;)"
+      "Instant Poison (47 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135641.jpg",
      "tt": {
@@ -5806,50 +5838,6 @@
        "dmg": "13 - 25 Damage",
        "speed": "Speed 1.30",
        "dps": "(14.6 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 251485,
-     "name": "Edward's Knife",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison (56 |4Charge:Charges;)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135650.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Dagger",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+2 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+2 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "Durability 33 / 45",
-      "sell": 2285,
-      "desc": "",
-      "weapon": {
-       "dmg": "13 - 26 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(12.2 damage per second)"
       }
      }
     },
@@ -5897,7 +5885,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 4,
+    "hk": 5,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5952,7 +5940,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1635
+     "v": 1605
     },
     {
      "k": "power",
@@ -5967,12 +5955,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 82
+     "v": 80
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 104
+     "v": 102
     },
     {
      "k": "intellect",
@@ -5987,17 +5975,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 659
+     "v": 655
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 209
+     "v": 207
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 221
+     "v": 217
     },
     {
      "k": "spell_power",
@@ -6007,13 +5995,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.99,
+     "v": 6.82,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.55,
+     "v": 2.38,
      "p": 1
     },
     {
@@ -6025,7 +6013,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.14,
+     "v": 13.79,
      "p": 1
     },
     {
@@ -6296,12 +6284,18 @@
      27.03,
      0,
      4
+    ],
+    [
+     1797674031679,
+     27.03,
+     0,
+     5
     ]
    ],
    "weekly": {
     "levels": 2.51,
     "ilvl": 0,
-    "hk": 4,
+    "hk": 5,
     "rank": 0
    },
    "ding60At": null
