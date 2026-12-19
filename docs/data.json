@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797642844635,
+ "generatedAt": 1797644418832,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -14046,11 +14046,11 @@
    "name": "Chasida",
    "surname": "Shieldsworn",
    "fullName": "Chasida Shieldsworn",
-   "level": 58,
-   "experience": 92496,
-   "xpToLevel": 202300,
-   "xpPct": 45.72,
-   "levelProgress": 58.46,
+   "level": 60,
+   "experience": 0,
+   "xpToLevel": 0,
+   "xpPct": 100,
+   "levelProgress": 60,
    "className": "Paladin",
    "classId": 2,
    "race": "Dwarf",
@@ -14059,7 +14059,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797620306000,
+   "lastLogin": 1797643869000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14388,8 +14388,8 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 22205,
-     "name": "Black Steel Bindings",
+     "itemId": 226985,
+     "name": "Soulforge Wristguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
@@ -14400,30 +14400,94 @@
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "261 Armor",
+      "armor": "296 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+8 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+16 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+3 Defense",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+6 Spell Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 52",
-      "reqClass": "",
+      "req": "",
+      "reqClass": "Classes: Paladin",
       "dur": "Durability 45 / 45",
-      "sell": 14982,
-      "desc": ""
+      "sell": 22263,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (1/8)",
+       "items": [
+        {
+         "n": "Soulforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Gloves",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legs",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waist",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Restores 8 mana per 5 sec.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -14510,42 +14574,111 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 10798,
-     "name": "Atal'alarion's Tusk Ring",
+     "itemId": 16723,
+     "name": "Lightforge Belt",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "302 Armor",
+      "armor": "341 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+15 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Health Per 5 Sec.",
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+7 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 46",
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 10562,
-      "desc": ""
+      "sell": 15881,
+      "desc": "",
+      "set": {
+       "name": "Lightforge Armor (1/8)",
+       "items": [
+        {
+         "n": "Lightforge Belt",
+         "eq": true
+        },
+        {
+         "n": "Lightforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Bracers",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Breastplate",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Legplates",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Helm",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -14791,13 +14924,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 286646,
-     "name": "Gill's Gills",
+     "itemId": 11810,
+     "name": "Force of Will",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133966.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14806,104 +14939,134 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
+        "s": "+4 Defense",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+10 Frost Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [
-       "Equip: Underwater Breath lasts 50% longer than normal."
+       "Equip: When struck in combat has a chance to reduce all damage taken by 51 for 10 sec."
       ],
-      "req": "Requires Level 35",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 5337,
+      "sell": 19896,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 221518,
-     "name": "Whisper",
+     "itemId": 11784,
+     "name": "Arbiter's Blade",
      "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Enchanted: Fiery Weapon"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133042.jpg",
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Mace",
+      "inv": "Main Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+23 Strength",
+        "s": "+5 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
+        "s": "+8 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+14 Spell Power",
+        "s": "+7 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 44863,
+      "dur": "Durability 90 / 90",
+      "sell": 33714,
       "desc": "",
       "weapon": {
-       "dmg": "124 - 187 Damage",
-       "speed": "Speed 3.40",
-       "dps": "(45.7 damage per second)"
+       "dmg": "39 - 73 Damage",
+       "speed": "Speed 2.40",
+       "dps": "(23.3 damage per second)"
       }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 18696,
+     "name": "Intricately Runed Shield",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,121 Armor",
+      "stats": [
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+23 Block Value",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 57",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 35098,
+      "desc": ""
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 12,
+    "hk": 13,
     "rank": 0,
     "rankName": "Unranked"
    },
    "spec": {
     "trees": [
      {
-      "name": "Holy",
-      "points": 14
-     },
-     {
       "name": "Protection",
-      "points": 4
+      "points": 35
      },
      {
       "name": "Retribution",
-      "points": 31
+      "points": 16
      }
     ],
-    "split": "14/4/31",
-    "main": "Retribution"
+    "split": "35/16",
+    "main": "Protection"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 258,
+      "skill": 259,
       "max": 300,
       "recipes": 13
      },
@@ -14946,92 +15109,92 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4554
+     "v": 5046
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2348
+     "v": 2777
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 231
+     "v": 173
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 66
+     "v": 61
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 236
+     "v": 263
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 78
+     "v": 103
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 103
+     "v": 106
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3291
+     "v": 5791
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 648
+     "v": 526
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 32
+     "v": 20
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 106
+     "v": 125
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.26,
+     "v": 10.43,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.5,
+     "v": 1,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.34,
+     "v": 12.22,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 4.28,
+     "v": 5.15,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.05,
+     "v": 12.29,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5.12,
+     "v": 6.36,
      "p": 1
     },
     {
@@ -15049,33 +15212,33 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 16,
+    "total": 18,
     "top": [
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 622,
+      "v": 710,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9488,
+      "v": 9512,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6388,
+      "v": 6412,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5661,
+      "v": 5692,
       "max": 12000,
       "tier": 5
      },
@@ -15097,11 +15260,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 7,
+    "count": 9,
     "recent": [
-     "Expert Blacksmith",
-     "Explore Searing Gorge",
-     "Explore Moonglade"
+     "Explore Mount Hyjal",
+     "Master Paladin",
+     "Expert Blacksmith"
     ]
    },
    "collections": {
@@ -15109,7 +15272,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 950
+   "questsDone": 1027
   },
   {
    "friend": "Gareth",
