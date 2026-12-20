@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797729201246,
+ "generatedAt": 1797731650280,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -6914,7 +6914,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797722147000,
+   "lastLogin": 1797731050000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7900,7 +7900,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 16.32,
+     "v": 16.36,
      "p": 1
     },
     {
@@ -8034,7 +8034,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797723872000,
+   "lastLogin": 1797730870000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8105,7 +8105,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -8182,7 +8182,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 19638,
       "desc": ""
      }
@@ -8268,7 +8268,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 112 / 120",
+      "dur": "Durability 117 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8361,7 +8361,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 17311,
       "desc": ""
      }
@@ -8404,7 +8404,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8464,7 +8464,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 51 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8507,7 +8507,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8567,7 +8567,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 56 / 60",
+      "dur": "Durability 55 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -8739,7 +8739,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 99 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 108032,
       "desc": "",
       "weapon": {
@@ -8777,7 +8777,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 87 / 90",
       "sell": 64227,
       "desc": "",
       "weapon": {
@@ -8831,7 +8831,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 649,
+    "hk": 832,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -8852,10 +8852,10 @@
    "professions": {
     "primaries": [
      {
-      "name": "Mining",
-      "skill": 300,
-      "max": 300,
-      "recipes": 14
+      "name": "Enchanting",
+      "skill": 9,
+      "max": 75,
+      "recipes": 6
      },
      {
       "name": "Engineering",
@@ -8951,7 +8951,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.98,
+     "v": 22.02,
      "p": 1
     },
     {
@@ -9002,6 +9002,13 @@
     "total": 23,
     "top": [
      {
+      "name": "Stormpike Guard",
+      "standing": "Revered",
+      "v": 6434,
+      "max": 21000,
+      "tier": 6
+     },
+     {
       "name": "Darnassus",
       "standing": "Revered",
       "v": 3916,
@@ -9012,13 +9019,6 @@
       "name": "Stormwind",
       "standing": "Revered",
       "v": 2887,
-      "max": 21000,
-      "tier": 6
-     },
-     {
-      "name": "Stormpike Guard",
-      "standing": "Revered",
-      "v": 2204,
       "max": 21000,
       "tier": 6
      },
