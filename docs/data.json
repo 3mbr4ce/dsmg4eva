@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797731650280,
+ "generatedAt": 1797737941235,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -11679,7 +11679,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797713092000,
+   "lastLogin": 1797737458000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11810,7 +11810,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -11901,7 +11901,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 33851,
       "desc": ""
      }
@@ -12024,7 +12024,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Spell Power +5 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132945.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -12287,7 +12289,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Spell Power +5 and Armor +32"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132547.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12690,7 +12694,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3751
+     "v": 3815
     },
     {
      "k": "attack_power",
@@ -12705,7 +12709,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 360
+     "v": 370
     },
     {
      "k": "melee_crit",
