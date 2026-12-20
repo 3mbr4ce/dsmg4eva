@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797761503187,
+ "generatedAt": 1797765830348,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5324,7 +5324,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797760327000,
+   "lastLogin": 1797765179000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5358,7 +5358,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 19 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5445,7 +5445,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 2074,
       "desc": ""
      }
@@ -5529,7 +5529,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 48 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5595,7 +5595,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 729,
       "desc": ""
      }
@@ -5636,7 +5636,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 20 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5677,7 +5677,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 1372,
       "desc": ""
      }
@@ -5720,7 +5720,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 29 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5761,7 +5761,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 20 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5837,8 +5837,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison (49 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5853,7 +5852,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 52 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5872,8 +5871,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison (53 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5888,7 +5886,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5960,9 +5958,9 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 136,
-      "max": 150,
-      "recipes": 6
+      "skill": 138,
+      "max": 225,
+      "recipes": 8
      },
      {
       "name": "Engineering",
@@ -5980,9 +5978,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 150,
+      "skill": 171,
       "max": 225,
-      "recipes": 11
+      "recipes": 12
      }
     ]
    },
