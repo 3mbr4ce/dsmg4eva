@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797724424548,
+ "generatedAt": 1797727586350,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -9081,7 +9081,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797525698000,
+   "lastLogin": 1797727557000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14105,7 +14105,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797643869000,
+   "lastLogin": 1797727563000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14148,7 +14148,7 @@
       "sell": 11281,
       "desc": "",
       "set": {
-       "name": "Krol'dok Battlegear (4/5)",
+       "name": "Krol'dok Battlegear (2/5)",
        "items": [
         {
          "n": "Krol'dok Warplate Helmet",
@@ -14156,7 +14156,7 @@
         },
         {
          "n": "Krol'dok Warplate Pauldrons",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Krol'dok Warplate Chest",
@@ -14168,7 +14168,7 @@
         },
         {
          "n": "Krol'dok Warplate Gauntlets",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -14177,12 +14177,12 @@
          "on": true
         },
         {
-         "s": "Set: Increased Defense +5.",
-         "on": true
+         "s": "(3) Set: Increased Defense +5.",
+         "on": false
         },
         {
-         "s": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": true
+         "s": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+         "on": false
         },
         {
          "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
@@ -14236,81 +14236,107 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 287014,
-     "name": "Krol'dok Warplate Pauldrons",
+     "itemId": 16729,
+     "name": "Lightforge Spaulders",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135053.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "368 Armor",
+      "armor": "470 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+5 Agility",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+50 Bonus Armor",
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "Durability 80 / 80",
-      "sell": 10647,
+      "sell": 26064,
       "desc": "",
       "set": {
-       "name": "Krol'dok Battlegear (4/5)",
+       "name": "Lightforge Armor (1/8)",
        "items": [
         {
-         "n": "Krol'dok Warplate Helmet",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Pauldrons",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Chest",
+         "n": "Lightforge Belt",
          "eq": false
         },
         {
-         "n": "Krol'dok Warplate Legplates",
+         "n": "Lightforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Bracers",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Breastplate",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Gauntlets",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Legplates",
+         "eq": false
+        },
+        {
+         "n": "Lightforge Spaulders",
          "eq": true
         },
         {
-         "n": "Krol'dok Warplate Gauntlets",
-         "eq": true
+         "n": "Lightforge Helm",
+         "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +100 Armor.",
-         "on": true
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: Increased Defense +5.",
-         "on": true
+         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "on": false
         },
         {
-         "s": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": true
+         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 8 mana per 5 sec.",
          "on": false
         }
        ]
@@ -14476,7 +14502,7 @@
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (1/8)",
+       "name": "Soulforge Armor (3/8)",
        "items": [
         {
          "n": "Soulforge Boots",
@@ -14487,8 +14513,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Gloves",
-         "eq": false
+         "n": "Soulforge Handguards",
+         "eq": true
         },
         {
          "n": "Soulforge Helm",
@@ -14503,8 +14529,8 @@
          "eq": false
         },
         {
-         "n": "Soulforge Waist",
-         "eq": false
+         "n": "Soulforge Waistguard",
+         "eq": true
         },
         {
          "n": "Soulforge Wristguards",
@@ -14513,12 +14539,12 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
+         "s": "Set: +8 All Resistances.",
+         "on": true
         },
         {
-         "s": "(3) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
         },
         {
          "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -14539,78 +14565,107 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 287012,
-     "name": "Krol'dok Warplate Gauntlets",
-     "quality": "RARE",
+     "itemId": 226990,
+     "name": "Soulforge Handguards",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [
-      "Enchanted: Mining +5"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132956.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "300 Armor",
+      "armor": "393 Armor",
       "stats": [
        {
-        "s": "+9 Stamina",
+        "s": "+11 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Parry",
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Parry",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
-      "reqClass": "",
-      "dur": "Durability 45 / 45",
-      "sell": 6572,
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 55 / 55",
+      "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Krol'dok Battlegear (4/5)",
+       "name": "Soulforge Armor (3/8)",
        "items": [
         {
-         "n": "Krol'dok Warplate Helmet",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Pauldrons",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Chest",
+         "n": "Soulforge Boots",
          "eq": false
         },
         {
-         "n": "Krol'dok Warplate Legplates",
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Krol'dok Warplate Gauntlets",
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legs",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
          "eq": true
         }
        ],
        "effects": [
         {
-         "s": "Set: +100 Armor.",
+         "s": "Set: +8 All Resistances.",
          "on": true
         },
         {
-         "s": "Set: Increased Defense +5.",
+         "s": "Set: Restores 8 mana per 5 sec.",
          "on": true
         },
         {
-         "s": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": true
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": false
         },
         {
-         "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
          "on": false
         }
        ]
@@ -14620,107 +14675,102 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 16723,
-     "name": "Lightforge Belt",
+     "itemId": 226986,
+     "name": "Soulforge Waistguard",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "341 Armor",
+      "armor": "380 Armor",
       "stats": [
        {
-        "s": "+15 Intellect",
+        "s": "+13 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+18 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Hit",
+        "s": "+3 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+7 Spell Power",
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 53",
-      "reqClass": "",
+      "req": "",
+      "reqClass": "Classes: Paladin",
       "dur": "Durability 45 / 45",
-      "sell": 15881,
+      "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (1/8)",
+       "name": "Soulforge Armor (3/8)",
        "items": [
         {
-         "n": "Lightforge Belt",
+         "n": "Soulforge Boots",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Chest",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Lightforge Boots",
+         "n": "Soulforge Helm",
          "eq": false
         },
         {
-         "n": "Lightforge Bracers",
+         "n": "Soulforge Legs",
          "eq": false
         },
         {
-         "n": "Lightforge Breastplate",
+         "n": "Soulforge Shoulders",
          "eq": false
         },
         {
-         "n": "Lightforge Gauntlets",
-         "eq": false
+         "n": "Soulforge Waistguard",
+         "eq": true
         },
         {
-         "n": "Lightforge Legplates",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Spaulders",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Helm",
-         "eq": false
+         "n": "Soulforge Wristguards",
+         "eq": true
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
          "on": false
         },
         {
-         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
          "on": false
         },
         {
-         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
          "on": false
         }
        ]
@@ -14767,7 +14817,7 @@
       "sell": 14168,
       "desc": "",
       "set": {
-       "name": "Krol'dok Battlegear (4/5)",
+       "name": "Krol'dok Battlegear (2/5)",
        "items": [
         {
          "n": "Krol'dok Warplate Helmet",
@@ -14775,7 +14825,7 @@
         },
         {
          "n": "Krol'dok Warplate Pauldrons",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Krol'dok Warplate Chest",
@@ -14787,7 +14837,7 @@
         },
         {
          "n": "Krol'dok Warplate Gauntlets",
-         "eq": true
+         "eq": false
         }
        ],
        "effects": [
@@ -14796,12 +14846,12 @@
          "on": true
         },
         {
-         "s": "Set: Increased Defense +5.",
-         "on": true
+         "s": "(3) Set: Increased Defense +5.",
+         "on": false
         },
         {
-         "s": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": true
+         "s": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+         "on": false
         },
         {
          "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
@@ -15054,7 +15104,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Mithril Spike (16-20)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15111,16 +15163,16 @@
    "professions": {
     "primaries": [
      {
-      "name": "Mining",
-      "skill": 259,
-      "max": 300,
-      "recipes": 13
-     },
-     {
       "name": "Blacksmithing",
       "skill": 226,
       "max": 300,
       "recipes": 45
+     },
+     {
+      "name": "Engineering",
+      "skill": 225,
+      "max": 225,
+      "recipes": 53
      }
     ],
     "secondaries": [
@@ -15155,32 +15207,32 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5046
+     "v": 5286
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2777
+     "v": 3062
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 173
+     "v": 172
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 61
+     "v": 66
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 263
+     "v": 279
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 103
+     "v": 122
     },
     {
      "k": "spirit",
@@ -15190,12 +15242,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5791
+     "v": 5996
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 526
+     "v": 524
     },
     {
      "k": "ranged_attack_power",
@@ -15205,12 +15257,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 125
+     "v": 142
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.43,
+     "v": 10.68,
      "p": 1
     },
     {
@@ -15222,25 +15274,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.22,
+     "v": 12.54,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.15,
+     "v": 5.64,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.29,
+     "v": 12.35,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.36,
+     "v": 6.6,
      "p": 1
     },
     {
@@ -15258,7 +15310,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 18,
+    "total": 17,
     "top": [
      {
       "name": "Stormwind",
@@ -15306,11 +15358,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 9,
+    "count": 11,
     "recent": [
-     "Explore Mount Hyjal",
-     "Master Paladin",
-     "Expert Blacksmith"
+     "Expert Engineer",
+     "Journeyman Engineer",
+     "Explore Mount Hyjal"
     ]
    },
    "collections": {
@@ -15318,7 +15370,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1027
+   "questsDone": 1049
   },
   {
    "friend": "Gareth",
