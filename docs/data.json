@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797772355285,
+ "generatedAt": 1797773193570,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -11701,7 +11701,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797758905000,
+   "lastLogin": 1797772644000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11740,7 +11740,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11832,7 +11832,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 76 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -11923,7 +11923,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 89 / 100",
       "sell": 33851,
       "desc": ""
      }
@@ -11974,7 +11974,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -12086,7 +12086,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 14211,
       "desc": "",
       "set": {
@@ -12196,7 +12196,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12298,7 +12298,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 81 / 90",
       "sell": 33639,
       "desc": ""
      }
@@ -12346,7 +12346,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 54 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12441,29 +12441,34 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13968,
-     "name": "Eye of the Beast",
+     "itemId": 18471,
+     "name": "Royal Seal of Eldre'Thalas",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+15 Nature Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Spells by 1.0%.",
-       "Use: Increases your Spell Hit chance by 7% for 20 sec. (5 Min Cooldown)"
+       "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons."
       ],
       "req": "",
-      "reqClass": "",
+      "reqClass": "Classes: Shaman",
       "dur": "",
-      "sell": 23033,
-      "desc": ""
+      "sell": 0,
+      "desc": "Blessed by the Shen'dralar Ancients."
      }
     },
     {
@@ -12537,7 +12542,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 113207,
       "desc": "",
       "weapon": {
@@ -12583,7 +12588,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 90 / 100",
       "sell": 33426,
       "desc": ""
      }
@@ -12618,7 +12623,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 35,
+    "hk": 36,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12646,7 +12651,7 @@
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 39
+      "recipes": 44
      },
      {
       "name": "Herbalism",
@@ -12731,7 +12736,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 354
+     "v": 388
     },
     {
      "k": "melee_crit",
@@ -12748,7 +12753,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.55,
+     "v": 12.55,
      "p": 1
     },
     {
@@ -12784,7 +12789,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Ironforge",
@@ -12815,16 +12820,16 @@
       "tier": 5
      },
      {
+      "name": "Azeroth Commerce Authority",
+      "standing": "Honored",
+      "v": 575,
+      "max": 12000,
+      "tier": 5
+     },
+     {
       "name": "Gadgetzan",
       "standing": "Friendly",
       "v": 3390,
-      "max": 6000,
-      "tier": 4
-     },
-     {
-      "name": "Booty Bay",
-      "standing": "Friendly",
-      "v": 3150,
       "max": 6000,
       "tier": 4
      }
@@ -12844,7 +12849,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 886
+   "questsDone": 891
   },
   {
    "friend": "Gareth",
