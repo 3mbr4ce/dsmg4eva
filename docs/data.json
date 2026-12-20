@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797740043473,
+ "generatedAt": 1797740726175,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -2005,7 +2005,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797739554000,
+   "lastLogin": 1797740174000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2156,7 +2156,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 25 / 50",
+      "dur": "Durability 22 / 50",
       "sell": 8530,
       "desc": ""
      }
@@ -2240,7 +2240,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 48 / 85",
+      "dur": "Durability 46 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2306,7 +2306,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 20 / 30",
+      "dur": "Durability 19 / 30",
       "sell": 5583,
       "desc": ""
      }
@@ -2390,7 +2390,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 15 / 30",
       "sell": 5193,
       "desc": ""
      }
@@ -2476,7 +2476,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 20 / 45",
+      "dur": "Durability 19 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2632,7 +2632,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2666,7 +2667,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2744,7 +2746,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1253,
+    "hk": 1254,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2766,7 +2768,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 289,
+      "skill": 290,
       "max": 300,
       "recipes": 13
      },
@@ -2882,13 +2884,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.4,
+     "v": 14.44,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -3238,12 +3240,18 @@
      46.84,
      0,
      1253
+    ],
+    [
+     1797740726174,
+     46.84,
+     0,
+     1254
     ]
    ],
    "weekly": {
     "levels": 1.21,
     "ilvl": 0,
-    "hk": 49,
+    "hk": 50,
     "rank": 0
    },
    "ding60At": null
