@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797793838267,
+ "generatedAt": 1797796446649,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -8060,7 +8060,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797730870000,
+   "lastLogin": 1797795799000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8131,7 +8131,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 98 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -8294,7 +8294,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 117 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8593,7 +8593,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 55 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -8711,33 +8711,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Equip: Increases mount speed by 3%."
       ],
-      "req": "Requires Level 53",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -8750,7 +8744,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg",
      "tt": {
@@ -8765,7 +8760,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 104 / 105",
       "sell": 108032,
       "desc": "",
       "weapon": {
@@ -8784,7 +8779,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Weighted +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
      "tt": {
@@ -8803,7 +8799,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 87 / 90",
+      "dur": "Durability 89 / 90",
       "sell": 64227,
       "desc": "",
       "weapon": {
@@ -8879,7 +8875,7 @@
     "primaries": [
      {
       "name": "Enchanting",
-      "skill": 9,
+      "skill": 11,
       "max": 75,
       "recipes": 6
      },
@@ -8962,12 +8958,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 824
+     "v": 812
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 560
+     "v": 548
     },
     {
      "k": "spell_power",
