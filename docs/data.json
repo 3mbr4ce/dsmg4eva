@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797802002902,
+ "generatedAt": 1797802924224,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 47,
-   "experience": 7396,
+   "experience": 68670,
    "xpToLevel": 129100,
-   "xpPct": 5.73,
-   "levelProgress": 47.06,
+   "xpPct": 53.19,
+   "levelProgress": 47.53,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797776558000,
+   "lastLogin": 1797802472000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 82 / 85",
+      "dur": "Durability 78 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -430,7 +430,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 5295,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -646,7 +646,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -670,7 +671,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -689,7 +690,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -754,7 +756,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 237 / 240",
+      "dur": "Durability 238 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -767,7 +769,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1954,
+    "hk": 1962,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -789,13 +791,13 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 277,
+      "skill": 280,
       "max": 300,
       "recipes": 14
      },
      {
       "name": "Engineering",
-      "skill": 260,
+      "skill": 266,
       "max": 300,
       "recipes": 65
      }
@@ -887,7 +889,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.37,
+     "v": 12.49,
      "p": 1
     },
     {
@@ -905,13 +907,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.69,
+     "v": 14.81,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.48,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -941,42 +943,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 8361,
+      "v": 8455,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 2312,
+      "v": 2718,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 253,
+      "v": 516,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 5536,
+      "v": 5630,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1841,
+      "v": 1941,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 1526,
+      "v": 1576,
       "max": 6000,
       "tier": 4
      }
@@ -996,7 +998,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 580,
+   "questsDone": 588,
    "history": [
     [
      1795570780222,
@@ -1177,12 +1179,18 @@
      47.06,
      0,
      1954
+    ],
+    [
+     1797802924224,
+     47.53,
+     0,
+     1962
     ]
    ],
    "weekly": {
-    "levels": 1.2,
+    "levels": 1.67,
     "ilvl": 0,
-    "hk": 72,
+    "hk": 80,
     "rank": 0
    },
    "ding60At": null
@@ -1998,11 +2006,11 @@
    "name": "Blue",
    "surname": "Embrace",
    "fullName": "Blue Embrace",
-   "level": 46,
-   "experience": 103499,
-   "xpToLevel": 123200,
-   "xpPct": 84.01,
-   "levelProgress": 46.84,
+   "level": 47,
+   "experience": 37595,
+   "xpToLevel": 129100,
+   "xpPct": 29.12,
+   "levelProgress": 47.29,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -2011,7 +2019,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797793636000,
+   "lastLogin": 1797802508000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2080,7 +2088,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
+      "dur": "Durability 19 / 50",
       "sell": 9692,
       "desc": ""
      }
@@ -2162,7 +2170,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 22 / 50",
+      "dur": "Durability 19 / 50",
       "sell": 8530,
       "desc": ""
      }
@@ -2246,7 +2254,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 46 / 85",
+      "dur": "Durability 35 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2312,7 +2320,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 18 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 5583,
       "desc": ""
      }
@@ -2355,7 +2363,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 21 / 30",
+      "dur": "Durability 19 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -2396,7 +2404,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 15 / 30",
+      "dur": "Durability 11 / 30",
       "sell": 5193,
       "desc": ""
      }
@@ -2439,7 +2447,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 36 / 65",
+      "dur": "Durability 26 / 65",
       "sell": 12125,
       "desc": ""
      }
@@ -2482,7 +2490,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 19 / 45",
+      "dur": "Durability 17 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2638,7 +2646,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2653,7 +2662,7 @@
       ],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 39 / 65",
+      "dur": "Durability 33 / 65",
       "sell": 30005,
       "desc": "",
       "weapon": {
@@ -2672,7 +2681,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
@@ -2696,7 +2706,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 47 / 65",
+      "dur": "Durability 42 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -2737,7 +2747,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 174 / 240",
+      "dur": "Durability 157 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2750,7 +2760,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1254,
+    "hk": 1262,
     "rank": 2,
     "rankName": "Grunt"
    },
@@ -2762,10 +2772,10 @@
      },
      {
       "name": "Subtlety",
-      "points": 21
+      "points": 22
      }
     ],
-    "split": "16/21",
+    "split": "16/22",
     "main": "Subtlety"
    },
    "professions": {
@@ -2778,7 +2788,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 207,
+      "skill": 208,
       "max": 300,
       "recipes": 4
      }
@@ -2815,7 +2825,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3786
+     "v": 3840
     },
     {
      "k": "power",
@@ -2825,22 +2835,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 76
+     "v": 77
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 154
+     "v": 156
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 210
+     "v": 211
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 28
+     "v": 29
     },
     {
      "k": "spirit",
@@ -2850,17 +2860,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1255
+     "v": 1259
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 447
+     "v": 452
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 479
+     "v": 484
     },
     {
      "k": "spell_power",
@@ -2870,13 +2880,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.73,
+     "v": 12.61,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.13,
+     "v": 8.53,
      "p": 1
     },
     {
@@ -2888,13 +2898,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.44,
+     "v": 14.26,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.92,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -2924,42 +2934,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7476,
+      "v": 7607,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 858,
+      "v": 1358,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4693,
+      "v": 4825,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3937,
+      "v": 4293,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1890,
+      "v": 1990,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 1635,
+      "v": 1685,
       "max": 6000,
       "tier": 4
      }
@@ -2979,7 +2989,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 526,
+   "questsDone": 536,
    "history": [
     [
      1795570780222,
@@ -3250,12 +3260,18 @@
      46.84,
      0,
      1254
+    ],
+    [
+     1797802924224,
+     47.29,
+     0,
+     1262
     ]
    ],
    "weekly": {
-    "levels": 1.21,
+    "levels": 1.66,
     "ilvl": 0,
-    "hk": 50,
+    "hk": 58,
     "rank": 0
    },
    "ding60At": null
@@ -5328,7 +5344,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797800600000,
+   "lastLogin": 1797802824000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8070,7 +8086,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797801932000,
+   "lastLogin": 1797802556000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8141,7 +8157,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -8218,7 +8234,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 19638,
       "desc": ""
      }
@@ -8500,7 +8516,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8543,7 +8559,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 73 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8603,7 +8619,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -8760,7 +8776,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg",
      "tt": {
@@ -8775,7 +8792,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 104 / 105",
       "sell": 108032,
       "desc": "",
       "weapon": {
@@ -8794,7 +8811,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Weighted +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
      "tt": {
