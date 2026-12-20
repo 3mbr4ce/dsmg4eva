@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797798400158,
+ "generatedAt": 1797799359540,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5316,10 +5316,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 28,
-   "experience": 16455,
+   "experience": 26200,
    "xpToLevel": 41400,
-   "xpPct": 39.75,
-   "levelProgress": 28.4,
+   "xpPct": 63.29,
+   "levelProgress": 28.63,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5328,7 +5328,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797767667000,
+   "lastLogin": 1797798615000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5362,7 +5362,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5449,7 +5449,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 2074,
       "desc": ""
      }
@@ -5599,7 +5599,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 729,
       "desc": ""
      }
@@ -5612,7 +5612,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +3 and Armor +24"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132958.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -5640,7 +5642,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5681,7 +5683,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 1372,
       "desc": ""
      }
@@ -5737,7 +5739,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +3 and Armor +24"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -5765,7 +5769,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 38 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5842,7 +5846,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (52 |4Charge:Charges;)"
+      "Instant Poison (34 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5857,7 +5861,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5892,7 +5896,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5946,7 +5950,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 7,
+    "hk": 8,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -6001,7 +6005,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1880
+     "v": 1970
     },
     {
      "k": "power",
@@ -6021,7 +6025,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 119
+     "v": 125
     },
     {
      "k": "intellect",
@@ -6036,7 +6040,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 719
+     "v": 767
     },
     {
      "k": "attack_power",
@@ -6056,7 +6060,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.81,
+     "v": 6.89,
      "p": 1
     },
     {
@@ -6109,28 +6113,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 3285,
+      "v": 3360,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 4517,
+      "v": 4592,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 2098,
+      "v": 2173,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 1500,
+      "v": 1800,
       "max": 6000,
       "tier": 4
      },
@@ -6164,7 +6168,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 231,
+   "questsDone": 234,
    "history": [
     [
      1797007550429,
@@ -6375,12 +6379,18 @@
      28.4,
      0,
      7
+    ],
+    [
+     1797799359539,
+     28.63,
+     0,
+     8
     ]
    ],
    "weekly": {
-    "levels": 3.88,
+    "levels": 4.11,
     "ilvl": 0,
-    "hk": 7,
+    "hk": 8,
     "rank": 0
    },
    "ding60At": null
@@ -8060,7 +8070,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797797478000,
+   "lastLogin": 1797799280000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8131,7 +8141,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -8208,7 +8218,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 55 / 60",
       "sell": 19638,
       "desc": ""
      }
@@ -8294,7 +8304,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 113 / 120",
       "sell": 33384,
       "desc": ""
      }
@@ -8430,7 +8440,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 34 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -8490,7 +8500,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -8533,7 +8543,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -8593,7 +8603,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -8766,7 +8776,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 103 / 105",
+      "dur": "Durability 101 / 105",
       "sell": 108032,
       "desc": "",
       "weapon": {
@@ -8805,7 +8815,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 84 / 90",
       "sell": 64227,
       "desc": "",
       "weapon": {
@@ -8881,7 +8891,7 @@
     "primaries": [
      {
       "name": "Enchanting",
-      "skill": 13,
+      "skill": 17,
       "max": 75,
       "recipes": 6
      },
@@ -8979,13 +8989,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.02,
+     "v": 22.06,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.98,
+     "v": 14.06,
      "p": 1
     },
     {
