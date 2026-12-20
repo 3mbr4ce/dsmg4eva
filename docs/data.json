@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797766748529,
+ "generatedAt": 1797768943302,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5312,10 +5312,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 28,
-   "experience": 11875,
+   "experience": 16455,
    "xpToLevel": 41400,
-   "xpPct": 28.68,
-   "levelProgress": 28.29,
+   "xpPct": 39.75,
+   "levelProgress": 28.4,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5324,7 +5324,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797766240000,
+   "lastLogin": 1797767667000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5529,7 +5529,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 84 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5838,7 +5838,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (58 |4Charge:Charges;)"
+      "Instant Poison (52 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5873,7 +5873,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (58 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5929,7 +5929,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 199 / 200",
+      "dur": "Durability 197 / 200",
       "sell": 3369,
       "desc": "",
       "weapon": {
@@ -5960,7 +5960,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 138,
+      "skill": 140,
       "max": 225,
       "recipes": 8
      },
@@ -6052,13 +6052,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.77,
+     "v": 6.81,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.69,
+     "v": 2.77,
      "p": 1
     },
     {
@@ -6105,28 +6105,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 3247,
+      "v": 3285,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 4480,
+      "v": 4517,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 2061,
+      "v": 2098,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 1350,
+      "v": 1500,
       "max": 6000,
       "tier": 4
      },
@@ -6160,7 +6160,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 229,
+   "questsDone": 231,
    "history": [
     [
      1797007550429,
@@ -6365,10 +6365,16 @@
      28.29,
      0,
      7
+    ],
+    [
+     1797768943301,
+     28.4,
+     0,
+     7
     ]
    ],
    "weekly": {
-    "levels": 3.77,
+    "levels": 3.88,
     "ilvl": 0,
     "hk": 7,
     "rank": 0
