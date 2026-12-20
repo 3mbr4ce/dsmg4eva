@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797797794949,
+ "generatedAt": 1797798400158,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -14144,7 +14144,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797727563000,
+   "lastLogin": 1797798113000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14183,7 +14183,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 79 / 80",
       "sell": 11281,
       "desc": "",
       "set": {
@@ -14752,7 +14752,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14936,7 +14936,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -15092,90 +15092,39 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 11784,
-     "name": "Arbiter's Blade",
-     "quality": "RARE",
+     "itemId": 12225,
+     "name": "Blump Family Fishing Pole",
+     "quality": "COMMON",
      "ilvl": 0,
-     "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
+     "inventoryType": "TWOHWEAPON",
+     "enchants": [
+      "Fishing Lure +25"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Main Hand",
-      "sub": "Sword",
+      "inv": "Two-Hand",
+      "sub": "Fishing Pole",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Hit",
+        "s": "+3 Fishing Skill",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 48",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 33714,
+      "dur": "Durability 25 / 25",
+      "sell": 187,
       "desc": "",
       "weapon": {
-       "dmg": "39 - 73 Damage",
-       "speed": "Speed 2.40",
-       "dps": "(23.3 damage per second)"
+       "dmg": "13 - 21 Damage",
+       "speed": "Speed 3.00",
+       "dps": "(5.7 damage per second)"
       }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 18696,
-     "name": "Intricately Runed Shield",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Mithril Spike (16-20)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,121 Armor",
-      "stats": [
-       {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+6 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+23 Block Value",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 57",
-      "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 35098,
-      "desc": ""
      }
     }
    ],
@@ -15209,9 +15158,9 @@
      },
      {
       "name": "Engineering",
-      "skill": 225,
-      "max": 225,
-      "recipes": 53
+      "skill": 300,
+      "max": 300,
+      "recipes": 76
      }
     ],
     "secondaries": [
@@ -15223,7 +15172,7 @@
      },
      {
       "name": "Fishing",
-      "skill": 1,
+      "skill": 23,
       "max": 75,
       "recipes": 1
      },
@@ -15246,12 +15195,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5286
+     "v": 5046
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3062
+     "v": 2987
     },
     {
      "k": "strength",
@@ -15266,12 +15215,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 279
+     "v": 263
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 122
+     "v": 117
     },
     {
      "k": "spirit",
@@ -15281,7 +15230,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5996
+     "v": 3748
     },
     {
      "k": "attack_power",
@@ -15296,12 +15245,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 142
+     "v": 76
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.68,
+     "v": 1,
      "p": 1
     },
     {
@@ -15313,25 +15262,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.54,
+     "v": 6.45,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.64,
+     "v": 5.68,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.35,
+     "v": 12.39,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.6,
+     "v": 6.64,
      "p": 1
     },
     {
@@ -15354,28 +15303,28 @@
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 710,
+      "v": 920,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 9512,
+      "v": 9565,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 6412,
+      "v": 6465,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 5692,
+      "v": 5745,
       "max": 12000,
       "tier": 5
      },
@@ -15397,11 +15346,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 11,
+    "count": 12,
     "recent": [
+     "Artisan Engineer",
      "Expert Engineer",
-     "Journeyman Engineer",
-     "Explore Mount Hyjal"
+     "Journeyman Engineer"
     ]
    },
    "collections": {
@@ -15409,7 +15358,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1049
+   "questsDone": 1059
   },
   {
    "friend": "Gareth",
