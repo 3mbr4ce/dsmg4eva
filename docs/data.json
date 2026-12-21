@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797884706010,
+ "generatedAt": 1797886426405,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -14026,7 +14026,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797798113000,
+   "lastLogin": 1797886310000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14065,7 +14065,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 11281,
       "desc": "",
       "set": {
@@ -14348,7 +14348,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 115 / 115",
+      "dur": "Durability 114 / 115",
       "sell": 12576,
       "desc": ""
      }
@@ -14529,7 +14529,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14634,7 +14634,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14818,7 +14818,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -14974,39 +14974,90 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 12225,
-     "name": "Blump Family Fishing Pole",
-     "quality": "COMMON",
+     "itemId": 11784,
+     "name": "Arbiter's Blade",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Fishing Lure +25"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132932.jpg",
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Fishing Pole",
+      "inv": "Main Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+3 Fishing Skill",
+        "s": "+5 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 25 / 25",
-      "sell": 187,
+      "dur": "Durability 88 / 90",
+      "sell": 33714,
       "desc": "",
       "weapon": {
-       "dmg": "13 - 21 Damage",
-       "speed": "Speed 3.00",
-       "dps": "(5.7 damage per second)"
+       "dmg": "39 - 73 Damage",
+       "speed": "Speed 2.40",
+       "dps": "(23.3 damage per second)"
       }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 18696,
+     "name": "Intricately Runed Shield",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Mithril Spike (16-20)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,121 Armor",
+      "stats": [
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+23 Block Value",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 57",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 35098,
+      "desc": ""
      }
     }
    ],
@@ -15042,7 +15093,7 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 76
+      "recipes": 77
      }
     ],
     "secondaries": [
@@ -15077,12 +15128,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5046
+     "v": 5286
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2987
+     "v": 3062
     },
     {
      "k": "strength",
@@ -15097,12 +15148,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 263
+     "v": 279
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 117
+     "v": 122
     },
     {
      "k": "spirit",
@@ -15112,7 +15163,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3748
+     "v": 5996
     },
     {
      "k": "attack_power",
@@ -15127,12 +15178,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 76
+     "v": 142
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 1,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -15144,7 +15195,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.45,
+     "v": 12.54,
      "p": 1
     },
     {
@@ -15240,7 +15291,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1059
+   "questsDone": 1060
   },
   {
    "friend": "Gareth",
