@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797869646750,
+ "generatedAt": 1797877633191,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -3940,10 +3940,10 @@
    },
    "armoryUrl": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/ruler-shiroune",
    "media": {
-    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-avatar.jpg",
-    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-avatar-sd.jpg",
-    "main": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-main-raw.png",
-    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/46/10305070-main-sd-raw.png"
+    "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6856/46/10305070-avatar.jpg",
+    "avatarSd": "https://render.worldofwarcraft.com/forever-eu/character/6856/46/10305070-avatar-sd.jpg",
+    "main": "https://render.worldofwarcraft.com/forever-eu/character/6856/46/10305070-main-raw.png",
+    "mainSd": "https://render.worldofwarcraft.com/forever-eu/character/6856/46/10305070-main-sd-raw.png"
    },
    "stats": [
     {
@@ -15264,7 +15264,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797862011000,
+   "lastLogin": 1797876929000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15489,19 +15489,19 @@
       "sell": 47447,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (4/8)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
+         "n": "Soulforge Boots",
+         "eq": false
         },
         {
          "n": "Soulforge Chestguards",
          "eq": true
         },
         {
-         "n": "Soulforge Handguards",
-         "eq": true
+         "n": "Soulforge Gloves",
+         "eq": false
         },
         {
          "n": "Soulforge Helm",
@@ -15538,12 +15538,12 @@
          "on": true
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15648,19 +15648,19 @@
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (4/8)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
+         "n": "Soulforge Boots",
+         "eq": false
         },
         {
          "n": "Soulforge Chestguards",
          "eq": true
         },
         {
-         "n": "Soulforge Handguards",
-         "eq": true
+         "n": "Soulforge Gloves",
+         "eq": false
         },
         {
          "n": "Soulforge Helm",
@@ -15697,12 +15697,12 @@
          "on": true
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15711,21 +15711,21 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 226990,
-     "name": "Soulforge Handguards",
-     "quality": "EPIC",
+     "itemId": 14622,
+     "name": "Deathbone Gauntlets",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
       "Enchanted: Defense +4 and Stamina +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132962.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "393 Armor",
+      "armor": "398 Armor",
       "stats": [
        {
         "s": "+11 Intellect",
@@ -15733,88 +15733,62 @@
         "eq": false
        },
        {
-        "s": "+15 Stamina",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+12 Parry",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+12 Spell Power",
+        "s": "+10 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
-      "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
-      "sell": 18038,
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 45 / 45",
+      "sell": 18384,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Deathbone Guardian (2/5)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Chestguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Handguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Helm",
+         "n": "Deathbone Chestplate",
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
+         "n": "Deathbone Gauntlets",
          "eq": true
         },
         {
-         "n": "Soulforge Shoulders",
+         "n": "Deathbone Girdle",
          "eq": false
         },
         {
-         "n": "Soulforge Waistguard",
-         "eq": true
+         "n": "Deathbone Legguards",
+         "eq": false
         },
         {
-         "n": "Soulforge Wristguards",
+         "n": "Deathbone Sabatons",
          "eq": true
         }
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
+         "s": "Set: Increased Defense +3.",
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(3) Set: Grants a chance when struck in combat to increase damage and healing done by magical spells and effects by up to 70 for 10 sec.",
+         "on": false
         },
         {
-         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": true
+         "s": "(4) Set: +5 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(5) Set: Reduces the chance for your attacks to be dodged or parried by 2%.",
+         "on": false
         }
        ]
       }
@@ -15865,19 +15839,19 @@
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (4/8)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
+         "n": "Soulforge Boots",
+         "eq": false
         },
         {
          "n": "Soulforge Chestguards",
          "eq": true
         },
         {
-         "n": "Soulforge Handguards",
-         "eq": true
+         "n": "Soulforge Gloves",
+         "eq": false
         },
         {
          "n": "Soulforge Helm",
@@ -15914,12 +15888,12 @@
          "on": true
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -15977,19 +15951,19 @@
       "sell": 47002,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (4/8)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
+         "n": "Soulforge Boots",
+         "eq": false
         },
         {
          "n": "Soulforge Chestguards",
          "eq": true
         },
         {
-         "n": "Soulforge Handguards",
-         "eq": true
+         "n": "Soulforge Gloves",
+         "eq": false
         },
         {
          "n": "Soulforge Helm",
@@ -16026,12 +16000,12 @@
          "on": true
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": false
         }
        ]
       }
@@ -16040,105 +16014,84 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 226991,
-     "name": "Soulforge Sabatons",
-     "quality": "EPIC",
+     "itemId": 14621,
+     "name": "Deathbone Sabatons",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
       "Enchanted: Defense +4 and Stamina +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Plate",
-      "armor": "470 Armor",
+      "armor": "438 Armor",
       "stats": [
        {
-        "s": "+12 Intellect",
+        "s": "+14 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+26 Stamina",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+8 Spell Power",
+        "s": "+10 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
-      "reqClass": "Classes: Paladin",
-      "dur": "Durability 75 / 75",
-      "sell": 35389,
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 65 / 65",
+      "sell": 27368,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Deathbone Guardian (2/5)",
        "items": [
         {
-         "n": "Soulforge Sabatons",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Chestguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Handguards",
-         "eq": true
-        },
-        {
-         "n": "Soulforge Helm",
+         "n": "Deathbone Chestplate",
          "eq": false
         },
         {
-         "n": "Soulforge Legguards",
+         "n": "Deathbone Gauntlets",
          "eq": true
         },
         {
-         "n": "Soulforge Shoulders",
+         "n": "Deathbone Girdle",
          "eq": false
         },
         {
-         "n": "Soulforge Waistguard",
-         "eq": true
+         "n": "Deathbone Legguards",
+         "eq": false
         },
         {
-         "n": "Soulforge Wristguards",
+         "n": "Deathbone Sabatons",
          "eq": true
         }
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
+         "s": "Set: Increased Defense +3.",
          "on": true
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(3) Set: Grants a chance when struck in combat to increase damage and healing done by magical spells and effects by up to 70 for 10 sec.",
+         "on": false
         },
         {
-         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": true
+         "s": "(4) Set: +5 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": true
+         "s": "(5) Set: Reduces the chance for your attacks to be dodged or parried by 2%.",
+         "on": false
         }
        ]
       }
@@ -16147,13 +16100,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 11669,
-     "name": "Naglering",
+     "itemId": 272409,
+     "name": "Ring of Awareness",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16162,41 +16115,39 @@
       "armor": "",
       "stats": [
        {
+        "s": "+8 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
         "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+60 Bonus Armor",
+        "s": "+9 Defense",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: When struck in combat inflicts 3 Arcane damage to the attacker."
-      ],
-      "req": "Requires Level 54",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 18949,
+      "sell": 23961,
       "desc": ""
      }
     },
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 19325,
-     "name": "Don Julio's Band",
-     "quality": "EPIC",
+     "itemId": 22331,
+     "name": "Band of the Steadfast Hero",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133375.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16205,31 +16156,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+12 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+14 Attack Power",
+        "s": "+7 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 57",
       "reqClass": "",
       "dur": "",
-      "sell": 188888,
+      "sell": 21936,
       "desc": ""
      }
     },
@@ -16269,13 +16215,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 272440,
+     "name": "Defender's Grip Stabilizer",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16284,18 +16230,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Critical Strike",
+        "s": "+13 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 24705,
       "desc": ""
      }
     },
@@ -16350,43 +16296,38 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 22336,
-     "name": "Draconian Aegis of the Legion",
-     "quality": "RARE",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,153 Armor",
+      "armor": "2,291 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spell Damage Vs Dragonkin",
+        "s": "+25 Block Value",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 36852,
+      "dur": "Durability 120 / 120",
+      "sell": 159059,
       "desc": ""
      }
     },
@@ -16458,7 +16399,7 @@
       "name": "Cooking",
       "skill": 300,
       "max": 300,
-      "recipes": 73
+      "recipes": 74
      },
      {
       "name": "Fishing",
@@ -16479,17 +16420,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6666
+     "v": 6561
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3797
+     "v": 3827
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 107
+     "v": 122
     },
     {
      "k": "agility",
@@ -16499,12 +16440,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 361
+     "v": 354
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 171
+     "v": 173
     },
     {
      "k": "spirit",
@@ -16514,57 +16455,57 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6587
+     "v": 6640
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 388
+     "v": 404
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 14
+     "v": 0
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 305
+     "v": 220
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.54,
+     "v": 10.04,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.1,
+     "v": 3.6,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.86,
+     "v": 12.39,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.08,
+     "v": 9.64,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.79,
+     "v": 10.6,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 9.04,
+     "v": 10.6,
      "p": 1
     },
     {
