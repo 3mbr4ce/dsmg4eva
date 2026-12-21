@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797886426405,
+ "generatedAt": 1797889123409,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -2019,7 +2019,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797882197000,
+   "lastLogin": 1797888669000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6978,7 +6978,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797860823000,
+   "lastLogin": 1797888747000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7295,44 +7295,113 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 12936,
-     "name": "Battleborn Armbraces",
+     "itemId": 16735,
+     "name": "Bracers of Valor",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [
-      "Enchanted: Strength +9"
+      "Enchanted: Strength +7"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "287 Armor",
+      "armor": "261 Armor",
       "stats": [
        {
-        "s": "+10 Hit",
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+2 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
+        "s": "+2 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "Durability 45 / 45",
-      "sell": 20269,
-      "desc": ""
+      "sell": 14982,
+      "desc": "",
+      "set": {
+       "name": "Battlegear of Valor (1/8)",
+       "items": [
+        {
+         "n": "Belt of Valor",
+         "eq": false
+        },
+        {
+         "n": "Boots of Valor",
+         "eq": false
+        },
+        {
+         "n": "Bracers of Valor",
+         "eq": true
+        },
+        {
+         "n": "Breastplate of Valor",
+         "eq": false
+        },
+        {
+         "n": "Gauntlets of Valor",
+         "eq": false
+        },
+        {
+         "n": "Helm of Valor",
+         "eq": false
+        },
+        {
+         "n": "Legplates of Valor",
+         "eq": false
+        },
+        {
+         "n": "Spaulders of Valor",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +15 Strength.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -7658,13 +7727,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7673,122 +7742,85 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19287,
-     "name": "Darkmoon Card: Heroism",
-     "quality": "EPIC",
+     "itemId": 11815,
+     "name": "Hand of Justice",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 60",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 100000,
+      "sell": 18047,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 13361,
-     "name": "Skullforge Reaver",
-     "quality": "RARE",
+     "itemId": 647,
+     "name": "Destiny",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135302.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
+      "inv": "Two-Hand",
       "sub": "Sword",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Drains target for 21 Shadow damage every 1 sec and transfers it to the caster. Lasts for 10 sec."
-      ],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 57582,
-      "desc": "",
-      "weapon": {
-       "dmg": "72 - 135 Damage",
-       "speed": "Speed 2.50",
-       "dps": "(41.4 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 22322,
-     "name": "The Jaw Breaker",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
       "armor": "",
       "stats": [
        {
-        "s": "+14 Critical Strike",
+        "s": "+10 Strength",
         "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power Vs Humanoids",
-        "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
-      "spells": [],
-      "req": "Requires Level 56",
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
+      ],
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 52229,
-      "desc": "Not edible",
+      "dur": "Durability 120 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
-       "dmg": "45 - 84 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(40.3 damage per second)"
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
       }
      }
     },
@@ -7844,29 +7876,29 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 17
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 34
+      "points": 19
      }
     ],
-    "split": "17/34",
-    "main": "Fury"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
-     {
-      "name": "Skinning",
-      "skill": 300,
-      "max": 300,
-      "recipes": 2
-     },
      {
       "name": "Mining",
       "skill": 300,
       "max": 300,
       "recipes": 14
+     },
+     {
+      "name": "Engineering",
+      "skill": 215,
+      "max": 225,
+      "recipes": 53
      }
     ],
     "secondaries": [
@@ -7901,7 +7933,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5444
+     "v": 5654
     },
     {
      "k": "power",
@@ -7911,17 +7943,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 254
+     "v": 269
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 140
+     "v": 143
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 269
+     "v": 283
     },
     {
      "k": "intellect",
@@ -7931,22 +7963,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 55
+     "v": 50
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4269
+     "v": 4249
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 782
+     "v": 818
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 434
+     "v": 446
     },
     {
      "k": "spell_power",
@@ -7956,37 +7988,37 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 23,
+     "v": 20.15,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 15.92,
+     "v": 13.19,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 10,
+     "v": 8,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.28,
+     "v": 8.51,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.28,
+     "v": 5.36,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.28,
+     "v": 7.36,
      "p": 1
     },
     {
@@ -8036,10 +8068,10 @@
      },
      {
       "name": "Argent Dawn",
-      "standing": "Honored",
-      "v": 10014,
-      "max": 12000,
-      "tier": 5
+      "standing": "Revered",
+      "v": 180,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Gnomeregan Exiles",
@@ -8052,11 +8084,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 26,
+    "count": 27,
     "recent": [
+     "Journeyman Engineer",
      "Field of Honor: Week 7",
-     "Explore Mount Hyjal",
-     "Conqueror of the Lair"
+     "Explore Mount Hyjal"
     ]
    },
    "collections": {
