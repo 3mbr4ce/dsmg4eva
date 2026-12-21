@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797867532581,
+ "generatedAt": 1797869646750,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5338,10 +5338,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 28,
-   "experience": 26200,
+   "experience": 28283,
    "xpToLevel": 41400,
-   "xpPct": 63.29,
-   "levelProgress": 28.63,
+   "xpPct": 68.32,
+   "levelProgress": 28.68,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5350,7 +5350,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797802824000,
+   "lastLogin": 1797868724000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5868,7 +5868,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison (34 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5903,7 +5903,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Instant Poison (56 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5918,7 +5918,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5990,7 +5990,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 140,
+      "skill": 142,
       "max": 225,
       "recipes": 8
      },
@@ -6100,13 +6100,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.71,
+     "v": 13.75,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6407,10 +6407,16 @@
      28.63,
      0,
      8
+    ],
+    [
+     1797869646749,
+     28.68,
+     0,
+     8
     ]
    ],
    "weekly": {
-    "levels": 4.11,
+    "levels": 4.16,
     "ilvl": 0,
     "hk": 8,
     "rank": 0
