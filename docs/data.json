@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797899412007,
+ "generatedAt": 1797900872925,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -8136,7 +8136,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797802960000,
+   "lastLogin": 1797900583000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -8677,13 +8677,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 13098,
-     "name": "Painweaver Band",
-     "quality": "RARE",
+     "itemId": 19325,
+     "name": "Don Julio's Band",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133377.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -8692,9 +8692,14 @@
       "armor": "",
       "stats": [
        {
-        "s": "+9 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
        },
        {
         "s": "+14 Critical Strike",
@@ -8702,16 +8707,16 @@
         "eq": true
        },
        {
-        "s": "+12 Attack Power",
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 188888,
       "desc": ""
      }
     },
@@ -8826,8 +8831,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132400.jpg",
      "tt": {
@@ -8838,7 +8842,7 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Chance on hit: Sends a shadowy bolt at the enemy, causing 26 to 44 Shadow damage."
+       "Chance on hit: Sends a shadowy bolt at the enemy, causing 105 to 175 Shadow damage."
       ],
       "req": "Requires Level 60",
       "reqClass": "",
@@ -8861,8 +8865,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Weighted +8"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
      "tt": {
@@ -8935,7 +8938,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 832,
+    "hk": 2096,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -9000,7 +9003,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3014
+     "v": 4259
     },
     {
      "k": "power",
@@ -9010,42 +9013,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 146
+     "v": 234
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 98
+     "v": 162
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 107
+     "v": 190
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 14
+     "v": 37
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 14
+     "v": 48
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 570
+     "v": 2408
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 648
+     "v": 826
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 432
+     "v": 562
     },
     {
      "k": "spell_power",
@@ -9055,13 +9058,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.86,
+     "v": 22.06,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.86,
+     "v": 14.06,
      "p": 1
     },
     {
@@ -9073,7 +9076,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.9,
+     "v": 9.1,
      "p": 1
     },
     {
@@ -9107,36 +9110,36 @@
     "top": [
      {
       "name": "Stormpike Guard",
-      "standing": "Revered",
-      "v": 6434,
-      "max": 21000,
-      "tier": 6
+      "standing": "Exalted",
+      "v": 31,
+      "max": 1000,
+      "tier": 7
      },
      {
       "name": "Darnassus",
       "standing": "Revered",
-      "v": 3916,
+      "v": 4059,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 2887,
+      "v": 3030,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 11383,
+      "v": 11955,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 5968,
+      "v": 6111,
       "max": 12000,
       "tier": 5
      },
@@ -9151,11 +9154,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 21,
+    "count": 22,
     "recent": [
+     "Master of Alterac Valley",
      "Novice Rogue",
-     "Explore Mount Hyjal",
-     "Conqueror of the Lair"
+     "Explore Mount Hyjal"
     ]
    },
    "collections": {
@@ -9163,7 +9166,7 @@
     "pets": 7,
     "toys": 1
    },
-   "questsDone": 1213
+   "questsDone": 1214
   },
   {
    "friend": "Ash",
@@ -18678,11 +18681,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 48,
-   "experience": 83200,
-   "xpToLevel": 135100,
-   "xpPct": 61.58,
-   "levelProgress": 48.62,
+   "level": 49,
+   "experience": 81900,
+   "xpToLevel": 141200,
+   "xpPct": 58,
+   "levelProgress": 49.58,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18691,7 +18694,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797380427000,
+   "lastLogin": 1797900726000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18760,7 +18763,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 27 / 50",
+      "dur": "Durability 16 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -18832,7 +18835,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 27 / 50",
+      "dur": "Durability 16 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -18896,7 +18899,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 50 / 85",
+      "dur": "Durability 29 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -18932,7 +18935,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 16 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -18972,7 +18975,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 23 / 35",
+      "dur": "Durability 14 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19013,7 +19016,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 8 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19056,7 +19059,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 42 / 75",
+      "dur": "Durability 29 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -19089,7 +19092,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 26 / 45",
+      "dur": "Durability 21 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19259,7 +19262,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 53 / 90",
+      "dur": "Durability 34 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19295,7 +19298,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 53 / 90",
+      "dur": "Durability 35 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19336,7 +19339,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 142 / 240",
+      "dur": "Durability 95 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19349,7 +19352,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 579,
+    "hk": 626,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19357,14 +19360,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 2
+      "points": 3
      },
      {
       "name": "Combat",
       "points": 37
      }
     ],
-    "split": "2/37",
+    "split": "3/37",
     "main": "Combat"
    },
    "professions": {
@@ -19377,7 +19380,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 257,
+      "skill": 263,
       "max": 300,
       "recipes": 4
      }
@@ -19397,7 +19400,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 250,
+      "skill": 251,
       "max": 300,
       "recipes": 13
      }
@@ -19414,7 +19417,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2815
+     "v": 2876
     },
     {
      "k": "power",
@@ -19424,17 +19427,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 73
+     "v": 74
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 150
+     "v": 152
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 140
+     "v": 142
     },
     {
      "k": "intellect",
@@ -19444,22 +19447,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 42
+     "v": 43
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1204
+     "v": 1208
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 551
+     "v": 556
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 580
+     "v": 585
     },
     {
      "k": "spell_power",
@@ -19469,31 +19472,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.25,
+     "v": 10.08,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.57,
+     "v": 7.56,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 2.5,
+     "v": 3.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.44,
+     "v": 14.15,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.92,
+     "v": 10.76,
      "p": 1
     },
     {
@@ -19548,16 +19551,16 @@
       "tier": 5
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 4355,
+      "v": 5055,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Booty Bay",
+      "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 3960,
+      "v": 4720,
       "max": 6000,
       "tier": 4
      }
@@ -19577,7 +19580,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 665
+   "questsDone": 693
   },
   {
    "friend": "Tryi",
@@ -19588,11 +19591,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 48,
-   "experience": 80925,
-   "xpToLevel": 135100,
-   "xpPct": 59.9,
-   "levelProgress": 48.6,
+   "level": 49,
+   "experience": 84611,
+   "xpToLevel": 141200,
+   "xpPct": 59.92,
+   "levelProgress": 49.6,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19601,7 +19604,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797721960000,
+   "lastLogin": 1797900728000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19630,7 +19633,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19669,31 +19672,36 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 10075,
-     "name": "Righteous Spaulders of Strength",
+     "itemId": 9647,
+     "name": "Failed Flying Experiment",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135044.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "101 Armor",
+      "armor": "96 Armor",
       "stats": [
        {
-        "s": "+16 Strength",
+        "s": "+10 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 46",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
-      "sell": 9369,
+      "dur": "Durability 43 / 50",
+      "sell": 7962,
       "desc": ""
      }
     },
@@ -19771,7 +19779,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 75 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19804,27 +19812,27 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 270080,
-     "name": "Arathi Armbands",
+     "itemId": 270102,
+     "name": "Projectile Redirectors",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132615.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "48 Armor",
+      "armor": "59 Armor",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+5 Strength",
         "neg": false,
         "eq": false
        }
@@ -19832,8 +19840,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
-      "sell": 3062,
+      "dur": "Durability 26 / 30",
+      "sell": 4855,
       "desc": ""
      }
     },
@@ -19872,7 +19880,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19908,7 +19916,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 6669,
       "desc": ""
      }
@@ -19951,7 +19959,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -19989,7 +19997,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 4393,
       "desc": ""
      }
@@ -20033,13 +20041,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 274642,
-     "name": "Blood Ritual Ring",
-     "quality": "RARE",
+     "itemId": 270053,
+     "name": "Ring of Ruin",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133367.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20048,21 +20056,21 @@
       "armor": "",
       "stats": [
        {
-        "s": "+13 Stamina",
+        "s": "+6 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Defense",
+        "s": "+4 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9607,
+      "sell": 2144,
       "desc": ""
      }
     },
@@ -20096,13 +20104,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20111,7 +20119,7 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
@@ -20151,7 +20159,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 77 / 85",
       "sell": 28889,
       "desc": "",
       "weapon": {
@@ -20191,7 +20199,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 628,
+    "hk": 672,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20203,10 +20211,10 @@
      },
      {
       "name": "Restoration",
-      "points": 8
+      "points": 9
      }
     ],
-    "split": "31/8",
+    "split": "31/9",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20244,47 +20252,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2194
+     "v": 2053
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2029
+     "v": 2104
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 173
+     "v": 170
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 150
+     "v": 172
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 101
+     "v": 89
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 86
+     "v": 89
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 86
+     "v": 88
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1164
+     "v": 1214
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 326
+     "v": 320
     },
     {
      "k": "ranged_attack_power",
@@ -20299,25 +20307,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.04,
+     "v": 7.07,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0.96,
+     "v": 1.99,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 3.67,
+     "v": 3.69,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.55,
+     "v": 14.51,
      "p": 1
     },
     {
@@ -20387,7 +20395,7 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 3275,
+      "v": 4445,
       "max": 6000,
       "tier": 4
      }
@@ -20407,7 +20415,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 678
+   "questsDone": 709
   },
   {
    "friend": "Daytona",
