@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797978251472,
+ "generatedAt": 1797979142854,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5348,10 +5348,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 30,
-   "experience": 13117,
+   "experience": 15962,
    "xpToLevel": 47400,
-   "xpPct": 27.67,
-   "levelProgress": 30.28,
+   "xpPct": 33.68,
+   "levelProgress": 30.34,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5360,7 +5360,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797975854000,
+   "lastLogin": 1797979070000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5481,7 +5481,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 29 / 50",
+      "dur": "Durability 28 / 50",
       "sell": 2074,
       "desc": ""
      }
@@ -5565,7 +5565,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 46 / 85",
+      "dur": "Durability 45 / 85",
       "sell": 1855,
       "desc": ""
      }
@@ -5674,7 +5674,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 13 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5758,7 +5758,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 40 / 65",
+      "dur": "Durability 39 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5878,7 +5878,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (8 |4Charge:Charges;)"
+      "Instant Poison II (55 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5913,7 +5913,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Instant Poison II (65 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -6000,7 +6000,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 154,
+      "skill": 157,
       "max": 225,
       "recipes": 8
      },
@@ -6110,13 +6110,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.18,
+     "v": 13.22,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.84,
      "p": 1
     },
     {
@@ -6471,10 +6471,16 @@
      30.28,
      0,
      10
+    ],
+    [
+     1797979142853,
+     30.34,
+     0,
+     10
     ]
    ],
    "weekly": {
-    "levels": 5.76,
+    "levels": 5.82,
     "ilvl": 0,
     "hk": 10,
     "rank": 0
