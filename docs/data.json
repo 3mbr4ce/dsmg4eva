@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797966685254,
+ "generatedAt": 1797968332369,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -14101,7 +14101,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797965823000,
+   "lastLogin": 1797967604000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14140,7 +14140,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 70 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -14232,7 +14232,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 69 / 80",
+      "dur": "Durability 52 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -14380,7 +14380,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 98 / 115",
+      "dur": "Durability 81 / 115",
       "sell": 12576,
       "desc": ""
      }
@@ -14451,7 +14451,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14561,7 +14561,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 46 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14666,7 +14666,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14733,85 +14733,47 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 287013,
-     "name": "Krol'dok Warplate Legplates",
+     "itemId": 18739,
+     "name": "Chitinous Plate Legguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "429 Armor",
+      "armor": "557 Armor",
       "stats": [
        {
-        "s": "+8 Strength",
+        "s": "+20 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+19 Stamina",
+        "s": "+20 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Defense",
+        "s": "+5 Mana Regeneration per 5 sec",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+7 Holy Damage",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 86 / 100",
-      "sell": 14168,
-      "desc": "",
-      "set": {
-       "name": "Krol'dok Battlegear (1/5)",
-       "items": [
-        {
-         "n": "Krol'dok Warplate Helmet",
-         "eq": false
-        },
-        {
-         "n": "Krol'dok Warplate Pauldrons",
-         "eq": false
-        },
-        {
-         "n": "Krol'dok Warplate Chest",
-         "eq": false
-        },
-        {
-         "n": "Krol'dok Warplate Legplates",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Gauntlets",
-         "eq": false
-        }
-       ],
-       "effects": [
-        {
-         "s": "(2) Set: +100 Armor.",
-         "on": false
-        },
-        {
-         "s": "(3) Set: Increased Defense +5.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-         "on": false
-        }
-       ]
-      }
+      "dur": "Durability 91 / 100",
+      "sell": 36560,
+      "desc": ""
      }
     },
     {
@@ -14850,7 +14812,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 55 / 65",
+      "dur": "Durability 48 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -15041,7 +15003,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 75 / 90",
+      "dur": "Durability 60 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15089,7 +15051,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 79 / 100",
+      "dur": "Durability 61 / 100",
       "sell": 35098,
       "desc": ""
      }
@@ -15162,17 +15124,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5481
+     "v": 5496
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3062
+     "v": 3362
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 168
+     "v": 160
     },
     {
      "k": "agility",
@@ -15182,12 +15144,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 292
+     "v": 293
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 122
+     "v": 142
     },
     {
      "k": "spirit",
@@ -15197,12 +15159,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6040
+     "v": 6176
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 516
+     "v": 500
     },
     {
      "k": "ranged_attack_power",
@@ -15217,7 +15179,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.88,
+     "v": 10.96,
      "p": 1
     },
     {
@@ -15229,25 +15191,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.54,
+     "v": 12.87,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.72,
+     "v": 5.4,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.43,
+     "v": 12.11,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.68,
+     "v": 6.36,
      "p": 1
     },
     {
