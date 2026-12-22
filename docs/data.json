@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797970435602,
+ "generatedAt": 1797971086960,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -7018,7 +7018,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797961373000,
+   "lastLogin": 1797970817000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7060,7 +7060,7 @@
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [
-      "Enchanted: Attack Speed +1%"
+      "Enchanted: Haste +1%"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
      "tt": {
@@ -7767,13 +7767,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13209,
-     "name": "Seal of the Dawn",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7782,12 +7782,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 100000,
       "desc": ""
      }
     },
@@ -7936,9 +7936,9 @@
      },
      {
       "name": "Engineering",
-      "skill": 263,
+      "skill": 300,
       "max": 300,
-      "recipes": 71
+      "recipes": 80
      }
     ],
     "secondaries": [
@@ -8070,7 +8070,7 @@
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     }
    ],
@@ -8124,11 +8124,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 28,
+    "count": 29,
     "recent": [
+     "Artisan Engineer",
      "Expert Engineer",
-     "Journeyman Engineer",
-     "Field of Honor: Week 7"
+     "Journeyman Engineer"
     ]
    },
    "collections": {
