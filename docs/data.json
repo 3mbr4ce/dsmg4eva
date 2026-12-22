@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797981852884,
+ "generatedAt": 1797983622064,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -15497,7 +15497,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797956801000,
+   "lastLogin": 1797983400000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16500,33 +16500,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -16681,7 +16675,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 196
+      "recipes": 197
      }
     ],
     "secondaries": [
@@ -16760,24 +16754,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 305
+     "v": 281
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.54,
+     "v": 11.04,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.1,
+     "v": 4.6,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.86,
+     "v": 13.36,
      "p": 1
     },
     {
@@ -16826,7 +16820,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 10058,
+      "v": 10308,
       "max": 21000,
       "tier": 6
      },
