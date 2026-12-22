@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797980032287,
+ "generatedAt": 1797981852884,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -11786,7 +11786,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797960391000,
+   "lastLogin": 1797981704000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11797,7 +11797,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Healing and Spell Damage +8"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133164.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12016,7 +12018,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +16 Spell Power"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132601.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -12703,7 +12707,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 37,
+    "hk": 41,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12816,7 +12820,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 380
+     "v": 404
     },
     {
      "k": "melee_crit",
@@ -12839,7 +12843,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 3.94,
+     "v": 4.02,
      "p": 1
     },
     {
@@ -12851,7 +12855,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 4.8,
+     "v": 4.88,
      "p": 1
     },
     {
