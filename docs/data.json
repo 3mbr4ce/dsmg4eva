@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797923622219,
+ "generatedAt": 1797928068699,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -5342,10 +5342,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 29,
-   "experience": 17087,
+   "experience": 19387,
    "xpToLevel": 44300,
-   "xpPct": 38.57,
-   "levelProgress": 29.39,
+   "xpPct": 43.76,
+   "levelProgress": 29.44,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5354,7 +5354,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797898213000,
+   "lastLogin": 1797927547000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6137,28 +6137,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 3497,
+      "v": 3522,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 4730,
+      "v": 4755,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 2350,
+      "v": 2450,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 2311,
+      "v": 2336,
       "max": 6000,
       "tier": 4
      },
@@ -6192,7 +6192,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 240,
+   "questsDone": 241,
    "history": [
     [
      1797007550429,
@@ -6421,10 +6421,16 @@
      29.39,
      0,
      8
+    ],
+    [
+     1797928068699,
+     29.44,
+     0,
+     8
     ]
    ],
    "weekly": {
-    "levels": 4.87,
+    "levels": 4.92,
     "ilvl": 0,
     "hk": 8,
     "rank": 0
@@ -15358,7 +15364,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797899061000,
+   "lastLogin": 1797927966000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15399,7 +15405,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 73 / 80",
+      "dur": "Durability 67 / 80",
       "sell": 31277,
       "desc": ""
      }
@@ -15407,15 +15413,15 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 275736,
-     "name": "Horn of Ve'han",
+     "itemId": 15856,
+     "name": "Archlight Talisman",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [
       "Enchanted: Defense +5"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -15424,17 +15430,17 @@
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Defense",
+        "s": "+8 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+13 Hit",
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
@@ -15443,7 +15449,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20797,
+      "sell": 8788,
       "desc": ""
      }
     },
@@ -15483,7 +15489,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 91 / 100",
+      "dur": "Durability 82 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15579,7 +15585,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 151 / 165",
+      "dur": "Durability 140 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15738,7 +15744,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 32 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15850,7 +15856,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 47 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15955,7 +15961,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 35 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16067,7 +16073,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 92 / 100",
+      "dur": "Durability 81 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16174,7 +16180,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 69 / 75",
+      "dur": "Durability 64 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16361,33 +16367,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 272440,
-     "name": "Defender's Grip Stabilizer",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Defense",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 24705,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -16400,7 +16400,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Wizard Oil"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg",
      "tt": {
@@ -16429,7 +16430,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 95 / 105",
+      "dur": "Durability 89 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16442,38 +16443,43 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
-     "quality": "EPIC",
+     "itemId": 22336,
+     "name": "Draconian Aegis of the Legion",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,291 Armor",
+      "armor": "2,153 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+25 Block Value",
+        "s": "+18 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+9 Spell Damage Vs Dragonkin",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 60",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 111 / 120",
-      "sell": 159059,
+      "dur": "Durability 83 / 100",
+      "sell": 36852,
       "desc": ""
      }
     },
@@ -16566,12 +16572,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6801
+     "v": 6666
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3647
+     "v": 3797
     },
     {
      "k": "strength",
@@ -16586,12 +16592,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 370
+     "v": 361
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 161
+     "v": 171
     },
     {
      "k": "spirit",
@@ -16601,7 +16607,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6669
+     "v": 6523
     },
     {
      "k": "attack_power",
@@ -16616,7 +16622,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 251
+     "v": 305
     },
     {
      "k": "melee_crit",
@@ -16633,25 +16639,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.19,
+     "v": 13.36,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.96,
+     "v": 8.24,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.67,
+     "v": 9.95,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 9.92,
+     "v": 9.2,
      "p": 1
     },
     {
@@ -16682,7 +16688,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 9758,
+      "v": 10058,
       "max": 21000,
       "tier": 6
      },
@@ -16730,7 +16736,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1589
+   "questsDone": 1590
   },
   {
    "friend": "Zewazi",
