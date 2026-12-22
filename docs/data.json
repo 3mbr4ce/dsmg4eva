@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797956768851,
+ "generatedAt": 1797957568408,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -15384,7 +15384,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797927966000,
+   "lastLogin": 1797956801000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15425,7 +15425,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 67 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 31277,
       "desc": ""
      }
@@ -15509,7 +15509,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 82 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15605,7 +15605,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 140 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15764,7 +15764,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 32 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15876,7 +15876,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 47 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15981,7 +15981,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16093,7 +16093,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16200,7 +16200,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 64 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16387,27 +16387,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19812,
-     "name": "Rune of the Dawn",
-     "quality": "RARE",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -16420,8 +16426,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Enchanted: Crusader",
-      "Wizard Oil"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg",
      "tt": {
@@ -16450,7 +16455,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 89 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16498,7 +16503,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 83 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16533,7 +16538,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3697,
+    "hk": 3698,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -16647,19 +16652,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.04,
+     "v": 11.54,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.6,
+     "v": 5.1,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.36,
+     "v": 13.86,
      "p": 1
     },
     {
@@ -16756,7 +16761,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1590
+   "questsDone": 1591
   },
   {
    "friend": "Zewazi",
