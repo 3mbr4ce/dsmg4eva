@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797963323695,
+ "generatedAt": 1797966685254,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -10426,7 +10426,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797935636000,
+   "lastLogin": 1797966519000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14101,91 +14101,48 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797963304000,
+   "lastLogin": 1797965823000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 275006,
-     "name": "Krol'dok Warplate Helmet",
+     "itemId": 22411,
+     "name": "Helm of the Executioner",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133122.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "398 Armor",
+      "armor": "534 Armor",
       "stats": [
        {
-        "s": "+19 Strength",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Stamina",
+        "s": "+23 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Spirit",
+        "s": "+15 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 41",
+      "req": "Requires Level 58",
       "reqClass": "",
       "dur": "Durability 80 / 80",
-      "sell": 11281,
-      "desc": "",
-      "set": {
-       "name": "Krol'dok Battlegear (2/5)",
-       "items": [
-        {
-         "n": "Krol'dok Warplate Helmet",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Pauldrons",
-         "eq": false
-        },
-        {
-         "n": "Krol'dok Warplate Chest",
-         "eq": false
-        },
-        {
-         "n": "Krol'dok Warplate Legplates",
-         "eq": true
-        },
-        {
-         "n": "Krol'dok Warplate Gauntlets",
-         "eq": false
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +100 Armor.",
-         "on": true
-        },
-        {
-         "s": "(3) Set: Increased Defense +5.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-         "on": false
-        }
-       ]
-      }
+      "sell": 30173,
+      "desc": ""
      }
     },
     {
@@ -14275,7 +14232,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 69 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -14423,7 +14380,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 114 / 115",
+      "dur": "Durability 98 / 115",
       "sell": 12576,
       "desc": ""
      }
@@ -14494,7 +14451,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14604,7 +14561,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14709,7 +14666,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14809,15 +14766,15 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 86 / 100",
       "sell": 14168,
       "desc": "",
       "set": {
-       "name": "Krol'dok Battlegear (2/5)",
+       "name": "Krol'dok Battlegear (1/5)",
        "items": [
         {
          "n": "Krol'dok Warplate Helmet",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Krol'dok Warplate Pauldrons",
@@ -14838,8 +14795,8 @@
        ],
        "effects": [
         {
-         "s": "Set: +100 Armor.",
-         "on": true
+         "s": "(2) Set: +100 Armor.",
+         "on": false
         },
         {
          "s": "(3) Set: Increased Defense +5.",
@@ -14893,7 +14850,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 55 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -15054,7 +15011,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Wizard Oil"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15082,7 +15041,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 75 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15130,7 +15089,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 79 / 100",
       "sell": 35098,
       "desc": ""
      }
@@ -15203,7 +15162,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5286
+     "v": 5481
     },
     {
      "k": "power",
@@ -15213,7 +15172,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 172
+     "v": 168
     },
     {
      "k": "agility",
@@ -15223,7 +15182,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 279
+     "v": 292
     },
     {
      "k": "intellect",
@@ -15233,17 +15192,17 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 106
+     "v": 96
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 5996
+     "v": 6040
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 524
+     "v": 516
     },
     {
      "k": "ranged_attack_power",
@@ -15253,12 +15212,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 142
+     "v": 166
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.72,
+     "v": 10.88,
      "p": 1
     },
     {
@@ -15276,19 +15235,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.68,
+     "v": 5.72,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.39,
+     "v": 12.43,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.64,
+     "v": 6.68,
      "p": 1
     },
     {
@@ -15366,7 +15325,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1060
+   "questsDone": 1061
   },
   {
    "friend": "Gareth",
