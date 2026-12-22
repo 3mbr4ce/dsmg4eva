@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797976427322,
+ "generatedAt": 1797978251472,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 48,
-   "experience": 10756,
+   "experience": 86885,
    "xpToLevel": 135100,
-   "xpPct": 7.96,
-   "levelProgress": 48.08,
+   "xpPct": 64.31,
+   "levelProgress": 48.64,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797889376000,
+   "lastLogin": 1797978066000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 25 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 40 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 75 / 85",
+      "dur": "Durability 67 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -351,7 +351,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 25 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 5335,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 24 / 30",
+      "dur": "Durability 20 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -430,7 +430,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 5295,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 64 / 75",
+      "dur": "Durability 60 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -670,7 +670,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 52 / 65",
+      "dur": "Durability 44 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -708,7 +708,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 85 / 90",
+      "dur": "Durability 82 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -754,7 +754,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 238 / 240",
+      "dur": "Durability 233 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -767,7 +767,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1966,
+    "hk": 1970,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -789,7 +789,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 281,
+      "skill": 283,
       "max": 300,
       "recipes": 14
      },
@@ -797,7 +797,7 @@
       "name": "Engineering",
       "skill": 266,
       "max": 300,
-      "recipes": 65
+      "recipes": 66
      }
     ],
     "secondaries": [
@@ -887,13 +887,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.28,
+     "v": 12.47,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.71,
+     "v": 10.75,
      "p": 1
     },
     {
@@ -905,13 +905,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.61,
+     "v": 14.77,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.56,
+     "v": 4.72,
      "p": 1
     },
     {
@@ -967,16 +967,16 @@
       "tier": 5
      },
      {
-      "name": "Ratchet",
+      "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 2066,
+      "v": 2618,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Powderfuse",
+      "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1701,
+      "v": 2601,
       "max": 6000,
       "tier": 4
      }
@@ -996,7 +996,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 599,
+   "questsDone": 608,
    "history": [
     [
      1795570780222,
@@ -1189,12 +1189,18 @@
      48.08,
      0,
      1966
+    ],
+    [
+     1797978251472,
+     48.64,
+     0,
+     1970
     ]
    ],
    "weekly": {
-    "levels": 2.22,
+    "levels": 2.78,
     "ilvl": 0,
-    "hk": 84,
+    "hk": 88,
     "rank": 0
    },
    "ding60At": null
