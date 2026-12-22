@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797971946327,
+ "generatedAt": 1797973929071,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -7024,7 +7024,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797970817000,
+   "lastLogin": 1797973777000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7095,7 +7095,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -7386,7 +7386,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 14982,
       "desc": "",
       "set": {
@@ -7493,7 +7493,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7534,7 +7534,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7630,7 +7630,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7773,6 +7773,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 3750,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
      "itemId": 19287,
      "name": "Darkmoon Card: Heroism",
      "quality": "EPIC",
@@ -7794,39 +7821,6 @@
       "reqClass": "",
       "dur": "",
       "sell": 100000,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
-      ],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "",
-      "sell": 18047,
       "desc": ""
      }
     },
@@ -7860,7 +7854,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7914,7 +7908,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1715,
+    "hk": 1766,
     "rank": 5,
     "rankName": "Sergeant Major"
    },
@@ -8019,12 +8013,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 818
+     "v": 806
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 446
+     "v": 434
     },
     {
      "k": "spell_power",
