@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797973929071,
+ "generatedAt": 1797975545876,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -17751,11 +17751,11 @@
    "name": "Atturom",
    "surname": "Mokoko",
    "fullName": "Atturom Mokoko",
-   "level": 42,
-   "experience": 53062,
-   "xpToLevel": 101000,
-   "xpPct": 52.54,
-   "levelProgress": 42.53,
+   "level": 43,
+   "experience": 32473,
+   "xpToLevel": 106300,
+   "xpPct": 30.55,
+   "levelProgress": 43.31,
    "className": "Hunter",
    "classId": 3,
    "race": "Night Elf",
@@ -17764,7 +17764,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1796724469000,
+   "lastLogin": 1797974957000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17823,7 +17823,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 33 / 60",
+      "dur": "Durability 39 / 60",
       "sell": 6038,
       "desc": ""
      }
@@ -17895,7 +17895,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 35 / 70",
+      "dur": "Durability 46 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -17962,7 +17962,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 54 / 100",
+      "dur": "Durability 65 / 100",
       "sell": 5915,
       "desc": ""
      }
@@ -18048,7 +18048,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 3221,
       "desc": ""
      }
@@ -18079,7 +18079,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
+      "dur": "Durability 24 / 35",
       "sell": 2950,
       "desc": ""
      }
@@ -18115,7 +18115,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 21 / 35",
+      "dur": "Durability 23 / 35",
       "sell": 5050,
       "desc": ""
      }
@@ -18156,7 +18156,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 75",
+      "dur": "Durability 50 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -18192,7 +18192,7 @@
       "spells": [],
       "req": "Requires Level 35",
       "reqClass": "",
-      "dur": "Durability 26 / 50",
+      "dur": "Durability 33 / 50",
       "sell": 5221,
       "desc": ""
      }
@@ -18267,33 +18267,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 274152,
      "name": "Roogug's Severed Head",
      "quality": "RARE",
@@ -18321,6 +18294,33 @@
       "reqClass": "",
       "dur": "",
       "sell": 2073,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -18355,7 +18355,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 54 / 85",
+      "dur": "Durability 56 / 85",
       "sell": 14754,
       "desc": "",
       "weapon": {
@@ -18393,7 +18393,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 32 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 11369,
       "desc": "",
       "weapon": {
@@ -18406,7 +18406,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 362,
+    "hk": 381,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -18418,10 +18418,10 @@
      },
      {
       "name": "Marksmanship",
-      "points": 2
+      "points": 3
      }
     ],
-    "split": "31/2",
+    "split": "31/3",
     "main": "Beast Mastery"
    },
    "professions": {
@@ -18450,7 +18450,7 @@
       "name": "First Aid",
       "skill": 226,
       "max": 300,
-      "recipes": 13
+      "recipes": 14
      }
     ]
    },
@@ -18465,27 +18465,27 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1958
+     "v": 2025
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1590
+     "v": 1620
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 44
+     "v": 45
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 215
+     "v": 217
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 100
+     "v": 102
     },
     {
      "k": "intellect",
@@ -18495,22 +18495,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 81
+     "v": 82
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1672
+     "v": 1676
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 335
+     "v": 340
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 520
+     "v": 526
     },
     {
      "k": "spell_power",
@@ -18520,31 +18520,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 5.45,
+     "v": 6.37,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.17,
+     "v": 8.97,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.69,
+     "v": 7.66,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.08,
+     "v": 11.73,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 3.72,
+     "v": 3.6,
      "p": 1
     },
     {
@@ -18573,28 +18573,28 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 7872,
+      "v": 7953,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 7270,
+      "v": 7426,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 3256,
+      "v": 3506,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 826,
+      "v": 907,
       "max": 12000,
       "tier": 5
      },
@@ -18608,7 +18608,7 @@
      {
       "name": "Booty Bay",
       "standing": "Neutral",
-      "v": 2618,
+      "v": 2693,
       "max": 3000,
       "tier": 3
      }
@@ -18616,19 +18616,19 @@
    },
    "achievements": {
     "points": 0,
-    "count": 12,
+    "count": 16,
     "recent": [
-     "Explore Alterac Mountains",
-     "Explore Redridge Mountains",
-     "Novice Paladin"
+     "Experienced Paladin",
+     "Experienced Spelunker",
+     "Experienced Druid"
     ]
    },
    "collections": {
-    "mounts": 0,
+    "mounts": 2,
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 532
+   "questsDone": 548
   },
   {
    "friend": "Kusou",
