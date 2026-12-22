@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797957568408,
+ "generatedAt": 1797958435278,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -3302,7 +3302,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797866819000,
+   "lastLogin": 1797957629000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5342,10 +5342,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 29,
-   "experience": 26840,
+   "experience": 31077,
    "xpToLevel": 44300,
-   "xpPct": 60.59,
-   "levelProgress": 29.61,
+   "xpPct": 70.15,
+   "levelProgress": 29.7,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5354,7 +5354,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797949785000,
+   "lastLogin": 1797957849000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5388,7 +5388,7 @@
       "spells": [],
       "req": "Requires Level 24",
       "reqClass": "",
-      "dur": "Durability 23 / 45",
+      "dur": "Durability 22 / 45",
       "sell": 745,
       "desc": ""
      }
@@ -5475,7 +5475,7 @@
       "spells": [],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 34 / 50",
+      "dur": "Durability 32 / 50",
       "sell": 2074,
       "desc": ""
      }
@@ -5668,7 +5668,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 16 / 30",
+      "dur": "Durability 15 / 30",
       "sell": 971,
       "desc": ""
      }
@@ -5752,7 +5752,7 @@
       "spells": [],
       "req": "Requires Level 23",
       "reqClass": "",
-      "dur": "Durability 46 / 65",
+      "dur": "Durability 45 / 65",
       "sell": 1848,
       "desc": ""
      }
@@ -5795,7 +5795,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 21 / 40",
+      "dur": "Durability 20 / 40",
       "sell": 1204,
       "desc": ""
      }
@@ -5872,7 +5872,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (57 |4Charge:Charges;)"
+      "Instant Poison II (13 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5887,7 +5887,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 39 / 65",
+      "dur": "Durability 38 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5907,7 +5907,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (79 |4Charge:Charges;)"
+      "Instant Poison II (52 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5922,7 +5922,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 38 / 65",
+      "dur": "Durability 37 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5963,7 +5963,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 139 / 200",
+      "dur": "Durability 123 / 200",
       "sell": 3369,
       "desc": "",
       "weapon": {
@@ -5994,7 +5994,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 145,
+      "skill": 146,
       "max": 225,
       "recipes": 8
      },
@@ -6041,12 +6041,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 42
+     "v": 24
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 85
+     "v": 67
     },
     {
      "k": "stamina",
@@ -6066,17 +6066,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 771
+     "v": 735
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 217
+     "v": 181
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 231
+     "v": 195
     },
     {
      "k": "spell_power",
@@ -6086,13 +6086,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.81,
+     "v": 5.36,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.77,
+     "v": 1.96,
      "p": 1
     },
     {
@@ -6104,13 +6104,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.55,
+     "v": 10.69,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -6447,10 +6447,16 @@
      29.61,
      0,
      8
+    ],
+    [
+     1797958435278,
+     29.7,
+     0,
+     8
     ]
    ],
    "weekly": {
-    "levels": 5.09,
+    "levels": 5.18,
     "ilvl": 0,
     "hk": 8,
     "rank": 0
