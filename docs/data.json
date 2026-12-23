@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798032306233,
+ "generatedAt": 1798033128934,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11790,7 +11790,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798016640000,
+   "lastLogin": 1798033101000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11831,7 +11831,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 7 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11918,7 +11918,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 31 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -12009,7 +12009,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 24 / 100",
       "sell": 33851,
       "desc": ""
      }
@@ -12062,7 +12062,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 13 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -12174,7 +12174,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 15 / 40",
       "sell": 14211,
       "desc": "",
       "set": {
@@ -12284,7 +12284,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 9 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12386,7 +12386,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 28 / 90",
       "sell": 33639,
       "desc": ""
      }
@@ -12434,7 +12434,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 20 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12630,7 +12630,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 36 / 75",
       "sell": 113207,
       "desc": "",
       "weapon": {
@@ -12676,7 +12676,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 43 / 100",
       "sell": 33426,
       "desc": ""
      }
@@ -12711,7 +12711,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 41,
+    "hk": 42,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12829,13 +12829,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.5,
+     "v": 6.8,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.5,
+     "v": 6.8,
      "p": 1
     },
     {
@@ -12915,9 +12915,9 @@
       "tier": 5
      },
      {
-      "name": "Gadgetzan",
+      "name": "Argent Dawn",
       "standing": "Friendly",
-      "v": 3390,
+      "v": 4642,
       "max": 6000,
       "tier": 4
      }
@@ -16749,7 +16749,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798030710000,
+   "lastLogin": 1798032530000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16785,108 +16785,42 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 226887,
-     "name": "Beastmaster's Cap",
+     "itemId": 252605,
+     "name": "Black Dragonscale Helm",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133077.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Mail",
-      "armor": "314 Armor",
+      "armor": "319 Armor",
       "stats": [
        {
-        "s": "+14 Intellect",
+        "s": "+38 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Agility",
+        "s": "+21 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Hit",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increases your pet's maximum health by 3%."
-      ],
-      "req": "",
-      "reqClass": "Classes: Hunter",
-      "dur": "Durability 84 / 85",
-      "sell": 29312,
-      "desc": "",
-      "set": {
-       "name": "Beastmaster Armor (6/8)",
-       "items": [
-        {
-         "n": "Beastmaster's Treads",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Tunic",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Cap",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Legs",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Mantle",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Waist",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Bindings",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        }
-       ]
-      }
+      "spells": [],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 85 / 85",
+      "sell": 31936,
+      "desc": ""
      }
     },
     {
@@ -16930,101 +16864,42 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 226884,
-     "name": "Beastmaster's Mantle",
+     "itemId": 18742,
+     "name": "Stratholme Militia Shoulderguard",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135041.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135045.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Mail",
-      "armor": "286 Armor",
+      "armor": "266 Armor",
       "stats": [
        {
-        "s": "+12 Intellect",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Agility",
+        "s": "+22 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
-      "reqClass": "Classes: Hunter",
+      "req": "Requires Level 55",
+      "reqClass": "",
       "dur": "Durability 70 / 70",
-      "sell": 27739,
-      "desc": "",
-      "set": {
-       "name": "Beastmaster Armor (6/8)",
-       "items": [
-        {
-         "n": "Beastmaster's Treads",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Tunic",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Cap",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Legs",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Mantle",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Waist",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Bindings",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        }
-       ]
-      }
+      "sell": 22483,
+      "desc": ""
      }
     },
     {
@@ -17068,36 +16943,31 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 226886,
-     "name": "Beastmaster's Tunic",
+     "itemId": 252483,
+     "name": "Dawn Armor",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
       "Enchanted: All Stats +4"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132625.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132723.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Chest",
-      "sub": "Mail",
-      "armor": "387 Armor",
+      "sub": "Leather",
+      "armor": "187 Armor",
       "stats": [
        {
-        "s": "+13 Intellect",
+        "s": "+37 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+25 Agility",
+        "s": "+10 Hit",
         "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+16 Stamina",
-        "neg": false,
-        "eq": false
+        "eq": true
        },
        {
         "s": "+14 Critical Strike",
@@ -17105,73 +16975,12 @@
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increases your pet's armor by 10%."
-      ],
-      "req": "",
-      "reqClass": "Classes: Hunter",
-      "dur": "Durability 140 / 140",
-      "sell": 38763,
-      "desc": "",
-      "set": {
-       "name": "Beastmaster Armor (6/8)",
-       "items": [
-        {
-         "n": "Beastmaster's Treads",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Tunic",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Cap",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Legs",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Mantle",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Waist",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Bindings",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        }
-       ]
-      }
+      "spells": [],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 120 / 120",
+      "sell": 33256,
+      "desc": ""
      }
     },
     {
@@ -17246,31 +17055,31 @@
       "sell": 18481,
       "desc": "",
       "set": {
-       "name": "Beastmaster Armor (6/8)",
+       "name": "Beastmaster Armor (1/8)",
        "items": [
         {
-         "n": "Beastmaster's Treads",
-         "eq": true
+         "n": "Beastmaster's Boots",
+         "eq": false
         },
         {
-         "n": "Beastmaster's Tunic",
-         "eq": true
+         "n": "Beastmaster's Chest",
+         "eq": false
         },
         {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
+         "n": "Beastmaster's Gloves",
+         "eq": false
         },
         {
-         "n": "Beastmaster's Cap",
-         "eq": true
+         "n": "Beastmaster's Helm",
+         "eq": false
         },
         {
          "n": "Beastmaster's Legs",
          "eq": false
         },
         {
-         "n": "Beastmaster's Mantle",
-         "eq": true
+         "n": "Beastmaster's Shoulders",
+         "eq": false
         },
         {
          "n": "Beastmaster's Waist",
@@ -17283,24 +17092,24 @@
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
+         "s": "(3) Set: Restores 8 mana per 5 sec.",
+         "on": false
         },
         {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
+         "s": "(4) Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
+         "on": false
         },
         {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(5) Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+         "on": false
         },
         {
-         "s": "Set: +40 Attack Power.",
-         "on": true
+         "s": "(6) Set: +40 Attack Power.",
+         "on": false
         }
        ]
       }
@@ -17309,105 +17118,44 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 226883,
-     "name": "Beastmaster's Gauntlets",
-     "quality": "EPIC",
+     "itemId": 13963,
+     "name": "Voone's Vice Grips",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
       "Enchanted: Agility +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132944.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132949.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Mail",
-      "armor": "223 Armor",
+      "armor": "221 Armor",
       "stats": [
        {
-        "s": "+10 Intellect",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Agility",
+        "s": "+15 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Stamina",
+        "s": "+15 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increases your pet's critical strike chance by 2%."
-      ],
+      "spells": [],
       "req": "",
-      "reqClass": "Classes: Hunter",
-      "dur": "Durability 49 / 50",
-      "sell": 14593,
-      "desc": "",
-      "set": {
-       "name": "Beastmaster Armor (6/8)",
-       "items": [
-        {
-         "n": "Beastmaster's Treads",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Tunic",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Cap",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Legs",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Mantle",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Waist",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Bindings",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        }
-       ]
-      }
+      "reqClass": "",
+      "dur": "Durability 40 / 40",
+      "sell": 14922,
+      "desc": ""
      }
     },
     {
@@ -17499,105 +17247,44 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 226881,
-     "name": "Beastmaster's Treads",
-     "quality": "EPIC",
+     "itemId": 13967,
+     "name": "Windreaver Greaves",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
       "Enchanted: Agility +7"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132588.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Mail",
-      "armor": "266 Armor",
+      "armor": "247 Armor",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+4 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+24 Agility",
+        "s": "+20 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Stamina",
+        "s": "+10 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
-      "spells": [
-       "Equip: Increases damage dealt by your pet by 3%."
-      ],
-      "req": "",
-      "reqClass": "Classes: Hunter",
-      "dur": "Durability 70 / 70",
-      "sell": 30856,
-      "desc": "",
-      "set": {
-       "name": "Beastmaster Armor (6/8)",
-       "items": [
-        {
-         "n": "Beastmaster's Treads",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Tunic",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Gauntlets",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Cap",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Legs",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Mantle",
-         "eq": true
-        },
-        {
-         "n": "Beastmaster's Waist",
-         "eq": false
-        },
-        {
-         "n": "Beastmaster's Bindings",
-         "eq": true
-        }
-       ],
-       "effects": [
-        {
-         "s": "Set: +8 All Resistances.",
-         "on": true
-        },
-        {
-         "s": "Set: Restores 8 mana per 5 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana.",
-         "on": true
-        },
-        {
-         "s": "Set: When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
-         "on": true
-        },
-        {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        }
-       ]
-      }
+      "spells": [],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 60 / 60",
+      "sell": 23607,
+      "desc": ""
      }
     },
     {
@@ -17690,40 +17377,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
+     "itemId": 22321,
+     "name": "Heart of Wyrmthalak",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 3750,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 17904,
-     "name": "Stormpike Insignia Rank 6",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133433.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -17732,29 +17392,47 @@
       "armor": "",
       "stats": [
        {
-        "s": "+24 Dodge",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+30 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Frost Resistance",
+        "s": "+13 Fire Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [
-       "Use: Returns you to the sanctuary of Dun Baldar. (1 Sec Cooldown)"
+       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
+      ],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "",
+      "sell": 20891,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "The Eye of Command"
+      "sell": 23033,
+      "desc": ""
      }
     },
     {
@@ -17859,19 +17537,19 @@
     "trees": [
      {
       "name": "Beast Mastery",
-      "points": 32
-     },
-     {
-      "name": "Marksmanship",
       "points": 5
      },
      {
+      "name": "Marksmanship",
+      "points": 41
+     },
+     {
       "name": "Survival",
-      "points": 14
+      "points": 5
      }
     ],
-    "split": "32/5/14",
-    "main": "Beast Mastery"
+    "split": "5/41/5",
+    "main": "Marksmanship"
    },
    "professions": {
     "primaries": [
@@ -17920,12 +17598,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4367
+     "v": 3497
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3705
+     "v": 3585
     },
     {
      "k": "strength",
@@ -17935,17 +17613,17 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 413
+     "v": 423
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 212
+     "v": 154
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 151
+     "v": 143
     },
     {
      "k": "spirit",
@@ -17955,17 +17633,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3034
+     "v": 2818
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 687
+     "v": 800
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 1036
+     "v": 1159
     },
     {
      "k": "spell_power",
@@ -17975,25 +17653,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.77,
+     "v": 17.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.81,
+     "v": 17.99,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 9.09,
+     "v": 14.96,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.42,
+     "v": 16.95,
      "p": 1
     },
     {
