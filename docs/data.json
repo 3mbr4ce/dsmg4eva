@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798033128934,
+ "generatedAt": 1798035260839,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7046,7 +7046,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798028039000,
+   "lastLogin": 1798034366000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15354,7 +15354,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798026987000,
+   "lastLogin": 1798034295000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15395,7 +15395,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 48 / 80",
+      "dur": "Durability 74 / 80",
       "sell": 31277,
       "desc": ""
      }
@@ -15479,7 +15479,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 72 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15575,7 +15575,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 107 / 165",
+      "dur": "Durability 153 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15734,7 +15734,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 30 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15846,7 +15846,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 32 / 55",
+      "dur": "Durability 51 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15951,7 +15951,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 25 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16063,7 +16063,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 58 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16170,7 +16170,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 52 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16419,7 +16419,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 67 / 105",
+      "dur": "Durability 98 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16432,43 +16432,40 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 22336,
-     "name": "Draconian Aegis of the Legion",
+     "itemId": 13375,
+     "name": "Crest of Retribution",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134948.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,153 Armor",
+      "armor": "2,057 Armor",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Spell Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+9 Spell Damage Vs Dragonkin",
+        "s": "+6 Block",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 58",
+      "spells": [
+       "Equip: Deals 6 to 39 Physical damage every time you block."
+      ],
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 42 / 100",
-      "sell": 36852,
+      "dur": "Durability 93 / 100",
+      "sell": 31835,
       "desc": ""
      }
     },
@@ -16561,7 +16558,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6666
+     "v": 6561
     },
     {
      "k": "power",
@@ -16571,7 +16568,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 115
+     "v": 129
     },
     {
      "k": "agility",
@@ -16581,7 +16578,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 361
+     "v": 354
     },
     {
      "k": "intellect",
@@ -16596,12 +16593,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6523
+     "v": 6421
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 404
+     "v": 432
     },
     {
      "k": "ranged_attack_power",
@@ -16611,7 +16608,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 281
+     "v": 263
     },
     {
      "k": "melee_crit",
@@ -16646,7 +16643,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 9.2,
+     "v": 10.4,
      "p": 1
     },
     {
@@ -16677,7 +16674,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 10658,
+      "v": 10908,
       "max": 21000,
       "tier": 6
      },
@@ -16725,7 +16722,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1587
+   "questsDone": 1592
   },
   {
    "friend": "Zewazi",
