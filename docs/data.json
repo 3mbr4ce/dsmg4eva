@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1797983622064,
+ "generatedAt": 1797986903521,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-16T07",
@@ -17932,10 +17932,10 @@
    "surname": "Mokoko",
    "fullName": "Atturom Mokoko",
    "level": 43,
-   "experience": 32473,
+   "experience": 97066,
    "xpToLevel": 106300,
-   "xpPct": 30.55,
-   "levelProgress": 43.31,
+   "xpPct": 91.31,
+   "levelProgress": 43.91,
    "className": "Hunter",
    "classId": 3,
    "race": "Night Elf",
@@ -17944,7 +17944,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797974957000,
+   "lastLogin": 1797986163000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18003,7 +18003,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 39 / 60",
+      "dur": "Durability 28 / 60",
       "sell": 6038,
       "desc": ""
      }
@@ -18011,36 +18011,41 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12040,
-     "name": "Forest Pendant of the Monkey",
-     "quality": "UNCOMMON",
+     "itemId": 10824,
+     "name": "Amberglow Talisman",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+1 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+10 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 33",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 4164,
+      "sell": 7201,
       "desc": ""
      }
     },
@@ -18075,7 +18080,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 46 / 70",
+      "dur": "Durability 29 / 70",
       "sell": 6976,
       "desc": ""
      }
@@ -18142,7 +18147,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 65 / 100",
+      "dur": "Durability 45 / 100",
       "sell": 5915,
       "desc": ""
      }
@@ -18228,7 +18233,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 17 / 35",
       "sell": 3221,
       "desc": ""
      }
@@ -18259,7 +18264,7 @@
       "spells": [],
       "req": "Requires Level 34",
       "reqClass": "",
-      "dur": "Durability 24 / 35",
+      "dur": "Durability 17 / 35",
       "sell": 2950,
       "desc": ""
      }
@@ -18295,7 +18300,7 @@
       "spells": [],
       "req": "Requires Level 41",
       "reqClass": "",
-      "dur": "Durability 23 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 5050,
       "desc": ""
      }
@@ -18336,7 +18341,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 75",
+      "dur": "Durability 36 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -18372,7 +18377,7 @@
       "spells": [],
       "req": "Requires Level 35",
       "reqClass": "",
-      "dur": "Durability 33 / 50",
+      "dur": "Durability 21 / 50",
       "sell": 5221,
       "desc": ""
      }
@@ -18535,7 +18540,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 56 / 85",
+      "dur": "Durability 44 / 85",
       "sell": 14754,
       "desc": "",
       "weapon": {
@@ -18573,7 +18578,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 43 / 65",
+      "dur": "Durability 28 / 65",
       "sell": 11369,
       "desc": "",
       "weapon": {
@@ -18586,23 +18591,23 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 381,
+    "hk": 410,
     "rank": 0,
     "rankName": "Unranked"
    },
    "spec": {
     "trees": [
      {
-      "name": "Beast Mastery",
+      "name": "Marksmanship",
       "points": 31
      },
      {
-      "name": "Marksmanship",
+      "name": "Survival",
       "points": 3
      }
     ],
     "split": "31/3",
-    "main": "Beast Mastery"
+    "main": "Marksmanship"
    },
    "professions": {
     "primaries": [
@@ -18628,9 +18633,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 226,
+      "skill": 232,
       "max": 300,
-      "recipes": 14
+      "recipes": 15
      }
     ]
    },
@@ -18645,7 +18650,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2025
+     "v": 2055
     },
     {
      "k": "power",
@@ -18660,12 +18665,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 217
+     "v": 213
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 102
+     "v": 104
     },
     {
      "k": "intellect",
@@ -18675,22 +18680,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 82
+     "v": 92
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1676
+     "v": 1668
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 340
+     "v": 382
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 526
+     "v": 564
     },
     {
      "k": "spell_power",
@@ -18700,31 +18705,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.37,
+     "v": 8.46,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.97,
+     "v": 10.9,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.66,
+     "v": 9.66,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.73,
+     "v": 11.59,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 3.6,
+     "v": 6.68,
      "p": 1
     },
     {
@@ -18753,28 +18758,28 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 7953,
+      "v": 8128,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 7426,
+      "v": 7976,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 3506,
+      "v": 3831,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 907,
+      "v": 1082,
       "max": 12000,
       "tier": 5
      },
@@ -18787,10 +18792,10 @@
      },
      {
       "name": "Booty Bay",
-      "standing": "Neutral",
-      "v": 2693,
-      "max": 3000,
-      "tier": 3
+      "standing": "Friendly",
+      "v": 434,
+      "max": 6000,
+      "tier": 4
      }
     ]
    },
@@ -18808,7 +18813,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 548
+   "questsDone": 566
   },
   {
    "friend": "Kusou",
@@ -18820,10 +18825,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 49,
-   "experience": 81900,
+   "experience": 119816,
    "xpToLevel": 141200,
-   "xpPct": 58,
-   "levelProgress": 49.58,
+   "xpPct": 84.86,
+   "levelProgress": 49.85,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18832,7 +18837,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797900726000,
+   "lastLogin": 1797986141000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18901,7 +18906,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 16 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -18973,7 +18978,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 16 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -19037,8 +19042,33 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 29 / 85",
+      "dur": "Durability 72 / 85",
       "sell": 8002,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TABARD",
+     "slotName": "Tabard",
+     "itemId": 5976,
+     "name": "Guild Tabard",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "TABARD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135026.jpg",
+     "tt": {
+      "bind": "",
+      "unique": "",
+      "inv": "Tabard",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 2500,
       "desc": ""
      }
     },
@@ -19073,7 +19103,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 16 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19113,7 +19143,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 14 / 35",
+      "dur": "Durability 31 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19154,7 +19184,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 8 / 30",
+      "dur": "Durability 26 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19197,7 +19227,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 29 / 75",
+      "dur": "Durability 68 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -19230,7 +19260,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 21 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19348,13 +19378,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11122,
-     "name": "Carrot on a Stick",
+     "itemId": 270226,
+     "name": "Golden Banana",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -19363,12 +19393,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Increases mount speed by 3%."
+       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 9297,
       "desc": ""
      }
     },
@@ -19380,7 +19410,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (111 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19400,7 +19432,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 34 / 90",
+      "dur": "Durability 81 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19418,7 +19450,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (128 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19436,7 +19470,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 90",
+      "dur": "Durability 80 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19477,7 +19511,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 95 / 240",
+      "dur": "Durability 214 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19490,7 +19524,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 626,
+    "hk": 658,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19538,7 +19572,7 @@
      },
      {
       "name": "First Aid",
-      "skill": 251,
+      "skill": 253,
       "max": 300,
       "recipes": 13
      }
@@ -19610,13 +19644,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.08,
+     "v": 10.12,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.56,
+     "v": 8.2,
      "p": 1
     },
     {
@@ -19628,13 +19662,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.15,
+     "v": 14.19,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.76,
+     "v": 10.8,
      "p": 1
     },
     {
@@ -19691,14 +19725,14 @@
      {
       "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 5055,
+      "v": 5785,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4720,
+      "v": 5085,
       "max": 6000,
       "tier": 4
      }
@@ -19718,7 +19752,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 693
+   "questsDone": 701
   },
   {
    "friend": "Tryi",
@@ -19730,10 +19764,10 @@
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
    "level": 49,
-   "experience": 84611,
+   "experience": 121473,
    "xpToLevel": 141200,
-   "xpPct": 59.92,
-   "levelProgress": 49.6,
+   "xpPct": 86.03,
+   "levelProgress": 49.86,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19742,37 +19776,42 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797900728000,
+   "lastLogin": 1797986181000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 10073,
-     "name": "Righteous Helmet of Strength",
+     "itemId": 9953,
+     "name": "Chieftain's Headdress of the Tiger",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "111 Armor",
+      "armor": "107 Armor",
       "stats": [
        {
-        "s": "+22 Strength",
+        "s": "+14 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 47",
+      "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
-      "sell": 9858,
+      "dur": "Durability 30 / 50",
+      "sell": 8467,
       "desc": ""
      }
     },
@@ -19838,7 +19877,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 43 / 50",
+      "dur": "Durability 22 / 50",
       "sell": 7962,
       "desc": ""
      }
@@ -19917,7 +19956,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 75 / 85",
+      "dur": "Durability 38 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19978,7 +20017,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 17 / 30",
       "sell": 4855,
       "desc": ""
      }
@@ -20018,7 +20057,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 21 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -20054,7 +20093,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 6669,
       "desc": ""
      }
@@ -20062,67 +20101,63 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 9624,
-     "name": "Triprunner Dungarees",
-     "quality": "RARE",
+     "itemId": 8262,
+     "name": "Serpentskin Leggings",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "101 Armor",
+      "armor": "124 Armor",
       "stats": [
        {
-        "s": "+18 Agility",
+        "s": "+16 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Strength",
+        "s": "+13 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Stamina",
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 68 / 75",
-      "sell": 5252,
+      "dur": "Durability 43 / 65",
+      "sell": 14605,
       "desc": ""
      }
     },
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 4109,
-     "name": "Excelsior Boots",
+     "itemId": 8256,
+     "name": "Serpentskin Boots",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132541.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Feet",
       "sub": "Leather",
-      "armor": "77 Armor",
+      "armor": "94 Armor",
       "stats": [
        {
-        "s": "+9 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
@@ -20130,13 +20165,18 @@
         "s": "+7 Strength",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+8 Stamina",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
-      "sell": 4393,
+      "dur": "Durability 32 / 45",
+      "sell": 10261,
       "desc": ""
      }
     },
@@ -20215,13 +20255,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 280766,
-     "name": "Satchel of Potions",
+     "itemId": 270226,
+     "name": "Golden Banana",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133633.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20230,13 +20270,13 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 2489,
-      "desc": "Not every potion is meant for consumption."
+      "sell": 9297,
+      "desc": ""
      }
     },
     {
@@ -20297,7 +20337,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
+      "dur": "Durability 52 / 85",
       "sell": 28889,
       "desc": "",
       "weapon": {
@@ -20337,7 +20377,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 672,
+    "hk": 705,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20400,12 +20440,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 170
+     "v": 172
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 172
+     "v": 185
     },
     {
      "k": "stamina",
@@ -20425,12 +20465,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1214
+     "v": 1220
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 320
+     "v": 324
     },
     {
      "k": "ranged_attack_power",
@@ -20445,13 +20485,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.07,
+     "v": 7.89,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.99,
+     "v": 2.81,
      "p": 1
     },
     {
@@ -20463,7 +20503,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.51,
+     "v": 15.37,
      "p": 1
     },
     {
@@ -20524,16 +20564,16 @@
       "tier": 5
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Booty Bay",
       "standing": "Friendly",
-      "v": 4815,
+      "v": 5170,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Booty Bay",
+      "name": "Gelkis Clan Centaur",
       "standing": "Friendly",
-      "v": 4445,
+      "v": 4815,
       "max": 6000,
       "tier": 4
      }
@@ -20553,7 +20593,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 709
+   "questsDone": 715
   },
   {
    "friend": "Daytona",
