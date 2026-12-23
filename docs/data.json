@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798065546734,
+ "generatedAt": 1798066466109,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11805,7 +11805,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798046541000,
+   "lastLogin": 1798066293000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -11846,7 +11846,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 26 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -11854,22 +11854,22 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12103,
-     "name": "Star of Mystaria",
+     "itemId": 18289,
+     "name": "Barbed Thorn Necklace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
@@ -11879,21 +11879,16 @@
         "eq": false
        },
        {
-        "s": "+13 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
+        "s": "+21 Nature Damage",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 16061,
       "desc": ""
      }
     },
@@ -11938,7 +11933,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 47 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -12029,7 +12024,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 38 / 100",
       "sell": 33851,
       "desc": ""
      }
@@ -12082,7 +12077,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 19 / 40",
       "sell": 12769,
       "desc": "",
       "set": {
@@ -12194,7 +12189,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 21 / 40",
       "sell": 14211,
       "desc": "",
       "set": {
@@ -12304,7 +12299,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 21 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12371,43 +12366,43 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 252486,
-     "name": "Ironfeather Leggings",
+     "itemId": 278414,
+     "name": "Miststalker Leggings",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Spell Power +6 and Armor +40"
+      "Enchanted: Haste +1%"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134651.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134585.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "164 Armor",
+      "armor": "173 Armor",
       "stats": [
        {
-        "s": "+18 Intellect",
+        "s": "+12 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+38 Spell Power",
+        "s": "+36 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "Durability 90 / 90",
-      "sell": 33639,
+      "sell": 44197,
       "desc": ""
      }
     },
@@ -12454,7 +12449,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 28 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12582,13 +12577,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 272438,
+     "name": "Weakness Analyzer",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/321487.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12597,18 +12592,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Critical Strike",
+        "s": "+18 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Use: Increases your critical strike chance with all spells and attacks by 5% for 20 sec or until you deal a non-periodic critical effect. (6 Min Cooldown)"
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 16250,
       "desc": ""
      }
     },
@@ -12621,8 +12616,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Revelation",
-      "Flametongue 6"
+      "Enchanted: Revelation"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
@@ -12651,7 +12645,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 46 / 75",
       "sell": 113207,
       "desc": "",
       "weapon": {
@@ -12697,7 +12691,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 60 / 100",
       "sell": 33426,
       "desc": ""
      }
@@ -12740,18 +12734,18 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 32
+      "points": 35
      },
      {
       "name": "Enhancement",
-      "points": 11
+      "points": 5
      },
      {
       "name": "Restoration",
-      "points": 8
+      "points": 11
      }
     ],
-    "split": "32/11/8",
+    "split": "35/5/11",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -12800,7 +12794,7 @@
     {
      "k": "power",
      "label": "Mana",
-     "v": 4840
+     "v": 4420
     },
     {
      "k": "strength",
@@ -12820,17 +12814,17 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 240
+     "v": 212
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 159
+     "v": 152
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3815
+     "v": 3784
     },
     {
      "k": "attack_power",
@@ -12845,24 +12839,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 388
+     "v": 390
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.8,
+     "v": 7.82,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.8,
+     "v": 7.82,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.86,
+     "v": 12.88,
      "p": 1
     },
     {
@@ -12886,13 +12880,13 @@
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     }
    ],
@@ -12929,28 +12923,28 @@
       "tier": 5
      },
      {
+      "name": "Argent Dawn",
+      "standing": "Honored",
+      "v": 909,
+      "max": 12000,
+      "tier": 5
+     },
+     {
       "name": "Azeroth Commerce Authority",
       "standing": "Honored",
       "v": 575,
       "max": 12000,
       "tier": 5
-     },
-     {
-      "name": "Argent Dawn",
-      "standing": "Friendly",
-      "v": 4642,
-      "max": 6000,
-      "tier": 4
      }
     ]
    },
    "achievements": {
     "points": 1,
-    "count": 12,
+    "count": 13,
     "recent": [
+     "Conqueror of the Wilds",
      "Conqueror of the Lair",
-     "Artisan Alchemist",
-     "Expert Alchemist"
+     "Artisan Alchemist"
     ]
    },
    "collections": {
@@ -12958,7 +12952,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 891
+   "questsDone": 897
   },
   {
    "friend": "Gareth",
