@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798036759488,
+ "generatedAt": 1798040322408,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -14068,7 +14068,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798032133000,
+   "lastLogin": 1798040262000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14107,7 +14107,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 65 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -14199,7 +14199,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 66 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -14355,7 +14355,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 111 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -14485,7 +14485,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 40 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14595,7 +14595,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 43 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14700,7 +14700,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14805,7 +14805,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 82 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36560,
       "desc": ""
      }
@@ -14846,7 +14846,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 52 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -14895,13 +14895,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 12548,
-     "name": "Magni's Will",
+     "itemId": 272409,
+     "name": "Ring of Awareness",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14910,26 +14910,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Strength",
+        "s": "+8 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Critical Strike",
+        "s": "+9 Defense",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 19896,
+      "sell": 23961,
       "desc": ""
      }
     },
@@ -15007,9 +15007,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Wizard Oil"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15037,7 +15035,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15085,7 +15083,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 69 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35098,
       "desc": ""
      }
@@ -15115,7 +15113,7 @@
     "primaries": [
      {
       "name": "Blacksmithing",
-      "skill": 226,
+      "skill": 235,
       "max": 300,
       "recipes": 94
      },
@@ -15129,15 +15127,15 @@
     "secondaries": [
      {
       "name": "Cooking",
-      "skill": 255,
+      "skill": 300,
       "max": 300,
       "recipes": 28
      },
      {
       "name": "Fishing",
-      "skill": 23,
-      "max": 75,
-      "recipes": 1
+      "skill": 100,
+      "max": 150,
+      "recipes": 2
      },
      {
       "name": "First Aid",
@@ -15158,7 +15156,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5421
+     "v": 5451
     },
     {
      "k": "power",
@@ -15168,7 +15166,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 163
+     "v": 164
     },
     {
      "k": "agility",
@@ -15178,7 +15176,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 288
+     "v": 290
     },
     {
      "k": "intellect",
@@ -15198,7 +15196,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 506
+     "v": 508
     },
     {
      "k": "ranged_attack_power",
@@ -15208,42 +15206,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 157
+     "v": 133
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.54,
+     "v": 10.54,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.5,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.64,
+     "v": 12.64,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.44,
+     "v": 5.8,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.15,
+     "v": 12.51,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.4,
+     "v": 6.76,
      "p": 1
     },
     {
@@ -15301,7 +15299,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Friendly",
-      "v": 4089,
+      "v": 4877,
       "max": 6000,
       "tier": 4
      }
@@ -15321,7 +15319,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1066
+   "questsDone": 1076
   },
   {
    "friend": "Gareth",
