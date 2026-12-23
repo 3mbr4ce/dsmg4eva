@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798025072257,
+ "generatedAt": 1798028261833,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -2994,7 +2994,7 @@
    },
    "collections": {
     "mounts": 2,
-    "pets": 0,
+    "pets": 1,
     "toys": 0
    },
    "questsDone": 536,
@@ -7046,7 +7046,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797979809000,
+   "lastLogin": 1798028039000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14077,7 +14077,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1797976128000,
+   "lastLogin": 1798027654000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15124,21 +15124,21 @@
       "name": "Blacksmithing",
       "skill": 226,
       "max": 300,
-      "recipes": 45
+      "recipes": 94
      },
      {
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 77
+      "recipes": 79
      }
     ],
     "secondaries": [
      {
       "name": "Cooking",
-      "skill": 79,
-      "max": 150,
-      "recipes": 13
+      "skill": 255,
+      "max": 300,
+      "recipes": 28
      },
      {
       "name": "Fishing",
@@ -15316,11 +15316,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 12,
+    "count": 13,
     "recent": [
+     "Novice Spelunker",
      "Artisan Engineer",
-     "Expert Engineer",
-     "Journeyman Engineer"
+     "Expert Engineer"
     ]
    },
    "collections": {
@@ -15328,7 +15328,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1062
+   "questsDone": 1065
   },
   {
    "friend": "Gareth",
@@ -15352,7 +15352,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1797983400000,
+   "lastLogin": 1798026987000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15393,7 +15393,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 48 / 80",
       "sell": 31277,
       "desc": ""
      }
@@ -15477,7 +15477,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 72 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15573,7 +15573,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 107 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15732,7 +15732,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 30 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15844,7 +15844,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 32 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15949,7 +15949,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 25 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16061,7 +16061,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 58 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16168,7 +16168,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 52 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16417,7 +16417,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 67 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16465,7 +16465,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 42 / 100",
       "sell": 36852,
       "desc": ""
      }
@@ -16620,7 +16620,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.6,
+     "v": 4.64,
      "p": 1
     },
     {
@@ -16675,7 +16675,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 10308,
+      "v": 10658,
       "max": 21000,
       "tier": 6
      },
@@ -16723,7 +16723,7 @@
     "pets": 10,
     "toys": 2
    },
-   "questsDone": 1591
+   "questsDone": 1587
   },
   {
    "friend": "Zewazi",
