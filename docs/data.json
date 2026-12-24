@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798112363755,
+ "generatedAt": 1798117979739,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7081,7 +7081,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798035952000,
+   "lastLogin": 1798117501000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7150,7 +7150,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 66 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7229,7 +7229,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 67 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7363,7 +7363,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 164 / 165",
+      "dur": "Durability 148 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7520,7 +7520,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7573,7 +7573,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 84 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7616,7 +7616,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7786,33 +7786,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 18639,
-     "name": "Ultra-Flash Shadow Reflector",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133874.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+20 Shadow Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Reflects Shadow spells back at their caster for 5 sec. (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 12500,
+      "sell": 100000,
       "desc": ""
      }
     },
@@ -7846,7 +7840,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 119 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7900,7 +7894,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1798,
+    "hk": 1976,
     "rank": 6,
     "rankName": "Knight"
    },
