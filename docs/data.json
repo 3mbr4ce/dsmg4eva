@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798147445679,
+ "generatedAt": 1798152130828,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11810,7 +11810,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798141503000,
+   "lastLogin": 1798151719000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12756,16 +12756,16 @@
    "professions": {
     "primaries": [
      {
+      "name": "Engineering",
+      "skill": 225,
+      "max": 225,
+      "recipes": 53
+     },
+     {
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
       "recipes": 44
-     },
-     {
-      "name": "Herbalism",
-      "skill": 300,
-      "max": 300,
-      "recipes": 4
      }
     ],
     "secondaries": [
@@ -12945,11 +12945,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 13,
+    "count": 15,
     "recent": [
-     "Conqueror of the Wilds",
-     "Conqueror of the Lair",
-     "Artisan Alchemist"
+     "Expert Engineer",
+     "Journeyman Engineer",
+     "Conqueror of the Wilds"
     ]
    },
    "collections": {
