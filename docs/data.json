@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798235665267,
+ "generatedAt": 1798239229436,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7096,7 +7096,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798216647000,
+   "lastLogin": 1798238629000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7165,7 +7165,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 54 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7244,7 +7244,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 60 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7378,7 +7378,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 127 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7446,7 +7446,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 34 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 17509,
       "desc": ""
      }
@@ -7454,48 +7454,40 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 278418,
-     "name": "Suffocating Gauntlets",
-     "quality": "EPIC",
+     "itemId": 18722,
+     "name": "Death Grips",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
       "Enchanted: Agility +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "461 Armor",
+      "armor": "404 Armor",
       "stats": [
        {
-        "s": "+16 Strength",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+24 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Defense",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Block",
+        "s": "+5 Hit",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
+      "spells": [
+       "Equip: Immune to Disarm."
+      ],
+      "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 48 / 55",
-      "sell": 28570,
+      "dur": "Durability 45 / 45",
+      "sell": 19303,
       "desc": ""
      }
     },
@@ -7535,7 +7527,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 50000,
       "desc": ""
      }
@@ -7588,7 +7580,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 72 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7631,7 +7623,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7774,46 +7766,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+12 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
-      ],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "",
-      "sell": 18047,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7822,13 +7781,39 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+      ],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "",
+      "sell": 100000,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 13209,
+     "name": "Seal of the Dawn",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -7862,7 +7847,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 116 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -7981,7 +7966,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5909
+     "v": 5549
     },
     {
      "k": "power",
@@ -7991,7 +7976,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 268
+     "v": 274
     },
     {
      "k": "agility",
@@ -8001,7 +7986,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 300
+     "v": 276
     },
     {
      "k": "intellect",
@@ -8016,7 +8001,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4225
+     "v": 4168
     },
     {
      "k": "attack_power",
@@ -8026,7 +8011,7 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 440
+     "v": 428
     },
     {
      "k": "spell_power",
@@ -8036,13 +8021,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20,
+     "v": 19,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.04,
+     "v": 12.2,
      "p": 1
     },
     {
@@ -8054,19 +8039,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.28,
+     "v": 8,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 5,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.28,
+     "v": 5,
      "p": 1
     },
     {
@@ -8117,7 +8102,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 180,
+      "v": 504,
       "max": 21000,
       "tier": 6
      },
