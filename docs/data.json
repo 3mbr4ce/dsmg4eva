@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798197856966,
+ "generatedAt": 1798201047622,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5334,10 +5334,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 32,
-   "experience": 35335,
+   "experience": 45256,
    "xpToLevel": 54500,
-   "xpPct": 64.83,
-   "levelProgress": 32.65,
+   "xpPct": 83.04,
+   "levelProgress": 32.83,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5346,7 +5346,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798197793000,
+   "lastLogin": 1798200491000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5393,13 +5393,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12020,
-     "name": "Thallium Choker of Fire Protection",
+     "itemId": 12039,
+     "name": "Tundra Necklace of the Knight",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
@@ -5408,21 +5408,26 @@
       "armor": "",
       "stats": [
        {
+        "s": "+3 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
         "s": "+5 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Fire Resistance",
+        "s": "+3 Spell Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 31",
+      "req": "Requires Level 28",
       "reqClass": "",
       "dur": "",
-      "sell": 3969,
+      "sell": 4224,
       "desc": ""
      }
     },
@@ -5462,7 +5467,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5612,7 +5617,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5859,7 +5864,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (57 |4Charge:Charges;)"
+      "Instant Poison II (29 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5874,7 +5879,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 11 / 65",
+      "dur": "Durability 10 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5894,7 +5899,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (70 |4Charge:Charges;)"
+      "Instant Poison II (58 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5909,7 +5914,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 16 / 65",
+      "dur": "Durability 15 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5950,7 +5955,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 91 / 200",
+      "dur": "Durability 89 / 200",
       "sell": 3369,
       "desc": "",
       "weapon": {
@@ -5981,7 +5986,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 176,
+      "skill": 180,
       "max": 225,
       "recipes": 11
      },
@@ -6028,7 +6033,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 54
+     "v": 57
     },
     {
      "k": "agility",
@@ -6058,7 +6063,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 259
+     "v": 262
     },
     {
      "k": "ranged_attack_power",
@@ -6068,7 +6073,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 5
+     "v": 8
     },
     {
      "k": "melee_crit",
@@ -6079,7 +6084,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.21,
+     "v": 4.29,
      "p": 1
     },
     {
@@ -6126,28 +6131,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 5253,
+      "v": 5278,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Friendly",
-      "v": 5673,
+      "v": 5773,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3450,
+      "v": 3475,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3111,
+      "v": 3136,
       "max": 6000,
       "tier": 4
      },
@@ -6181,7 +6186,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 272,
+   "questsDone": 274,
    "history": [
     [
      1797007550429,
@@ -6512,10 +6517,16 @@
      32.65,
      0,
      28
+    ],
+    [
+     1798201047622,
+     32.83,
+     0,
+     28
     ]
    ],
    "weekly": {
-    "levels": 2.31,
+    "levels": 2.49,
     "ilvl": 0,
     "hk": 18,
     "rank": 0
@@ -11800,7 +11811,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798151719000,
+   "lastLogin": 1798200189000,
    "apiItemLevel": 0,
    "gear": [
     {
