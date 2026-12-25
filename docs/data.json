@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798185248662,
+ "generatedAt": 1798197856966,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5334,10 +5334,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 32,
-   "experience": 27364,
+   "experience": 35335,
    "xpToLevel": 54500,
-   "xpPct": 50.21,
-   "levelProgress": 32.5,
+   "xpPct": 64.83,
+   "levelProgress": 32.65,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5346,7 +5346,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798122711000,
+   "lastLogin": 1798197793000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5385,7 +5385,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5462,7 +5462,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5696,7 +5696,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5739,7 +5739,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5858,7 +5858,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison II (57 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5873,7 +5874,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 14 / 65",
+      "dur": "Durability 11 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5892,7 +5893,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison II (70 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5907,7 +5909,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 17 / 65",
+      "dur": "Durability 16 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5948,7 +5950,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 92 / 200",
+      "dur": "Durability 91 / 200",
       "sell": 3369,
       "desc": "",
       "weapon": {
@@ -5961,7 +5963,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 26,
+    "hk": 28,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5979,15 +5981,15 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 175,
+      "skill": 176,
       "max": 225,
       "recipes": 11
      },
      {
       "name": "Engineering",
-      "skill": 150,
+      "skill": 195,
       "max": 225,
-      "recipes": 36
+      "recipes": 43
      }
     ],
     "secondaries": [
@@ -6089,13 +6091,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.98,
+     "v": 14.02,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -6504,12 +6506,18 @@
      32.5,
      0,
      26
+    ],
+    [
+     1798197856965,
+     32.65,
+     0,
+     28
     ]
    ],
    "weekly": {
-    "levels": 2.16,
+    "levels": 2.31,
     "ilvl": 0,
-    "hk": 16,
+    "hk": 18,
     "rank": 0
    },
    "ding60At": null
