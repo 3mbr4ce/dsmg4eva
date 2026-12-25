@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798233878226,
+ "generatedAt": 1798235665267,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -42,11 +42,11 @@
    "name": "Sir",
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
-   "level": 48,
-   "experience": 110150,
-   "xpToLevel": 135100,
-   "xpPct": 81.53,
-   "levelProgress": 48.82,
+   "level": 49,
+   "experience": 27408,
+   "xpToLevel": 141200,
+   "xpPct": 19.41,
+   "levelProgress": 49.19,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798223055000,
+   "lastLogin": 1798235235000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 23 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 25 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 40 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -351,7 +351,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 13 / 30",
       "sell": 5335,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 17 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -430,7 +430,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 17 / 30",
       "sell": 5295,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 35 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 25 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -524,31 +524,41 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 11973,
-     "name": "Hematite Link of Stamina",
-     "quality": "UNCOMMON",
+     "itemId": 276734,
+     "name": "Wrex's Pinky Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+11 Agility",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 38",
+      "req": "Requires Level 47",
       "reqClass": "",
       "dur": "",
-      "sell": 3971,
+      "sell": 12713,
       "desc": ""
      }
     },
@@ -670,7 +680,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 33 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -708,7 +718,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 45 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -754,7 +764,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 132 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -775,14 +785,18 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 2
+     },
+     {
+      "name": "Combat",
+      "points": 7
      },
      {
       "name": "Subtlety",
-      "points": 23
+      "points": 31
      }
     ],
-    "split": "16/23",
+    "split": "2/7/31",
     "main": "Subtlety"
    },
    "professions": {
@@ -832,27 +846,27 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3910
+     "v": 3956
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 110
+     "v": 100
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 78
+     "v": 79
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 167
+     "v": 180
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 213
+     "v": 214
     },
     {
      "k": "intellect",
@@ -862,22 +876,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 56
+     "v": 57
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1183
+     "v": 1209
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 388
+     "v": 404
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 429
+     "v": 456
     },
     {
      "k": "spell_power",
@@ -887,31 +901,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.47,
+     "v": 7.78,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.75,
+     "v": 5.98,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5,
+     "v": 0,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.77,
+     "v": 15.46,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.72,
+     "v": 4.6,
      "p": 1
     },
     {
@@ -941,28 +955,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 9005,
+      "v": 9042,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 3606,
+      "v": 3756,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 1141,
+      "v": 1178,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 217,
+      "v": 255,
       "max": 12000,
       "tier": 5
      },
@@ -996,7 +1010,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 617,
+   "questsDone": 623,
    "history": [
     [
      1795648391344,
@@ -1201,10 +1215,16 @@
      48.82,
      0,
      1970
+    ],
+    [
+     1798235665266,
+     49.19,
+     0,
+     1970
     ]
    ],
    "weekly": {
-    "levels": 0.18,
+    "levels": 0.55,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -19025,9 +19045,9 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 51,
-   "experience": 106968,
+   "experience": 107690,
    "xpToLevel": 153900,
-   "xpPct": 69.5,
+   "xpPct": 69.97,
    "levelProgress": 51.7,
    "className": "Rogue",
    "classId": 4,
@@ -19037,7 +19057,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798229913000,
+   "lastLogin": 1798235024000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19106,7 +19126,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 29 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19178,7 +19198,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 31 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -19242,7 +19262,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 59 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -19303,7 +19323,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 25 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19343,7 +19363,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 27 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19384,7 +19404,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 24 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19427,7 +19447,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 55 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -19460,7 +19480,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 27 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19611,7 +19631,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Instant Poison IV (106 |4Charge:Charges;)"
+      "Instant Poison IV (130 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
@@ -19632,7 +19652,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 71 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19651,7 +19671,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison IV (125 |4Charge:Charges;)"
+      "Instant Poison IV (128 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
@@ -19670,7 +19690,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19711,7 +19731,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 190 / 240",
+      "dur": "Durability 240 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19724,7 +19744,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 699,
+    "hk": 700,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19752,7 +19772,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 268,
+      "skill": 271,
       "max": 300,
       "recipes": 4
      }
@@ -19829,7 +19849,7 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 364
+     "v": 568
     },
     {
      "k": "ranged_attack_power",
