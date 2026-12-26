@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798328314104,
+ "generatedAt": 1798329218458,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -9213,7 +9213,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798258448000,
+   "lastLogin": 1798328753000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9287,7 +9287,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 21 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9376,7 +9376,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 25 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 41826,
       "desc": "",
       "set": {
@@ -9435,33 +9435,41 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 19982,
-     "name": "Duskbat Drape",
+     "itemId": 272414,
+     "name": "Howler's Furs",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133772.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "37 Armor",
+      "armor": "46 Armor",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+28 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
-      "spells": [
-       "Equip: Reduces damage from falling."
-      ],
-      "req": "",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 9541,
+      "sell": 19513,
       "desc": ""
      }
     },
@@ -9493,7 +9501,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 34 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 26729,
       "desc": ""
      }
@@ -9554,7 +9562,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 14 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9656,7 +9664,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 16 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9716,7 +9724,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 15 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -9759,7 +9767,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 31 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -9821,7 +9829,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 18 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -10026,8 +10034,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison VI (209 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816732.jpg",
      "tt": {
@@ -10061,7 +10068,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 53 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 109620,
       "desc": "",
       "weapon": {
@@ -10080,8 +10087,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison VI (214 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -10100,7 +10106,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 22 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10151,7 +10157,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 131 / 285",
+      "dur": "Durability 285 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -10172,15 +10178,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 35
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "16/35",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -10229,12 +10239,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3898
+     "v": 4018
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
@@ -10244,12 +10254,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 265
+     "v": 251
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 177
+     "v": 185
     },
     {
      "k": "intellect",
@@ -10264,12 +10274,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1653
+     "v": 1634
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 688
+     "v": 702
     },
     {
      "k": "ranged_attack_power",
@@ -10284,13 +10294,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.64,
+     "v": 21.16,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 19.92,
+     "v": 19.48,
      "p": 1
     },
     {
@@ -10302,13 +10312,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.13,
+     "v": 17.2,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.84,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -10366,7 +10376,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 193,
+      "v": 3342,
       "max": 12000,
       "tier": 5
      },
@@ -10391,9 +10401,9 @@
    "collections": {
     "mounts": 1,
     "pets": 2,
-    "toys": 1
+    "toys": 2
    },
-   "questsDone": 995
+   "questsDone": 1006
   },
   {
    "friend": "Panzer",
