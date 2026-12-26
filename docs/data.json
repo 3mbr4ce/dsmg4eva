@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798319437476,
+ "generatedAt": 1798320257185,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 49,
-   "experience": 27408,
+   "experience": 64046,
    "xpToLevel": 141200,
-   "xpPct": 19.41,
-   "levelProgress": 49.19,
+   "xpPct": 45.36,
+   "levelProgress": 49.45,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798235235000,
+   "lastLogin": 1798319845000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -124,7 +124,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 23 / 45",
+      "dur": "Durability 16 / 45",
       "sell": 3929,
       "desc": ""
      }
@@ -196,7 +196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 25 / 50",
+      "dur": "Durability 17 / 50",
       "sell": 9369,
       "desc": ""
      }
@@ -270,7 +270,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 40 / 85",
+      "dur": "Durability 25 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -351,7 +351,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 13 / 30",
+      "dur": "Durability 9 / 30",
       "sell": 5335,
       "desc": ""
      }
@@ -394,7 +394,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 17 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -430,7 +430,7 @@
       "spells": [],
       "req": "Requires Level 44",
       "reqClass": "",
-      "dur": "Durability 17 / 30",
+      "dur": "Durability 12 / 30",
       "sell": 5295,
       "desc": ""
      }
@@ -473,7 +473,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 35 / 75",
+      "dur": "Durability 25 / 75",
       "sell": 5252,
       "desc": ""
      }
@@ -516,7 +516,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 25 / 45",
+      "dur": "Durability 16 / 45",
       "sell": 5439,
       "desc": ""
      }
@@ -680,7 +680,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 33 / 65",
+      "dur": "Durability 22 / 65",
       "sell": 22479,
       "desc": "",
       "weapon": {
@@ -718,7 +718,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 45 / 90",
+      "dur": "Durability 34 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -764,7 +764,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 132 / 240",
+      "dur": "Durability 100 / 240",
       "sell": 6870,
       "desc": "",
       "weapon": {
@@ -901,13 +901,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.78,
+     "v": 7.86,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.98,
+     "v": 6.1,
      "p": 1
     },
     {
@@ -955,28 +955,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 9042,
+      "v": 9080,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 3756,
+      "v": 3906,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Honored",
-      "v": 1178,
+      "v": 1216,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Honored",
-      "v": 255,
+      "v": 292,
       "max": 12000,
       "tier": 5
      },
@@ -1007,10 +1007,10 @@
    },
    "collections": {
     "mounts": 1,
-    "pets": 1,
-    "toys": 0
+    "pets": 2,
+    "toys": 1
    },
-   "questsDone": 623,
+   "questsDone": 631,
    "history": [
     [
      1795732724716,
@@ -1209,10 +1209,16 @@
      49.19,
      0,
      1970
+    ],
+    [
+     1798320257185,
+     49.45,
+     0,
+     1970
     ]
    ],
    "weekly": {
-    "levels": 0.55,
+    "levels": 0.81,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
@@ -1965,8 +1971,8 @@
    },
    "collections": {
     "mounts": 1,
-    "pets": 1,
-    "toys": 0
+    "pets": 2,
+    "toys": 1
    },
    "questsDone": 134,
    "history": [
@@ -5096,12 +5102,6 @@
    "questsDone": 994,
    "history": [
     [
-     1795727603832,
-     45.66,
-     0,
-     3
-    ],
-    [
      1795734793841,
      46.23,
      0,
@@ -6167,8 +6167,8 @@
    },
    "collections": {
     "mounts": 1,
-    "pets": 1,
-    "toys": 0
+    "pets": 2,
+    "toys": 1
    },
    "questsDone": 275,
    "history": [
