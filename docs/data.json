@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798285130443,
+ "generatedAt": 1798286028994,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5323,11 +5323,11 @@
    "name": "Mahj",
    "surname": "Li",
    "fullName": "Mahj Li",
-   "level": 32,
-   "experience": 45256,
-   "xpToLevel": 54500,
-   "xpPct": 83.04,
-   "levelProgress": 32.83,
+   "level": 33,
+   "experience": 6316,
+   "xpToLevel": 58600,
+   "xpPct": 10.78,
+   "levelProgress": 33.11,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5336,7 +5336,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798200491000,
+   "lastLogin": 1798285430000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5375,7 +5375,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 47 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5457,7 +5457,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5541,7 +5541,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5607,7 +5607,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5691,7 +5691,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5734,7 +5734,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 58 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5777,7 +5777,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5853,8 +5853,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison II (29 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5869,7 +5868,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 10 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5888,8 +5887,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison II (58 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5904,7 +5902,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 15 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5945,7 +5943,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 89 / 200",
+      "dur": "Durability 200 / 200",
       "sell": 3369,
       "desc": "",
       "weapon": {
@@ -5966,17 +5964,17 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 23
+      "points": 24
      }
     ],
-    "split": "23",
+    "split": "24",
     "main": "Subtlety"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 180,
+      "skill": 186,
       "max": 225,
       "recipes": 11
      },
@@ -6013,7 +6011,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2400
+     "v": 2440
     },
     {
      "k": "power",
@@ -6023,22 +6021,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 57
+     "v": 58
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 98
+     "v": 100
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 147
+     "v": 148
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 24
+     "v": 25
     },
     {
      "k": "spirit",
@@ -6048,17 +6046,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 905
+     "v": 909
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 262
+     "v": 267
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 271
+     "v": 276
     },
     {
      "k": "spell_power",
@@ -6068,13 +6066,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.01,
+     "v": 6.86,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.29,
+     "v": 4.38,
      "p": 1
     },
     {
@@ -6086,13 +6084,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.02,
+     "v": 13.69,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.92,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6176,7 +6174,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 274,
+   "questsDone": 275,
    "history": [
     [
      1797007550429,
@@ -6513,10 +6511,16 @@
      32.83,
      0,
      28
+    ],
+    [
+     1798286028994,
+     33.11,
+     0,
+     28
     ]
    ],
    "weekly": {
-    "levels": 2.49,
+    "levels": 2.77,
     "ilvl": 0,
     "hk": 18,
     "rank": 0
