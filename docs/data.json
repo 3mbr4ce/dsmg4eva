@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798326652152,
+ "generatedAt": 1798327447135,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5095,12 +5095,6 @@
    },
    "questsDone": 994,
    "history": [
-    [
-     1795734793841,
-     46.23,
-     0,
-     3
-    ],
     [
      1795815564951,
      46.73,
@@ -11817,7 +11811,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798317368000,
+   "lastLogin": 1798326954000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12628,7 +12622,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Revelation"
+      "Enchanted: Revelation",
+      "Flametongue 5"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
@@ -12856,13 +12851,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.86,
+     "v": 7.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.86,
+     "v": 7.94,
      "p": 1
     },
     {
@@ -12937,7 +12932,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 1116,
+      "v": 2186,
       "max": 12000,
       "tier": 5
      },
@@ -19737,11 +19732,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 52,
-   "experience": 135473,
-   "xpToLevel": 160400,
-   "xpPct": 84.46,
-   "levelProgress": 52.84,
+   "level": 53,
+   "experience": 94168,
+   "xpToLevel": 167100,
+   "xpPct": 56.35,
+   "levelProgress": 53.56,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19750,7 +19745,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798309358000,
+   "lastLogin": 1798327384000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19784,7 +19779,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 38 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 8467,
       "desc": ""
      }
@@ -19851,7 +19846,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 7962,
       "desc": ""
      }
@@ -19930,7 +19925,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 61 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -19991,7 +19986,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 4855,
       "desc": ""
      }
@@ -20031,7 +20026,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 27 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -20067,7 +20062,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 6669,
       "desc": ""
      }
@@ -20110,7 +20105,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 48 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 14605,
       "desc": ""
      }
@@ -20118,41 +20113,41 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 8256,
-     "name": "Serpentskin Boots",
-     "quality": "UNCOMMON",
+     "itemId": 17728,
+     "name": "Albino Crocscale Boots",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132535.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Leather",
-      "armor": "94 Armor",
+      "armor": "105 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+20 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+5 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+6 Nature Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 47",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 38 / 45",
-      "sell": 10261,
+      "dur": "Durability 50 / 50",
+      "sell": 12676,
       "desc": ""
      }
     },
@@ -20195,13 +20190,13 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 270053,
-     "name": "Ring of Ruin",
-     "quality": "UNCOMMON",
+     "itemId": 17713,
+     "name": "Blackstone Ring",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133359.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20210,21 +20205,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+6 Agility",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+4 Strength",
+        "s": "+10 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+20 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
       "dur": "",
-      "sell": 2144,
+      "sell": 14295,
       "desc": ""
      }
     },
@@ -20258,13 +20258,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 2820,
-     "name": "Nifty Stopwatch",
+     "itemId": 17774,
+     "name": "Mark of the Chosen",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20273,53 +20273,44 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
+       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9347,
+      "sell": 8164,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 15263,
-     "name": "Royal Mallet of the Tiger",
-     "quality": "UNCOMMON",
+     "itemId": 17766,
+     "name": "Princess Theradras' Scepter",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133048.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
       "sub": "Mace",
       "armor": "",
-      "stats": [
-       {
-        "s": "+14 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Strength",
-        "neg": false,
-        "eq": false
-       }
+      "stats": [],
+      "spells": [
+       "Chance on hit: Wounds the target for 184 damage and lowers their armor by 100."
       ],
-      "spells": [],
-      "req": "Requires Level 45",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 60 / 85",
-      "sell": 28889,
+      "dur": "Durability 100 / 100",
+      "sell": 44671,
       "desc": "",
       "weapon": {
-       "dmg": "83 - 126 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(38.7 damage per second)"
+       "dmg": "126 - 190 Damage",
+       "speed": "Speed 3.40",
+       "dps": "(46.5 damage per second)"
       }
      }
     },
@@ -20353,7 +20344,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 790,
+    "hk": 803,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20365,10 +20356,10 @@
      },
      {
       "name": "Restoration",
-      "points": 12
+      "points": 13
      }
     ],
-    "split": "31/12",
+    "split": "31/13",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20406,52 +20397,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2266
+     "v": 2369
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2239
+     "v": 2269
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 175
+     "v": 151
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 188
+     "v": 179
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 95
+     "v": 99
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 94
+     "v": 95
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 94
+     "v": 96
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1250
+     "v": 1243
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 330
+     "v": 302
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 0
+     "v": 20
     },
     {
      "k": "spell_power",
@@ -20461,13 +20452,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.59,
+     "v": 5.77,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.39,
+     "v": 0.53,
      "p": 1
     },
     {
@@ -20479,7 +20470,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.55,
+     "v": 14.01,
      "p": 1
     },
     {
@@ -20512,30 +20503,30 @@
     "total": 15,
     "top": [
      {
-      "name": "Stormwind",
+      "name": "Darnassus",
       "standing": "Honored",
-      "v": 10357,
+      "v": 10568,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Darnassus",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 10268,
+      "v": 10432,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7255,
+      "v": 7330,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3231,
+      "v": 3306,
       "max": 12000,
       "tier": 5
      },
@@ -20569,7 +20560,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 789
+   "questsDone": 802
   },
   {
    "friend": "Daytona",
