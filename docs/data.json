@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798292327269,
+ "generatedAt": 1798294272919,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5324,10 +5324,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 33,
-   "experience": 6316,
+   "experience": 11467,
    "xpToLevel": 58600,
-   "xpPct": 10.78,
-   "levelProgress": 33.11,
+   "xpPct": 19.57,
+   "levelProgress": 33.2,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5336,7 +5336,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798285430000,
+   "lastLogin": 1798293767000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5375,7 +5375,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5541,7 +5541,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5691,7 +5691,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5734,7 +5734,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5777,7 +5777,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5853,7 +5853,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison II (85 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5887,7 +5888,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison II (85 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5974,7 +5976,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 186,
+      "skill": 187,
       "max": 225,
       "recipes": 11
      },
@@ -6066,7 +6068,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.86,
+     "v": 6.9,
      "p": 1
     },
     {
@@ -6084,13 +6086,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.69,
+     "v": 13.73,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.84,
      "p": 1
     },
     {
@@ -6517,10 +6519,16 @@
      33.11,
      0,
      28
+    ],
+    [
+     1798294272919,
+     33.2,
+     0,
+     28
     ]
    ],
    "weekly": {
-    "levels": 2.77,
+    "levels": 2.86,
     "ilvl": 0,
     "hk": 18,
     "rank": 0
@@ -7082,7 +7090,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798238629000,
+   "lastLogin": 1798293613000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7440,40 +7448,48 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 18722,
-     "name": "Death Grips",
-     "quality": "RARE",
+     "itemId": 278418,
+     "name": "Suffocating Gauntlets",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
       "Enchanted: Agility +10"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132947.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "404 Armor",
+      "armor": "461 Armor",
       "stats": [
        {
-        "s": "+22 Strength",
+        "s": "+16 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Hit",
+        "s": "+24 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Block",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Immune to Disarm."
-      ],
-      "req": "Requires Level 57",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
-      "sell": 19303,
+      "dur": "Durability 55 / 55",
+      "sell": 28570,
       "desc": ""
      }
     },
@@ -7779,27 +7795,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13209,
-     "name": "Seal of the Dawn",
+     "itemId": 11815,
+     "name": "Hand of Justice",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133612.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: +78 Attack Power against Undead.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -7887,9 +7909,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 2238,
-    "rank": 6,
-    "rankName": "Knight"
+    "hk": 2705,
+    "rank": 7,
+    "rankName": "Knight-Lieutenant"
    },
    "spec": {
     "trees": [
@@ -7952,7 +7974,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5549
+     "v": 5909
     },
     {
      "k": "power",
@@ -7962,7 +7984,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 274
+     "v": 268
     },
     {
      "k": "agility",
@@ -7972,7 +7994,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 276
+     "v": 300
     },
     {
      "k": "intellect",
@@ -7987,7 +8009,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4168
+     "v": 4225
     },
     {
      "k": "attack_power",
@@ -7997,7 +8019,7 @@
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 428
+     "v": 440
     },
     {
      "k": "spell_power",
@@ -8013,7 +8035,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12.2,
+     "v": 12.36,
      "p": 1
     },
     {
@@ -8025,19 +8047,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8,
+     "v": 8.28,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5,
+     "v": 5.28,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5,
+     "v": 7.28,
      "p": 1
     },
     {
@@ -8088,7 +8110,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 504,
+      "v": 828,
       "max": 21000,
       "tier": 6
      },
@@ -8103,11 +8125,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 29,
+    "count": 30,
     "recent": [
+     "Rank 7",
      "Artisan Engineer",
-     "Expert Engineer",
-     "Journeyman Engineer"
+     "Expert Engineer"
     ]
    },
    "collections": {
@@ -8115,7 +8137,7 @@
     "pets": 10,
     "toys": 4
    },
-   "questsDone": 1508
+   "questsDone": 1512
   },
   {
    "friend": "Ash",
@@ -11799,7 +11821,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798292029000,
+   "lastLogin": 1798294042000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19722,7 +19744,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798244904000,
+   "lastLogin": 1798294020000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -20361,7 +20383,7 @@
     "secondaries": [
      {
       "name": "First Aid",
-      "skill": 279,
+      "skill": 291,
       "max": 300,
       "recipes": 16
      }
@@ -20378,47 +20400,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 1591
+     "v": 2266
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 1174
+     "v": 2239
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 134
+     "v": 175
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 144
+     "v": 188
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 50
+     "v": 95
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 23
+     "v": 94
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 23
+     "v": 94
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 290
+     "v": 1250
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 248
+     "v": 330
     },
     {
      "k": "ranged_attack_power",
@@ -20433,25 +20455,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 4.05,
+     "v": 6.59,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 0,
+     "v": 1.39,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 2.25,
+     "v": 3.64,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 11.85,
+     "v": 14.39,
      "p": 1
     },
     {
