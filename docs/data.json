@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798258467860,
+ "generatedAt": 1798273511274,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -10407,7 +10407,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798101764000,
+   "lastLogin": 1798273445000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10418,7 +10418,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Haste +1%"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7672672.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -11703,13 +11705,13 @@
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     }
    ],
@@ -11763,10 +11765,10 @@
    },
    "achievements": {
     "points": 1,
-    "count": 64,
+    "count": 65,
     "recent": [
+     "Journeyman Tailor",
      "Conqueror of the Wilds",
-     "Conqueror of the Deeps",
      "Conqueror of the Deeps"
     ]
    },
