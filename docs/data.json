@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798322038171,
+ "generatedAt": 1798323895705,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -15373,9 +15373,114 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798303926000,
+   "lastLogin": 1798323496000,
    "apiItemLevel": 0,
    "gear": [
+    {
+     "slot": "HEAD",
+     "slotName": "Head",
+     "itemId": 280937,
+     "name": "Justice Greathelm",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "HEAD",
+     "enchants": [
+      "Enchanted: HP +150"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699056.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Head",
+      "sub": "Plate",
+      "armor": "643 Armor",
+      "stats": [
+       {
+        "s": "+21 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+28 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Block",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+21 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Nature Resistance",
+        "neg": false,
+        "eq": false
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 100 / 100",
+      "sell": 54310,
+      "desc": "",
+      "set": {
+       "name": "Justice Battleplate (1/6)",
+       "items": [
+        {
+         "n": "Justice Greathelm",
+         "eq": true
+        },
+        {
+         "n": "Justice Pauldrons",
+         "eq": false
+        },
+        {
+         "n": "Justice Chestguard",
+         "eq": false
+        },
+        {
+         "n": "Justice Handguards",
+         "eq": false
+        },
+        {
+         "n": "Justice Legguards",
+         "eq": false
+        },
+        {
+         "n": "Justice Sabatons",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: Increases Defense by 7.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: Reduces the cast time on your Turn Undead spell by 1.5 sec.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Reduces the chance for your melee attacks to be Dodged or Parried by 1.2%.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Reduces the duration of Forbearance any time you gain it by 10.0 sec.",
+         "on": false
+        }
+       ]
+      }
+     }
+    },
     {
      "slot": "NECK",
      "slotName": "Neck",
@@ -15420,6 +15525,47 @@
      }
     },
     {
+     "slot": "SHOULDER",
+     "slotName": "Shoulders",
+     "itemId": 14552,
+     "name": "Stockade Pauldrons",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "SHOULDER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Shoulder",
+      "sub": "Plate",
+      "armor": "472 Armor",
+      "stats": [
+       {
+        "s": "+20 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 50",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 15378,
+      "desc": ""
+     }
+    },
+    {
      "slot": "BACK",
      "slotName": "Back",
      "itemId": 272411,
@@ -15460,6 +15606,118 @@
       "dur": "",
       "sell": 16460,
       "desc": ""
+     }
+    },
+    {
+     "slot": "CHEST",
+     "slotName": "Chest",
+     "itemId": 226992,
+     "name": "Soulforge Chestguards",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "CHEST",
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Chest",
+      "sub": "Plate",
+      "armor": "684 Armor",
+      "stats": [
+       {
+        "s": "+18 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+29 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Expertise",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 165 / 165",
+      "sell": 47447,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -15512,6 +15770,549 @@
       "dur": "",
       "sell": 2500,
       "desc": ""
+     }
+    },
+    {
+     "slot": "WRIST",
+     "slotName": "Wrist",
+     "itemId": 226985,
+     "name": "Soulforge Wristguards",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WRIST",
+     "enchants": [
+      "Enchanted: Defense +9"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Wrist",
+      "sub": "Plate",
+      "armor": "296 Armor",
+      "stats": [
+       {
+        "s": "+8 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+16 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 45 / 45",
+      "sell": 22263,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "HANDS",
+     "slotName": "Hands",
+     "itemId": 226990,
+     "name": "Soulforge Handguards",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "HAND",
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Hands",
+      "sub": "Plate",
+      "armor": "393 Armor",
+      "stats": [
+       {
+        "s": "+11 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Parry",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 55 / 55",
+      "sell": 18038,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "WAIST",
+     "slotName": "Waist",
+     "itemId": 226986,
+     "name": "Soulforge Waistguard",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WAIST",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Waist",
+      "sub": "Plate",
+      "armor": "380 Armor",
+      "stats": [
+       {
+        "s": "+13 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+18 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+12 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 45 / 45",
+      "sell": 22344,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "LEGS",
+     "slotName": "Legs",
+     "itemId": 226988,
+     "name": "Soulforge Legguards",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "LEGS",
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Legs",
+      "sub": "Plate",
+      "armor": "601 Armor",
+      "stats": [
+       {
+        "s": "+16 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+24 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+16 Spell Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Block Value",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 100 / 100",
+      "sell": 47002,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": "FEET",
+     "slotName": "Feet",
+     "itemId": 226991,
+     "name": "Soulforge Sabatons",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "FEET",
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Feet",
+      "sub": "Plate",
+      "armor": "470 Armor",
+      "stats": [
+       {
+        "s": "+12 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+26 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 75 / 75",
+      "sell": 35389,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (6/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Helm",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Shoulders",
+         "eq": false
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -15662,6 +16463,94 @@
      }
     },
     {
+     "slot": "MAIN_HAND",
+     "slotName": "Main Hand",
+     "itemId": 22383,
+     "name": "Sageblade",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [
+      "Enchanted: Crusader"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135361.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Main Hand",
+      "sub": "Sword",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+6 Intellect",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 59",
+      "reqClass": "",
+      "dur": "Durability 105 / 105",
+      "sell": 84291,
+      "desc": "",
+      "weapon": {
+       "dmg": "39 - 73 Damage",
+       "speed": "Speed 1.80",
+       "dps": "(31.1 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 13375,
+     "name": "Crest of Retribution",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Thorium Spike (20-30)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,057 Armor",
+      "stats": [
+       {
+        "s": "+14 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Block",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [
+       "Equip: Deals 6 to 39 Physical damage every time you block."
+      ],
+      "req": "Requires Level 55",
+      "reqClass": "",
+      "dur": "Durability 100 / 100",
+      "sell": 31835,
+      "desc": ""
+     }
+    },
+    {
      "slot": "RANGED",
      "slotName": "Ranged",
      "itemId": 272435,
@@ -15691,7 +16580,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3703,
+    "hk": 3704,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -15721,7 +16610,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 198
+      "recipes": 199
      }
     ],
     "secondaries": [
@@ -15750,17 +16639,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3066
+     "v": 6666
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2537
+     "v": 4112
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 115
+     "v": 129
     },
     {
      "k": "agility",
@@ -15770,12 +16659,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 131
+     "v": 361
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 87
+     "v": 192
     },
     {
      "k": "spirit",
@@ -15785,12 +16674,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 181
+     "v": 6537
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 404
+     "v": 432
     },
     {
      "k": "ranged_attack_power",
@@ -15800,12 +16689,12 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 43
+     "v": 261
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 4.76,
+     "v": 11.04,
      "p": 1
     },
     {
@@ -15817,25 +16706,25 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.95,
+     "v": 13.71,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.4,
+     "v": 8.2,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.36,
+     "v": 9.91,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.36,
+     "v": 12.36,
      "p": 1
     },
     {
