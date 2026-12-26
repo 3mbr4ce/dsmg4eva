@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798317554017,
+ "generatedAt": 1798319437476,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -14098,7 +14098,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798286046000,
+   "lastLogin": 1798318836000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14137,7 +14137,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 71 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -14145,13 +14145,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 7722,
-     "name": "Triune Amulet",
+     "itemId": 275736,
+     "name": "Horn of Ve'han",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133276.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -14160,26 +14160,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Spell Power",
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+7 Spirit",
+        "s": "+13 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 39",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 7201,
+      "sell": 20797,
       "desc": ""
      }
     },
@@ -14229,7 +14229,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 64 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -14385,7 +14385,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 123 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -14515,7 +14515,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 39 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -14625,7 +14625,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -14730,7 +14730,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -14835,7 +14835,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 93 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36560,
       "desc": ""
      }
@@ -14876,7 +14876,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -15065,7 +15065,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 76 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15113,7 +15113,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 83 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35098,
       "desc": ""
      }
@@ -15151,7 +15151,7 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 80
+      "recipes": 84
      }
     ],
     "secondaries": [
@@ -15186,7 +15186,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5451
+     "v": 5496
     },
     {
      "k": "power",
@@ -15206,7 +15206,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 290
+     "v": 293
     },
     {
      "k": "intellect",
@@ -15216,7 +15216,7 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 104
+     "v": 97
     },
     {
      "k": "armor",
@@ -15236,7 +15236,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 133
+     "v": 125
     },
     {
      "k": "melee_crit",
@@ -15259,19 +15259,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 5.8,
+     "v": 6,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.51,
+     "v": 12.71,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.76,
+     "v": 6.96,
      "p": 1
     },
     {
@@ -15289,7 +15289,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
       "name": "Stormwind",
@@ -15349,7 +15349,7 @@
     "pets": 4,
     "toys": 1
    },
-   "questsDone": 1092
+   "questsDone": 1130
   },
   {
    "friend": "Gareth",
