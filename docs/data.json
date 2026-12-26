@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798245021289,
+ "generatedAt": 1798246037735,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -18724,11 +18724,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 51,
-   "experience": 107690,
-   "xpToLevel": 153900,
-   "xpPct": 69.97,
-   "levelProgress": 51.7,
+   "level": 52,
+   "experience": 78605,
+   "xpToLevel": 160400,
+   "xpPct": 49.01,
+   "levelProgress": 52.49,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18737,7 +18737,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798235024000,
+   "lastLogin": 1798245180000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -18806,7 +18806,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 21 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -18878,7 +18878,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 20 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -18942,7 +18942,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 29 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -19003,7 +19003,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 15 / 35",
       "sell": 3889,
       "desc": ""
      }
@@ -19043,7 +19043,7 @@
       ],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 16 / 35",
       "sell": 4657,
       "desc": ""
      }
@@ -19084,7 +19084,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 9 / 30",
       "sell": 3319,
       "desc": ""
      }
@@ -19127,7 +19127,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 30 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -19160,7 +19160,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 14 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -19245,33 +19245,27 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 275009,
-     "name": "Emblem of Slamming",
-     "quality": "RARE",
+     "itemId": 11122,
+     "name": "Carrot on a Stick",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133793.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134010.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+14 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Stuns target and yourself for 3 sec. Ogres are Stunned for 5 sec and refund 50% of the cooldown. (15 Min Cooldown)"
+       "Equip: Increases mount speed by 3%."
       ],
-      "req": "Requires Level 42",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9401,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -19311,7 +19305,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Instant Poison IV (130 |4Charge:Charges;)"
+      "Instant Poison IV (117 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
@@ -19328,11 +19322,11 @@
        }
       ],
       "spells": [
-       "Chance on hit: Wounds the target for 70 Physical damage."
+       "Chance on hit: Wounds the target for 17 Physical damage."
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 36 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19350,9 +19344,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Instant Poison IV (128 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19370,7 +19362,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 37 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -19411,7 +19403,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 240 / 240",
+      "dur": "Durability 103 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -19424,7 +19416,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 700,
+    "hk": 727,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19432,14 +19424,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 5
+      "points": 6
      },
      {
       "name": "Combat",
       "points": 37
      }
     ],
-    "split": "5/37",
+    "split": "6/37",
     "main": "Combat"
    },
    "professions": {
@@ -19452,7 +19444,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 271,
+      "skill": 277,
       "max": 300,
       "recipes": 4
      }
@@ -19489,7 +19481,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2991
+     "v": 2330
     },
     {
      "k": "power",
@@ -19499,42 +19491,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 77
+     "v": 28
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 157
+     "v": 72
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 144
+     "v": 97
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 32
+     "v": 8
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 44
+     "v": 11
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1218
+     "v": 262
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 568
+     "v": 422
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 597
+     "v": 414
     },
     {
      "k": "spell_power",
@@ -19544,13 +19536,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.9,
+     "v": 8.33,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.14,
+     "v": 6.57,
      "p": 1
     },
     {
@@ -19562,13 +19554,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.74,
+     "v": 6.38,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.6,
+     "v": 10.48,
      "p": 1
     },
     {
@@ -19592,7 +19584,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 14,
+    "total": 15,
     "top": [
      {
       "name": "Stormwind",
@@ -19652,7 +19644,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 757
+   "questsDone": 769
   },
   {
    "friend": "Tryi",
