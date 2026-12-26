@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798304028975,
+ "generatedAt": 1798305028321,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -17908,10 +17908,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 52,
-   "experience": 81905,
+   "experience": 92321,
    "xpToLevel": 160400,
-   "xpPct": 51.06,
-   "levelProgress": 52.51,
+   "xpPct": 57.56,
+   "levelProgress": 52.58,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -17920,7 +17920,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798302754000,
+   "lastLogin": 1798304539000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17989,7 +17989,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 21 / 50",
+      "dur": "Durability 20 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -18125,7 +18125,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 29 / 85",
+      "dur": "Durability 27 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -18310,7 +18310,7 @@
       "spells": [],
       "req": "Requires Level 39",
       "reqClass": "",
-      "dur": "Durability 30 / 75",
+      "dur": "Durability 29 / 75",
       "sell": 9207,
       "desc": ""
      }
@@ -18343,7 +18343,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 14 / 45",
+      "dur": "Durability 12 / 45",
       "sell": 4908,
       "desc": ""
      }
@@ -18455,27 +18455,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270226,
-     "name": "Golden Banana",
-     "quality": "UNCOMMON",
+     "itemId": 275009,
+     "name": "Emblem of Slamming",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133793.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+14 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Stuns target and yourself for 3 sec. Ogres are Stunned for 5 sec and refund 50% of the cooldown. (15 Min Cooldown)"
+      ],
+      "req": "Requires Level 42",
       "reqClass": "",
       "dur": "",
-      "sell": 9297,
+      "sell": 9401,
       "desc": ""
      }
     },
@@ -18487,7 +18493,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (71 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -18525,7 +18533,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [],
+     "enchants": [
+      "Instant Poison IV (107 |4Charge:Charges;)"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -18543,7 +18553,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 37 / 90",
+      "dur": "Durability 36 / 90",
       "sell": 18003,
       "desc": "",
       "weapon": {
@@ -18584,7 +18594,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 103 / 240",
+      "dur": "Durability 92 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -18597,7 +18607,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 727,
+    "hk": 728,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -18702,12 +18712,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 559
+     "v": 573
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 588
+     "v": 602
     },
     {
      "k": "spell_power",
@@ -18717,13 +18727,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.9,
+     "v": 11.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.14,
+     "v": 10.3,
      "p": 1
     },
     {
@@ -18735,13 +18745,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.52,
+     "v": 13.56,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.48,
+     "v": 10.52,
      "p": 1
     },
     {
@@ -18765,7 +18775,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 16,
+    "total": 15,
     "top": [
      {
       "name": "Stormwind",
