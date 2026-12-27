@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798412031562,
+ "generatedAt": 1798413841791,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11960,7 +11960,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798407318000,
+   "lastLogin": 1798413546000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12009,22 +12009,22 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12103,
-     "name": "Star of Mystaria",
+     "itemId": 18289,
+     "name": "Barbed Thorn Necklace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
@@ -12034,21 +12034,16 @@
         "eq": false
        },
        {
-        "s": "+13 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
+        "s": "+21 Nature Damage",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 16061,
       "desc": ""
      }
     },
@@ -12776,8 +12771,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Revelation",
-      "Wizard Oil"
+      "Enchanted: Revelation"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
@@ -12950,47 +12944,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2380
+     "v": 3490
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3460
+     "v": 4420
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 31
+     "v": 99
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 12
+     "v": 48
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 92
+     "v": 166
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 148
+     "v": 212
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 84
+     "v": 152
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 928
+     "v": 3784
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 162
+     "v": 298
     },
     {
      "k": "ranged_attack_power",
@@ -13000,30 +12994,30 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 414
+     "v": 390
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7,
+     "v": 8.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7,
+     "v": 8.1,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.8,
+     "v": 12.88,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 2.23,
+     "v": 4.06,
      "p": 1
     },
     {
