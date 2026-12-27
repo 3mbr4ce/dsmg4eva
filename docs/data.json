@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798402344682,
+ "generatedAt": 1798404832905,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7166,7 +7166,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798397098000,
+   "lastLogin": 1798404729000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7237,7 +7237,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 56 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -7329,7 +7329,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 53 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7471,7 +7471,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 90 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7534,7 +7534,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 28 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7582,7 +7582,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 31 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7623,7 +7623,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 29 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7664,7 +7664,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 48 / 100",
       "sell": 39801,
       "desc": ""
      }
@@ -7707,7 +7707,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 31 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7850,27 +7850,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 833,
+     "name": "Lifestone",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+15 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+      ],
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 21415,
       "desc": ""
      }
     },
@@ -7943,7 +7949,7 @@
       ],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 40 / 90",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -7986,7 +7992,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 60 / 120",
       "sell": 159059,
       "desc": ""
      }
@@ -8022,7 +8028,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 45 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -8165,7 +8171,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.17,
+     "v": 11.29,
      "p": 1
     },
     {
@@ -8268,7 +8274,7 @@
     "pets": 10,
     "toys": 4
    },
-   "questsDone": 1514
+   "questsDone": 1516
   },
   {
    "friend": "Ash",
