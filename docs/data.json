@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798396742207,
+ "generatedAt": 1798397642923,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7164,7 +7164,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798374371000,
+   "lastLogin": 1798397098000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7200,56 +7200,56 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
-     "quality": "RARE",
+     "itemId": 12640,
+     "name": "Lionheart Helm",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "enchants": [
+      "Enchanted: Haste +1%"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "534 Armor",
+      "armor": "565 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+20 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Hit",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 62 / 80",
-      "sell": 30173,
+      "dur": "Durability 100 / 100",
+      "sell": 21894,
       "desc": ""
      }
     },
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 15411,
-     "name": "Mark of Fordring",
+     "itemId": 275736,
+     "name": "Horn of Ve'han",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [
-      "Enchanted: Strength +5"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7258,12 +7258,17 @@
       "armor": "",
       "stats": [
        {
-        "s": "+14 Critical Strike",
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+26 Attack Power",
+        "s": "+13 Hit",
         "neg": false,
         "eq": true
        }
@@ -7272,29 +7277,34 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 20797,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 272741,
-     "name": "Premier Plate Pauldrons",
-     "quality": "RARE",
+     "itemId": 280903,
+     "name": "Shoulders of Glory",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699252.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "470 Armor",
+      "armor": "594 Armor",
       "stats": [
        {
-        "s": "+12 Strength",
+        "s": "+13 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+19 Strength",
         "neg": false,
         "eq": false
        },
@@ -7304,56 +7314,69 @@
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
+        "s": "+10 Expertise",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+8 Nature Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 60 / 80",
-      "sell": 0,
+      "dur": "Durability 100 / 100",
+      "sell": 55573,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (2/6)",
+       "name": "Battlegear of Glory (1/6)",
        "items": [
         {
-         "n": "Premier Plate Gauntlets",
+         "n": "Helm of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Boots",
+         "n": "Shoulders of Glory",
          "eq": true
         },
         {
-         "n": "Premier Plate Leggings",
+         "n": "Breastplate of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Chestguard",
+         "n": "Gauntlets of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Pauldrons",
-         "eq": true
+         "n": "Legplates of Glory",
+         "eq": false
         },
         {
-         "n": "Premier Plate Helm",
+         "n": "Greaves of Glory",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        },
-        {
-         "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "s": "(2) Set: Increases your attack speed and casting speed by 1%.",
          "on": false
         },
         {
-         "s": "(6) Set: +20 Stamina.",
+         "s": "(3) Set: Reduces the cooldown of your Intimidating Shout ability by 30 sec.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Increases Attack Power against Humanoids by 36.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: +24 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Reduces the cooldown of your Bloodrage ability by 30 sec.",
          "on": false
         }
        ]
@@ -7446,7 +7469,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 132 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7509,7 +7532,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 49 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7557,7 +7580,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 45 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7565,32 +7588,32 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 272403,
-     "name": "Valiant's Waistguard",
+     "itemId": 272791,
+     "name": "Premier Knight-Captain's Plate Girdle",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132516.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "385 Armor",
+      "armor": "433 Armor",
       "stats": [
        {
-        "s": "+24 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Strength",
+        "s": "+17 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Stamina",
+        "s": "+27 Stamina",
         "neg": false,
         "eq": false
        }
@@ -7598,22 +7621,20 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 40 / 55",
-      "sell": 50000,
+      "dur": "Durability 55 / 55",
+      "sell": 0,
       "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 18380,
-     "name": "Eldritch Reinforced Legplates",
+     "itemId": 279901,
+     "name": "Expeditionary Legplates",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -7623,36 +7644,26 @@
       "armor": "566 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Strength",
+        "s": "+22 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Critical Strike",
+        "s": "+8 Defense",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+8 Arcane Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 100",
-      "sell": 38388,
+      "dur": "Durability 100 / 100",
+      "sell": 39801,
       "desc": ""
      }
     },
@@ -7694,11 +7705,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 49 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (2/6)",
+       "name": "Lieutenant Commander's Battlegear (1/6)",
        "items": [
         {
          "n": "Premier Plate Gauntlets",
@@ -7718,7 +7729,7 @@
         },
         {
          "n": "Premier Plate Pauldrons",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Plate Helm",
@@ -7727,8 +7738,8 @@
        ],
        "effects": [
         {
-         "s": "Set: +40 Attack Power.",
-         "on": true
+         "s": "(2) Set: +40 Attack Power.",
+         "on": false
         },
         {
          "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
@@ -7864,13 +7875,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
+     "itemId": 17904,
+     "name": "Stormpike Insignia Rank 6",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133433.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7879,59 +7890,103 @@
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
+        "s": "+24 Dodge",
         "neg": false,
         "eq": true
-       }
-      ],
-      "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
-      ],
-      "req": "Requires Level 53",
-      "reqClass": "",
-      "dur": "",
-      "sell": 18047,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "MAIN_HAND",
-     "slotName": "Main Hand",
-     "itemId": 647,
-     "name": "Destiny",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Sword",
-      "armor": "",
-      "stats": [
+       },
        {
-        "s": "+10 Strength",
+        "s": "+30 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+10 Frost Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [
-       "Chance on hit: Increases Strength by 200 for 12 sec."
+       "Use: Returns you to the sanctuary of Dun Baldar. (1 Sec Cooldown)"
       ],
-      "req": "Requires Level 52",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 104 / 120",
-      "sell": 70024,
-      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "dur": "",
+      "sell": 0,
+      "desc": "The Eye of Command"
+     }
+    },
+    {
+     "slot": "MAIN_HAND",
+     "slotName": "Main Hand",
+     "itemId": 13952,
+     "name": "Iceblade Hacker",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPONMAINHAND",
+     "enchants": [
+      "Enchanted: Crusader",
+      "Sharpened +8"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132394.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Main Hand",
+      "sub": "Axe",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Melee attacks with this weapon deal 41 Frost damage.",
+       "Chance on hit: Deal an additional 74 to 137 Frost damage and slow movement speed by 50% for 5 sec."
+      ],
+      "req": "Requires Level 57",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 54840,
+      "desc": "",
       "weapon": {
-       "dmg": "155 - 233 Damage",
-       "speed": "Speed 3.60",
-       "dps": "(53.9 damage per second)"
+       "dmg": "16 - 66 Damage",
+       "speed": "Speed 2.00",
+       "dps": "(20.4 damage per second)"
       }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
+     "ilvl": 0,
+     "inventoryType": "SHIELD",
+     "enchants": [
+      "Enchanted: Thorium Spike (20-30)"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Off Hand",
+      "sub": "Shield",
+      "armor": "2,291 Armor",
+      "stats": [
+       {
+        "s": "+14 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+25 Block Value",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "Durability 120 / 120",
+      "sell": 159059,
+      "desc": ""
      }
     },
     {
@@ -7965,7 +8020,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 70 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 39171,
       "desc": "",
       "weapon": {
@@ -7978,7 +8033,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3060,
+    "hk": 3094,
     "rank": 8,
     "rankName": "Knight-Captain"
    },
@@ -7986,15 +8041,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 32
+      "points": 4
      },
      {
       "name": "Fury",
-      "points": 19
+      "points": 31
+     },
+     {
+      "name": "Protection",
+      "points": 16
      }
     ],
-    "split": "32/19",
-    "main": "Arms"
+    "split": "4/31/16",
+    "main": "Fury"
    },
    "professions": {
     "primaries": [
@@ -8043,7 +8102,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6254
+     "v": 6464
     },
     {
      "k": "power",
@@ -8053,22 +8112,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 265
+     "v": 266
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 140
+     "v": 139
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 323
+     "v": 337
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 42
+     "v": 33
     },
     {
      "k": "spirit",
@@ -8078,17 +8137,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4288
+     "v": 6740
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 810
+     "v": 734
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 440
+     "v": 360
     },
     {
      "k": "spell_power",
@@ -8098,49 +8157,49 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18,
+     "v": 17.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.36,
+     "v": 11.17,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 5.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.28,
+     "v": 10.92,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 10.12,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.28,
+     "v": 13.12,
      "p": 1
     },
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     }
    ],
@@ -8207,7 +8266,7 @@
     "pets": 10,
     "toys": 4
    },
-   "questsDone": 1512
+   "questsDone": 1514
   },
   {
    "friend": "Ash",
