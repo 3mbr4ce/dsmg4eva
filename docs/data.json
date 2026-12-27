@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798382320222,
+ "generatedAt": 1798384262010,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -5376,10 +5376,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 33,
-   "experience": 11467,
+   "experience": 36632,
    "xpToLevel": 58600,
-   "xpPct": 19.57,
-   "levelProgress": 33.2,
+   "xpPct": 62.51,
+   "levelProgress": 33.63,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5388,7 +5388,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798368142000,
+   "lastLogin": 1798384142000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5427,7 +5427,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5509,7 +5509,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5593,7 +5593,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5659,7 +5659,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5702,7 +5702,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2243,
       "desc": ""
      }
@@ -5743,7 +5743,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 24 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5786,7 +5786,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 54 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5829,7 +5829,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 41 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5905,8 +5905,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison II (75 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5921,7 +5920,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5940,8 +5939,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison II (82 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5956,7 +5954,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -6010,7 +6008,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 53,
+    "hk": 69,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -6028,7 +6026,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 187,
+      "skill": 189,
       "max": 225,
       "recipes": 11
      },
@@ -6138,13 +6136,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.73,
+     "v": 13.77,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.84,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -6173,28 +6171,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 5278,
+      "v": 5360,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
-      "standing": "Friendly",
-      "v": 5773,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 98,
+      "max": 12000,
+      "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 3475,
+      "v": 3556,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3136,
+      "v": 3217,
       "max": 6000,
       "tier": 4
      },
@@ -6228,7 +6226,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 275,
+   "questsDone": 281,
    "history": [
     [
      1797007550429,
@@ -6595,12 +6593,18 @@
      33.2,
      0,
      53
+    ],
+    [
+     1798384262010,
+     33.63,
+     0,
+     69
     ]
    ],
    "weekly": {
-    "levels": 2.86,
+    "levels": 3.29,
     "ilvl": 0,
-    "hk": 43,
+    "hk": 59,
     "rank": 0
    },
    "ding60At": null
