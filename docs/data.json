@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798392226175,
+ "generatedAt": 1798396742207,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -16874,7 +16874,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798334688000,
+   "lastLogin": 1798396473000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16943,7 +16943,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 31936,
       "desc": ""
      }
@@ -17032,7 +17032,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 81 / 85",
       "sell": 48982,
       "desc": ""
      }
@@ -17113,7 +17113,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 110 / 120",
       "sell": 33256,
       "desc": ""
      }
@@ -17186,7 +17186,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -17288,7 +17288,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 39 / 40",
       "sell": 14922,
       "desc": ""
      }
@@ -17329,7 +17329,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -17387,7 +17387,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 104 / 105",
       "sell": 56800,
       "desc": ""
      }
@@ -17430,7 +17430,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 52 / 60",
       "sell": 23607,
       "desc": ""
      }
@@ -17621,7 +17621,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -17634,43 +17634,48 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 19107,
-     "name": "Bloodseeker",
-     "quality": "RARE",
+     "itemId": 278666,
+     "name": "Crystalstring Hornbow",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "RANGEDRIGHT",
+     "inventoryType": "RANGED",
      "enchants": [
       "Enchanted: Scope (+7 Damage)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135536.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816779.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Ranged",
-      "sub": "Crossbow",
+      "sub": "Bow",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+6 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Strength",
+        "s": "+11 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+14 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
-      "sell": 44171,
+      "dur": "Durability 79 / 90",
+      "sell": 78277,
       "desc": "",
       "weapon": {
-       "dmg": "85 - 128 Damage",
-       "speed": "Speed 3.30",
-       "dps": "(32.3 damage per second)"
+       "dmg": "76 - 141 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(40.2 damage per second)"
       }
      }
     }
@@ -17746,7 +17751,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3887
+     "v": 3977
     },
     {
      "k": "power",
@@ -17756,17 +17761,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 64
+     "v": 56
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 426
+     "v": 419
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 180
+     "v": 186
     },
     {
      "k": "intellect",
@@ -17781,12 +17786,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 3010
+     "v": 2996
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 819
+     "v": 818
     },
     {
      "k": "ranged_attack_power",
@@ -17801,13 +17806,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.01,
+     "v": 17.88,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 18.05,
+     "v": 17.92,
      "p": 1
     },
     {
@@ -17819,7 +17824,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.06,
+     "v": 16.8,
      "p": 1
     },
     {
