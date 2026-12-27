@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798329218458,
+ "generatedAt": 1798335653482,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -9213,7 +9213,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798328753000,
+   "lastLogin": 1798334849000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16838,19 +16838,19 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798243480000,
+   "lastLogin": 1798334688000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 11285,
-     "name": "Jagged Arrow",
-     "quality": "COMMON",
+     "itemId": 18042,
+     "name": "Thorium Headed Arrow",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135661.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
      "tt": {
       "bind": "",
       "unique": "",
@@ -16859,13 +16859,13 @@
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "",
-      "sell": 2,
+      "sell": 10,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 13 damage per second",
+       "dmg": "Adds 17.5 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -17489,13 +17489,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17904,
-     "name": "Stormpike Insignia Rank 6",
-     "quality": "EPIC",
+     "itemId": 22321,
+     "name": "Heart of Wyrmthalak",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133433.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -17504,29 +17504,19 @@
       "armor": "",
       "stats": [
        {
-        "s": "+24 Dodge",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+30 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Frost Resistance",
+        "s": "+13 Fire Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [
-       "Use: Returns you to the sanctuary of Dun Baldar. (1 Sec Cooldown)"
+       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
       ],
-      "req": "",
+      "req": "Requires Level 56",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "The Eye of Command"
+      "sell": 20891,
+      "desc": ""
      }
     },
     {
@@ -17651,7 +17641,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 991,
+    "hk": 992,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -17793,7 +17783,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 18.91,
+     "v": 17.06,
      "p": 1
     },
     {
