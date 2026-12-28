@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798475926813,
+ "generatedAt": 1798476828634,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7189,7 +7189,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798472032000,
+   "lastLogin": 1798476711000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7225,41 +7225,43 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
-     "quality": "RARE",
+     "itemId": 12640,
+     "name": "Lionheart Helm",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "enchants": [
+      "Enchanted: Haste +1%"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "534 Armor",
+      "armor": "565 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+18 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+20 Hit",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Hit",
+        "s": "+28 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
-      "sell": 30173,
+      "dur": "Durability 100 / 100",
+      "sell": 21894,
       "desc": ""
      }
     },
@@ -7504,38 +7506,43 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 272790,
-     "name": "Premier Knight-Captain's Plate Bracers",
-     "quality": "EPIC",
+     "itemId": 13400,
+     "name": "Vambraces of the Sadist",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [
-      "Enchanted: Stamina +9"
+      "Enchanted: Strength +9"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132617.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Wrist",
       "sub": "Plate",
-      "armor": "337 Armor",
+      "armor": "274 Armor",
       "stats": [
        {
-        "s": "+13 Strength",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+22 Stamina",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 60",
-      "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
-      "sell": 0,
+      "req": "Requires Level 55",
+      "reqClass": "",
+      "dur": "Durability 45 / 45",
+      "sell": 17509,
       "desc": ""
      }
     },
@@ -7590,32 +7597,32 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 272791,
-     "name": "Premier Knight-Captain's Plate Girdle",
+     "itemId": 272403,
+     "name": "Valiant's Waistguard",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132516.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132522.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Waist",
       "sub": "Plate",
-      "armor": "433 Armor",
+      "armor": "385 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+24 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Strength",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+27 Stamina",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
        }
@@ -7624,7 +7631,7 @@
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
       "dur": "Durability 55 / 55",
-      "sell": 0,
+      "sell": 50000,
       "desc": ""
      }
     },
@@ -7862,13 +7869,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7877,98 +7884,139 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 100000,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 833,
-     "name": "Lifestone",
-     "quality": "EPIC",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+15 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 51",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 21415,
+      "sell": 23033,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 647,
-     "name": "Destiny",
-     "quality": "EPIC",
+     "itemId": 19104,
+     "name": "Stormstrike Hammer",
+     "quality": "RARE",
      "ilvl": 0,
-     "inventoryType": "TWOHWEAPON",
+     "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Two-Hand",
-      "sub": "Sword",
+      "inv": "One-Hand",
+      "sub": "Mace",
       "armor": "",
       "stats": [
        {
-        "s": "+10 Strength",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        }
       ],
-      "spells": [
-       "Chance on hit: Increases Strength by 200 for 12 sec."
-      ],
-      "req": "Requires Level 52",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
-      "sell": 70024,
-      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
+      "dur": "Durability 90 / 90",
+      "sell": 64227,
+      "desc": "",
       "weapon": {
-       "dmg": "155 - 233 Damage",
-       "speed": "Speed 3.60",
-       "dps": "(53.9 damage per second)"
+       "dmg": "80 - 150 Damage",
+       "speed": "Speed 2.70",
+       "dps": "(42.6 damage per second)"
+      }
+     }
+    },
+    {
+     "slot": "OFF_HAND",
+     "slotName": "Off Hand",
+     "itemId": 22322,
+     "name": "The Jaw Breaker",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "WEAPON",
+     "enchants": [
+      "Enchanted: Crusader"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "One-Hand",
+      "sub": "Mace",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Attack Power",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+6 Attack Power Vs Humanoids",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 56",
+      "reqClass": "",
+      "dur": "Durability 90 / 90",
+      "sell": 52229,
+      "desc": "Not edible",
+      "weapon": {
+       "dmg": "45 - 84 Damage",
+       "speed": "Speed 1.60",
+       "dps": "(40.3 damage per second)"
       }
      }
     },
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 18738,
-     "name": "Carapace Spine Crossbow",
+     "itemId": 19107,
+     "name": "Bloodseeker",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135533.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135536.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7977,33 +8025,33 @@
       "armor": "",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+7 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
+        "s": "+8 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "",
       "reqClass": "",
       "dur": "Durability 75 / 75",
-      "sell": 39171,
+      "sell": 44171,
       "desc": "",
       "weapon": {
-       "dmg": "82 - 124 Damage",
+       "dmg": "85 - 128 Damage",
        "speed": "Speed 3.30",
-       "dps": "(31.2 damage per second)"
+       "dps": "(32.3 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3094,
+    "hk": 3095,
     "rank": 8,
     "rankName": "Knight-Captain"
    },
@@ -8011,15 +8059,19 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 32
+      "points": 4
      },
      {
       "name": "Fury",
-      "points": 19
+      "points": 31
+     },
+     {
+      "name": "Protection",
+      "points": 16
      }
     ],
-    "split": "32/19",
-    "main": "Arms"
+    "split": "4/31/16",
+    "main": "Fury"
    },
    "professions": {
     "primaries": [
@@ -8068,7 +8120,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6494
+     "v": 5429
     },
     {
      "k": "power",
@@ -8078,17 +8130,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 268
+     "v": 284
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 126
+     "v": 142
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 339
+     "v": 268
     },
     {
      "k": "intellect",
@@ -8103,17 +8155,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4308
+     "v": 4260
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 804
+     "v": 842
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 400
+     "v": 438
     },
     {
      "k": "spell_power",
@@ -8123,49 +8175,49 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.3,
+     "v": 23.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.14,
+     "v": 16.94,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 10,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.58,
+     "v": 8.7,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 9.6,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.28,
+     "v": 12.6,
      "p": 1
     },
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 0,
+     "v": 1,
      "p": 1
     }
    ],
