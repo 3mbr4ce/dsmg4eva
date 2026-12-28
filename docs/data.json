@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798442274825,
+ "generatedAt": 1798442896751,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11942,7 +11942,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798441027000,
+   "lastLogin": 1798442512000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12800,7 +12800,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +1% Critical Strike Chance"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134960.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12891,7 +12893,7 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 72
+      "recipes": 74
      },
      {
       "name": "Alchemy",
@@ -12981,19 +12983,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.1,
+     "v": 9.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.1,
+     "v": 9.1,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.88,
+     "v": 13.88,
      "p": 1
     },
     {
