@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798458826974,
+ "generatedAt": 1798461095805,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -15520,7 +15520,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798438695000,
+   "lastLogin": 1798460471000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15576,7 +15576,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 94 / 100",
       "sell": 54310,
       "desc": "",
       "set": {
@@ -15707,7 +15707,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 93 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15803,7 +15803,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 151 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15962,7 +15962,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 38 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16074,7 +16074,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16179,7 +16179,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16291,7 +16291,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16398,7 +16398,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 35389,
       "desc": "",
       "set": {
@@ -16590,33 +16590,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -16658,7 +16652,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 97 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16703,7 +16697,7 @@
       ],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 89 / 100",
       "sell": 31835,
       "desc": ""
      }
@@ -16847,24 +16841,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 285
+     "v": 261
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.54,
+     "v": 11.04,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.3,
+     "v": 4.84,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.34,
+     "v": 13.84,
      "p": 1
     },
     {
@@ -16913,21 +16907,21 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 12408,
+      "v": 13008,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Stormwind",
       "standing": "Revered",
-      "v": 7490,
+      "v": 7540,
       "max": 21000,
       "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Revered",
-      "v": 7287,
+      "v": 7487,
       "max": 21000,
       "tier": 6
      },
@@ -16941,7 +16935,7 @@
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 9936,
+      "v": 9986,
       "max": 12000,
       "tier": 5
      }
@@ -16949,11 +16943,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 62,
+    "count": 64,
     "recent": [
-     "Master of Alterac Valley",
-     "Lord Valthalak Laid to Rest",
-     "Explore Eastern Kingdoms"
+     "Journeyman Tailor",
+     "Journeyman Enchanter",
+     "Master of Alterac Valley"
     ]
    },
    "collections": {
@@ -16961,7 +16955,7 @@
     "pets": 11,
     "toys": 3
    },
-   "questsDone": 1608
+   "questsDone": 1612
   },
   {
    "friend": "Zewazi",
