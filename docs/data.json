@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798485845180,
+ "generatedAt": 1798486743421,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -9358,7 +9358,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798414995000,
+   "lastLogin": 1798485858000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -10041,13 +10041,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 9533,
-     "name": "Masons Fraternity Ring",
+     "itemId": 13098,
+     "name": "Painweaver Band",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -10056,21 +10056,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
+       },
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 58",
       "reqClass": "",
       "dur": "",
-      "sell": 10483,
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -10323,19 +10328,15 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 12
+      "points": 16
      },
      {
       "name": "Combat",
-      "points": 8
-     },
-     {
-      "name": "Subtlety",
-      "points": 31
+      "points": 35
      }
     ],
-    "split": "12/8/31",
-    "main": "Subtlety"
+    "split": "16/35",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -10384,12 +10385,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4018
+     "v": 4078
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 105
+     "v": 115
     },
     {
      "k": "strength",
@@ -10399,12 +10400,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 251
+     "v": 237
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 185
+     "v": 189
     },
     {
      "k": "intellect",
@@ -10419,17 +10420,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1634
+     "v": 1606
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 702
+     "v": 700
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 790
+     "v": 774
     },
     {
      "k": "spell_power",
@@ -10439,31 +10440,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.16,
+     "v": 26.68,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 19.48,
+     "v": 20,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 11.5,
+     "v": 17.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.2,
+     "v": 16.23,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 6.88,
      "p": 1
     },
     {
@@ -10548,7 +10549,7 @@
     "pets": 3,
     "toys": 3
    },
-   "questsDone": 1010
+   "questsDone": 1011
   },
   {
    "friend": "Panzer",
@@ -11966,7 +11967,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798482349000,
+   "lastLogin": 1798485958000,
    "apiItemLevel": 0,
    "gear": [
     {
