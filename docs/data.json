@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798424352597,
+ "generatedAt": 1798439367617,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -15504,7 +15504,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798406942000,
+   "lastLogin": 1798438695000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15560,7 +15560,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 54310,
       "desc": "",
       "set": {
@@ -15615,15 +15615,15 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 275736,
-     "name": "Horn of Ve'han",
+     "itemId": 15856,
+     "name": "Archlight Talisman",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [
       "Enchanted: Defense +5"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -15632,17 +15632,17 @@
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+10 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Defense",
+        "s": "+8 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+13 Hit",
+        "s": "+12 Spell Power",
         "neg": false,
         "eq": true
        }
@@ -15651,7 +15651,7 @@
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20797,
+      "sell": 8788,
       "desc": ""
      }
     },
@@ -15691,7 +15691,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 82 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 15378,
       "desc": ""
      }
@@ -15787,7 +15787,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 133 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -15946,7 +15946,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 38 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16163,7 +16163,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16275,7 +16275,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 80 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 47002,
       "desc": "",
       "set": {
@@ -16574,13 +16574,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 272440,
-     "name": "Defender's Grip Stabilizer",
-     "quality": "RARE",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/4620673.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -16589,18 +16589,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+13 Defense",
+        "s": "+7 Critical Strike",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Use: Increases your Block chance by 8% for 15 sec. This effect is doubled in Strongholds and Cities. (6 Min Cooldown)"
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 24705,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -16642,7 +16642,7 @@
       "spells": [],
       "req": "Requires Level 59",
       "reqClass": "",
-      "dur": "Durability 86 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 84291,
       "desc": "",
       "weapon": {
@@ -16655,38 +16655,40 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
-     "quality": "EPIC",
+     "itemId": 13375,
+     "name": "Crest of Retribution",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,291 Armor",
+      "armor": "2,057 Armor",
       "stats": [
        {
-        "s": "+14 Stamina",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+25 Block Value",
+        "s": "+6 Block",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
+      "spells": [
+       "Equip: Deals 6 to 39 Physical damage every time you block."
+      ],
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 98 / 120",
-      "sell": 159059,
+      "dur": "Durability 100 / 100",
+      "sell": 31835,
       "desc": ""
      }
     },
@@ -16750,7 +16752,7 @@
       "name": "Blacksmithing",
       "skill": 300,
       "max": 300,
-      "recipes": 199
+      "recipes": 200
      }
     ],
     "secondaries": [
@@ -16779,17 +16781,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6951
+     "v": 6711
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 4082
+     "v": 4232
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 107
+     "v": 121
     },
     {
      "k": "agility",
@@ -16799,12 +16801,12 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 380
+     "v": 364
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 190
+     "v": 200
     },
     {
      "k": "spirit",
@@ -16814,12 +16816,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6785
+     "v": 6537
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 388
+     "v": 416
     },
     {
      "k": "ranged_attack_power",
@@ -16829,42 +16831,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 249
+     "v": 285
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.04,
+     "v": 11.54,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.8,
+     "v": 5.3,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.67,
+     "v": 14.34,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.8,
+     "v": 8.08,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.51,
+     "v": 9.79,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 11.76,
+     "v": 12.24,
      "p": 1
     },
     {
