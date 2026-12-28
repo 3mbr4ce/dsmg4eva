@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798418044262,
+ "generatedAt": 1798424352597,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -18927,11 +18927,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 53,
-   "experience": 152464,
-   "xpToLevel": 167100,
-   "xpPct": 91.24,
-   "levelProgress": 53.91,
+   "level": 55,
+   "experience": 51410,
+   "xpToLevel": 180800,
+   "xpPct": 28.43,
+   "levelProgress": 55.28,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18940,7 +18940,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798402129000,
+   "lastLogin": 1798423023000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19009,7 +19009,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 22 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19017,13 +19017,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12030,
-     "name": "Jet Chain of the Bandit",
+     "itemId": 12026,
+     "name": "Quicksilver Pendant of the Tiger",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133293.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
@@ -19032,58 +19032,106 @@
       "armor": "",
       "stats": [
        {
-        "s": "+3 Agility",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+7 Attack Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 34",
+      "req": "Requires Level 54",
       "reqClass": "",
       "dur": "",
-      "sell": 7143,
+      "sell": 7757,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 7482,
-     "name": "Ranger Shoulders of Power",
-     "quality": "UNCOMMON",
+     "itemId": 276741,
+     "name": "Defias Enforcer's Shoulderpads",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "86 Armor",
+      "armor": "115 Armor",
       "stats": [
        {
-        "s": "+26 Attack Power",
+        "s": "+13 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+28 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 37",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 28 / 50",
-      "sell": 4926,
-      "desc": ""
+      "dur": "Durability 60 / 60",
+      "sell": 12060,
+      "desc": "",
+      "set": {
+       "name": "Defias Enforcer's Garb (1/5)",
+       "items": [
+        {
+         "n": "Defias Enforcer's Mask",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Shoulderpads",
+         "eq": true
+        },
+        {
+         "n": "Defias Enforcer's Chest",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Legguards",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Prowlers",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Fire Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +15 Stamina.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Increased Swords +1.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -19145,7 +19193,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 53 / 85",
+      "dur": "Durability 70 / 85",
       "sell": 8002,
       "desc": ""
      }
@@ -19178,37 +19226,96 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 19508,
-     "name": "Branded Leather Bracers",
+     "itemId": 16710,
+     "name": "Shadowcraft Bracers",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132610.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "55 Armor",
+      "armor": "71 Armor",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+15 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Attack Power",
+        "s": "+7 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 37",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 23 / 35",
-      "sell": 3889,
-      "desc": ""
+      "dur": "Durability 32 / 35",
+      "sell": 10726,
+      "desc": "",
+      "set": {
+       "name": "Shadowcraft Armor (2/8)",
+       "items": [
+        {
+         "n": "Shadowcraft Belt",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Boots",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Bracers",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Tunic",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Pants",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Gloves",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Cap",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "(3) Set: +30 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -19247,15 +19354,15 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
-       "name": "Devilsaur Armor (1/2)",
+       "name": "Devilsaur Armor (2/2)",
        "items": [
         {
          "n": "Devilsaur Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Devilsaur Gauntlets",
@@ -19264,8 +19371,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: Improves your chance to hit by 2.0%.",
-         "on": false
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
         }
        ]
       }
@@ -19274,62 +19381,124 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 15161,
-     "name": "Imposing Belt of the Bandit",
-     "quality": "UNCOMMON",
+     "itemId": 16713,
+     "name": "Shadowcraft Belt",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "66 Armor",
+      "armor": "93 Armor",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
+        "s": "+9 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+11 Attack Power",
+        "s": "+10 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Spirit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 38",
+      "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 18 / 30",
-      "sell": 3319,
-      "desc": ""
+      "dur": "Durability 30 / 35",
+      "sell": 11369,
+      "desc": "",
+      "set": {
+       "name": "Shadowcraft Armor (2/8)",
+       "items": [
+        {
+         "n": "Shadowcraft Belt",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Boots",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Bracers",
+         "eq": true
+        },
+        {
+         "n": "Shadowcraft Tunic",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Spaulders",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Pants",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Gloves",
+         "eq": false
+        },
+        {
+         "n": "Shadowcraft Cap",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "(3) Set: +30 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Chance on melee attack to restore 20 Energy.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: Restores 15 health per 5 sec.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 287009,
-     "name": "Twilight Enforcer's Legs",
+     "itemId": 15062,
+     "name": "Devilsaur Leggings",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134588.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "115 Armor",
+      "armor": "148 Armor",
       "stats": [
        {
         "s": "+12 Stamina",
@@ -19337,22 +19506,41 @@
         "eq": false
        },
        {
-        "s": "+33 Attack Power",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+10 Shadow Resistance",
+        "s": "+46 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 39",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 50 / 75",
-      "sell": 9207,
-      "desc": ""
+      "dur": "Durability 66 / 75",
+      "sell": 25709,
+      "desc": "",
+      "set": {
+       "name": "Devilsaur Armor (2/2)",
+       "items": [
+        {
+         "n": "Devilsaur Leggings",
+         "eq": true
+        },
+        {
+         "n": "Devilsaur Gauntlets",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -19393,7 +19581,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 31 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -19544,7 +19732,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Instant Poison IV (128 |4Charge:Charges;)"
+      "Sharpened +8",
+      "Instant Poison V (143 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
@@ -19565,7 +19754,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 65 / 90",
+      "dur": "Durability 78 / 90",
       "sell": 28042,
       "desc": "",
       "weapon": {
@@ -19584,7 +19773,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison IV (129 |4Charge:Charges;)"
+      "Sharpened +8",
+      "Instant Poison V (149 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
@@ -19599,7 +19789,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 90",
+      "dur": "Durability 86 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -19612,48 +19802,53 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 287070,
-     "name": "Skypierce Javelin",
-     "quality": "RARE",
+     "itemId": 15295,
+     "name": "Quillfire Bow of the Bandit",
+     "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "THROWN",
+     "inventoryType": "RANGED",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135128.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135498.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
-      "inv": "Thrown",
-      "sub": "Thrown",
+      "inv": "Ranged",
+      "sub": "Bow",
       "armor": "",
       "stats": [
        {
-        "s": "+3 Strength",
+        "s": "+2 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
+        "s": "+5 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+6 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 180 / 240",
-      "sell": 14626,
+      "dur": "Durability 65 / 65",
+      "sell": 22712,
       "desc": "",
       "weapon": {
-       "dmg": "55 - 104 Damage",
-       "speed": "Speed 2.90",
-       "dps": "(27.4 damage per second)"
+       "dmg": "41 - 77 Damage",
+       "speed": "Speed 2.30",
+       "dps": "(25.7 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 800,
+    "hk": 898,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -19661,14 +19856,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 7
+      "points": 9
      },
      {
       "name": "Combat",
       "points": 37
      }
     ],
-    "split": "7/37",
+    "split": "9/37",
     "main": "Combat"
    },
    "professions": {
@@ -19681,7 +19876,7 @@
      },
      {
       "name": "Herbalism",
-      "skill": 289,
+      "skill": 300,
       "max": 300,
       "recipes": 4
      }
@@ -19718,7 +19913,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3245
+     "v": 3493
     },
     {
      "k": "power",
@@ -19728,17 +19923,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 70
+     "v": 88
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 166
+     "v": 203
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 155
+     "v": 166
     },
     {
      "k": "intellect",
@@ -19748,22 +19943,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 45
+     "v": 57
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1243
+     "v": 1382
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 567
+     "v": 609
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 610
+     "v": 669
     },
     {
      "k": "spell_power",
@@ -19773,31 +19968,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 13.14,
+     "v": 15.23,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.5,
+     "v": 7.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.5,
+     "v": 7.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14,
+     "v": 16.15,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.72,
+     "v": 10.6,
      "p": 1
     },
     {
@@ -19821,49 +20016,49 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 18,
     "top": [
      {
-      "name": "Stormwind",
+      "name": "Darnassus",
       "standing": "Honored",
-      "v": 10376,
+      "v": 10917,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Darnassus",
+      "name": "Stormwind",
       "standing": "Honored",
-      "v": 10187,
+      "v": 10408,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7305,
+      "v": 7337,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3225,
+      "v": 3257,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 522,
+      "v": 772,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
-      "standing": "Friendly",
-      "v": 5810,
-      "max": 6000,
-      "tier": 4
+      "standing": "Honored",
+      "v": 110,
+      "max": 12000,
+      "tier": 5
      }
     ]
    },
@@ -19881,7 +20076,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 799
+   "questsDone": 847
   },
   {
    "friend": "Tryi",
@@ -19892,11 +20087,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 54,
-   "experience": 110491,
-   "xpToLevel": 173900,
-   "xpPct": 63.54,
-   "levelProgress": 54.64,
+   "level": 55,
+   "experience": 61054,
+   "xpToLevel": 180800,
+   "xpPct": 33.77,
+   "levelProgress": 55.34,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -19905,7 +20100,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798408257000,
+   "lastLogin": 1798423012000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19939,7 +20134,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 19 / 50",
+      "dur": "Durability 37 / 50",
       "sell": 8467,
       "desc": ""
      }
@@ -20011,7 +20206,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 17 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 7962,
       "desc": ""
      }
@@ -20090,7 +20285,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 23 / 85",
+      "dur": "Durability 66 / 85",
       "sell": 11212,
       "desc": ""
      }
@@ -20151,7 +20346,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 22 / 35",
+      "dur": "Durability 28 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -20253,15 +20448,15 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 14 / 35",
+      "dur": "Durability 27 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
-       "name": "Devilsaur Armor (1/2)",
+       "name": "Devilsaur Armor (2/2)",
        "items": [
         {
          "n": "Devilsaur Leggings",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Devilsaur Gauntlets",
@@ -20270,8 +20465,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: Improves your chance to hit by 2.0%.",
-         "on": false
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
         }
        ]
       }
@@ -20318,7 +20513,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 20 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -20385,44 +20580,63 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 8262,
-     "name": "Serpentskin Leggings",
-     "quality": "UNCOMMON",
+     "itemId": 15062,
+     "name": "Devilsaur Leggings",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "124 Armor",
+      "armor": "148 Armor",
       "stats": [
        {
-        "s": "+16 Agility",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Strength",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+5 Stamina",
+        "s": "+46 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 49",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 24 / 65",
-      "sell": 14605,
-      "desc": ""
+      "dur": "Durability 57 / 75",
+      "sell": 25709,
+      "desc": "",
+      "set": {
+       "name": "Devilsaur Armor (2/2)",
+       "items": [
+        {
+         "n": "Devilsaur Leggings",
+         "eq": true
+        },
+        {
+         "n": "Devilsaur Gauntlets",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -20463,7 +20677,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 20 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -20548,33 +20762,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 270226,
-     "name": "Golden Banana",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 9297,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 17774,
      "name": "Mark of the Chosen",
      "quality": "UNCOMMON",
@@ -20600,34 +20787,75 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 270226,
+     "name": "Golden Banana",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 9297,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 17766,
-     "name": "Princess Theradras' Scepter",
+     "itemId": 276732,
+     "name": "Alcaz Willcrusher",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133047.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133479.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Two-Hand",
       "sub": "Mace",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Wounds the target for 184 damage and lowers their armor by 100."
+      "stats": [
+       {
+        "s": "+20 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+12 Dodge",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 49",
+      "spells": [],
+      "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 43 / 100",
-      "sell": 44671,
+      "dur": "Durability 83 / 100",
+      "sell": 39439,
       "desc": "",
       "weapon": {
-       "dmg": "126 - 190 Damage",
-       "speed": "Speed 3.40",
-       "dps": "(46.5 damage per second)"
+       "dmg": "115 - 173 Damage",
+       "speed": "Speed 3.20",
+       "dps": "(45 damage per second)"
       }
      }
     },
@@ -20661,7 +20889,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 868,
+    "hk": 926,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20673,10 +20901,10 @@
      },
      {
       "name": "Restoration",
-      "points": 14
+      "points": 15
      }
     ],
-    "split": "31/14",
+    "split": "31/15",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20714,52 +20942,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2848
+     "v": 3043
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2314
+     "v": 2374
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 134
+     "v": 142
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 190
+     "v": 175
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 128
+     "v": 138
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 97
+     "v": 100
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 109
+     "v": 111
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1330
+     "v": 1340
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 296
+     "v": 358
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 48
+     "v": 94
     },
     {
      "k": "spell_power",
@@ -20769,25 +20997,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.27,
+     "v": 7.96,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.95,
+     "v": 3,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.63,
+     "v": 6.65,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.55,
+     "v": 14.36,
      "p": 1
     },
     {
@@ -20822,42 +21050,42 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 10591,
+      "v": 11321,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 10447,
+      "v": 10480,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7382,
+      "v": 7415,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3321,
+      "v": 3353,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 7,
+      "v": 157,
       "max": 12000,
       "tier": 5
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4815,
+      "v": 4860,
       "max": 6000,
       "tier": 4
      }
@@ -20877,7 +21105,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 832
+   "questsDone": 861
   },
   {
    "friend": "Daytona",
