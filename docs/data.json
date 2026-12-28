@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798472365790,
+ "generatedAt": 1798473239773,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -43,10 +43,10 @@
    "surname": "Billythecrit",
    "fullName": "Sir Billythecrit",
    "level": 49,
-   "experience": 64496,
+   "experience": 65806,
    "xpToLevel": 141200,
-   "xpPct": 45.68,
-   "levelProgress": 49.46,
+   "xpPct": 46.6,
+   "levelProgress": 49.47,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -55,7 +55,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798470968000,
+   "lastLogin": 1798473058000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -126,7 +126,7 @@
       ],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 59 / 60",
       "sell": 10819,
       "desc": ""
      }
@@ -208,7 +208,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 49 / 50",
       "sell": 10918,
       "desc": ""
      }
@@ -292,7 +292,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 11284,
       "desc": ""
      }
@@ -385,7 +385,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 7218,
       "desc": ""
      }
@@ -512,7 +512,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 14615,
       "desc": ""
      }
@@ -555,7 +555,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 10954,
       "desc": ""
      }
@@ -705,7 +705,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135655.jpg",
      "tt": {
@@ -734,7 +735,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 36237,
       "desc": "",
       "weapon": {
@@ -753,7 +754,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135655.jpg",
      "tt": {
@@ -782,7 +784,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 63 / 65",
       "sell": 36237,
       "desc": "",
       "weapon": {
@@ -841,7 +843,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1985,
+    "hk": 1991,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -1285,12 +1287,18 @@
      49.46,
      0,
      1985
+    ],
+    [
+     1798473239773,
+     49.47,
+     0,
+     1991
     ]
    ],
    "weekly": {
-    "levels": 0.82,
+    "levels": 0.83,
     "ilvl": 0,
-    "hk": 15,
+    "hk": 21,
     "rank": 0
    },
    "ding60At": null
