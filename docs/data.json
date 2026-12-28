@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798493935304,
+ "generatedAt": 1798494842608,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -1078,12 +1078,6 @@
    },
    "questsDone": 631,
    "history": [
-    [
-     1795902828865,
-     39.47,
-     0,
-     1205
-    ],
     [
      1796075632858,
      39.47,
@@ -7182,7 +7176,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798476711000,
+   "lastLogin": 1798494266000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7542,49 +7536,63 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 278418,
-     "name": "Suffocating Gauntlets",
-     "quality": "EPIC",
+     "itemId": 15063,
+     "name": "Devilsaur Gauntlets",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Agility +10"
+      "Enchanted: Haste +1%"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132963.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132960.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
-      "sub": "Plate",
-      "armor": "461 Armor",
+      "sub": "Leather",
+      "armor": "103 Armor",
       "stats": [
        {
-        "s": "+16 Strength",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+24 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Defense",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+10 Block",
+        "s": "+28 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 60",
+      "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
-      "sell": 28570,
-      "desc": ""
+      "dur": "Durability 35 / 35",
+      "sell": 11701,
+      "desc": "",
+      "set": {
+       "name": "Devilsaur Armor (2/2)",
+       "items": [
+        {
+         "n": "Devilsaur Leggings",
+         "eq": true
+        },
+        {
+         "n": "Devilsaur Gauntlets",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -7631,34 +7639,24 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 18380,
-     "name": "Eldritch Reinforced Legplates",
+     "itemId": 15062,
+     "name": "Devilsaur Leggings",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Haste +1%"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
-      "sub": "Plate",
-      "armor": "566 Armor",
+      "sub": "Leather",
+      "armor": "148 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+15 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+20 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
        },
@@ -7668,17 +7666,36 @@
         "eq": true
        },
        {
-        "s": "+8 Arcane Resistance",
+        "s": "+46 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
-      "sell": 38388,
-      "desc": ""
+      "dur": "Durability 75 / 75",
+      "sell": 25709,
+      "desc": "",
+      "set": {
+       "name": "Devilsaur Armor (2/2)",
+       "items": [
+        {
+         "n": "Devilsaur Leggings",
+         "eq": true
+        },
+        {
+         "n": "Devilsaur Gauntlets",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: Improves your chance to hit by 2.0%.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -7862,27 +7879,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 19287,
-     "name": "Darkmoon Card: Heroism",
-     "quality": "EPIC",
+     "itemId": 11815,
+     "name": "Hand of Justice",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+      "stats": [
+       {
+        "s": "+12 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 60",
+      "spells": [
+       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+      ],
+      "req": "Requires Level 53",
       "reqClass": "",
       "dur": "",
-      "sell": 100000,
+      "sell": 18047,
       "desc": ""
      }
     },
@@ -7917,86 +7940,40 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 19104,
-     "name": "Stormstrike Hammer",
-     "quality": "RARE",
+     "itemId": 647,
+     "name": "Destiny",
+     "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
       "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133058.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
+      "inv": "Two-Hand",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        }
       ],
-      "spells": [],
-      "req": "Requires Level 60",
-      "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 64227,
-      "desc": "",
-      "weapon": {
-       "dmg": "80 - 150 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(42.6 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 22322,
-     "name": "The Jaw Breaker",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133490.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
-      "sub": "Mace",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+6 Attack Power Vs Humanoids",
-        "neg": false,
-        "eq": true
-       }
+      "spells": [
+       "Chance on hit: Increases Strength by 200 for 12 sec."
       ],
-      "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 52229,
-      "desc": "Not edible",
+      "dur": "Durability 120 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
-       "dmg": "45 - 84 Damage",
-       "speed": "Speed 1.60",
-       "dps": "(40.3 damage per second)"
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
       }
      }
     },
@@ -8052,19 +8029,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 4
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 31
-     },
-     {
-      "name": "Protection",
-      "points": 16
+      "points": 19
      }
     ],
-    "split": "4/31/16",
-    "main": "Fury"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -8113,7 +8086,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5429
+     "v": 5009
     },
     {
      "k": "power",
@@ -8123,22 +8096,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 284
+     "v": 248
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 142
+     "v": 132
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 268
+     "v": 240
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 42
+     "v": 33
     },
     {
      "k": "spirit",
@@ -8148,17 +8121,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4260
+     "v": 3424
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 842
+     "v": 850
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 438
+     "v": 498
     },
     {
      "k": "spell_power",
@@ -8168,13 +8141,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 23.1,
+     "v": 22.6,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 16.94,
+     "v": 16.44,
      "p": 1
     },
     {
@@ -8186,31 +8159,31 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.7,
+     "v": 7.6,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 9.6,
+     "v": 5,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 12.6,
+     "v": 5,
      "p": 1
     },
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 1,
+     "v": 3.03,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 1,
+     "v": 3.03,
      "p": 1
     }
    ],
