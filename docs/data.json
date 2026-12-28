@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798473239773,
+ "generatedAt": 1798475926813,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -2115,10 +2115,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 47,
-   "experience": 45926,
+   "experience": 115941,
    "xpToLevel": 129100,
-   "xpPct": 35.57,
-   "levelProgress": 47.36,
+   "xpPct": 89.81,
+   "levelProgress": 47.9,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -2127,7 +2127,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798470138000,
+   "lastLogin": 1798475594000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2196,7 +2196,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 19 / 50",
+      "dur": "Durability 16 / 50",
       "sell": 9692,
       "desc": ""
      }
@@ -2278,7 +2278,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 18 / 50",
+      "dur": "Durability 13 / 50",
       "sell": 8530,
       "desc": ""
      }
@@ -2362,7 +2362,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 32 / 85",
+      "dur": "Durability 23 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2428,7 +2428,7 @@
       "spells": [],
       "req": "Requires Level 45",
       "reqClass": "",
-      "dur": "Durability 12 / 30",
+      "dur": "Durability 9 / 30",
       "sell": 5583,
       "desc": ""
      }
@@ -2471,7 +2471,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 19 / 30",
+      "dur": "Durability 18 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -2512,7 +2512,7 @@
       "spells": [],
       "req": "Requires Level 43",
       "reqClass": "",
-      "dur": "Durability 10 / 30",
+      "dur": "Durability 9 / 30",
       "sell": 5193,
       "desc": ""
      }
@@ -2555,7 +2555,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 23 / 65",
+      "dur": "Durability 16 / 65",
       "sell": 12125,
       "desc": ""
      }
@@ -2598,7 +2598,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 11 / 45",
+      "dur": "Durability 0 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2748,79 +2748,86 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 12531,
-     "name": "Searing Needle",
+     "itemId": 10823,
+     "name": "Vanquisher's Sword",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Instant Poison IV (90 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Sword",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
+      "stats": [
+       {
+        "s": "+22 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 46",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 26 / 65",
-      "sell": 30005,
+      "dur": "Durability 60 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 80 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(33.9 damage per second)"
+       "dmg": "46 - 86 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(30 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 4091,
-     "name": "Widowmaker",
+     "itemId": 6802,
+     "name": "Sword of Omen",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison IV (108 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+8 Agility",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 42",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 41 / 65",
-      "sell": 22479,
+      "dur": "Durability 60 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 78 Damage",
+       "dmg": "39 - 74 Damage",
        "speed": "Speed 1.90",
-       "dps": "(31.6 damage per second)"
+       "dps": "(29.7 damage per second)"
       }
      }
     },
@@ -2855,7 +2862,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 157 / 240",
+      "dur": "Durability 155 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2876,15 +2883,15 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 4
      },
      {
-      "name": "Subtlety",
-      "points": 22
+      "name": "Combat",
+      "points": 34
      }
     ],
-    "split": "16/22",
-    "main": "Subtlety"
+    "split": "4/34",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -2933,27 +2940,27 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3840
+     "v": 3645
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 110
+     "v": 100
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 77
+     "v": 74
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 156
+     "v": 144
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 211
+     "v": 198
     },
     {
      "k": "intellect",
@@ -2968,17 +2975,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1259
+     "v": 1102
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 452
+     "v": 459
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 484
+     "v": 482
     },
     {
      "k": "spell_power",
@@ -2988,31 +2995,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.65,
+     "v": 9.1,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.53,
+     "v": 5.06,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 5.5,
+     "v": 2.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.26,
+     "v": 13.28,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 11,
      "p": 1
     },
     {
@@ -3042,42 +3049,42 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 7607,
+      "v": 7932,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1358,
+      "v": 1833,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4825,
+      "v": 5150,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4293,
+      "v": 4693,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 1990,
+      "v": 2040,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Powderfuse",
       "standing": "Friendly",
-      "v": 1685,
+      "v": 1735,
       "max": 6000,
       "tier": 4
      }
@@ -3097,7 +3104,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 536,
+   "questsDone": 542,
    "history": [
     [
      1796157912648,
@@ -3344,10 +3351,16 @@
      47.36,
      0,
      1262
+    ],
+    [
+     1798475926813,
+     47.9,
+     0,
+     1262
     ]
    ],
    "weekly": {
-    "levels": 0.07,
+    "levels": 0.61,
     "ilvl": 0,
     "hk": 0,
     "rank": 0
