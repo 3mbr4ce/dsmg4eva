@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798568135446,
+ "generatedAt": 1798568910072,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7162,7 +7162,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798554601000,
+   "lastLogin": 1798568354000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7233,7 +7233,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -7279,27 +7279,22 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 280903,
-     "name": "Shoulders of Glory",
-     "quality": "EPIC",
+     "itemId": 272741,
+     "name": "Premier Plate Pauldrons",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699252.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "594 Armor",
+      "armor": "470 Armor",
       "stats": [
        {
-        "s": "+13 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+19 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        },
@@ -7309,69 +7304,56 @@
         "eq": false
        },
        {
-        "s": "+10 Expertise",
+        "s": "+7 Critical Strike",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+8 Nature Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 60",
+      "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
-      "sell": 55573,
+      "dur": "Durability 76 / 80",
+      "sell": 0,
       "desc": "",
       "set": {
-       "name": "Battlegear of Glory (1/6)",
+       "name": "Lieutenant Commander's Battlegear (2/6)",
        "items": [
         {
-         "n": "Helm of Glory",
+         "n": "Premier Plate Gauntlets",
          "eq": false
         },
         {
-         "n": "Shoulders of Glory",
+         "n": "Premier Plate Boots",
          "eq": true
         },
         {
-         "n": "Breastplate of Glory",
+         "n": "Premier Plate Leggings",
          "eq": false
         },
         {
-         "n": "Gauntlets of Glory",
+         "n": "Premier Plate Chestguard",
          "eq": false
         },
         {
-         "n": "Legplates of Glory",
-         "eq": false
+         "n": "Premier Plate Pauldrons",
+         "eq": true
         },
         {
-         "n": "Greaves of Glory",
+         "n": "Premier Plate Helm",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: Increases your attack speed and casting speed by 1%.",
+         "s": "Set: +40 Attack Power.",
+         "on": true
+        },
+        {
+         "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
          "on": false
         },
         {
-         "s": "(3) Set: Reduces the cooldown of your Intimidating Shout ability by 30 sec.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: Increases Attack Power against Humanoids by 36.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: +24 Attack Power.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Reduces the cooldown of your Bloodrage ability by 30 sec.",
+         "s": "(6) Set: +20 Stamina.",
          "on": false
         }
        ]
@@ -7464,7 +7446,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 163 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7527,7 +7509,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7575,7 +7557,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7616,7 +7598,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7669,7 +7651,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 96 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7712,11 +7694,11 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (1/6)",
+       "name": "Lieutenant Commander's Battlegear (2/6)",
        "items": [
         {
          "n": "Premier Plate Gauntlets",
@@ -7736,7 +7718,7 @@
         },
         {
          "n": "Premier Plate Pauldrons",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Plate Helm",
@@ -7745,8 +7727,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +40 Attack Power.",
-         "on": false
+         "s": "Set: +40 Attack Power.",
+         "on": true
         },
         {
          "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
@@ -7946,7 +7928,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 102 / 105",
       "sell": 112397,
       "desc": "",
       "weapon": {
@@ -7987,7 +7969,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 100 / 105",
       "sell": 105958,
       "desc": "",
       "weapon": {
@@ -8071,7 +8053,7 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 80
+      "recipes": 81
      }
     ],
     "secondaries": [
@@ -8116,12 +8098,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 280
+     "v": 273
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 139
+     "v": 126
     },
     {
      "k": "stamina",
@@ -8141,17 +8123,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4489
+     "v": 4339
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 812
+     "v": 838
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 410
+     "v": 424
     },
     {
      "k": "spell_power",
@@ -8161,25 +8143,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.45,
+     "v": 20.3,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14.33,
+     "v": 14.18,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.5,
+     "v": 8,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.23,
+     "v": 7.58,
      "p": 1
     },
     {
@@ -8203,7 +8185,7 @@
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": 1,
+     "v": -32.67,
      "p": 1
     }
    ],
