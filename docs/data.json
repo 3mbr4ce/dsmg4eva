@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798514576968,
+ "generatedAt": 1798518311738,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -18980,10 +18980,10 @@
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
    "level": 55,
-   "experience": 51410,
+   "experience": 176511,
    "xpToLevel": 180800,
-   "xpPct": 28.43,
-   "levelProgress": 55.28,
+   "xpPct": 97.63,
+   "levelProgress": 55.98,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -18992,7 +18992,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798503179000,
+   "lastLogin": 1798517404000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -19061,7 +19061,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 25 / 50",
       "sell": 9858,
       "desc": ""
      }
@@ -19138,7 +19138,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 35 / 60",
       "sell": 12060,
       "desc": "",
       "set": {
@@ -19189,89 +19189,64 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 7533,
-     "name": "Cabalist Cloak of Power",
+     "itemId": 10258,
+     "name": "Adventurer's Cape of Power",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133760.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "29 Armor",
+      "armor": "39 Armor",
       "stats": [
        {
-        "s": "+20 Attack Power",
+        "s": "+30 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 39",
+      "req": "Requires Level 55",
       "reqClass": "",
       "dur": "",
-      "sell": 5557,
+      "sell": 12292,
       "desc": ""
      }
     },
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 8211,
-     "name": "Wild Leather Vest of Power",
+     "itemId": 10105,
+     "name": "Wanderer's Armor of Power",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
       "Enchanted: Stamina +5 and Armor +40"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132725.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "121 Armor",
+      "armor": "154 Armor",
       "stats": [
        {
-        "s": "+38 Attack Power",
+        "s": "+52 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 40",
+      "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 70 / 85",
-      "sell": 8002,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TABARD",
-     "slotName": "Tabard",
-     "itemId": 5976,
-     "name": "Guild Tabard",
-     "quality": "COMMON",
-     "ilvl": 0,
-     "inventoryType": "TABARD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135026.jpg",
-     "tt": {
-      "bind": "",
-      "unique": "",
-      "inv": "Tabard",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 2500,
+      "dur": "Durability 85 / 85",
+      "sell": 19942,
       "desc": ""
      }
     },
@@ -19306,7 +19281,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 21 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -19406,7 +19381,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 32 / 35",
+      "dur": "Durability 19 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -19471,7 +19446,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 30 / 35",
+      "dur": "Durability 15 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -19571,7 +19546,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 66 / 75",
+      "dur": "Durability 39 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -19633,7 +19608,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 22 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -19778,41 +19753,34 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 9478,
-     "name": "Ripsaw",
-     "quality": "RARE",
+     "itemId": 811,
+     "name": "Axe of the Deep Woods",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
-      "Sharpened +8",
-      "Instant Poison V (143 |4Charge:Charges;)"
+      "Enchanted: Crusader"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Main Hand",
       "sub": "Axe",
       "armor": "",
-      "stats": [
-       {
-        "s": "+10 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Chance on hit: Wounds the target for 70 Physical damage."
+       "Chance on hit: Blasts a target for 105 to 147 Nature damage."
       ],
-      "req": "Requires Level 45",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 78 / 90",
-      "sell": 28042,
+      "dur": "Durability 105 / 105",
+      "sell": 54123,
       "desc": "",
       "weapon": {
-       "dmg": "63 - 117 Damage",
+       "dmg": "78 - 146 Damage",
        "speed": "Speed 2.70",
-       "dps": "(33.3 damage per second)"
+       "dps": "(41.5 damage per second)"
       }
      }
     },
@@ -19824,10 +19792,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
-     "enchants": [
-      "Sharpened +8",
-      "Instant Poison V (149 |4Charge:Charges;)"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -19841,7 +19806,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 86 / 90",
+      "dur": "Durability 51 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -19887,7 +19852,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 22712,
       "desc": "",
       "weapon": {
@@ -19900,7 +19865,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 898,
+    "hk": 927,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20000,17 +19965,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1382
+     "v": 1425
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 609
+     "v": 623
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 669
+     "v": 683
     },
     {
      "k": "spell_power",
@@ -20038,13 +20003,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.15,
+     "v": 16.31,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.6,
+     "v": 10.76,
      "p": 1
     },
     {
@@ -20073,42 +20038,42 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 10917,
+      "v": 11295,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 10408,
+      "v": 10591,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7337,
+      "v": 7760,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3257,
+      "v": 3552,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 772,
+      "v": 872,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Honored",
-      "v": 110,
+      "v": 210,
       "max": 12000,
       "tier": 5
      }
@@ -20128,7 +20093,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 847
+   "questsDone": 867
   },
   {
    "friend": "Tryi",
@@ -20139,11 +20104,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 55,
-   "experience": 61054,
-   "xpToLevel": 180800,
-   "xpPct": 33.77,
-   "levelProgress": 55.34,
+   "level": 56,
+   "experience": 5108,
+   "xpToLevel": 187900,
+   "xpPct": 2.72,
+   "levelProgress": 56.03,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -20152,42 +20117,47 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798423012000,
+   "lastLogin": 1798517406000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 9953,
-     "name": "Chieftain's Headdress of the Tiger",
+     "itemId": 252482,
+     "name": "Blue Suede Hat",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133126.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/5221395.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "107 Armor",
+      "armor": "127 Armor",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+16 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+14 Strength",
+        "s": "+17 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 45",
+      "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 37 / 50",
-      "sell": 8467,
+      "dur": "Durability 50 / 50",
+      "sell": 15569,
       "desc": ""
      }
     },
@@ -20230,27 +20200,27 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9647,
-     "name": "Failed Flying Experiment",
+     "itemId": 11874,
+     "name": "Clouddrift Mantle",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135056.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135061.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "96 Armor",
+      "armor": "109 Armor",
       "stats": [
        {
-        "s": "+10 Agility",
+        "s": "+12 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Strength",
+        "s": "+12 Strength",
         "neg": false,
         "eq": false
        }
@@ -20258,8 +20228,8 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 39 / 50",
-      "sell": 7962,
+      "dur": "Durability 50 / 50",
+      "sell": 12124,
       "desc": ""
      }
     },
@@ -20302,13 +20272,13 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 284061,
-     "name": "Berserker's Wraps",
-     "quality": "UNCOMMON",
+     "itemId": 15064,
+     "name": "Warbear Harness",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CHEST",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Attack Power +8 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132719.jpg",
      "tt": {
@@ -20316,29 +20286,29 @@
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "132 Armor",
+      "armor": "158 Armor",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+18 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Strength",
+        "s": "+11 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+27 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 45",
+      "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 66 / 85",
-      "sell": 11212,
+      "dur": "Durability 100 / 100",
+      "sell": 19717,
       "desc": ""
      }
     },
@@ -20398,7 +20368,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 28 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -20500,7 +20470,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 27 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -20565,7 +20535,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 35 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -20638,7 +20608,7 @@
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Attack Power +8 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
      "tt": {
@@ -20667,7 +20637,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 57 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -20729,7 +20699,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -20841,13 +20811,13 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270226,
-     "name": "Golden Banana",
+     "itemId": 2820,
+     "name": "Nifty Stopwatch",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134376.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -20856,12 +20826,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
+       "Use: Increases run speed by 40% for 10 sec. (6 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9297,
+      "sell": 9347,
       "desc": ""
      }
     },
@@ -20901,7 +20871,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 83 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 39439,
       "desc": "",
       "weapon": {
@@ -20941,7 +20911,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 926,
+    "hk": 957,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20953,10 +20923,10 @@
      },
      {
       "name": "Restoration",
-      "points": 15
+      "points": 16
      }
     ],
-    "split": "31/15",
+    "split": "31/16",
     "main": "Feral Combat"
    },
    "professions": {
@@ -20994,52 +20964,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3043
+     "v": 3374
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2374
+     "v": 2419
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 142
+     "v": 143
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 175
+     "v": 193
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 138
+     "v": 157
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 100
+     "v": 102
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 111
+     "v": 113
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1340
+     "v": 1435
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 358
+     "v": 376
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 94
+     "v": 110
     },
     {
      "k": "spell_power",
@@ -21049,25 +21019,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.96,
+     "v": 8.7,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3,
+     "v": 3.3,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.65,
+     "v": 6.66,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.36,
+     "v": 15.1,
      "p": 1
     },
     {
@@ -21102,42 +21072,42 @@
      {
       "name": "Darnassus",
       "standing": "Honored",
-      "v": 11321,
+      "v": 11698,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Stormwind",
       "standing": "Honored",
-      "v": 10480,
+      "v": 10662,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 7415,
+      "v": 7837,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3353,
+      "v": 3648,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 157,
+      "v": 257,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4860,
+      "v": 4960,
       "max": 6000,
       "tier": 4
      }
@@ -21157,7 +21127,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 861
+   "questsDone": 881
   },
   {
    "friend": "Daytona",
