@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798553619031,
+ "generatedAt": 1798555131484,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7162,7 +7162,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798550084000,
+   "lastLogin": 1798554601000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7855,39 +7855,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 833,
-     "name": "Lifestone",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+15 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
-      ],
-      "req": "Requires Level 51",
-      "reqClass": "",
-      "dur": "",
-      "sell": 21415,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 19287,
      "name": "Darkmoon Card: Heroism",
      "quality": "EPIC",
@@ -7913,6 +7880,34 @@
      }
     },
     {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 23033,
+      "desc": ""
+     }
+    },
+    {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
      "itemId": 278227,
@@ -7921,7 +7916,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957674.jpg",
      "tt": {
@@ -7969,7 +7965,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957676.jpg",
      "tt": {
@@ -8049,9 +8046,18 @@
     "rankName": "Knight-Captain"
    },
    "spec": {
-    "trees": [],
-    "split": "",
-    "main": "Unspecced"
+    "trees": [
+     {
+      "name": "Arms",
+      "points": 17
+     },
+     {
+      "name": "Fury",
+      "points": 34
+     }
+    ],
+    "split": "17/34",
+    "main": "Fury"
    },
    "professions": {
     "primaries": [
@@ -8155,13 +8161,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 14.45,
+     "v": 20.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 13.29,
+     "v": 14.33,
      "p": 1
     },
     {
@@ -8179,7 +8185,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 8.28,
      "p": 1
     },
     {
