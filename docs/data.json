@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798578749418,
+ "generatedAt": 1798582266941,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7170,7 +7170,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798568354000,
+   "lastLogin": 1798582258000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7206,43 +7206,41 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 12640,
-     "name": "Lionheart Helm",
-     "quality": "EPIC",
+     "itemId": 22411,
+     "name": "Helm of the Executioner",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [
-      "Enchanted: Haste +1%"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "565 Armor",
+      "armor": "534 Armor",
       "stats": [
        {
-        "s": "+18 Strength",
+        "s": "+15 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Hit",
+        "s": "+23 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        },
        {
-        "s": "+28 Critical Strike",
+        "s": "+15 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 92 / 100",
-      "sell": 21894,
+      "dur": "Durability 80 / 80",
+      "sell": 30173,
       "desc": ""
      }
     },
@@ -7320,7 +7318,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 76 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7454,7 +7452,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 163 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7517,7 +7515,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7565,7 +7563,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7606,7 +7604,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7659,7 +7657,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7702,7 +7700,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7845,13 +7843,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 19287,
-     "name": "Darkmoon Card: Heroism",
-     "quality": "EPIC",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7860,130 +7858,85 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 60",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 100000,
+      "sell": 3750,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 833,
+     "name": "Lifestone",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+15 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+      ],
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 21415,
       "desc": ""
      }
     },
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 278227,
-     "name": "Dreadmire Hatchet",
+     "itemId": 647,
+     "name": "Destiny",
      "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "WEAPON",
+     "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
+      "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957674.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
-      "inv": "One-Hand",
-      "sub": "Axe",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+12 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+42 Attack Power Vs Elementals",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 60",
-      "reqClass": "",
-      "dur": "Durability 102 / 105",
-      "sell": 112397,
-      "desc": "",
-      "weapon": {
-       "dmg": "97 - 181 Damage",
-       "speed": "Speed 2.70",
-       "dps": "(51.5 damage per second)"
-      }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 278218,
-     "name": "Rumination",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "WEAPON",
-     "enchants": [
-      "Enchanted: Crusader",
-      "Sharpened +8"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957676.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "One-Hand",
+      "inv": "Two-Hand",
       "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+24 Attack Power",
+        "s": "+10 Strength",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [
-       "Equip: Misses with Rumination have a 50% chance to strike again."
+       "Chance on hit: Increases Strength by 200 for 12 sec."
       ],
-      "req": "Requires Level 60",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 100 / 105",
-      "sell": 105958,
-      "desc": "",
+      "dur": "Durability 120 / 120",
+      "sell": 70024,
+      "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
-       "dmg": "90 - 168 Damage",
-       "speed": "Speed 2.50",
-       "dps": "(51.6 damage per second)"
+       "dmg": "155 - 233 Damage",
+       "speed": "Speed 3.60",
+       "dps": "(53.9 damage per second)"
       }
      }
     },
@@ -8039,15 +7992,15 @@
     "trees": [
      {
       "name": "Arms",
-      "points": 17
+      "points": 32
      },
      {
       "name": "Fury",
-      "points": 34
+      "points": 19
      }
     ],
-    "split": "17/34",
-    "main": "Fury"
+    "split": "32/19",
+    "main": "Arms"
    },
    "professions": {
     "primaries": [
@@ -8096,7 +8049,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6254
+     "v": 6494
     },
     {
      "k": "power",
@@ -8106,7 +8059,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 273
+     "v": 268
     },
     {
      "k": "agility",
@@ -8116,7 +8069,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 323
+     "v": 339
     },
     {
      "k": "intellect",
@@ -8131,17 +8084,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4339
+     "v": 4308
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 838
+     "v": 804
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 424
+     "v": 400
     },
     {
      "k": "spell_power",
@@ -8151,19 +8104,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 20.3,
+     "v": 17.3,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 14.18,
+     "v": 11.22,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 8,
+     "v": 6,
      "p": 1
     },
     {
@@ -8175,7 +8128,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 8.28,
+     "v": 5.28,
      "p": 1
     },
     {
@@ -8187,13 +8140,13 @@
     {
      "k": "melee_haste",
      "label": "Melee haste",
-     "v": 1,
+     "v": 0,
      "p": 1
     },
     {
      "k": "spell_haste",
      "label": "Spell haste",
-     "v": -32.67,
+     "v": 0,
      "p": 1
     }
    ],
