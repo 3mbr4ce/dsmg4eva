@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798539911483,
+ "generatedAt": 1798541624183,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7168,7 +7168,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798536207000,
+   "lastLogin": 1798541127000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7581,7 +7581,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7675,7 +7675,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7861,27 +7861,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 833,
+     "name": "Lifestone",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+15 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+      ],
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 21415,
       "desc": ""
      }
     },
@@ -7921,7 +7927,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957674.jpg",
      "tt": {
@@ -7950,7 +7957,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 104 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 112397,
       "desc": "",
       "weapon": {
@@ -7963,39 +7970,42 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
+     "itemId": 278218,
+     "name": "Rumination",
      "quality": "EPIC",
      "ilvl": 0,
-     "inventoryType": "SHIELD",
+     "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
+      "Enchanted: Crusader",
+      "Sharpened +8"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957676.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,291 Armor",
+      "inv": "One-Hand",
+      "sub": "Sword",
+      "armor": "",
       "stats": [
        {
-        "s": "+14 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+25 Block Value",
+        "s": "+24 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [],
+      "spells": [
+       "Equip: Misses with Rumination have a 50% chance to strike again."
+      ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
-      "sell": 159059,
-      "desc": ""
+      "dur": "Durability 105 / 105",
+      "sell": 105958,
+      "desc": "",
+      "weapon": {
+       "dmg": "90 - 168 Damage",
+       "speed": "Speed 2.50",
+       "dps": "(51.6 damage per second)"
+      }
      }
     },
     {
@@ -8111,7 +8121,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6464
+     "v": 6254
     },
     {
      "k": "power",
@@ -8131,7 +8141,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 337
+     "v": 323
     },
     {
      "k": "intellect",
@@ -8146,17 +8156,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6780
+     "v": 4489
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 788
+     "v": 812
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 386
+     "v": 410
     },
     {
      "k": "spell_power",
