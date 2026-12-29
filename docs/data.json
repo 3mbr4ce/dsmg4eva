@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798583941378,
+ "generatedAt": 1798585961332,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -7170,7 +7170,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798582258000,
+   "lastLogin": 1798585428000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7239,7 +7239,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 80 / 80",
+      "dur": "Durability 75 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7285,22 +7285,27 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 272741,
-     "name": "Premier Plate Pauldrons",
-     "quality": "RARE",
+     "itemId": 280903,
+     "name": "Shoulders of Glory",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699252.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "470 Armor",
+      "armor": "594 Armor",
       "stats": [
        {
-        "s": "+12 Strength",
+        "s": "+13 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+19 Strength",
         "neg": false,
         "eq": false
        },
@@ -7310,56 +7315,69 @@
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
+        "s": "+10 Expertise",
         "neg": false,
         "eq": true
+       },
+       {
+        "s": "+8 Nature Resistance",
+        "neg": false,
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 80 / 80",
-      "sell": 0,
+      "dur": "Durability 100 / 100",
+      "sell": 55573,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (2/6)",
+       "name": "Battlegear of Glory (1/6)",
        "items": [
         {
-         "n": "Premier Plate Gauntlets",
+         "n": "Helm of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Boots",
+         "n": "Shoulders of Glory",
          "eq": true
         },
         {
-         "n": "Premier Plate Leggings",
+         "n": "Breastplate of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Chestguard",
+         "n": "Gauntlets of Glory",
          "eq": false
         },
         {
-         "n": "Premier Plate Pauldrons",
-         "eq": true
+         "n": "Legplates of Glory",
+         "eq": false
         },
         {
-         "n": "Premier Plate Helm",
+         "n": "Greaves of Glory",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "Set: +40 Attack Power.",
-         "on": true
-        },
-        {
-         "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "s": "(2) Set: Increases your attack speed and casting speed by 1%.",
          "on": false
         },
         {
-         "s": "(6) Set: +20 Stamina.",
+         "s": "(3) Set: Reduces the cooldown of your Intimidating Shout ability by 30 sec.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Increases Attack Power against Humanoids by 36.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: +24 Attack Power.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Reduces the cooldown of your Bloodrage ability by 30 sec.",
          "on": false
         }
        ]
@@ -7452,7 +7470,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 161 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7515,7 +7533,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7563,7 +7581,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7604,7 +7622,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 53 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7657,7 +7675,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7704,7 +7722,7 @@
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (2/6)",
+       "name": "Lieutenant Commander's Battlegear (1/6)",
        "items": [
         {
          "n": "Premier Plate Gauntlets",
@@ -7724,7 +7742,7 @@
         },
         {
          "n": "Premier Plate Pauldrons",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Premier Plate Helm",
@@ -7733,8 +7751,8 @@
        ],
        "effects": [
         {
-         "s": "Set: +40 Attack Power.",
-         "on": true
+         "s": "(2) Set: +40 Attack Power.",
+         "on": false
         },
         {
          "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
@@ -7843,33 +7861,6 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [],
-      "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 3750,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
      "itemId": 833,
      "name": "Lifestone",
      "quality": "EPIC",
@@ -7897,6 +7888,34 @@
       "reqClass": "",
       "dur": "",
       "sell": 21415,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 13965,
+     "name": "Blackhand's Breadth",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
+       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 23033,
       "desc": ""
      }
     },
@@ -7984,7 +8003,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3095,
+    "hk": 3268,
     "rank": 8,
     "rankName": "Knight-Captain"
    },
@@ -8059,12 +8078,12 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 268
+     "v": 275
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 126
+     "v": 139
     },
     {
      "k": "stamina",
@@ -8084,17 +8103,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4308
+     "v": 4458
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 804
+     "v": 778
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 400
+     "v": 386
     },
     {
      "k": "spell_power",
@@ -8104,25 +8123,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.3,
+     "v": 18.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.22,
+     "v": 12.37,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6,
+     "v": 5.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.58,
+     "v": 8.23,
      "p": 1
     },
     {
@@ -8211,9 +8230,9 @@
    "collections": {
     "mounts": 4,
     "pets": 10,
-    "toys": 4
+    "toys": 5
    },
-   "questsDone": 1516
+   "questsDone": 1525
   },
   {
    "friend": "Ash",
@@ -11908,7 +11927,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798583750000,
+   "lastLogin": 1798585454000,
    "apiItemLevel": 0,
    "gear": [
     {
