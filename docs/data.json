@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798582266941,
+ "generatedAt": 1798583941378,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -11908,7 +11908,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798567966000,
+   "lastLogin": 1798583750000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12049,7 +12049,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 All Resistances"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -12831,7 +12833,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 42,
+    "hk": 43,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -12839,18 +12841,18 @@
     "trees": [
      {
       "name": "Elemental Combat",
-      "points": 35
+      "points": 32
      },
      {
       "name": "Enhancement",
-      "points": 5
+      "points": 11
      },
      {
       "name": "Restoration",
-      "points": 11
+      "points": 8
      }
     ],
-    "split": "35/5/11",
+    "split": "32/11/8",
     "main": "Elemental Combat"
    },
    "professions": {
@@ -12859,13 +12861,13 @@
       "name": "Engineering",
       "skill": 300,
       "max": 300,
-      "recipes": 75
+      "recipes": 78
      },
      {
       "name": "Alchemy",
       "skill": 300,
       "max": 300,
-      "recipes": 44
+      "recipes": 46
      }
     ],
     "secondaries": [
@@ -12899,7 +12901,7 @@
     {
      "k": "power",
      "label": "Mana",
-     "v": 4420
+     "v": 4735
     },
     {
      "k": "strength",
@@ -12919,7 +12921,7 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 212
+     "v": 233
     },
     {
      "k": "spirit",
@@ -12949,19 +12951,19 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.1,
+     "v": 9.26,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.1,
+     "v": 9.26,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.88,
+     "v": 14.24,
      "p": 1
     },
     {
@@ -13030,7 +13032,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 2186,
+      "v": 3264,
       "max": 12000,
       "tier": 5
      },
@@ -13057,7 +13059,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 906
+   "questsDone": 910
   },
   {
    "friend": "Gareth",
@@ -15472,7 +15474,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798536952000,
+   "lastLogin": 1798583304000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16855,7 +16857,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 13833,
+      "v": 14083,
       "max": 21000,
       "tier": 6
      },
