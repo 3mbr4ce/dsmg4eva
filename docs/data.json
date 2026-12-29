@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798518311738,
+ "generatedAt": 1798525303687,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-23T07",
@@ -2121,7 +2121,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798490193000,
+   "lastLogin": 1798525133000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2198,60 +2198,60 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 10824,
-     "name": "Amberglow Talisman",
-     "quality": "RARE",
+     "itemId": 12025,
+     "name": "Selenium Chain of the Bandit",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133294.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+1 Agility",
+        "s": "+4 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Spirit",
+        "s": "+11 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
       "dur": "",
-      "sell": 7201,
+      "sell": 5282,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9955,
-     "name": "Chieftain's Shoulders of the Bandit",
+     "itemId": 15187,
+     "name": "Praetorian Pauldrons of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135032.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "99 Armor",
+      "armor": "106 Armor",
       "stats": [
        {
         "s": "+5 Agility",
@@ -2264,52 +2264,57 @@
         "eq": false
        },
        {
-        "s": "+13 Attack Power",
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 45",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 7 / 50",
-      "sell": 8530,
+      "dur": "Durability 50 / 50",
+      "sell": 10918,
       "desc": ""
      }
     },
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 11858,
-     "name": "Battlehard Cape",
+     "itemId": 14313,
+     "name": "Celestial Cape of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133760.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133757.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "30 Armor",
+      "armor": "35 Armor",
       "stats": [
        {
-        "s": "+8 Stamina",
+        "s": "+4 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+11 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 49",
       "reqClass": "",
       "dur": "",
-      "sell": 4768,
+      "sell": 9298,
       "desc": ""
      }
     },
@@ -2384,19 +2389,19 @@
     {
      "slot": "WRIST",
      "slotName": "Wrist",
-     "itemId": 15387,
-     "name": "Jadefire Bracelets of the Bandit",
+     "itemId": 10107,
+     "name": "Wanderer's Bracers of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132605.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132604.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Wrist",
       "sub": "Leather",
-      "armor": "58 Armor",
+      "armor": "62 Armor",
       "stats": [
        {
         "s": "+4 Agility",
@@ -2409,16 +2414,16 @@
         "eq": false
        },
        {
-        "s": "+10 Attack Power",
+        "s": "+11 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 45",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 3 / 30",
-      "sell": 5583,
+      "dur": "Durability 30 / 30",
+      "sell": 7218,
       "desc": ""
      }
     },
@@ -2468,19 +2473,19 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 9947,
-     "name": "Chieftain's Belt of the Bandit",
+     "itemId": 10109,
+     "name": "Wanderer's Belt of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132501.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132500.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "72 Armor",
+      "armor": "80 Armor",
       "stats": [
        {
         "s": "+5 Agility",
@@ -2488,42 +2493,40 @@
         "eq": false
        },
        {
-        "s": "+11 Stamina",
+        "s": "+12 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Attack Power",
+        "s": "+14 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 3 / 30",
-      "sell": 5193,
+      "dur": "Durability 30 / 30",
+      "sell": 7273,
       "desc": ""
      }
     },
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 9954,
-     "name": "Chieftain's Leggings of the Bandit",
+     "itemId": 15394,
+     "name": "Jadefire Pants of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134592.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "118 Armor",
+      "armor": "124 Armor",
       "stats": [
        {
         "s": "+7 Agility",
@@ -2531,21 +2534,21 @@
         "eq": false
        },
        {
-        "s": "+16 Stamina",
+        "s": "+17 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Attack Power",
+        "s": "+19 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 46",
+      "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 12 / 65",
-      "sell": 12125,
+      "dur": "Durability 65 / 65",
+      "sell": 14615,
       "desc": ""
      }
     },
@@ -2636,41 +2639,36 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 275044,
-     "name": "Bloodsport Band",
-     "quality": "RARE",
+     "itemId": 12014,
+     "name": "Arctic Ring of the Monkey",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133349.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+9 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+22 Attack Power",
+        "s": "+9 Stamina",
         "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+5 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 48",
       "reqClass": "",
       "dur": "",
-      "sell": 7915,
+      "sell": 6289,
       "desc": ""
      }
     },
@@ -2929,7 +2927,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3776
+     "v": 3821
     },
     {
      "k": "power",
@@ -2944,12 +2942,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 148
+     "v": 164
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 202
+     "v": 205
     },
     {
      "k": "intellect",
@@ -2959,22 +2957,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 58
+     "v": 48
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1112
+     "v": 1134
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 479
+     "v": 490
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 502
+     "v": 529
     },
     {
      "k": "spell_power",
@@ -2984,13 +2982,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.83,
+     "v": 11.53,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.15,
+     "v": 7.85,
      "p": 1
     },
     {
@@ -3002,7 +3000,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 12.72,
+     "v": 14.13,
      "p": 1
     },
     {
@@ -3033,7 +3031,7 @@
    "title": "Grunt Blue",
    "titleCount": 1,
    "reputations": {
-    "total": 18,
+    "total": 17,
     "top": [
      {
       "name": "Undercity",
