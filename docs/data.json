@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798656855786,
+ "generatedAt": 1798657891937,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5340,9 +5340,9 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 35,
-   "experience": 29876,
+   "experience": 30087,
    "xpToLevel": 67100,
-   "xpPct": 44.52,
+   "xpPct": 44.84,
    "levelProgress": 35.45,
    "className": "Rogue",
    "classId": 4,
@@ -5352,7 +5352,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798655949000,
+   "lastLogin": 1798657394000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5391,7 +5391,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 35 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5473,7 +5473,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 46 / 50",
+      "dur": "Durability 36 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5557,7 +5557,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 82 / 85",
+      "dur": "Durability 65 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5623,7 +5623,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 23 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5666,7 +5666,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 2243,
       "desc": ""
      }
@@ -5707,7 +5707,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
+      "dur": "Durability 22 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5750,7 +5750,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 48 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5793,7 +5793,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 34 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5869,7 +5869,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison II (64 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5884,7 +5885,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 56 / 65",
+      "dur": "Durability 44 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5904,7 +5905,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (66 |4Charge:Charges;)"
+      "Instant Poison II (74 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5919,7 +5920,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 64 / 65",
+      "dur": "Durability 52 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5955,7 +5956,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 197 / 200",
+      "dur": "Durability 157 / 200",
       "sell": 5426,
       "desc": "",
       "weapon": {
@@ -5968,7 +5969,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 129,
+    "hk": 132,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -6096,13 +6097,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.43,
+     "v": 13.47,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6625,12 +6626,18 @@
      35.45,
      0,
      129
+    ],
+    [
+     1798657891937,
+     35.45,
+     0,
+     132
     ]
    ],
    "weekly": {
     "levels": 0.34,
     "ilvl": 0,
-    "hk": 16,
+    "hk": 19,
     "rank": 0
    },
    "ding60At": null
