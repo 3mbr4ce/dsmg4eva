@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798637106030,
+ "generatedAt": 1798638849925,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7176,7 +7176,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798628693000,
+   "lastLogin": 1798638673000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7245,7 +7245,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 68 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7334,7 +7334,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7476,7 +7476,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 158 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7539,7 +7539,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7587,7 +7587,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 50 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7628,7 +7628,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 51 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7681,7 +7681,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 95 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7689,9 +7689,9 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 272716,
-     "name": "Premier Plate Boots",
-     "quality": "RARE",
+     "itemId": 272792,
+     "name": "Premier Knight-Champion's Plate Boots",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
@@ -7703,69 +7703,69 @@
       "unique": "",
       "inv": "Feet",
       "sub": "Plate",
-      "armor": "431 Armor",
+      "armor": "530 Armor",
       "stats": [
        {
-        "s": "+8 Agility",
+        "s": "+12 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
+        "s": "+13 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
+        "s": "+29 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
+      "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 75 / 75",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Lieutenant Commander's Battlegear (1/6)",
+       "name": "Field Marshal's Battlegear (1/6)",
        "items": [
         {
-         "n": "Premier Plate Gauntlets",
+         "n": "Premier Lieutenant Commander's Plate Gauntlets",
          "eq": false
         },
         {
-         "n": "Premier Plate Boots",
+         "n": "Premier Knight-Champion's Plate Boots",
          "eq": true
         },
         {
-         "n": "Premier Plate Leggings",
+         "n": "Premier Marshal's Plate Legguards",
          "eq": false
         },
         {
-         "n": "Premier Plate Chestguard",
+         "n": "Premier Field Marshal's Plate Armor",
          "eq": false
         },
         {
-         "n": "Premier Plate Pauldrons",
+         "n": "Premier Marshal's Plate Shoulderguards",
          "eq": false
         },
         {
-         "n": "Premier Plate Helm",
+         "n": "Premier Field Marshal's Plate Helm",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: +40 Attack Power.",
+         "s": "(2) Set: +20 Stamina.",
          "on": false
         },
         {
-         "s": "(4) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "s": "(3) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
          "on": false
         },
         {
-         "s": "(6) Set: +20 Stamina.",
+         "s": "(6) Set: +40 Attack Power.",
          "on": false
         }
        ]
@@ -8003,9 +8003,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3367,
-    "rank": 8,
-    "rankName": "Knight-Captain"
+    "hk": 3484,
+    "rank": 9,
+    "rankName": "Knight-Champion"
    },
    "spec": {
     "trees": [
@@ -8068,7 +8068,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6494
+     "v": 6629
     },
     {
      "k": "power",
@@ -8078,17 +8078,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 275
+     "v": 279
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 139
+     "v": 143
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 339
+     "v": 348
     },
     {
      "k": "intellect",
@@ -8103,17 +8103,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4458
+     "v": 4565
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 778
+     "v": 786
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 386
+     "v": 394
     },
     {
      "k": "spell_power",
@@ -8123,13 +8123,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.45,
+     "v": 17.65,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.37,
+     "v": 11.57,
      "p": 1
     },
     {
@@ -8141,7 +8141,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.23,
+     "v": 8.43,
      "p": 1
     },
     {
@@ -8169,7 +8169,7 @@
      "p": 1
     }
    ],
-   "title": "Knight-Captain Steppenwolf",
+   "title": "Knight-Champion Steppenwolf",
    "titleCount": 1,
    "reputations": {
     "total": 25,
