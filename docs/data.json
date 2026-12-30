@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798649645325,
+ "generatedAt": 1798650691038,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7185,7 +7185,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798645937000,
+   "lastLogin": 1798650426000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7343,7 +7343,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 99 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7485,7 +7485,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 164 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7637,7 +7637,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7733,7 +7733,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 74 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7876,13 +7876,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 274445,
-     "name": "Greater Insignia of the Alliance",
-     "quality": "RARE",
+     "itemId": 19287,
+     "name": "Darkmoon Card: Heroism",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134488.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7891,25 +7891,25 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
+       "Equip: Sometimes heals bearer of 158 to 238 damage when damaging an enemy in melee. This effect occurs twice as often in Strongholds and Cities."
       ],
-      "req": "",
+      "req": "Requires Level 60",
       "reqClass": "",
       "dur": "",
-      "sell": 3750,
+      "sell": 100000,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 17759,
-     "name": "Mark of Resolution",
-     "quality": "UNCOMMON",
+     "itemId": 14023,
+     "name": "Barov Peasant Caller",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133706.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7918,13 +7918,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%.",
-       "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
+       "Use: Calls forth 3 servants of the House Barov that will fight, cook, and clean for you. (6 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 16580,
+      "sell": 21936,
       "desc": ""
      }
     },
@@ -8012,7 +8011,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3484,
+    "hk": 3485,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -8241,7 +8240,7 @@
     "pets": 10,
     "toys": 5
    },
-   "questsDone": 1521
+   "questsDone": 1523
   },
   {
    "friend": "Ash",
