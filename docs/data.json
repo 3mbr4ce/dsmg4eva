@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798619296502,
+ "generatedAt": 1798620858824,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -15493,7 +15493,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798583304000,
+   "lastLogin": 1798620783000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16564,27 +16564,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 19812,
-     "name": "Rune of the Dawn",
-     "quality": "RARE",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+7 Critical Strike",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -16810,24 +16816,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 255
+     "v": 279
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.04,
+     "v": 12.54,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.88,
+     "v": 6.38,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.97,
+     "v": 15.47,
      "p": 1
     },
     {
@@ -16924,7 +16930,7 @@
     "pets": 11,
     "toys": 3
    },
-   "questsDone": 1613
+   "questsDone": 1609
   },
   {
    "friend": "Zewazi",
