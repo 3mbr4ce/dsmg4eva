@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798659530495,
+ "generatedAt": 1798662269963,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -11984,7 +11984,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798654698000,
+   "lastLogin": 1798661881000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12025,7 +12025,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 17274,
       "desc": ""
      }
@@ -12119,7 +12119,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 45761,
       "desc": ""
      }
@@ -12212,7 +12212,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 98 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 33851,
       "desc": ""
      }
@@ -12487,7 +12487,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 38 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 13535,
       "desc": "",
       "set": {
@@ -12589,7 +12589,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 88 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 44197,
       "desc": ""
      }
@@ -12637,7 +12637,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 59 / 60",
+      "dur": "Durability 60 / 60",
       "sell": 15239,
       "desc": ""
      }
@@ -12732,13 +12732,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 22268,
-     "name": "Draconic Infused Emblem",
-     "quality": "RARE",
+     "itemId": 270276,
+     "name": "Cleansed Vilebranch Icon",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133442.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12747,18 +12747,18 @@
       "armor": "",
       "stats": [
        {
-        "s": "+15 Fire Resistance",
+        "s": "+7 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [
-       "Equip: Chance on harmful spellcast to increase your spell damage and healing by up to 35 for 10 sec. This spell damage increase is doubled against Dragonkin."
+       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
       ],
-      "req": "Requires Level 58",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 9576,
       "desc": ""
      }
     },
@@ -12805,8 +12805,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Revelation",
-      "Wizard Oil",
-      "Flametongue 6"
+      "Wizard Oil"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
@@ -13031,24 +13030,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 402
+     "v": 426
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.26,
+     "v": 9.84,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.26,
+     "v": 9.84,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.25,
+     "v": 14.75,
      "p": 1
     },
     {
@@ -13108,6 +13107,13 @@
       "tier": 5
      },
      {
+      "name": "Guardians of Hyjal",
+      "standing": "Honored",
+      "v": 3660,
+      "max": 12000,
+      "tier": 5
+     },
+     {
       "name": "Darnassus",
       "standing": "Honored",
       "v": 3657,
@@ -13118,13 +13124,6 @@
       "name": "Argent Dawn",
       "standing": "Honored",
       "v": 3264,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "The Watchers",
-      "standing": "Honored",
-      "v": 909,
       "max": 12000,
       "tier": 5
      }
