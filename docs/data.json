@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798653219307,
+ "generatedAt": 1798654516659,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7185,7 +7185,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798653118000,
+   "lastLogin": 1798654476000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7256,7 +7256,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 98 / 100",
       "sell": 21894,
       "desc": ""
      }
@@ -7487,7 +7487,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 164 / 165",
+      "dur": "Durability 161 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7555,7 +7555,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 44 / 45",
       "sell": 17509,
       "desc": ""
      }
@@ -7763,7 +7763,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 74 / 75",
+      "dur": "Durability 73 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7906,13 +7906,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7921,46 +7921,45 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
       "desc": ""
      }
     },
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 11815,
-     "name": "Hand of Justice",
-     "quality": "RARE",
+     "itemId": 833,
+     "name": "Lifestone",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133434.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+12 Attack Power",
+        "s": "+15 Health Per 5 Sec.",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [
-       "Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect."
+       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
       ],
-      "req": "Requires Level 53",
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 18047,
+      "sell": 21415,
       "desc": ""
      }
     },
@@ -7973,7 +7972,8 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Critical +2%"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
@@ -7994,7 +7994,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 117 / 120",
       "sell": 70024,
       "desc": "To claim one's destiny requires the strength to reach out and grasp it.",
       "weapon": {
@@ -8153,12 +8153,12 @@
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 832
+     "v": 820
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 492
+     "v": 480
     },
     {
      "k": "spell_power",
@@ -8168,13 +8168,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.95,
+     "v": 23.95,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 16.87,
+     "v": 15.87,
      "p": 1
     },
     {
