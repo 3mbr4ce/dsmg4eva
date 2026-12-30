@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798638849925,
+ "generatedAt": 1798641531337,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5332,10 +5332,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 35,
-   "experience": 25739,
+   "experience": 29224,
    "xpToLevel": 67100,
-   "xpPct": 38.36,
-   "levelProgress": 35.38,
+   "xpPct": 43.55,
+   "levelProgress": 35.44,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5344,7 +5344,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798626515000,
+   "lastLogin": 1798641108000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5383,7 +5383,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5465,7 +5465,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 49 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5615,7 +5615,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5785,7 +5785,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 44 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5862,7 +5862,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (77 |4Charge:Charges;)"
+      "Instant Poison II (82 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5877,7 +5877,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 58 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5897,7 +5897,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (79 |4Charge:Charges;)"
+      "Instant Poison II (84 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5925,13 +5925,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 287066,
-     "name": "Wizlo's Tuning Wrench",
+     "itemId": 3463,
+     "name": "Silver Star",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134520.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132330.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -5940,33 +5940,28 @@
       "armor": "",
       "stats": [
        {
-        "s": "+2 Agility",
+        "s": "+4 Agility",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+2 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 196 / 200",
-      "sell": 3369,
+      "dur": "Durability 200 / 200",
+      "sell": 5426,
       "desc": "",
       "weapon": {
-       "dmg": "19 - 37 Damage",
-       "speed": "Speed 2.00",
-       "dps": "(14 damage per second)"
+       "dmg": "26 - 49 Damage",
+       "speed": "Speed 2.30",
+       "dps": "(16.3 damage per second)"
       }
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 114,
+    "hk": 121,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5984,7 +5979,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 206,
+      "skill": 207,
       "max": 225,
       "recipes": 11
      },
@@ -6036,7 +6031,7 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 104
+     "v": 106
     },
     {
      "k": "stamina",
@@ -6051,22 +6046,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 41
+     "v": 39
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 917
+     "v": 921
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 277
+     "v": 279
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 286
+     "v": 290
     },
     {
      "k": "spell_power",
@@ -6076,13 +6071,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.63,
+     "v": 6.76,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.11,
+     "v": 4.32,
      "p": 1
     },
     {
@@ -6094,7 +6089,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.18,
+     "v": 13.43,
      "p": 1
     },
     {
@@ -6124,7 +6119,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 12,
+    "total": 11,
     "top": [
      {
       "name": "Undercity",
@@ -6155,16 +6150,16 @@
       "tier": 4
      },
      {
-      "name": "Ratchet",
+      "name": "Gelkis Clan Centaur",
       "standing": "Friendly",
-      "v": 660,
+      "v": 810,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Ratchet",
       "standing": "Friendly",
-      "v": 250,
+      "v": 660,
       "max": 6000,
       "tier": 4
      }
@@ -6184,7 +6179,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 308,
+   "questsDone": 310,
    "history": [
     [
      1797007550429,
@@ -6611,12 +6606,18 @@
      35.38,
      0,
      114
+    ],
+    [
+     1798641531336,
+     35.44,
+     0,
+     121
     ]
    ],
    "weekly": {
-    "levels": 0.27,
+    "levels": 0.33,
     "ilvl": 0,
-    "hk": 1,
+    "hk": 8,
     "rank": 0
    },
    "ding60At": null
