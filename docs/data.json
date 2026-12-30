@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798664041455,
+ "generatedAt": 1798666742578,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5340,10 +5340,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 35,
-   "experience": 33160,
+   "experience": 37335,
    "xpToLevel": 67100,
-   "xpPct": 49.42,
-   "levelProgress": 35.49,
+   "xpPct": 55.64,
+   "levelProgress": 35.56,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5352,7 +5352,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798662414000,
+   "lastLogin": 1798666375000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5869,8 +5869,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5904,8 +5903,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison II (82 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -6132,28 +6130,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 5828,
+      "v": 5978,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 642,
+      "v": 792,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4081,
+      "v": 4231,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3648,
+      "v": 3798,
       "max": 6000,
       "tier": 4
      },
@@ -6187,7 +6185,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 311,
+   "questsDone": 312,
    "history": [
     [
      1797007550429,
@@ -6638,10 +6636,16 @@
      35.49,
      0,
      133
+    ],
+    [
+     1798666742577,
+     35.56,
+     0,
+     133
     ]
    ],
    "weekly": {
-    "levels": 0.38,
+    "levels": 0.45,
     "ilvl": 0,
     "hk": 20,
     "rank": 0
@@ -12016,7 +12020,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798661881000,
+   "lastLogin": 1798666326000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -12065,24 +12069,22 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12103,
-     "name": "Star of Mystaria",
+     "itemId": 18289,
+     "name": "Barbed Thorn Necklace",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [
-      "Enchanted: +6 Spell Power"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Neck",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Intellect",
+        "s": "+6 Intellect",
         "neg": false,
         "eq": false
        },
@@ -12092,21 +12094,16 @@
         "eq": false
        },
        {
-        "s": "+13 Hit",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+7 Spirit",
+        "s": "+21 Nature Damage",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 16061,
       "desc": ""
      }
     },
@@ -12764,13 +12761,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 18471,
+     "name": "Royal Seal of Eldre'Thalas",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133443.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -12779,19 +12776,19 @@
       "armor": "",
       "stats": [
        {
-        "s": "+7 Critical Strike",
+        "s": "+15 Nature Resistance",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Equip: Increases spell damage and healing by up to 18. Grants an additional 18 spell damage against Demons."
       ],
       "req": "",
-      "reqClass": "",
+      "reqClass": "Classes: Shaman",
       "dur": "",
-      "sell": 9576,
-      "desc": ""
+      "sell": 0,
+      "desc": "Blessed by the Shen'dralar Ancients."
      }
     },
     {
@@ -12837,7 +12834,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Revelation",
-      "Wizard Oil"
+      "Flametongue 6"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957629.jpg",
      "tt": {
@@ -13017,7 +13014,7 @@
     {
      "k": "power",
      "label": "Mana",
-     "v": 4750
+     "v": 4735
     },
     {
      "k": "strength",
@@ -13037,12 +13034,12 @@
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 234
+     "v": 233
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 159
+     "v": 152
     },
     {
      "k": "armor",
@@ -13062,24 +13059,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 426
+     "v": 390
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 9.84,
+     "v": 9.38,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 9.84,
+     "v": 9.38,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.75,
+     "v": 14.24,
      "p": 1
     },
     {
