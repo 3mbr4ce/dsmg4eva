@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798662269963,
+ "generatedAt": 1798663137403,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5340,10 +5340,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 35,
-   "experience": 30087,
+   "experience": 33160,
    "xpToLevel": 67100,
-   "xpPct": 44.84,
-   "levelProgress": 35.45,
+   "xpPct": 49.42,
+   "levelProgress": 35.49,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5352,7 +5352,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798657394000,
+   "lastLogin": 1798662414000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5707,7 +5707,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 22 / 30",
+      "dur": "Durability 21 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5870,7 +5870,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (64 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5905,7 +5905,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (74 |4Charge:Charges;)"
+      "Instant Poison II (82 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5969,7 +5969,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 132,
+    "hk": 133,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5987,7 +5987,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 209,
+      "skill": 210,
       "max": 225,
       "recipes": 11
      },
@@ -6097,13 +6097,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.47,
+     "v": 13.51,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.8,
+     "v": 4.84,
      "p": 1
     },
     {
@@ -6187,7 +6187,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 310,
+   "questsDone": 311,
    "history": [
     [
      1797007550429,
@@ -6632,12 +6632,18 @@
      35.45,
      0,
      132
+    ],
+    [
+     1798663137402,
+     35.49,
+     0,
+     133
     ]
    ],
    "weekly": {
-    "levels": 0.34,
+    "levels": 0.38,
     "ilvl": 0,
-    "hk": 19,
+    "hk": 20,
     "rank": 0
    },
    "ding60At": null
