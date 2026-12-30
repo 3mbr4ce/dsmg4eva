@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798627160738,
+ "generatedAt": 1798629111019,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7176,7 +7176,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798585428000,
+   "lastLogin": 1798628693000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7245,7 +7245,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 75 / 80",
+      "dur": "Durability 68 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7334,7 +7334,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 97 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7476,7 +7476,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 161 / 165",
+      "dur": "Durability 158 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7539,7 +7539,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 52 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7587,7 +7587,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 50 / 55",
       "sell": 28570,
       "desc": ""
      }
@@ -7628,7 +7628,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 51 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7681,7 +7681,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 99 / 100",
+      "dur": "Durability 95 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7867,46 +7867,13 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 833,
-     "name": "Lifestone",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+15 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
-      ],
-      "req": "Requires Level 51",
-      "reqClass": "",
-      "dur": "",
-      "sell": 21415,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
+     "itemId": 274445,
+     "name": "Greater Insignia of the Alliance",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133452.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -7915,13 +7882,40 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+       "Use: Removes all movement impairing effects and all effects which cause loss of control of your character. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 3750,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 17759,
+     "name": "Mark of Resolution",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%.",
+       "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 16580,
       "desc": ""
      }
     },
@@ -8009,7 +8003,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3268,
+    "hk": 3367,
     "rank": 8,
     "rankName": "Knight-Captain"
    },
@@ -8129,13 +8123,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 18.45,
+     "v": 17.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 12.37,
+     "v": 11.37,
      "p": 1
     },
     {
@@ -8238,7 +8232,7 @@
     "pets": 10,
     "toys": 5
    },
-   "questsDone": 1525
+   "questsDone": 1521
   },
   {
    "friend": "Ash",
