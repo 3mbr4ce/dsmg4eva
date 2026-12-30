@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798663137403,
+ "generatedAt": 1798664041455,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -9381,7 +9381,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798513892000,
+   "lastLogin": 1798663512000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9644,24 +9644,42 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 10264,
-     "name": "Adventurer's Tunic of Power",
-     "quality": "UNCOMMON",
+     "itemId": 278509,
+     "name": "Vest of the Lightless Sky",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Attack Power +10 and Armor +40"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132717.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Leather",
-      "armor": "165 Armor",
+      "armor": "197 Armor",
       "stats": [
        {
-        "s": "+58 Attack Power",
+        "s": "+18 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+23 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+15 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+10 Hit",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+21 Critical Strike",
         "neg": false,
         "eq": true
        }
@@ -9669,8 +9687,8 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
-      "sell": 26729,
+      "dur": "Durability 120 / 120",
+      "sell": 40278,
       "desc": ""
      }
     },
@@ -10207,7 +10225,9 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Weighted +8",
+      "Instant Poison VI (156 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816732.jpg",
      "tt": {
@@ -10260,7 +10280,9 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Sharpened +8",
+      "Deadly Poison IV (144 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -10292,13 +10314,13 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 228165,
-     "name": "Dragonslayer's Javelin",
+     "itemId": 278260,
+     "name": "Wraithfang Knives",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "THROWN",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135428.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -10307,22 +10329,22 @@
       "armor": "",
       "stats": [
        {
-        "s": "+4 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Critical Strike",
+        "s": "+11 Hit",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+12 Attack Power",
+        "s": "+10 Attack Power",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+27 Attack Power Vs Dragonkin",
+        "s": "+9 Attack Power Vs Undead",
         "neg": false,
         "eq": true
        }
@@ -10334,9 +10356,9 @@
       "sell": 63484,
       "desc": "",
       "weapon": {
-       "dmg": "84 - 157 Damage",
-       "speed": "Speed 2.60",
-       "dps": "(46.3 damage per second)"
+       "dmg": "58 - 109 Damage",
+       "speed": "Speed 1.80",
+       "dps": "(46.4 damage per second)"
       }
      }
     }
@@ -10351,15 +10373,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 35
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "16/35",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -10408,27 +10434,27 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4078
+     "v": 4348
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 103
+     "v": 126
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 237
+     "v": 255
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 189
+     "v": 207
     },
     {
      "k": "intellect",
@@ -10443,17 +10469,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1606
+     "v": 1634
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 700
+     "v": 671
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 774
+     "v": 740
     },
     {
      "k": "spell_power",
@@ -10463,31 +10489,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.68,
+     "v": 23.3,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 20,
+     "v": 21.78,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.5,
+     "v": 13.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.23,
+     "v": 17.47,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.88,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -10550,21 +10576,21 @@
       "tier": 5
      },
      {
-      "name": "Booty Bay",
-      "standing": "Friendly",
-      "v": 5659,
-      "max": 6000,
-      "tier": 4
+      "name": "Guardians of Hyjal",
+      "standing": "Honored",
+      "v": 1411,
+      "max": 12000,
+      "tier": 5
      }
     ]
    },
    "achievements": {
     "points": 1,
-    "count": 15,
+    "count": 16,
     "recent": [
+     "Conqueror of the Wilds",
      "Explore Teldrassil",
-     "Conqueror of the Lair",
-     "Master Spelunker"
+     "Conqueror of the Lair"
     ]
    },
    "collections": {
@@ -10572,7 +10598,7 @@
     "pets": 3,
     "toys": 3
    },
-   "questsDone": 1011
+   "questsDone": 1009
   },
   {
    "friend": "Panzer",
