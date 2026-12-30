@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798673913698,
+ "generatedAt": 1798674823719,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -13158,7 +13158,7 @@
    "collections": {
     "mounts": 1,
     "pets": 0,
-    "toys": 0
+    "toys": 1
    },
    "questsDone": 906
   },
@@ -15748,7 +15748,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798650733000,
+   "lastLogin": 1798674148000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -16819,33 +16819,27 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 270276,
-     "name": "Cleansed Vilebranch Icon",
-     "quality": "UNCOMMON",
+     "itemId": 19812,
+     "name": "Rune of the Dawn",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133791.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+7 Critical Strike",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9576,
+      "sell": 0,
       "desc": ""
      }
     },
@@ -17071,24 +17065,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 263
+     "v": 255
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.54,
+     "v": 12.04,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 6.38,
+     "v": 5.88,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 15.47,
+     "v": 14.97,
      "p": 1
     },
     {
@@ -17137,7 +17131,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 14083,
+      "v": 14583,
       "max": 21000,
       "tier": 6
      },
@@ -17185,7 +17179,7 @@
     "pets": 11,
     "toys": 3
    },
-   "questsDone": 1609
+   "questsDone": 1613
   },
   {
    "friend": "Zewazi",
@@ -17209,7 +17203,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798477954000,
+   "lastLogin": 1798674579000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17280,7 +17274,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 66 / 85",
       "sell": 31936,
       "desc": ""
      }
@@ -17288,13 +17282,15 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 16309,
-     "name": "Drakefire Amulet",
+     "itemId": 15411,
+     "name": "Mark of Fordring",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133444.jpg",
+     "enchants": [
+      "Enchanted: Agility +5"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -17303,22 +17299,22 @@
       "armor": "",
       "stats": [
        {
-        "s": "+10 Stamina",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Fire Resistance",
+        "s": "+26 Attack Power",
         "neg": false,
-        "eq": false
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 50",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
-      "desc": "The Blood of Drakkisath Flows Within..."
+      "sell": 23033,
+      "desc": ""
      }
     },
     {
@@ -17367,7 +17363,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 64 / 85",
       "sell": 48982,
       "desc": ""
      }
@@ -17448,7 +17444,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 87 / 120",
       "sell": 33256,
       "desc": ""
      }
@@ -17521,7 +17517,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 29 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -17625,7 +17621,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -17725,7 +17721,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 40 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -17783,7 +17779,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 77 / 105",
       "sell": 56800,
       "desc": ""
      }
@@ -17791,43 +17787,48 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 13967,
-     "name": "Windreaver Greaves",
-     "quality": "RARE",
+     "itemId": 278444,
+     "name": "Boots of Emerald Lightning",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
       "Enchanted: Agility +7"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132585.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132546.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Mail",
-      "armor": "247 Armor",
+      "armor": "315 Armor",
       "stats": [
        {
-        "s": "+4 Intellect",
+        "s": "+19 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Agility",
+        "s": "+22 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+10 Hit",
+        "s": "+11 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+12 Hit",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
-      "sell": 23607,
+      "dur": "Durability 52 / 70",
+      "sell": 54228,
       "desc": ""
      }
     },
@@ -18017,7 +18018,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 73 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -18065,7 +18066,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 63 / 90",
       "sell": 78277,
       "desc": "",
       "weapon": {
@@ -18078,7 +18079,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 992,
+    "hk": 1012,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -18147,12 +18148,12 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4082
+     "v": 4097
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3975
+     "v": 4200
     },
     {
      "k": "strength",
@@ -18162,17 +18163,17 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 435
+     "v": 442
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 193
+     "v": 194
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 169
+     "v": 184
     },
     {
      "k": "spirit",
@@ -18182,17 +18183,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 2990
+     "v": 3072
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 808
+     "v": 856
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 1187
+     "v": 1242
     },
     {
      "k": "spell_power",
@@ -18202,25 +18203,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 17.18,
+     "v": 18.31,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 19.22,
+     "v": 20.35,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 16.39,
+     "v": 17.64,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 17.4,
+     "v": 17.66,
      "p": 1
     },
     {
@@ -18250,7 +18251,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 21,
+    "total": 23,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -18288,9 +18289,9 @@
       "tier": 5
      },
      {
-      "name": "Gnomeregan Exiles",
+      "name": "Guardians of Hyjal",
       "standing": "Honored",
-      "v": 3226,
+      "v": 4230,
       "max": 12000,
       "tier": 5
      }
@@ -18310,7 +18311,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1292
+   "questsDone": 1289
   }
  ],
  "enemies": [
