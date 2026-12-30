@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798629111019,
+ "generatedAt": 1798630758627,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -14218,7 +14218,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798577915000,
+   "lastLogin": 1798630608000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14270,7 +14270,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "NECK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +5"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134229.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -14602,7 +14604,9 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WRIST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +9"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132613.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -14707,7 +14711,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132953.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15241,7 +15247,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 14,
+    "hk": 15,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -15306,7 +15312,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5496
+     "v": 5646
     },
     {
      "k": "power",
@@ -15326,7 +15332,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 293
+     "v": 303
     },
     {
      "k": "intellect",
@@ -15379,19 +15385,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 6,
+     "v": 6.72,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 12.71,
+     "v": 13.43,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 6.96,
+     "v": 7.68,
      "p": 1
     },
     {
@@ -15409,7 +15415,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 18,
+    "total": 19,
     "top": [
      {
       "name": "Stormwind",
