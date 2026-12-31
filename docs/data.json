@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798674823719,
+ "generatedAt": 1798677019885,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -2111,9 +2111,9 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 49,
-   "experience": 1232,
+   "experience": 1882,
    "xpToLevel": 141200,
-   "xpPct": 0.87,
+   "xpPct": 1.33,
    "levelProgress": 49.01,
    "className": "Rogue",
    "classId": 4,
@@ -2123,7 +2123,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798649040000,
+   "lastLogin": 1798675880000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2192,7 +2192,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 9692,
       "desc": ""
      }
@@ -2274,7 +2274,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 10918,
       "desc": ""
      }
@@ -2358,7 +2358,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 84 / 85",
+      "dur": "Durability 77 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2424,7 +2424,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 7218,
       "desc": ""
      }
@@ -2467,7 +2467,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -2508,7 +2508,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 25 / 30",
       "sell": 7273,
       "desc": ""
      }
@@ -2521,7 +2521,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Stamina +5 and Armor +40"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -2592,7 +2594,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 43 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2737,88 +2739,77 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 10823,
-     "name": "Vanquisher's Sword",
+     "itemId": 12531,
+     "name": "Searing Needle",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Crusader"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Sword",
+      "sub": "Dagger",
       "armor": "",
-      "stats": [
-       {
-        "s": "+22 Attack Power",
-        "neg": false,
-        "eq": true
-       }
+      "stats": [],
+      "spells": [
+       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
       ],
-      "spells": [],
-      "req": "",
+      "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 18003,
+      "dur": "Durability 63 / 65",
+      "sell": 30005,
       "desc": "",
       "weapon": {
-       "dmg": "46 - 86 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(30 damage per second)"
+       "dmg": "42 - 80 Damage",
+       "speed": "Speed 1.80",
+       "dps": "(33.9 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 6802,
-     "name": "Sword of Omen",
+     "itemId": 4091,
+     "name": "Widowmaker",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Sword",
+      "sub": "Dagger",
       "armor": "",
       "stats": [
        {
-        "s": "+3 Agility",
+        "s": "+8 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Stamina",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
-      "sell": 18003,
+      "dur": "Durability 63 / 65",
+      "sell": 22479,
       "desc": "",
       "weapon": {
-       "dmg": "39 - 74 Damage",
+       "dmg": "42 - 78 Damage",
        "speed": "Speed 1.90",
-       "dps": "(29.7 damage per second)"
+       "dps": "(31.6 damage per second)"
       }
      }
     },
@@ -2853,7 +2844,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 239 / 240",
+      "dur": "Durability 237 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2866,23 +2857,23 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1266,
+    "hk": 1435,
     "rank": 2,
     "rankName": "Grunt"
    },
    "spec": {
     "trees": [
      {
-      "name": "Assassination",
-      "points": 4
+      "name": "Combat",
+      "points": 12
      },
      {
-      "name": "Combat",
-      "points": 36
+      "name": "Subtlety",
+      "points": 28
      }
     ],
-    "split": "4/36",
-    "main": "Combat"
+    "split": "12/28",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -2931,7 +2922,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4076
+     "v": 4091
     },
     {
      "k": "power",
@@ -2941,17 +2932,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 81
+     "v": 79
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 171
+     "v": 176
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 222
+     "v": 223
     },
     {
      "k": "intellect",
@@ -2966,17 +2957,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1281
+     "v": 1331
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 502
+     "v": 483
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 543
+     "v": 531
     },
     {
      "k": "spell_power",
@@ -2986,31 +2977,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11.84,
+     "v": 7.86,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 8.16,
+     "v": 4.38,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 4.5,
+     "v": 0.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.75,
+     "v": 15.19,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.68,
+     "v": 4.68,
      "p": 1
     },
     {
@@ -3095,7 +3086,7 @@
     "pets": 1,
     "toys": 0
    },
-   "questsDone": 561,
+   "questsDone": 565,
    "history": [
     [
      1796157912648,
@@ -3354,12 +3345,18 @@
      49.01,
      0,
      1266
+    ],
+    [
+     1798677019884,
+     49.01,
+     0,
+     1435
     ]
    ],
    "weekly": {
     "levels": 0,
     "ilvl": 0,
-    "hk": 0,
+    "hk": 169,
     "rank": 0
    },
    "ding60At": null
@@ -17203,7 +17200,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798674579000,
+   "lastLogin": 1798676871000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17274,7 +17271,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 66 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 31936,
       "desc": ""
      }
@@ -17363,7 +17360,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 64 / 85",
+      "dur": "Durability 85 / 85",
       "sell": 48982,
       "desc": ""
      }
@@ -17444,7 +17441,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 87 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 33256,
       "desc": ""
      }
@@ -17517,7 +17514,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 29 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -17621,7 +17618,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 38 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -17721,7 +17718,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 40 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -17779,7 +17776,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 77 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 56800,
       "desc": ""
      }
@@ -17827,7 +17824,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 52 / 70",
+      "dur": "Durability 70 / 70",
       "sell": 54228,
       "desc": ""
      }
@@ -18018,7 +18015,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 73 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -18066,7 +18063,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 63 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 78277,
       "desc": "",
       "weapon": {
@@ -18251,7 +18248,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 23,
+    "total": 22,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -18311,7 +18308,7 @@
     "pets": 7,
     "toys": 3
    },
-   "questsDone": 1289
+   "questsDone": 1293
   }
  ],
  "enemies": [
