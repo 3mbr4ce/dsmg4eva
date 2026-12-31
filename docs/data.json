@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798721633699,
+ "generatedAt": 1798722758446,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7219,7 +7219,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798671038000,
+   "lastLogin": 1798722027000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7288,7 +7288,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 70 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7392,7 +7392,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 81 / 100",
+      "dur": "Durability 77 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7534,7 +7534,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 165",
+      "dur": "Durability 108 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7597,7 +7597,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 52 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7686,7 +7686,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 47 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7739,7 +7739,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 79 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7782,7 +7782,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 60 / 75",
+      "dur": "Durability 56 / 75",
       "sell": 0,
       "desc": "",
       "set": {
@@ -7952,28 +7952,33 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 13965,
-     "name": "Blackhand's Breadth",
-     "quality": "RARE",
+     "itemId": 833,
+     "name": "Lifestone",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133604.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Equip: Improves your chance to get a Critical Strike with Melee and Ranged attacks by 1.0%.",
-       "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
+      "stats": [
+       {
+        "s": "+15 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "",
+      "spells": [
+       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+      ],
+      "req": "Requires Level 51",
       "reqClass": "",
       "dur": "",
-      "sell": 23033,
+      "sell": 21415,
       "desc": ""
      }
     },
@@ -8071,7 +8076,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3487,
+    "hk": 3502,
     "rank": 9,
     "rankName": "Knight-Champion"
    },
@@ -8191,13 +8196,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.7,
+     "v": 21.7,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.62,
+     "v": 10.62,
      "p": 1
     },
     {
@@ -8300,7 +8305,7 @@
     "pets": 10,
     "toys": 5
    },
-   "questsDone": 1525
+   "questsDone": 1529
   },
   {
    "friend": "Ash",
@@ -15758,7 +15763,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798717131000,
+   "lastLogin": 1798721963000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15814,7 +15819,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 78 / 100",
       "sell": 54310,
       "desc": "",
       "set": {
@@ -15962,7 +15967,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 75 / 100",
       "sell": 55352,
       "desc": "",
       "set": {
@@ -16105,7 +16110,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 165 / 165",
+      "dur": "Durability 137 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -16264,7 +16269,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 40 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16376,7 +16381,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 55 / 55",
+      "dur": "Durability 48 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16481,7 +16486,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 37 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16593,7 +16598,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 93 / 120",
       "sell": 66294,
       "desc": ""
      }
@@ -16651,7 +16656,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 59 / 75",
       "sell": 54729,
       "desc": "",
       "set": {
@@ -16858,82 +16863,31 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 278221,
-     "name": "Eventide Blade",
-     "quality": "EPIC",
+     "itemId": 1414,
+     "name": "Cracked Sledge",
+     "quality": "POOR",
      "ilvl": 0,
-     "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Enchanted: Crusader"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957676.jpg",
+     "inventoryType": "TWOHWEAPON",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133046.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "",
       "unique": "",
-      "inv": "Main Hand",
-      "sub": "Sword",
+      "inv": "Two-Hand",
+      "sub": "Mace",
       "armor": "",
-      "stats": [
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+26 Spell Damage Vs Undead",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [],
-      "req": "Requires Level 60",
+      "req": "Requires Level 4",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
-      "sell": 110009,
+      "dur": "Durability 26 / 40",
+      "sell": 97,
       "desc": "",
       "weapon": {
-       "dmg": "53 - 98 Damage",
-       "speed": "Speed 2.20",
-       "dps": "(34.3 damage per second)"
+       "dmg": "10 - 15 Damage",
+       "speed": "Speed 3.30",
+       "dps": "(3.8 damage per second)"
       }
-     }
-    },
-    {
-     "slot": "OFF_HAND",
-     "slotName": "Off Hand",
-     "itemId": 19321,
-     "name": "The Immovable Object",
-     "quality": "EPIC",
-     "ilvl": 0,
-     "inventoryType": "SHIELD",
-     "enchants": [
-      "Enchanted: Thorium Spike (20-30)"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Off Hand",
-      "sub": "Shield",
-      "armor": "2,291 Armor",
-      "stats": [
-       {
-        "s": "+14 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+25 Block Value",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 60",
-      "reqClass": "",
-      "dur": "Durability 120 / 120",
-      "sell": 159059,
-      "desc": ""
      }
     },
     {
@@ -16966,7 +16920,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3708,
+    "hk": 3709,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -17025,7 +16979,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6801
+     "v": 6591
     },
     {
      "k": "power",
@@ -17045,7 +16999,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 370
+     "v": 356
     },
     {
      "k": "intellect",
@@ -17060,7 +17014,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 7070
+     "v": 4641
     },
     {
      "k": "attack_power",
@@ -17075,24 +17029,24 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 255
+     "v": 157
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 12.04,
+     "v": 11,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.92,
+     "v": 4.92,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 14.97,
+     "v": 13.97,
      "p": 1
     },
     {
