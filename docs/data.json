@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798677999923,
+ "generatedAt": 1798678446887,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -20366,7 +20366,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798677668000,
+   "lastLogin": 1798678431000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -21169,15 +21169,19 @@
    "spec": {
     "trees": [
      {
+      "name": "Balance",
+      "points": 5
+     },
+     {
       "name": "Feral Combat",
       "points": 31
      },
      {
       "name": "Restoration",
-      "points": 16
+      "points": 11
      }
     ],
-    "split": "31/16",
+    "split": "5/31/11",
     "main": "Feral Combat"
    },
    "professions": {
