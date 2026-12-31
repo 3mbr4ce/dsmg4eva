@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798749529343,
+ "generatedAt": 1798750432029,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -3142,12 +3142,6 @@
    },
    "questsDone": 565,
    "history": [
-    [
-     1796157912648,
-     39.61,
-     0,
-     864
-    ],
     [
      1796232651467,
      39.71,
@@ -14550,7 +14544,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798748386000,
+   "lastLogin": 1798750152000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14589,7 +14583,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 77 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -14683,7 +14677,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 79 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 26064,
       "desc": "",
       "set": {
@@ -14839,7 +14833,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 130 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
@@ -14971,7 +14965,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 42 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -15083,7 +15077,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -15188,7 +15182,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -15293,7 +15287,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 96 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 36560,
       "desc": ""
      }
@@ -15334,7 +15328,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 18726,
       "desc": ""
      }
@@ -15424,27 +15418,33 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 19812,
-     "name": "Rune of the Dawn",
+     "itemId": 20512,
+     "name": "Sanctified Orb",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134419.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134123.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [],
+      "stats": [
+       {
+        "s": "+15 Spell Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
       "spells": [
-       "Equip: Increases damage done to Undead by magical spells and effects by up to 46.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn."
+       "Use: Restores 319 to 361 Mana. This effect is doubled in Wasteland and Haunted areas. (5 Min Cooldown)"
       ],
       "req": "",
-      "reqClass": "",
+      "reqClass": "Classes: Paladin",
       "dur": "",
-      "sell": 0,
+      "sell": 12722,
       "desc": ""
      }
     },
@@ -15489,9 +15489,7 @@
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPONMAINHAND",
-     "enchants": [
-      "Wizard Oil"
-     ],
+     "enchants": [],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135324.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15519,7 +15517,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 82 / 90",
+      "dur": "Durability 90 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -15567,7 +15565,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 86 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35098,
       "desc": ""
      }
@@ -15690,7 +15688,7 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 134
+     "v": 125
     },
     {
      "k": "melee_crit",
@@ -15701,7 +15699,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.46,
+     "v": 1.86,
      "p": 1
     },
     {
@@ -15743,7 +15741,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 19,
     "top": [
      {
       "name": "Stormwind",
@@ -15783,7 +15781,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 1346,
+      "v": 1536,
       "max": 12000,
       "tier": 5
      }
