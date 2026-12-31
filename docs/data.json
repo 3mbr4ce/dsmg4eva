@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798739645865,
+ "generatedAt": 1798740888461,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -9469,7 +9469,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798735707000,
+   "lastLogin": 1798740582000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9543,7 +9543,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 58 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9632,7 +9632,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 65 / 70",
       "sell": 41826,
       "desc": "",
       "set": {
@@ -9775,7 +9775,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 113 / 120",
       "sell": 40278,
       "desc": ""
      }
@@ -9836,7 +9836,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 29 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -9938,7 +9938,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 33 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -9998,7 +9998,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 36 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -10041,7 +10041,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 70 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -10103,7 +10103,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -10347,7 +10347,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 62 / 75",
       "sell": 109620,
       "desc": "",
       "weapon": {
@@ -10385,7 +10385,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 45 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10436,7 +10436,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 285 / 285",
+      "dur": "Durability 284 / 285",
       "sell": 63484,
       "desc": "",
       "weapon": {
@@ -10457,19 +10457,15 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 12
+      "points": 16
      },
      {
       "name": "Combat",
-      "points": 8
-     },
-     {
-      "name": "Subtlety",
-      "points": 31
+      "points": 35
      }
     ],
-    "split": "12/8/31",
-    "main": "Subtlety"
+    "split": "16/35",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -10477,7 +10473,7 @@
       "name": "Leatherworking",
       "skill": 250,
       "max": 300,
-      "recipes": 73
+      "recipes": 74
      },
      {
       "name": "Skinning",
@@ -10503,7 +10499,7 @@
       "name": "First Aid",
       "skill": 300,
       "max": 300,
-      "recipes": 14
+      "recipes": 15
      }
     ]
    },
@@ -10523,7 +10519,7 @@
     {
      "k": "power",
      "label": "Energy",
-     "v": 105
+     "v": 115
     },
     {
      "k": "strength",
@@ -10573,7 +10569,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 23.3,
+     "v": 28.3,
      "p": 1
     },
     {
@@ -10585,7 +10581,7 @@
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 13.5,
+     "v": 18.5,
      "p": 1
     },
     {
@@ -10597,7 +10593,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 6.88,
      "p": 1
     },
     {
