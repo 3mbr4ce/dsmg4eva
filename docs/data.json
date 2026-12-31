@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798732442988,
+ "generatedAt": 1798735126102,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -2117,10 +2117,10 @@
    "surname": "Embrace",
    "fullName": "Blue Embrace",
    "level": 49,
-   "experience": 1882,
+   "experience": 65846,
    "xpToLevel": 141200,
-   "xpPct": 1.33,
-   "levelProgress": 49.01,
+   "xpPct": 46.63,
+   "levelProgress": 49.47,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -2129,7 +2129,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798719187000,
+   "lastLogin": 1798734630000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -2198,7 +2198,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 45 / 50",
+      "dur": "Durability 24 / 50",
       "sell": 9692,
       "desc": ""
      }
@@ -2247,42 +2247,85 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 15187,
-     "name": "Praetorian Pauldrons of the Bandit",
-     "quality": "UNCOMMON",
+     "itemId": 276741,
+     "name": "Defias Enforcer's Shoulderpads",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135054.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "106 Armor",
+      "armor": "115 Armor",
       "stats": [
        {
-        "s": "+5 Agility",
+        "s": "+13 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+12 Stamina",
+        "s": "+7 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+14 Attack Power",
+        "s": "+28 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 49",
+      "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
-      "sell": 10918,
-      "desc": ""
+      "dur": "Durability 39 / 60",
+      "sell": 12060,
+      "desc": "",
+      "set": {
+       "name": "Defias Enforcer's Garb (1/5)",
+       "items": [
+        {
+         "n": "Defias Enforcer's Mask",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Shoulderpads",
+         "eq": true
+        },
+        {
+         "n": "Defias Enforcer's Chest",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Legguards",
+         "eq": false
+        },
+        {
+         "n": "Defias Enforcer's Prowlers",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "(2) Set: +10 Fire Resistance.",
+         "on": false
+        },
+        {
+         "s": "(3) Set: +15 Stamina.",
+         "on": false
+        },
+        {
+         "s": "(4) Set: Increased Swords +1.",
+         "on": false
+        },
+        {
+         "s": "(5) Set: Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -2364,7 +2407,7 @@
       "spells": [],
       "req": "Requires Level 42",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
+      "dur": "Durability 43 / 85",
       "sell": 9135,
       "desc": ""
      }
@@ -2430,7 +2473,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 13 / 30",
       "sell": 7218,
       "desc": ""
      }
@@ -2473,7 +2516,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 16 / 30",
       "sell": 6177,
       "desc": ""
      }
@@ -2514,7 +2557,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 23 / 30",
+      "dur": "Durability 10 / 30",
       "sell": 7273,
       "desc": ""
      }
@@ -2557,7 +2600,7 @@
       "spells": [],
       "req": "Requires Level 49",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
+      "dur": "Durability 30 / 65",
       "sell": 14615,
       "desc": ""
      }
@@ -2600,7 +2643,7 @@
       "spells": [],
       "req": "Requires Level 46",
       "reqClass": "",
-      "dur": "Durability 43 / 45",
+      "dur": "Durability 25 / 45",
       "sell": 9128,
       "desc": ""
      }
@@ -2608,47 +2651,6 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 11974,
-     "name": "Aquamarine Ring of the Bandit",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "FINGER",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Finger",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+4 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 41",
-      "reqClass": "",
-      "dur": "",
-      "sell": 4971,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "FINGER_2",
-     "slotName": "Ring 2",
      "itemId": 12014,
      "name": "Arctic Ring of the Monkey",
      "quality": "UNCOMMON",
@@ -2679,6 +2681,47 @@
       "reqClass": "",
       "dur": "",
       "sell": 6289,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "FINGER_2",
+     "slotName": "Ring 2",
+     "itemId": 276734,
+     "name": "Wrex's Pinky Ring",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "FINGER",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133406.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Finger",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [
+       {
+        "s": "+11 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+9 Health Per 5 Sec.",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 47",
+      "reqClass": "",
+      "dur": "",
+      "sell": 12713,
       "desc": ""
      }
     },
@@ -2745,77 +2788,88 @@
     {
      "slot": "MAIN_HAND",
      "slotName": "Main Hand",
-     "itemId": 12531,
-     "name": "Searing Needle",
+     "itemId": 10823,
+     "name": "Vanquisher's Sword",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison IV (68 |4Charge:Charges;)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135345.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Sword",
       "armor": "",
-      "stats": [],
-      "spells": [
-       "Chance on hit: Blasts a target for 56 Fire damage and increases Fire damage done to target by 10 for 30 sec."
+      "stats": [
+       {
+        "s": "+22 Attack Power",
+        "neg": false,
+        "eq": true
+       }
       ],
-      "req": "Requires Level 46",
+      "spells": [],
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
-      "sell": 30005,
+      "dur": "Durability 46 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 80 Damage",
-       "speed": "Speed 1.80",
-       "dps": "(33.9 damage per second)"
+       "dmg": "46 - 86 Damage",
+       "speed": "Speed 2.20",
+       "dps": "(30 damage per second)"
       }
      }
     },
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 4091,
-     "name": "Widowmaker",
+     "itemId": 6802,
+     "name": "Sword of Omen",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison IV (96 |4Charge:Charges;)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135639.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135317.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "One-Hand",
-      "sub": "Dagger",
+      "sub": "Sword",
       "armor": "",
       "stats": [
        {
-        "s": "+8 Agility",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+9 Strength",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 42",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 63 / 65",
-      "sell": 22479,
+      "dur": "Durability 49 / 90",
+      "sell": 18003,
       "desc": "",
       "weapon": {
-       "dmg": "42 - 78 Damage",
+       "dmg": "39 - 74 Damage",
        "speed": "Speed 1.90",
-       "dps": "(31.6 damage per second)"
+       "dps": "(29.7 damage per second)"
       }
      }
     },
@@ -2850,7 +2904,7 @@
       "spells": [],
       "req": "Requires Level 40",
       "reqClass": "",
-      "dur": "Durability 235 / 240",
+      "dur": "Durability 151 / 240",
       "sell": 14626,
       "desc": "",
       "weapon": {
@@ -2870,16 +2924,16 @@
    "spec": {
     "trees": [
      {
-      "name": "Combat",
-      "points": 12
+      "name": "Assassination",
+      "points": 4
      },
      {
-      "name": "Subtlety",
-      "points": 28
+      "name": "Combat",
+      "points": 36
      }
     ],
-    "split": "12/28",
-    "main": "Subtlety"
+    "split": "4/36",
+    "main": "Combat"
    },
    "professions": {
     "primaries": [
@@ -2928,7 +2982,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 4091
+     "v": 3461
     },
     {
      "k": "power",
@@ -2938,42 +2992,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 79
+     "v": 33
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 176
+     "v": 97
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 223
+     "v": 181
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 29
+     "v": 7
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 48
+     "v": 12
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1331
+     "v": 295
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 483
+     "v": 385
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 531
+     "v": 400
     },
     {
      "k": "spell_power",
@@ -2983,31 +3037,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.86,
+     "v": 9.24,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.38,
+     "v": 5.4,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 0.5,
+     "v": 5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.19,
+     "v": 8.27,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.68,
+     "v": 10.72,
      "p": 1
     },
     {
@@ -3363,10 +3417,16 @@
      49.01,
      0,
      1437
+    ],
+    [
+     1798735126101,
+     49.47,
+     0,
+     1437
     ]
    ],
    "weekly": {
-    "levels": 0,
+    "levels": 0.46,
     "ilvl": 0,
     "hk": 171,
     "rank": 0
