@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798717128388,
+ "generatedAt": 1798718043852,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -15747,7 +15747,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798709651000,
+   "lastLogin": 1798717131000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -15803,7 +15803,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 78 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 54310,
       "desc": "",
       "set": {
@@ -15906,7 +15906,9 @@
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: +5 All Resistances"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699058.jpg",
      "tt": {
       "bind": "Binds when picked up",
@@ -15949,7 +15951,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 83 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 55352,
       "desc": "",
       "set": {
@@ -16092,7 +16094,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 133 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 47447,
       "desc": "",
       "set": {
@@ -16251,7 +16253,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 35 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22263,
       "desc": "",
       "set": {
@@ -16363,7 +16365,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
@@ -16468,7 +16470,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 36 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 22344,
       "desc": "",
       "set": {
@@ -16580,7 +16582,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 98 / 120",
+      "dur": "Durability 120 / 120",
       "sell": 66294,
       "desc": ""
      }
@@ -16638,7 +16640,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 57 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 54729,
       "desc": "",
       "set": {
@@ -16875,7 +16877,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 84 / 105",
+      "dur": "Durability 105 / 105",
       "sell": 110009,
       "desc": "",
       "weapon": {
@@ -16888,40 +16890,38 @@
     {
      "slot": "OFF_HAND",
      "slotName": "Off Hand",
-     "itemId": 13375,
-     "name": "Crest of Retribution",
-     "quality": "RARE",
+     "itemId": 19321,
+     "name": "The Immovable Object",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHIELD",
      "enchants": [
       "Enchanted: Thorium Spike (20-30)"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134965.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135835.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Off Hand",
       "sub": "Shield",
-      "armor": "2,057 Armor",
+      "armor": "2,291 Armor",
       "stats": [
        {
-        "s": "+14 Strength",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+6 Block",
+        "s": "+25 Block Value",
         "neg": false,
         "eq": true
        }
       ],
-      "spells": [
-       "Equip: Deals 6 to 39 Physical damage every time you block."
-      ],
-      "req": "Requires Level 55",
+      "spells": [],
+      "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 49 / 100",
-      "sell": 31835,
+      "dur": "Durability 120 / 120",
+      "sell": 159059,
       "desc": ""
      }
     },
@@ -16955,7 +16955,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3705,
+    "hk": 3708,
     "rank": 3,
     "rankName": "Sergeant"
    },
@@ -17014,7 +17014,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6591
+     "v": 6801
     },
     {
      "k": "power",
@@ -17024,7 +17024,7 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 121
+     "v": 107
     },
     {
      "k": "agility",
@@ -17034,7 +17034,7 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 356
+     "v": 370
     },
     {
      "k": "intellect",
@@ -17049,12 +17049,12 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6822
+     "v": 7070
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 416
+     "v": 388
     },
     {
      "k": "ranged_attack_power",
@@ -17099,7 +17099,7 @@
     {
      "k": "block",
      "label": "Block",
-     "v": 13.48,
+     "v": 12.28,
      "p": 1
     },
     {
@@ -17121,18 +17121,18 @@
     "total": 27,
     "top": [
      {
+      "name": "Argent Dawn",
+      "standing": "Exalted",
+      "v": 999,
+      "max": 1000,
+      "tier": 7
+     },
+     {
       "name": "Stormpike Guard",
       "standing": "Exalted",
       "v": 296,
       "max": 1000,
       "tier": 7
-     },
-     {
-      "name": "Argent Dawn",
-      "standing": "Revered",
-      "v": 15033,
-      "max": 21000,
-      "tier": 6
      },
      {
       "name": "Stormwind",
@@ -17178,7 +17178,7 @@
     "pets": 11,
     "toys": 3
    },
-   "questsDone": 1613
+   "questsDone": 1616
   },
   {
    "friend": "Zewazi",
