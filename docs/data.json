@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798719451344,
+ "generatedAt": 1798721633699,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5332,11 +5332,11 @@
    "name": "Mahj",
    "surname": "Li",
    "fullName": "Mahj Li",
-   "level": 35,
-   "experience": 53199,
-   "xpToLevel": 67100,
-   "xpPct": 79.28,
-   "levelProgress": 35.79,
+   "level": 36,
+   "experience": 33878,
+   "xpToLevel": 71600,
+   "xpPct": 47.32,
+   "levelProgress": 36.47,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5345,7 +5345,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798670138000,
+   "lastLogin": 1798720982000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5384,7 +5384,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 23 / 50",
+      "dur": "Durability 16 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5466,7 +5466,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 21 / 50",
+      "dur": "Durability 19 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5550,7 +5550,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 40 / 85",
+      "dur": "Durability 25 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5616,7 +5616,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 14 / 30",
+      "dur": "Durability 11 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5630,7 +5630,7 @@
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg",
      "tt": {
@@ -5659,7 +5659,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 13 / 30",
+      "dur": "Durability 11 / 30",
       "sell": 2243,
       "desc": ""
      }
@@ -5700,7 +5700,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 10 / 30",
+      "dur": "Durability 9 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5714,7 +5714,7 @@
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg",
      "tt": {
@@ -5743,7 +5743,7 @@
       "spells": [],
       "req": "Requires Level 29",
       "reqClass": "",
-      "dur": "Durability 31 / 65",
+      "dur": "Durability 24 / 65",
       "sell": 3175,
       "desc": ""
      }
@@ -5786,7 +5786,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 22 / 45",
+      "dur": "Durability 16 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5825,31 +5825,36 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 11969,
-     "name": "Jacinth Circle of Stamina",
+     "itemId": 4135,
+     "name": "Bloodbone Band",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133351.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133722.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+6 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+2 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 24",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 1721,
+      "sell": 1130,
       "desc": ""
      }
     },
@@ -5863,7 +5868,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (85 |4Charge:Charges;)"
+      "Instant Poison III (88 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5878,7 +5883,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 23 / 65",
+      "dur": "Durability 12 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5898,7 +5903,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison II (85 |4Charge:Charges;)"
+      "Instant Poison III (97 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5913,7 +5918,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 34 / 65",
+      "dur": "Durability 30 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5949,7 +5954,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 105 / 200",
+      "dur": "Durability 102 / 200",
       "sell": 5426,
       "desc": "",
       "weapon": {
@@ -5962,7 +5967,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 138,
+    "hk": 155,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5970,17 +5975,17 @@
     "trees": [
      {
       "name": "Subtlety",
-      "points": 26
+      "points": 27
      }
     ],
-    "split": "26",
+    "split": "27",
     "main": "Subtlety"
    },
    "professions": {
     "primaries": [
      {
       "name": "Mining",
-      "skill": 211,
+      "skill": 212,
       "max": 225,
       "recipes": 11
      },
@@ -6017,7 +6022,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2523
+     "v": 2611
     },
     {
      "k": "power",
@@ -6027,42 +6032,42 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 60
+     "v": 62
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 106
+     "v": 108
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 150
+     "v": 154
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 25
+     "v": 26
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 39
+     "v": 42
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 921
+     "v": 941
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 279
+     "v": 285
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 290
+     "v": 295
     },
     {
      "k": "spell_power",
@@ -6072,13 +6077,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.8,
+     "v": 6.67,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.4,
+     "v": 4.15,
      "p": 1
     },
     {
@@ -6090,13 +6095,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.55,
+     "v": 13.3,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6125,28 +6130,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 5978,
+      "v": 6053,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 792,
+      "v": 942,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4231,
+      "v": 4306,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 3798,
+      "v": 4023,
       "max": 6000,
       "tier": 4
      },
@@ -6180,7 +6185,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 317,
+   "questsDone": 330,
    "history": [
     [
      1797007550429,
@@ -6643,12 +6648,18 @@
      35.79,
      0,
      138
+    ],
+    [
+     1798721633698,
+     36.47,
+     0,
+     155
     ]
    ],
    "weekly": {
-    "levels": 0.68,
+    "levels": 1.36,
     "ilvl": 0,
-    "hk": 25,
+    "hk": 42,
     "rank": 0
    },
    "ding60At": null
