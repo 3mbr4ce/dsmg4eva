@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798843193673,
+ "generatedAt": 1798844028873,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -14595,7 +14595,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798832471000,
+   "lastLogin": 1798843659000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14970,6 +14970,31 @@
       "reqClass": "",
       "dur": "",
       "sell": 1,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "TABARD",
+     "slotName": "Tabard",
+     "itemId": 275042,
+     "name": "Farholde Keep Tabard",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "TABARD",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7941422.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Tabard",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 12500,
       "desc": ""
      }
     },
@@ -15909,7 +15934,7 @@
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.89,
+     "v": 1.93,
      "p": 1
     },
     {
@@ -15951,7 +15976,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 20,
+    "total": 19,
     "top": [
      {
       "name": "Stormwind",
@@ -15968,6 +15993,13 @@
       "tier": 5
      },
      {
+      "name": "Argent Dawn",
+      "standing": "Honored",
+      "v": 6684,
+      "max": 12000,
+      "tier": 5
+     },
+     {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
       "v": 6477,
@@ -15978,13 +16010,6 @@
       "name": "Darnassus",
       "standing": "Honored",
       "v": 5757,
-      "max": 12000,
-      "tier": 5
-     },
-     {
-      "name": "Argent Dawn",
-      "standing": "Honored",
-      "v": 5434,
       "max": 12000,
       "tier": 5
      },
@@ -16011,7 +16036,7 @@
     "pets": 5,
     "toys": 2
    },
-   "questsDone": 1184
+   "questsDone": 1190
   },
   {
    "friend": "Gareth",
