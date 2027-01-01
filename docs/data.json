@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798760368857,
+ "generatedAt": 1798764785642,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5381,10 +5381,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 37,
-   "experience": 19943,
+   "experience": 46966,
    "xpToLevel": 76100,
-   "xpPct": 26.21,
-   "levelProgress": 37.26,
+   "xpPct": 61.72,
+   "levelProgress": 37.62,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5393,7 +5393,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798760046000,
+   "lastLogin": 1798764259000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5432,7 +5432,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 42 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5514,7 +5514,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 48 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5598,7 +5598,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 79 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5664,7 +5664,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5707,7 +5707,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2243,
       "desc": ""
      }
@@ -5748,7 +5748,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 28 / 30",
       "sell": 2076,
       "desc": ""
      }
@@ -5756,43 +5756,38 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 7414,
-     "name": "Infiltrator Pants of the Bandit",
+     "itemId": 4108,
+     "name": "Panther Hunter Leggings",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +4 and Armor +32"
+      "Enchanted: Stamina +3 and Armor +24"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134587.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Leather",
-      "armor": "87 Armor",
+      "armor": "96 Armor",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+10 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Stamina",
+        "s": "+11 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+11 Attack Power",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 29",
+      "req": "",
       "reqClass": "",
       "dur": "Durability 65 / 65",
-      "sell": 3175,
+      "sell": 5403,
       "desc": ""
      }
     },
@@ -5834,7 +5829,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 45 / 45",
+      "dur": "Durability 42 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5915,7 +5910,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (52 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5930,7 +5926,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 57 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5949,7 +5945,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (74 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5964,7 +5961,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -6000,7 +5997,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 200 / 200",
+      "dur": "Durability 192 / 200",
       "sell": 5426,
       "desc": "",
       "weapon": {
@@ -6013,7 +6010,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 164,
+    "hk": 166,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -6068,7 +6065,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2655
+     "v": 2670
     },
     {
      "k": "power",
@@ -6083,12 +6080,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 109
+     "v": 115
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 155
+     "v": 156
     },
     {
      "k": "intellect",
@@ -6103,17 +6100,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 943
+     "v": 956
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 289
+     "v": 284
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 298
+     "v": 299
     },
     {
      "k": "spell_power",
@@ -6123,13 +6120,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.61,
+     "v": 7.01,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.33,
+     "v": 4.93,
      "p": 1
     },
     {
@@ -6141,13 +6138,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.06,
+     "v": 13.91,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -6231,7 +6228,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 342,
+   "questsDone": 343,
    "history": [
     [
      1797007550429,
@@ -6718,12 +6715,18 @@
      37.26,
      0,
      164
+    ],
+    [
+     1798764785641,
+     37.62,
+     0,
+     166
     ]
    ],
    "weekly": {
-    "levels": 2.15,
+    "levels": 2.51,
     "ilvl": 0,
-    "hk": 51,
+    "hk": 53,
     "rank": 0
    },
    "ding60At": null
