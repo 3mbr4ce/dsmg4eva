@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798820694979,
+ "generatedAt": 1798824257596,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5239,12 +5239,6 @@
    "questsDone": 994,
    "history": [
     [
-     1796231939073,
-     51.56,
-     0,
-     3
-    ],
-    [
      1796237998128,
      51.89,
      0,
@@ -7328,7 +7322,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798722027000,
+   "lastLogin": 1798823829000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7397,7 +7391,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 70 / 80",
+      "dur": "Durability 73 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7501,7 +7495,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 77 / 100",
+      "dur": "Durability 92 / 100",
       "sell": 55573,
       "desc": "",
       "set": {
@@ -7643,7 +7637,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 108 / 165",
+      "dur": "Durability 152 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7706,7 +7700,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 52 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7714,8 +7708,8 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 278418,
-     "name": "Suffocating Gauntlets",
+     "itemId": 272793,
+     "name": "Premier Lieutenant Commander's Plate Gauntlets",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HAND",
@@ -7728,35 +7722,75 @@
       "unique": "",
       "inv": "Hands",
       "sub": "Plate",
-      "armor": "461 Armor",
+      "armor": "482 Armor",
       "stats": [
        {
-        "s": "+16 Strength",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+24 Stamina",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Defense",
+        "s": "+27 Stamina",
         "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+10 Block",
-        "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
-      "spells": [],
+      "spells": [
+       "Equip: Hamstring Rage cost reduced by 3."
+      ],
       "req": "Requires Level 60",
-      "reqClass": "",
-      "dur": "Durability 54 / 55",
-      "sell": 28570,
-      "desc": ""
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 49 / 55",
+      "sell": 0,
+      "desc": "",
+      "set": {
+       "name": "Field Marshal's Battlegear (2/6)",
+       "items": [
+        {
+         "n": "Premier Lieutenant Commander's Plate Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Premier Knight-Champion's Plate Boots",
+         "eq": true
+        },
+        {
+         "n": "Premier Marshal's Plate Legguards",
+         "eq": false
+        },
+        {
+         "n": "Premier Field Marshal's Plate Armor",
+         "eq": false
+        },
+        {
+         "n": "Premier Marshal's Plate Shoulderguards",
+         "eq": false
+        },
+        {
+         "n": "Premier Field Marshal's Plate Helm",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +20 Stamina.",
+         "on": true
+        },
+        {
+         "s": "(3) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": false
+        },
+        {
+         "s": "(6) Set: +40 Attack Power.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -7795,7 +7829,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 47 / 55",
+      "dur": "Durability 54 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7848,7 +7882,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 79 / 100",
+      "dur": "Durability 93 / 100",
       "sell": 38388,
       "desc": ""
      }
@@ -7891,15 +7925,15 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 56 / 75",
+      "dur": "Durability 69 / 75",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Field Marshal's Battlegear (1/6)",
+       "name": "Field Marshal's Battlegear (2/6)",
        "items": [
         {
          "n": "Premier Lieutenant Commander's Plate Gauntlets",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Knight-Champion's Plate Boots",
@@ -7924,8 +7958,8 @@
        ],
        "effects": [
         {
-         "s": "(2) Set: +20 Stamina.",
-         "on": false
+         "s": "Set: +20 Stamina.",
+         "on": true
         },
         {
          "s": "(3) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
@@ -8061,33 +8095,28 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 833,
-     "name": "Lifestone",
-     "quality": "EPIC",
+     "itemId": 17759,
+     "name": "Mark of Resolution",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134580.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+15 Health Per 5 Sec.",
-        "neg": false,
-        "eq": true
-       }
-      ],
+      "stats": [],
       "spells": [
-       "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
+       "Equip: Reduces the hit chance of Stun and Fear effects against you by 1%.",
+       "Use: Absorbs 546 to 1,014 Physical damage.  Lasts 10 sec. (5 Min Cooldown)"
       ],
-      "req": "Requires Level 51",
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 21415,
+      "sell": 16580,
       "desc": ""
      }
     },
@@ -8131,7 +8160,7 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 115 / 120",
       "sell": 131948,
       "desc": "",
       "weapon": {
@@ -8185,9 +8214,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 3502,
-    "rank": 9,
-    "rankName": "Knight-Champion"
+    "hk": 3922,
+    "rank": 10,
+    "rankName": "Lieutenant Commander"
    },
    "spec": {
     "trees": [
@@ -8250,7 +8279,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 7214
+     "v": 7559
     },
     {
      "k": "power",
@@ -8260,17 +8289,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 316
+     "v": 314
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 144
+     "v": 158
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 387
+     "v": 410
     },
     {
      "k": "intellect",
@@ -8285,17 +8314,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4567
+     "v": 4616
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 834
+     "v": 830
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 370
+     "v": 398
     },
     {
      "k": "spell_power",
@@ -8305,13 +8334,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 21.7,
+     "v": 22.4,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 10.62,
+     "v": 11.32,
      "p": 1
     },
     {
@@ -8323,19 +8352,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.48,
+     "v": 8.9,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5.28,
+     "v": 5,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.28,
+     "v": 5,
      "p": 1
     },
     {
@@ -8351,7 +8380,7 @@
      "p": 1
     }
    ],
-   "title": "Knight-Champion Steppenwolf",
+   "title": "Lieutenant Commander Steppenwolf",
    "titleCount": 1,
    "reputations": {
     "total": 25,
@@ -8402,11 +8431,11 @@
    },
    "achievements": {
     "points": 1,
-    "count": 31,
+    "count": 32,
     "recent": [
+     "Rank 10",
      "Conqueror of the Wilds",
-     "Rank 7",
-     "Artisan Engineer"
+     "Rank 7"
     ]
    },
    "collections": {
