@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798798390396,
+ "generatedAt": 1798799087955,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5381,10 +5381,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 37,
-   "experience": 52766,
+   "experience": 75377,
    "xpToLevel": 76100,
-   "xpPct": 69.34,
-   "levelProgress": 37.69,
+   "xpPct": 99.05,
+   "levelProgress": 37.99,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5393,7 +5393,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798765574000,
+   "lastLogin": 1798798894000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5432,7 +5432,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 42 / 50",
+      "dur": "Durability 38 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5514,7 +5514,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 3207,
       "desc": ""
      }
@@ -5598,7 +5598,7 @@
       "spells": [],
       "req": "Requires Level 30",
       "reqClass": "",
-      "dur": "Durability 79 / 85",
+      "dur": "Durability 77 / 85",
       "sell": 3666,
       "desc": ""
      }
@@ -5707,7 +5707,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 27 / 30",
       "sell": 2243,
       "desc": ""
      }
@@ -5715,41 +5715,41 @@
     {
      "slot": "WAIST",
      "slotName": "Waist",
-     "itemId": 7448,
-     "name": "Sentinel Girdle of the Bandit",
+     "itemId": 7485,
+     "name": "Ranger Cord of the Beast",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "WAIST",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132506.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Waist",
       "sub": "Leather",
-      "armor": "58 Armor",
+      "armor": "63 Armor",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+5 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+4 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Attack Power",
+        "s": "+9 Stamina",
         "neg": false,
-        "eq": true
+        "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 31",
+      "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 28 / 30",
-      "sell": 2076,
+      "dur": "Durability 29 / 30",
+      "sell": 3073,
       "desc": ""
      }
     },
@@ -5910,8 +5910,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison III (52 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5926,7 +5925,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 57 / 65",
+      "dur": "Durability 52 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5945,8 +5944,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison III (74 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5961,7 +5959,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 60 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -6028,7 +6026,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 213,
+      "skill": 215,
       "max": 225,
       "recipes": 11
      },
@@ -6065,7 +6063,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2670
+     "v": 2685
     },
     {
      "k": "power",
@@ -6075,17 +6073,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 63
+     "v": 67
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 115
+     "v": 116
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 156
+     "v": 157
     },
     {
      "k": "intellect",
@@ -6100,17 +6098,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 956
+     "v": 963
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 284
+     "v": 280
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 299
+     "v": 292
     },
     {
      "k": "spell_power",
@@ -6120,13 +6118,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.01,
+     "v": 7.08,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.93,
+     "v": 5,
      "p": 1
     },
     {
@@ -6138,13 +6136,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.91,
+     "v": 14.07,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -6208,7 +6206,7 @@
      {
       "name": "Ratchet",
       "standing": "Friendly",
-      "v": 660,
+      "v": 722,
       "max": 6000,
       "tier": 4
      }
@@ -6228,7 +6226,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 345,
+   "questsDone": 350,
    "history": [
     [
      1797007550429,
@@ -6727,10 +6725,16 @@
      37.69,
      0,
      166
+    ],
+    [
+     1798799087954,
+     37.99,
+     0,
+     166
     ]
    ],
    "weekly": {
-    "levels": 2.58,
+    "levels": 2.88,
     "ilvl": 0,
     "hk": 53,
     "rank": 0
