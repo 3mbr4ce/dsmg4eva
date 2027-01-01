@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798839558538,
+ "generatedAt": 1798840429466,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -3139,12 +3139,6 @@
    "questsDone": 565,
    "history": [
     [
-     1796247891281,
-     39.84,
-     0,
-     961
-    ],
-    [
      1796254282153,
      39.85,
      0,
@@ -5353,10 +5347,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 38,
-   "experience": 57269,
+   "experience": 69084,
    "xpToLevel": 80900,
-   "xpPct": 70.79,
-   "levelProgress": 38.71,
+   "xpPct": 85.39,
+   "levelProgress": 38.85,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5365,7 +5359,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798820580000,
+   "lastLogin": 1798840301000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5486,7 +5480,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 47 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -5570,7 +5564,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 82 / 85",
       "sell": 7071,
       "desc": ""
      }
@@ -5636,7 +5630,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5758,7 +5752,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 62 / 65",
       "sell": 5403,
       "desc": ""
      }
@@ -5877,7 +5871,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (35 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5892,7 +5887,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 61 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5911,7 +5906,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon"
+      "Enchanted: Fiery Weapon",
+      "Instant Poison III (59 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5926,7 +5922,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 65 / 65",
+      "dur": "Durability 64 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -6090,7 +6086,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.24,
+     "v": 7.28,
      "p": 1
     },
     {
@@ -6108,13 +6104,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.43,
+     "v": 14.47,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.88,
+     "v": 4.92,
      "p": 1
     },
     {
@@ -6143,28 +6139,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6486,
+      "v": 6511,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1941,
+      "v": 2041,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 5097,
+      "v": 5122,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4723,
+      "v": 4748,
       "max": 6000,
       "tier": 4
      },
@@ -6198,7 +6194,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 370,
+   "questsDone": 371,
    "history": [
     [
      1797007550429,
@@ -6733,10 +6729,16 @@
      38.71,
      0,
      186
+    ],
+    [
+     1798840429466,
+     38.85,
+     0,
+     186
     ]
    ],
    "weekly": {
-    "levels": 3.6,
+    "levels": 3.74,
     "ilvl": 0,
     "hk": 73,
     "rank": 0
