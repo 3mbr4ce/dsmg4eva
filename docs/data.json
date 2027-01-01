@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798801911572,
+ "generatedAt": 1798805935564,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5381,10 +5381,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 38,
-   "experience": 5867,
+   "experience": 9177,
    "xpToLevel": 80900,
-   "xpPct": 7.25,
-   "levelProgress": 38.07,
+   "xpPct": 11.34,
+   "levelProgress": 38.11,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5393,7 +5393,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798801779000,
+   "lastLogin": 1798805143000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5432,7 +5432,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 38 / 50",
+      "dur": "Durability 50 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5440,13 +5440,13 @@
     {
      "slot": "NECK",
      "slotName": "Neck",
-     "itemId": 12039,
-     "name": "Tundra Necklace of the Knight",
+     "itemId": 12042,
+     "name": "Marsh Chain of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "NECK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133298.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133291.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
@@ -5455,45 +5455,45 @@
       "armor": "",
       "stats": [
        {
-        "s": "+3 Strength",
+        "s": "+3 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+7 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+3 Spell Power",
+        "s": "+8 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 28",
+      "req": "Requires Level 37",
       "reqClass": "",
       "dur": "",
-      "sell": 4224,
+      "sell": 4749,
       "desc": ""
      }
     },
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 9863,
-     "name": "Archer's Shoulderpads of the Bandit",
+     "itemId": 7482,
+     "name": "Ranger Shoulders of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135039.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135049.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Leather",
-      "armor": "79 Armor",
+      "armor": "86 Armor",
       "stats": [
        {
         "s": "+4 Agility",
@@ -5501,91 +5501,7 @@
         "eq": false
        },
        {
-        "s": "+8 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+9 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 32",
-      "reqClass": "",
-      "dur": "Durability 46 / 50",
-      "sell": 3207,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "BACK",
-     "slotName": "Back",
-     "itemId": 15537,
-     "name": "Wicked Chain Cloak of the Bandit",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "CLOAK",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Back",
-      "sub": "Cloth",
-      "armor": "21 Armor",
-      "stats": [
-       {
-        "s": "+2 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+4 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+5 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [],
-      "req": "Requires Level 23",
-      "reqClass": "",
-      "dur": "",
-      "sell": 1163,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "CHEST",
-     "slotName": "Chest",
-     "itemId": 7407,
-     "name": "Infiltrator Armor of the Bandit",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "CHEST",
-     "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
-     ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132718.jpg",
-     "tt": {
-      "bind": "Binds when equipped",
-      "unique": "",
-      "inv": "Chest",
-      "sub": "Leather",
-      "armor": "102 Armor",
-      "stats": [
-       {
-        "s": "+4 Agility",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
@@ -5596,10 +5512,94 @@
        }
       ],
       "spells": [],
-      "req": "Requires Level 30",
+      "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 77 / 85",
-      "sell": 3666,
+      "dur": "Durability 50 / 50",
+      "sell": 4926,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "BACK",
+     "slotName": "Back",
+     "itemId": 14261,
+     "name": "Bloodwoven Cloak of the Bandit",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "CLOAK",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133760.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Back",
+      "sub": "Cloth",
+      "armor": "28 Armor",
+      "stats": [
+       {
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+7 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+8 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 38",
+      "reqClass": "",
+      "dur": "",
+      "sell": 4044,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "CHEST",
+     "slotName": "Chest",
+     "itemId": 9887,
+     "name": "Huntsman's Armor of the Bandit",
+     "quality": "UNCOMMON",
+     "ilvl": 0,
+     "inventoryType": "CHEST",
+     "enchants": [
+      "Enchanted: Stamina +4 and Armor +32"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132722.jpg",
+     "tt": {
+      "bind": "Binds when equipped",
+      "unique": "",
+      "inv": "Chest",
+      "sub": "Leather",
+      "armor": "117 Armor",
+      "stats": [
+       {
+        "s": "+6 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+13 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+15 Attack Power",
+        "neg": false,
+        "eq": true
+       }
+      ],
+      "spells": [],
+      "req": "Requires Level 38",
+      "reqClass": "",
+      "dur": "Durability 85 / 85",
+      "sell": 7071,
       "desc": ""
      }
     },
@@ -5664,7 +5664,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 26 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 2068,
       "desc": ""
      }
@@ -5672,21 +5672,21 @@
     {
      "slot": "HANDS",
      "slotName": "Hands",
-     "itemId": 7443,
-     "name": "Sentinel Gloves of the Bandit",
+     "itemId": 7480,
+     "name": "Ranger Gloves of the Bandit",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "HAND",
      "enchants": [
       "Enchanted: Stamina +4 and Armor +32"
      ],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132939.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132959.jpg",
      "tt": {
       "bind": "Binds when equipped",
       "unique": "",
       "inv": "Hands",
       "sub": "Leather",
-      "armor": "65 Armor",
+      "armor": "70 Armor",
       "stats": [
        {
         "s": "+4 Agility",
@@ -5694,21 +5694,21 @@
         "eq": false
        },
        {
-        "s": "+8 Stamina",
+        "s": "+9 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Attack Power",
+        "s": "+10 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 32",
+      "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
-      "sell": 2243,
+      "dur": "Durability 30 / 30",
+      "sell": 3019,
       "desc": ""
      }
     },
@@ -5748,7 +5748,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 29 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 3073,
       "desc": ""
      }
@@ -5762,7 +5762,7 @@
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
      "tt": {
@@ -5786,7 +5786,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 62 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 5403,
       "desc": ""
      }
@@ -5800,7 +5800,7 @@
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +4 and Armor +32"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132592.jpg",
      "tt": {
@@ -5829,7 +5829,7 @@
       "spells": [],
       "req": "Requires Level 32",
       "reqClass": "",
-      "dur": "Durability 41 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 3377,
       "desc": ""
      }
@@ -5868,36 +5868,31 @@
     {
      "slot": "FINGER_2",
      "slotName": "Ring 2",
-     "itemId": 4135,
-     "name": "Bloodbone Band",
+     "itemId": 11973,
+     "name": "Hematite Link of Stamina",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133722.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
      "tt": {
-      "bind": "Binds when picked up",
+      "bind": "Binds when equipped",
       "unique": "",
       "inv": "Finger",
       "sub": "Miscellaneous",
       "armor": "",
       "stats": [
        {
-        "s": "+7 Stamina",
+        "s": "+10 Stamina",
         "neg": false,
         "eq": false
-       },
-       {
-        "s": "+2 Spirit",
-        "neg": false,
-        "eq": true
        }
       ],
       "spells": [],
-      "req": "",
+      "req": "Requires Level 38",
       "reqClass": "",
       "dur": "",
-      "sell": 1130,
+      "sell": 3971,
       "desc": ""
      }
     },
@@ -5911,7 +5906,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison III (93 |4Charge:Charges;)"
+      "Instant Poison III (99 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5926,7 +5921,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 51 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5946,7 +5941,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison III (103 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5961,7 +5956,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 59 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5997,7 +5992,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 189 / 200",
+      "dur": "Durability 200 / 200",
       "sell": 5426,
       "desc": "",
       "weapon": {
@@ -6065,7 +6060,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2730
+     "v": 2970
     },
     {
      "k": "power",
@@ -6075,17 +6070,17 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 68
+     "v": 65
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 118
+     "v": 124
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 158
+     "v": 174
     },
     {
      "k": "intellect",
@@ -6095,38 +6090,38 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 43
+     "v": 41
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 967
+     "v": 1037
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 285
+     "v": 306
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 297
+     "v": 327
     },
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 8
+     "v": 5
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 6.79,
+     "v": 7.14,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 4.71,
+     "v": 5.06,
      "p": 1
     },
     {
@@ -6138,7 +6133,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 13.68,
+     "v": 14.39,
      "p": 1
     },
     {
@@ -6228,7 +6223,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 354,
+   "questsDone": 358,
    "history": [
     [
      1797007550429,
@@ -6745,10 +6740,16 @@
      38.07,
      0,
      184
+    ],
+    [
+     1798805935564,
+     38.11,
+     0,
+     184
     ]
    ],
    "weekly": {
-    "levels": 2.96,
+    "levels": 3,
     "ilvl": 0,
     "hk": 71,
     "rank": 0
