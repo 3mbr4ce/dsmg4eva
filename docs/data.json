@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798815232365,
+ "generatedAt": 1798816438535,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -1315,7 +1315,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798814344000,
+   "lastLogin": 1798815260000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1349,7 +1349,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 35 / 40",
+      "dur": "Durability 40 / 40",
       "sell": 425,
       "desc": ""
      }
@@ -1425,7 +1425,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 54 / 65",
+      "dur": "Durability 65 / 65",
       "sell": 1168,
       "desc": ""
      }
@@ -1483,7 +1483,7 @@
       "spells": [],
       "req": "Requires Level 15",
       "reqClass": "",
-      "dur": "Durability 18 / 20",
+      "dur": "Durability 20 / 20",
       "sell": 295,
       "desc": ""
      }
@@ -1521,7 +1521,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 23 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 626,
       "desc": ""
      }
@@ -1557,7 +1557,7 @@
       "spells": [],
       "req": "Requires Level 21",
       "reqClass": "",
-      "dur": "Durability 20 / 25",
+      "dur": "Durability 25 / 25",
       "sell": 635,
       "desc": ""
      }
@@ -1600,7 +1600,7 @@
       "spells": [],
       "req": "Requires Level 16",
       "reqClass": "",
-      "dur": "Durability 37 / 45",
+      "dur": "Durability 45 / 45",
       "sell": 676,
       "desc": ""
      }
@@ -1638,7 +1638,7 @@
       "spells": [],
       "req": "Requires Level 19",
       "reqClass": "",
-      "dur": "Durability 27 / 30",
+      "dur": "Durability 30 / 30",
       "sell": 699,
       "desc": ""
      }
@@ -1850,9 +1850,9 @@
      },
      {
       "name": "Alchemy",
-      "skill": 80,
+      "skill": 150,
       "max": 150,
-      "recipes": 11
+      "recipes": 14
      }
     ],
     "secondaries": [
@@ -2032,11 +2032,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 15,
+    "count": 16,
     "recent": [
+     "Journeyman Alchemist",
      "Journeyman Enchanter",
-     "Novice Mage",
-     "Experienced Spelunker"
+     "Novice Mage"
     ]
    },
    "collections": {
