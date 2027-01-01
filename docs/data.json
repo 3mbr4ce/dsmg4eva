@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798781946241,
+ "generatedAt": 1798784549100,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -19251,7 +19251,7 @@
    "collections": {
     "mounts": 2,
     "pets": 1,
-    "toys": 0
+    "toys": 1
    },
    "questsDone": 571
   },
@@ -19264,11 +19264,11 @@
    "name": "Kusou",
    "surname": "Mokoko",
    "fullName": "Kusou Mokoko",
-   "level": 56,
-   "experience": 134162,
-   "xpToLevel": 187900,
-   "xpPct": 71.4,
-   "levelProgress": 56.71,
+   "level": 58,
+   "experience": 200735,
+   "xpToLevel": 202300,
+   "xpPct": 99.23,
+   "levelProgress": 58.99,
    "className": "Rogue",
    "classId": 4,
    "race": "Night Elf",
@@ -19277,34 +19277,34 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798747569000,
+   "lastLogin": 1798782920000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "AMMO",
      "slotName": "Ammo",
-     "itemId": 3033,
-     "name": "Solid Shot",
-     "quality": "COMMON",
+     "itemId": 18042,
+     "name": "Thorium Headed Arrow",
+     "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "AMMO",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132384.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132382.jpg",
      "tt": {
       "bind": "",
       "unique": "",
       "inv": "Ammo",
-      "sub": "Bullet",
+      "sub": "Arrow",
       "armor": "",
       "stats": [],
       "spells": [],
-      "req": "Requires Level 25",
+      "req": "Requires Level 52",
       "reqClass": "",
       "dur": "",
-      "sell": 0,
+      "sell": 10,
       "desc": "",
       "weapon": {
-       "dmg": "Adds 7.5 damage per second",
+       "dmg": "Adds 17.5 damage per second",
        "speed": "",
        "dps": ""
       }
@@ -19313,41 +19313,41 @@
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 10073,
-     "name": "Righteous Helmet of the Bandit",
-     "quality": "UNCOMMON",
+     "itemId": 19984,
+     "name": "Ebon Mask",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133111.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133132.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "111 Armor",
+      "armor": "122 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+14 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+16 Stamina",
+        "s": "+14 Critical Strike",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+18 Attack Power",
+        "s": "+36 Attack Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 47",
+      "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
-      "sell": 9858,
+      "dur": "Durability 55 / 60",
+      "sell": 11959,
       "desc": ""
      }
     },
@@ -19423,7 +19423,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 60 / 60",
+      "dur": "Durability 54 / 60",
       "sell": 12060,
       "desc": "",
       "set": {
@@ -19530,8 +19530,35 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 71 / 85",
       "sell": 19942,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "SHIRT",
+     "slotName": "Shirt",
+     "itemId": 221316,
+     "name": "Premo's Poise-Demanding Uniform",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "BODY",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Shirt",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Use: Focus."
+      ],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 7137,
       "desc": ""
      }
     },
@@ -19566,7 +19593,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -19666,7 +19693,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 32 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -19731,7 +19758,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -19831,7 +19858,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 65 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -19893,7 +19920,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 45 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -20005,34 +20032,26 @@
     {
      "slot": "TRINKET_2",
      "slotName": "Trinket 2",
-     "itemId": 275009,
-     "name": "Emblem of Slamming",
-     "quality": "RARE",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133793.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+14 Attack Power",
-        "neg": false,
-        "eq": true
-       }
-      ],
-      "spells": [
-       "Use: Stuns target and yourself for 3 sec. Ogres are Stunned for 5 sec and refund 50% of the cooldown. (15 Min Cooldown)"
-      ],
-      "req": "Requires Level 42",
+      "stats": [],
+      "spells": [],
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 9401,
-      "desc": ""
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
      }
     },
     {
@@ -20045,7 +20064,7 @@
      "inventoryType": "WEAPONMAINHAND",
      "enchants": [
       "Enchanted: Crusader",
-      "Instant Poison V (61 |4Charge:Charges;)"
+      "Instant Poison V (76 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132398.jpg",
      "tt": {
@@ -20060,7 +20079,7 @@
       ],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 98 / 105",
       "sell": 54123,
       "desc": "",
       "weapon": {
@@ -20079,7 +20098,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Instant Poison V (117 |4Charge:Charges;)"
+      "Instant Poison V (121 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135346.jpg",
      "tt": {
@@ -20094,7 +20113,7 @@
       ],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 84 / 90",
       "sell": 33714,
       "desc": "",
       "weapon": {
@@ -20153,7 +20172,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 937,
+    "hk": 1226,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -20161,14 +20180,14 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 10
+      "points": 12
      },
      {
       "name": "Combat",
       "points": 37
      }
     ],
-    "split": "10/37",
+    "split": "12/37",
     "main": "Combat"
    },
    "professions": {
@@ -20218,22 +20237,22 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3556
+     "v": 3655
     },
     {
      "k": "power",
      "label": "Energy",
-     "v": 100
+     "v": 110
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 89
+     "v": 92
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 206
+     "v": 204
     },
     {
      "k": "stamina",
@@ -20248,22 +20267,22 @@
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 58
+     "v": 60
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1431
+     "v": 1438
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 629
+     "v": 588
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 690
+     "v": 642
     },
     {
      "k": "spell_power",
@@ -20273,31 +20292,31 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 15.22,
+     "v": 15.76,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 7.5,
+     "v": 8.5,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 7.5,
+     "v": 8.5,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 16.19,
+     "v": 15.27,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 10.76,
+     "v": 10.6,
      "p": 1
     },
     {
@@ -20321,47 +20340,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 17,
+    "total": 22,
     "top": [
      {
-      "name": "Darnassus",
-      "standing": "Honored",
-      "v": 11626,
-      "max": 12000,
-      "tier": 5
+      "name": "Stormwind",
+      "standing": "Revered",
+      "v": 897,
+      "max": 21000,
+      "tier": 6
      },
      {
-      "name": "Stormwind",
-      "standing": "Honored",
-      "v": 10960,
-      "max": 12000,
-      "tier": 5
+      "name": "Darnassus",
+      "standing": "Revered",
+      "v": 326,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8260,
+      "v": 9672,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3752,
+      "v": 4602,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 872,
+      "v": 997,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Honored",
-      "v": 210,
+      "v": 335,
       "max": 12000,
       "tier": 5
      }
@@ -20381,7 +20400,7 @@
     "pets": 0,
     "toys": 0
    },
-   "questsDone": 881
+   "questsDone": 946
   },
   {
    "friend": "Tryi",
@@ -20392,11 +20411,11 @@
    "name": "Tryi",
    "surname": "Mokoko",
    "fullName": "Tryi Mokoko",
-   "level": 56,
-   "experience": 144719,
-   "xpToLevel": 187900,
-   "xpPct": 77.02,
-   "levelProgress": 56.77,
+   "level": 58,
+   "experience": 193353,
+   "xpToLevel": 202300,
+   "xpPct": 95.58,
+   "levelProgress": 58.96,
    "className": "Druid",
    "classId": 11,
    "race": "Night Elf",
@@ -20405,47 +20424,52 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798747922000,
+   "lastLogin": 1798782920000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 252482,
-     "name": "Blue Suede Hat",
-     "quality": "UNCOMMON",
+     "itemId": 11925,
+     "name": "Ghostshroud",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "HEAD",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/5221395.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133143.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Leather",
-      "armor": "127 Armor",
+      "armor": "132 Armor",
       "stats": [
        {
-        "s": "+16 Agility",
+        "s": "+19 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+17 Strength",
+        "s": "+10 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Stamina",
+        "s": "+18 Stamina",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+5 Shadow Resistance",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
+      "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
-      "sell": 15569,
+      "dur": "Durability 51 / 60",
+      "sell": 16004,
       "desc": ""
      }
     },
@@ -20516,7 +20540,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 43 / 50",
       "sell": 12124,
       "desc": ""
      }
@@ -20524,36 +20548,41 @@
     {
      "slot": "BACK",
      "slotName": "Back",
-     "itemId": 10079,
-     "name": "Lord's Cape of the Tiger",
-     "quality": "UNCOMMON",
+     "itemId": 11626,
+     "name": "Blackveil Cape",
+     "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "CLOAK",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133754.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
      "tt": {
-      "bind": "Binds when equipped",
+      "bind": "Binds when picked up",
       "unique": "",
       "inv": "Back",
       "sub": "Cloth",
-      "armor": "31 Armor",
+      "armor": "38 Armor",
       "stats": [
        {
-        "s": "+7 Agility",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+7 Strength",
+        "s": "+6 Strength",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+4 Spirit",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 43",
+      "req": "Requires Level 48",
       "reqClass": "",
       "dur": "",
-      "sell": 6370,
+      "sell": 10114,
       "desc": ""
      }
     },
@@ -20595,7 +20624,7 @@
       "spells": [],
       "req": "Requires Level 50",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 88 / 100",
       "sell": 19717,
       "desc": ""
      }
@@ -20658,7 +20687,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -20760,7 +20789,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11701,
       "desc": "",
       "set": {
@@ -20825,7 +20854,7 @@
       "spells": [],
       "req": "Requires Level 53",
       "reqClass": "",
-      "dur": "Durability 35 / 35",
+      "dur": "Durability 30 / 35",
       "sell": 11369,
       "desc": "",
       "set": {
@@ -20927,7 +20956,7 @@
       "spells": [],
       "req": "Requires Level 55",
       "reqClass": "",
-      "dur": "Durability 75 / 75",
+      "dur": "Durability 67 / 75",
       "sell": 25709,
       "desc": "",
       "set": {
@@ -20989,7 +21018,7 @@
       "spells": [],
       "req": "Requires Level 48",
       "reqClass": "",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 46 / 50",
       "sell": 12676,
       "desc": ""
      }
@@ -20997,13 +21026,13 @@
     {
      "slot": "FINGER_1",
      "slotName": "Ring 1",
-     "itemId": 9533,
-     "name": "Masons Fraternity Ring",
+     "itemId": 12548,
+     "name": "Magni's Will",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "FINGER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -21012,21 +21041,26 @@
       "armor": "",
       "stats": [
        {
-        "s": "+14 Agility",
+        "s": "+7 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Stamina",
+        "s": "+8 Stamina",
         "neg": false,
         "eq": false
+       },
+       {
+        "s": "+14 Critical Strike",
+        "neg": false,
+        "eq": true
        }
       ],
       "spells": [],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 10483,
+      "sell": 19896,
       "desc": ""
      }
     },
@@ -21074,13 +21108,38 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 17774,
-     "name": "Mark of the Chosen",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
+     "ilvl": 0,
+     "inventoryType": "TRINKET",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Trinket",
+      "sub": "Miscellaneous",
+      "armor": "",
+      "stats": [],
+      "spells": [],
+      "req": "",
+      "reqClass": "",
+      "dur": "",
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
+     }
+    },
+    {
+     "slot": "TRINKET_2",
+     "slotName": "Trinket 2",
+     "itemId": 270226,
+     "name": "Golden Banana",
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133980.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
@@ -21089,45 +21148,12 @@
       "armor": "",
       "stats": [],
       "spells": [
-       "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
+       "Use: Increases all attributes by 16 for 15 sec. Effect and duration are doubled in Forest and Grassland areas. (5 Min Cooldown)"
       ],
       "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 8164,
-      "desc": ""
-     }
-    },
-    {
-     "slot": "TRINKET_2",
-     "slotName": "Trinket 2",
-     "itemId": 1490,
-     "name": "Guardian Talisman",
-     "quality": "UNCOMMON",
-     "ilvl": 0,
-     "inventoryType": "TRINKET",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133438.jpg",
-     "tt": {
-      "bind": "Binds when picked up",
-      "unique": "",
-      "inv": "Trinket",
-      "sub": "Miscellaneous",
-      "armor": "",
-      "stats": [
-       {
-        "s": "+9 Stamina",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [
-       "Use: Reduces the range enemies detect you by 10 yds for 15 sec. (15 Min Cooldown)"
-      ],
-      "req": "",
-      "reqClass": "",
-      "dur": "",
-      "sell": 9347,
+      "sell": 9297,
       "desc": ""
      }
     },
@@ -21167,7 +21193,7 @@
       "spells": [],
       "req": "Requires Level 47",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 88 / 100",
       "sell": 39439,
       "desc": "",
       "weapon": {
@@ -21207,7 +21233,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 966,
+    "hk": 1260,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -21215,7 +21241,7 @@
     "trees": [
      {
       "name": "Balance",
-      "points": 5
+      "points": 7
      },
      {
       "name": "Feral Combat",
@@ -21226,7 +21252,7 @@
       "points": 11
      }
     ],
-    "split": "5/31/11",
+    "split": "7/31/11",
     "main": "Feral Combat"
    },
    "professions": {
@@ -21264,52 +21290,52 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 3629
+     "v": 3834
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 2419
+     "v": 2509
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 148
+     "v": 149
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 193
+     "v": 191
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 174
+     "v": 182
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 102
+     "v": 105
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 113
+     "v": 121
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1403
+     "v": 1411
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 378
+     "v": 330
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 102
+     "v": 52
     },
     {
      "k": "spell_power",
@@ -21319,25 +21345,25 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 8.74,
+     "v": 8.94,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 3.3,
+     "v": 4,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 6.66,
+     "v": 7.65,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 15.3,
+     "v": 14.86,
      "p": 1
     },
     {
@@ -21367,47 +21393,47 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 15,
+    "total": 19,
     "top": [
      {
-      "name": "Darnassus",
+      "name": "Stormwind",
       "standing": "Revered",
-      "v": 30,
+      "v": 1068,
       "max": 21000,
       "tier": 6
      },
      {
-      "name": "Stormwind",
-      "standing": "Honored",
-      "v": 11031,
-      "max": 12000,
-      "tier": 5
+      "name": "Darnassus",
+      "standing": "Revered",
+      "v": 755,
+      "max": 21000,
+      "tier": 6
      },
      {
       "name": "Ironforge",
       "standing": "Honored",
-      "v": 8337,
+      "v": 9775,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gnomeregan Exiles",
       "standing": "Honored",
-      "v": 3848,
+      "v": 4723,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Booty Bay",
       "standing": "Honored",
-      "v": 257,
+      "v": 382,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Gadgetzan",
       "standing": "Friendly",
-      "v": 4960,
+      "v": 5085,
       "max": 6000,
       "tier": 4
      }
@@ -21425,9 +21451,9 @@
    "collections": {
     "mounts": 2,
     "pets": 1,
-    "toys": 0
+    "toys": 1
    },
-   "questsDone": 895
+   "questsDone": 962
   },
   {
    "friend": "Daytona",
