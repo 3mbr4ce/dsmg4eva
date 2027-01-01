@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798766090308,
+ "generatedAt": 1798774835947,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -17236,7 +17236,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798676871000,
+   "lastLogin": 1798774566000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -17307,7 +17307,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 64 / 85",
       "sell": 31936,
       "desc": ""
      }
@@ -17396,7 +17396,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 85 / 85",
+      "dur": "Durability 66 / 85",
       "sell": 48982,
       "desc": ""
      }
@@ -17477,7 +17477,7 @@
       "spells": [],
       "req": "Requires Level 56",
       "reqClass": "",
-      "dur": "Durability 120 / 120",
+      "dur": "Durability 90 / 120",
       "sell": 33256,
       "desc": ""
      }
@@ -17550,7 +17550,7 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 40 / 40",
+      "dur": "Durability 31 / 40",
       "sell": 18481,
       "desc": "",
       "set": {
@@ -17654,7 +17654,7 @@
       ],
       "req": "",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 14593,
       "desc": "",
       "set": {
@@ -17754,7 +17754,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Hunter",
-      "dur": "Durability 50 / 50",
+      "dur": "Durability 39 / 50",
       "sell": 50000,
       "desc": ""
      }
@@ -17812,7 +17812,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 105 / 105",
+      "dur": "Durability 82 / 105",
       "sell": 56800,
       "desc": ""
      }
@@ -17860,7 +17860,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 70 / 70",
+      "dur": "Durability 50 / 70",
       "sell": 54228,
       "desc": ""
      }
@@ -17955,34 +17955,26 @@
     {
      "slot": "TRINKET_1",
      "slotName": "Trinket 1",
-     "itemId": 22321,
-     "name": "Heart of Wyrmthalak",
-     "quality": "RARE",
+     "itemId": 12846,
+     "name": "Argent Dawn Commission",
+     "quality": "COMMON",
      "ilvl": 0,
      "inventoryType": "TRINKET",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134084.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Trinket",
       "sub": "Miscellaneous",
       "armor": "",
-      "stats": [
-       {
-        "s": "+13 Fire Resistance",
-        "neg": false,
-        "eq": false
-       }
-      ],
-      "spells": [
-       "Equip: Melee and Ranged attacks have a chance to deal 128 to 194 Fire damage. Deals 3 times as much damage to Orcs."
-      ],
-      "req": "Requires Level 56",
+      "stats": [],
+      "spells": [],
+      "req": "",
       "reqClass": "",
       "dur": "",
-      "sell": 20891,
-      "desc": ""
+      "sell": 0,
+      "desc": "Equipping this badge is an indication of service to the Argent Dawn."
      }
     },
     {
@@ -18051,7 +18043,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 100 / 100",
+      "dur": "Durability 78 / 100",
       "sell": 68297,
       "desc": "",
       "weapon": {
@@ -18099,7 +18091,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 90 / 90",
+      "dur": "Durability 67 / 90",
       "sell": 78277,
       "desc": "",
       "weapon": {
@@ -18112,7 +18104,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 1012,
+    "hk": 1013,
     "rank": 2,
     "rankName": "Corporal"
    },
@@ -18284,7 +18276,7 @@
    ],
    "titleCount": 1,
    "reputations": {
-    "total": 22,
+    "total": 23,
     "top": [
      {
       "name": "Stormpike Guard",
@@ -18296,7 +18288,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Revered",
-      "v": 7625,
+      "v": 7725,
       "max": 21000,
       "tier": 6
      },
