@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798809929503,
+ "generatedAt": 1798814341779,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -1315,7 +1315,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798725974000,
+   "lastLogin": 1798813516000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -1362,7 +1362,9 @@
      "quality": "UNCOMMON",
      "ilvl": 0,
      "inventoryType": "CLOAK",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Armor +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133763.jpg",
      "tt": {
       "bind": "Binds when equipped",
@@ -1399,7 +1401,7 @@
      "ilvl": 0,
      "inventoryType": "ROBE",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +2"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132661.jpg",
      "tt": {
@@ -1462,7 +1464,7 @@
      "ilvl": 0,
      "inventoryType": "WRIST",
      "enchants": [
-      "Enchanted: Stamina +2"
+      "Enchanted: Stamina +3"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132611.jpg",
      "tt": {
@@ -1612,7 +1614,7 @@
      "ilvl": 0,
      "inventoryType": "FEET",
      "enchants": [
-      "Enchanted: Stamina +3 and Armor +24"
+      "Enchanted: Stamina +3"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132540.jpg",
      "tt": {
@@ -1841,16 +1843,16 @@
    "professions": {
     "primaries": [
      {
-      "name": "Skinning",
-      "skill": 23,
-      "max": 75,
-      "recipes": 1
+      "name": "Enchanting",
+      "skill": 150,
+      "max": 150,
+      "recipes": 16
      },
      {
-      "name": "Enchanting",
-      "skill": 37,
+      "name": "Alchemy",
+      "skill": 75,
       "max": 75,
-      "recipes": 6
+      "recipes": 11
      }
     ],
     "secondaries": [
@@ -1914,7 +1916,7 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 347
+     "v": 309
     },
     {
      "k": "attack_power",
@@ -2030,11 +2032,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 14,
+    "count": 15,
     "recent": [
+     "Journeyman Enchanter",
      "Novice Mage",
-     "Experienced Spelunker",
-     "Explore Riverglades"
+     "Experienced Spelunker"
     ]
    },
    "collections": {
@@ -5381,10 +5383,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 38,
-   "experience": 9177,
+   "experience": 53731,
    "xpToLevel": 80900,
-   "xpPct": 11.34,
-   "levelProgress": 38.11,
+   "xpPct": 66.42,
+   "levelProgress": 38.66,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5393,7 +5395,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798805143000,
+   "lastLogin": 1798814312000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5906,7 +5908,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison III (99 |4Charge:Charges;)"
+      "Instant Poison III (61 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -6005,7 +6007,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 184,
+    "hk": 186,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -6023,7 +6025,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 215,
+      "skill": 216,
       "max": 225,
       "recipes": 11
      },
@@ -6115,13 +6117,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.14,
+     "v": 7.3,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.06,
+     "v": 5.34,
      "p": 1
     },
     {
@@ -6133,13 +6135,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.39,
+     "v": 14.55,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.72,
+     "v": 4.88,
      "p": 1
     },
     {
@@ -6168,28 +6170,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6378,
+      "v": 6441,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1661,
+      "v": 1911,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4930,
+      "v": 4992,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4631,
+      "v": 4693,
       "max": 6000,
       "tier": 4
      },
@@ -6211,11 +6213,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 14,
+    "count": 15,
     "recent": [
+     "Journeyman Enchanter",
      "Novice Mage",
-     "Explore Thousand Needles",
-     "Experienced Spelunker"
+     "Explore Thousand Needles"
     ]
    },
    "collections": {
@@ -6223,7 +6225,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 358,
+   "questsDone": 367,
    "history": [
     [
      1797007550429,
@@ -6746,12 +6748,18 @@
      38.11,
      0,
      184
+    ],
+    [
+     1798814341779,
+     38.66,
+     0,
+     186
     ]
    ],
    "weekly": {
-    "levels": 3,
+    "levels": 3.55,
     "ilvl": 0,
-    "hk": 71,
+    "hk": 73,
     "rank": 0
    },
    "ding60At": null
