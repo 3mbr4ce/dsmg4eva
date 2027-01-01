@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798820031908,
+ "generatedAt": 1798820694979,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5383,10 +5383,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 38,
-   "experience": 53731,
+   "experience": 57269,
    "xpToLevel": 80900,
-   "xpPct": 66.42,
-   "levelProgress": 38.66,
+   "xpPct": 70.79,
+   "levelProgress": 38.71,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5395,7 +5395,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798817371000,
+   "lastLogin": 1798820580000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5907,8 +5907,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Instant Poison III (61 |4Charge:Charges;)"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5942,8 +5941,7 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Fiery Weapon",
-      "Crippling Poison"
+      "Enchanted: Fiery Weapon"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5971,22 +5969,27 @@
     {
      "slot": "RANGED",
      "slotName": "Ranged",
-     "itemId": 3463,
-     "name": "Silver Star",
+     "itemId": 6798,
+     "name": "Blasting Hackbut",
      "quality": "UNCOMMON",
      "ilvl": 0,
-     "inventoryType": "THROWN",
+     "inventoryType": "RANGEDRIGHT",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132330.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135613.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
-      "inv": "Thrown",
-      "sub": "Thrown",
+      "inv": "Ranged",
+      "sub": "Gun",
       "armor": "",
       "stats": [
        {
-        "s": "+4 Agility",
+        "s": "+3 Agility",
+        "neg": false,
+        "eq": false
+       },
+       {
+        "s": "+4 Stamina",
         "neg": false,
         "eq": false
        }
@@ -5994,13 +5997,13 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 200 / 200",
-      "sell": 5426,
+      "dur": "Durability 65 / 65",
+      "sell": 6386,
       "desc": "",
       "weapon": {
-       "dmg": "26 - 49 Damage",
-       "speed": "Speed 2.30",
-       "dps": "(16.3 damage per second)"
+       "dmg": "30 - 56 Damage",
+       "speed": "Speed 2.80",
+       "dps": "(15.4 damage per second)"
       }
      }
     }
@@ -6062,7 +6065,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 2970
+     "v": 3030
     },
     {
      "k": "power",
@@ -6077,12 +6080,12 @@
     {
      "k": "agility",
      "label": "Agility",
-     "v": 124
+     "v": 123
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 174
+     "v": 178
     },
     {
      "k": "intellect",
@@ -6097,17 +6100,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 1037
+     "v": 1035
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 306
+     "v": 305
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 327
+     "v": 325
     },
     {
      "k": "spell_power",
@@ -6117,13 +6120,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.3,
+     "v": 7.24,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 5.34,
+     "v": 0,
      "p": 1
     },
     {
@@ -6135,7 +6138,7 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.55,
+     "v": 14.43,
      "p": 1
     },
     {
@@ -6170,28 +6173,28 @@
      {
       "name": "Undercity",
       "standing": "Honored",
-      "v": 6441,
+      "v": 6486,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Orgrimmar",
       "standing": "Honored",
-      "v": 1911,
+      "v": 1941,
       "max": 12000,
       "tier": 5
      },
      {
       "name": "Darkspear Trolls",
       "standing": "Friendly",
-      "v": 4992,
+      "v": 5097,
       "max": 6000,
       "tier": 4
      },
      {
       "name": "Thunder Bluff",
       "standing": "Friendly",
-      "v": 4693,
+      "v": 4723,
       "max": 6000,
       "tier": 4
      },
@@ -6225,7 +6228,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 367,
+   "questsDone": 370,
    "history": [
     [
      1797007550429,
@@ -6754,10 +6757,16 @@
      38.66,
      0,
      186
+    ],
+    [
+     1798820694978,
+     38.71,
+     0,
+     186
     ]
    ],
    "weekly": {
-    "levels": 3.55,
+    "levels": 3.6,
     "ilvl": 0,
     "hk": 73,
     "rank": 0
