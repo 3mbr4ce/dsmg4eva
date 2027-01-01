@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798832323568,
+ "generatedAt": 1798833291937,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -14597,7 +14597,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798817739000,
+   "lastLogin": 1798832471000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -14687,8 +14687,8 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 16729,
-     "name": "Lightforge Spaulders",
+     "itemId": 226987,
+     "name": "Soulforge Pauldrons",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
@@ -14699,74 +14699,74 @@
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "470 Armor",
+      "armor": "507 Armor",
       "stats": [
        {
-        "s": "+10 Intellect",
+        "s": "+12 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+5 Agility",
+        "s": "+18 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Strength",
+        "s": "+5 Defense",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+15 Stamina",
+        "s": "+5 Block",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+9 Hit",
+        "s": "+9 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 55",
-      "reqClass": "",
-      "dur": "Durability 77 / 80",
-      "sell": 26064,
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 80 / 80",
+      "sell": 33385,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (4/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
+         "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Lightforge Bracers",
+         "n": "Soulforge Chest",
          "eq": false
         },
         {
-         "n": "Lightforge Breastplate",
+         "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Lightforge Gauntlets",
+         "n": "Soulforge Helm",
          "eq": false
         },
         {
-         "n": "Lightforge Legplates",
+         "n": "Soulforge Legguards",
          "eq": true
         },
         {
-         "n": "Lightforge Spaulders",
+         "n": "Soulforge Pauldrons",
          "eq": true
         },
         {
-         "n": "Lightforge Helm",
-         "eq": false
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
         }
        ],
        "effects": [
@@ -14775,7 +14775,11 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
          "on": true
         },
         {
@@ -14783,12 +14787,8 @@
          "on": true
         },
         {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -14886,11 +14886,11 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 134 / 135",
+      "dur": "Durability 135 / 135",
       "sell": 40307,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (4/8)",
+       "name": "Lightforge Armor (1/8)",
        "items": [
         {
          "n": "Lightforge Belt",
@@ -14898,7 +14898,7 @@
         },
         {
          "n": "Lightforge Boots",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Lightforge Bracers",
@@ -14914,11 +14914,11 @@
         },
         {
          "n": "Lightforge Legplates",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Lightforge Spaulders",
-         "eq": true
+         "eq": false
         },
         {
          "n": "Lightforge Helm",
@@ -14927,16 +14927,16 @@
        ],
        "effects": [
         {
-         "s": "Set: +8 All Resistances.",
-         "on": true
+         "s": "(2) Set: +8 All Resistances.",
+         "on": false
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
-         "on": true
+         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "on": false
         },
         {
-         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": true
+         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": false
         },
         {
          "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
@@ -15022,11 +15022,11 @@
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15041,12 +15041,12 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
-         "n": "Soulforge Shoulders",
-         "eq": false
+         "n": "Soulforge Pauldrons",
+         "eq": true
         },
         {
          "n": "Soulforge Waistguard",
@@ -15067,16 +15067,16 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15130,15 +15130,15 @@
       "spells": [],
       "req": "",
       "reqClass": "Classes: Paladin",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15153,12 +15153,12 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
-         "n": "Soulforge Shoulders",
-         "eq": false
+         "n": "Soulforge Pauldrons",
+         "eq": true
         },
         {
          "n": "Soulforge Waistguard",
@@ -15179,16 +15179,16 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15239,11 +15239,11 @@
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (3/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Soulforge Boots",
-         "eq": false
+         "n": "Soulforge Sabatons",
+         "eq": true
         },
         {
          "n": "Soulforge Chest",
@@ -15258,12 +15258,12 @@
          "eq": false
         },
         {
-         "n": "Soulforge Legs",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
         },
         {
-         "n": "Soulforge Shoulders",
-         "eq": false
+         "n": "Soulforge Pauldrons",
+         "eq": true
         },
         {
          "n": "Soulforge Waistguard",
@@ -15284,16 +15284,16 @@
          "on": true
         },
         {
-         "s": "(4) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Increases damage and healing done by magical spells and effects by up to 23.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15302,86 +15302,88 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 16728,
-     "name": "Lightforge Legplates",
+     "itemId": 226988,
+     "name": "Soulforge Legguards",
      "quality": "RARE",
      "ilvl": 0,
      "inventoryType": "LEGS",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "557 Armor",
+      "armor": "601 Armor",
       "stats": [
        {
-        "s": "+12 Intellect",
+        "s": "+16 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Agility",
+        "s": "+24 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Strength",
+        "s": "+9 Defense",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+14 Stamina",
+        "s": "+16 Spell Power",
         "neg": false,
-        "eq": false
+        "eq": true
        },
        {
-        "s": "+3 Mana Regeneration per 5 sec",
+        "s": "+14 Block Value",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 56",
-      "reqClass": "",
+      "req": "",
+      "reqClass": "Classes: Paladin",
       "dur": "Durability 100 / 100",
-      "sell": 36560,
+      "sell": 47002,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (4/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
+         "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Lightforge Bracers",
+         "n": "Soulforge Chest",
          "eq": false
         },
         {
-         "n": "Lightforge Breastplate",
+         "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Lightforge Gauntlets",
+         "n": "Soulforge Helm",
          "eq": false
         },
         {
-         "n": "Lightforge Legplates",
+         "n": "Soulforge Legguards",
          "eq": true
         },
         {
-         "n": "Lightforge Spaulders",
+         "n": "Soulforge Pauldrons",
          "eq": true
         },
         {
-         "n": "Lightforge Helm",
-         "eq": false
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
         }
        ],
        "effects": [
@@ -15390,7 +15392,11 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
          "on": true
         },
         {
@@ -15398,12 +15404,8 @@
          "on": true
         },
         {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15412,76 +15414,83 @@
     {
      "slot": "FEET",
      "slotName": "Feet",
-     "itemId": 16725,
-     "name": "Lightforge Boots",
-     "quality": "RARE",
+     "itemId": 226991,
+     "name": "Soulforge Sabatons",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "FEET",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132584.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Feet",
       "sub": "Plate",
-      "armor": "424 Armor",
+      "armor": "470 Armor",
       "stats": [
        {
-        "s": "+11 Strength",
+        "s": "+12 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+18 Stamina",
+        "s": "+26 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+9 Spirit",
+        "s": "+3 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+8 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 54",
-      "reqClass": "",
-      "dur": "Durability 64 / 65",
-      "sell": 24823,
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 75 / 75",
+      "sell": 35389,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (4/8)",
+       "name": "Soulforge Armor (6/8)",
        "items": [
         {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
+         "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Lightforge Bracers",
+         "n": "Soulforge Chest",
          "eq": false
         },
         {
-         "n": "Lightforge Breastplate",
+         "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Lightforge Gauntlets",
+         "n": "Soulforge Helm",
          "eq": false
         },
         {
-         "n": "Lightforge Legplates",
+         "n": "Soulforge Legguards",
          "eq": true
         },
         {
-         "n": "Lightforge Spaulders",
+         "n": "Soulforge Pauldrons",
          "eq": true
         },
         {
-         "n": "Lightforge Helm",
-         "eq": false
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
         }
        ],
        "effects": [
@@ -15490,7 +15499,11 @@
          "on": true
         },
         {
-         "s": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
          "on": true
         },
         {
@@ -15498,12 +15511,8 @@
          "on": true
         },
         {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
-        },
-        {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15741,15 +15750,42 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 97 / 100",
+      "dur": "Durability 100 / 100",
       "sell": 35098,
+      "desc": ""
+     }
+    },
+    {
+     "slot": "RANGED",
+     "slotName": "Ranged",
+     "itemId": 23201,
+     "name": "Libram of Divinity",
+     "quality": "RARE",
+     "ilvl": 0,
+     "inventoryType": "RELIC",
+     "enchants": [],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134916.jpg",
+     "tt": {
+      "bind": "Binds when picked up",
+      "unique": "",
+      "inv": "Relic",
+      "sub": "Libram",
+      "armor": "",
+      "stats": [],
+      "spells": [
+       "Equip: Causes Judgement to heal all nearby party members for 23 to 28."
+      ],
+      "req": "Requires Level 60",
+      "reqClass": "",
+      "dur": "",
+      "sell": 19045,
       "desc": ""
      }
     }
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 15,
+    "hk": 19,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -15814,47 +15850,47 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 5601
+     "v": 6216
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3482
+     "v": 3752
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 183
+     "v": 143
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 75
+     "v": 61
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 300
+     "v": 341
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 150
+     "v": 168
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 97
+     "v": 88
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6371
+     "v": 6478
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 546
+     "v": 466
     },
     {
      "k": "ranged_attack_power",
@@ -15864,42 +15900,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 143
+     "v": 181
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 11,
+     "v": 10.29,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 2.6,
+     "v": 1.89,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.5,
+     "v": 12.81,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.18,
+     "v": 7.47,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 13.43,
+     "v": 14.43,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 7.68,
+     "v": 9.68,
      "p": 1
     },
     {
@@ -15917,7 +15953,7 @@
    ],
    "titleCount": 0,
    "reputations": {
-    "total": 19,
+    "total": 20,
     "top": [
      {
       "name": "Stormwind",
@@ -15950,7 +15986,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 4439,
+      "v": 5434,
       "max": 12000,
       "tier": 5
      },
@@ -15977,7 +16013,7 @@
     "pets": 5,
     "toys": 2
    },
-   "questsDone": 1143
+   "questsDone": 1184
   },
   {
    "friend": "Gareth",
