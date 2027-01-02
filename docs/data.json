@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798884678194,
+ "generatedAt": 1798887226195,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -5337,10 +5337,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 39,
-   "experience": 10578,
+   "experience": 36651,
    "xpToLevel": 85700,
-   "xpPct": 12.34,
-   "levelProgress": 39.12,
+   "xpPct": 42.77,
+   "levelProgress": 39.43,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5349,7 +5349,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798844924000,
+   "lastLogin": 1798886784000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5388,7 +5388,7 @@
       "spells": [],
       "req": "Requires Level 31",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 2871,
       "desc": ""
      }
@@ -5470,7 +5470,7 @@
       "spells": [],
       "req": "Requires Level 37",
       "reqClass": "",
-      "dur": "Durability 44 / 50",
+      "dur": "Durability 41 / 50",
       "sell": 4926,
       "desc": ""
      }
@@ -5554,7 +5554,7 @@
       "spells": [],
       "req": "Requires Level 38",
       "reqClass": "",
-      "dur": "Durability 80 / 85",
+      "dur": "Durability 78 / 85",
       "sell": 7071,
       "desc": ""
      }
@@ -5663,7 +5663,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 3019,
       "desc": ""
      }
@@ -5704,7 +5704,7 @@
       "spells": [],
       "req": "Requires Level 36",
       "reqClass": "",
-      "dur": "Durability 30 / 30",
+      "dur": "Durability 29 / 30",
       "sell": 3073,
       "desc": ""
      }
@@ -5742,7 +5742,7 @@
       "spells": [],
       "req": "",
       "reqClass": "",
-      "dur": "Durability 61 / 65",
+      "dur": "Durability 59 / 65",
       "sell": 5403,
       "desc": ""
      }
@@ -5862,7 +5862,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison III (87 |4Charge:Charges;)"
+      "Instant Poison III (103 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5877,7 +5877,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 59 / 65",
+      "dur": "Durability 58 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5897,7 +5897,7 @@
      "inventoryType": "WEAPON",
      "enchants": [
       "Enchanted: Fiery Weapon",
-      "Instant Poison III (93 |4Charge:Charges;)"
+      "Crippling Poison"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135646.jpg",
      "tt": {
@@ -5912,7 +5912,7 @@
       ],
       "req": "Requires Level 27",
       "reqClass": "",
-      "dur": "Durability 60 / 65",
+      "dur": "Durability 59 / 65",
       "sell": 6522,
       "desc": "",
       "weapon": {
@@ -5966,7 +5966,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 187,
+    "hk": 188,
     "rank": 0,
     "rankName": "Unranked"
    },
@@ -5984,7 +5984,7 @@
     "primaries": [
      {
       "name": "Mining",
-      "skill": 218,
+      "skill": 225,
       "max": 225,
       "recipes": 11
      },
@@ -6076,7 +6076,7 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 7.03,
+     "v": 7.11,
      "p": 1
     },
     {
@@ -6094,13 +6094,13 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 14.12,
+     "v": 14.16,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 4.76,
+     "v": 4.8,
      "p": 1
     },
     {
@@ -6155,16 +6155,16 @@
       "tier": 4
      },
      {
-      "name": "Gelkis Clan Centaur",
+      "name": "Ratchet",
       "standing": "Friendly",
-      "v": 810,
+      "v": 985,
       "max": 6000,
       "tier": 4
      },
      {
-      "name": "Ratchet",
+      "name": "Gelkis Clan Centaur",
       "standing": "Friendly",
-      "v": 722,
+      "v": 810,
       "max": 6000,
       "tier": 4
      }
@@ -6184,7 +6184,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 375,
+   "questsDone": 382,
    "history": [
     [
      1797007550429,
@@ -6737,12 +6737,18 @@
      39.12,
      0,
      187
+    ],
+    [
+     1798887226194,
+     39.43,
+     0,
+     188
     ]
    ],
    "weekly": {
-    "levels": 4.01,
+    "levels": 4.32,
     "ilvl": 0,
-    "hk": 74,
+    "hk": 75,
     "rank": 0
    },
    "ding60At": null
