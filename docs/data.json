@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798854019986,
+ "generatedAt": 1798866736692,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -9515,7 +9515,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798846082000,
+   "lastLogin": 1798866092000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -9589,7 +9589,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 58 / 60",
+      "dur": "Durability 56 / 60",
       "sell": 21651,
       "desc": ""
      }
@@ -9821,7 +9821,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 113 / 120",
+      "dur": "Durability 111 / 120",
       "sell": 40278,
       "desc": ""
      }
@@ -9882,7 +9882,7 @@
       "spells": [],
       "req": "Requires Level 52",
       "reqClass": "",
-      "dur": "Durability 29 / 35",
+      "dur": "Durability 27 / 35",
       "sell": 10726,
       "desc": "",
       "set": {
@@ -10044,7 +10044,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Rogue",
-      "dur": "Durability 36 / 40",
+      "dur": "Durability 35 / 40",
       "sell": 50000,
       "desc": ""
      }
@@ -10149,7 +10149,7 @@
       "spells": [],
       "req": "Requires Level 54",
       "reqClass": "",
-      "dur": "Durability 48 / 50",
+      "dur": "Durability 44 / 50",
       "sell": 17812,
       "desc": "",
       "set": {
@@ -10359,7 +10359,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Instant Poison VI (221 |4Charge:Charges;)"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7816732.jpg",
      "tt": {
@@ -10393,7 +10394,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 62 / 75",
+      "dur": "Durability 60 / 75",
       "sell": 109620,
       "desc": "",
       "weapon": {
@@ -10412,7 +10413,8 @@
      "ilvl": 0,
      "inventoryType": "WEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Crusader",
+      "Crippling Poison II"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135648.jpg",
      "tt": {
@@ -10431,7 +10433,7 @@
       "spells": [],
       "req": "Requires Level 57",
       "reqClass": "",
-      "dur": "Durability 45 / 65",
+      "dur": "Durability 43 / 65",
       "sell": 54840,
       "desc": "",
       "weapon": {
@@ -10495,7 +10497,7 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 931,
+    "hk": 964,
     "rank": 1,
     "rankName": "Private"
    },
@@ -10503,15 +10505,19 @@
     "trees": [
      {
       "name": "Assassination",
-      "points": 16
+      "points": 12
      },
      {
       "name": "Combat",
-      "points": 35
+      "points": 8
+     },
+     {
+      "name": "Subtlety",
+      "points": 31
      }
     ],
-    "split": "16/35",
-    "main": "Combat"
+    "split": "12/8/31",
+    "main": "Subtlety"
    },
    "professions": {
     "primaries": [
@@ -10565,7 +10571,7 @@
     {
      "k": "power",
      "label": "Energy",
-     "v": 115
+     "v": 105
     },
     {
      "k": "strength",
@@ -10639,7 +10645,7 @@
     {
      "k": "parry",
      "label": "Parry",
-     "v": 6.88,
+     "v": 4.88,
      "p": 1
     },
     {
