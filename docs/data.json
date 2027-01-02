@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798905237460,
+ "generatedAt": 1798906344232,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -2119,7 +2119,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798898845000,
+   "lastLogin": 1798905568000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -5347,10 +5347,10 @@
    "surname": "Li",
    "fullName": "Mahj Li",
    "level": 40,
-   "experience": 2133,
+   "experience": 6033,
    "xpToLevel": 90700,
-   "xpPct": 2.35,
-   "levelProgress": 40.02,
+   "xpPct": 6.65,
+   "levelProgress": 40.07,
    "className": "Rogue",
    "classId": 4,
    "race": "Undead",
@@ -5359,7 +5359,7 @@
    "faction": "HORDE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798904423000,
+   "lastLogin": 1798906189000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -6085,9 +6085,9 @@
      },
      {
       "name": "First Aid",
-      "skill": 225,
-      "max": 225,
-      "recipes": 14
+      "skill": 262,
+      "max": 300,
+      "recipes": 15
      }
     ]
    },
@@ -6265,7 +6265,7 @@
     "pets": 2,
     "toys": 1
    },
-   "questsDone": 414,
+   "questsDone": 415,
    "history": [
     [
      1797007550429,
@@ -6842,10 +6842,16 @@
      40.02,
      0,
      192
+    ],
+    [
+     1798906344232,
+     40.07,
+     0,
+     192
     ]
    ],
    "weekly": {
-    "levels": 4.91,
+    "levels": 4.96,
     "ilvl": 0,
     "hk": 79,
     "rank": 0
@@ -14711,48 +14717,114 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 0,
-   "lastLogin": 1798879018000,
+   "lastLogin": 1798905327000,
    "apiItemLevel": 0,
    "gear": [
     {
      "slot": "HEAD",
      "slotName": "Head",
-     "itemId": 22411,
-     "name": "Helm of the Executioner",
-     "quality": "RARE",
+     "itemId": 226989,
+     "name": "Soulforge Faceguard",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "HEAD",
-     "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133069.jpg",
+     "enchants": [
+      "Enchanted: HP +150"
+     ],
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133076.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Head",
       "sub": "Plate",
-      "armor": "534 Armor",
+      "armor": "556 Armor",
       "stats": [
        {
-        "s": "+15 Strength",
+        "s": "+18 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+23 Stamina",
+        "s": "+33 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Hit",
+        "s": "+4 Defense",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+13 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 80 / 80",
-      "sell": 30173,
-      "desc": ""
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 100 / 100",
+      "sell": 35135,
+      "desc": "",
+      "set": {
+       "name": "Soulforge Armor (8/8)",
+       "items": [
+        {
+         "n": "Soulforge Sabatons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Chestguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Handguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Faceguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Pauldrons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +8 All Resistances.",
+         "on": true
+        },
+        {
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
+        },
+        {
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
+        }
+       ]
+      }
      }
     },
     {
@@ -14848,23 +14920,23 @@
       "sell": 33385,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -14957,108 +15029,110 @@
     {
      "slot": "CHEST",
      "slotName": "Chest",
-     "itemId": 16726,
-     "name": "Lightforge Breastplate",
-     "quality": "RARE",
+     "itemId": 226992,
+     "name": "Soulforge Chestguards",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "CHEST",
-     "enchants": [],
+     "enchants": [
+      "Enchanted: Defense +4 and Stamina +10"
+     ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/132738.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Chest",
       "sub": "Plate",
-      "armor": "657 Armor",
+      "armor": "684 Armor",
       "stats": [
        {
-        "s": "+16 Intellect",
+        "s": "+18 Intellect",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+13 Strength",
+        "s": "+29 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+21 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+7 Critical Strike",
+        "s": "+5 Defense",
         "neg": false,
         "eq": true
        },
        {
-        "s": "+8 Spirit",
+        "s": "+12 Expertise",
+        "neg": false,
+        "eq": true
+       },
+       {
+        "s": "+14 Spell Power",
         "neg": false,
         "eq": true
        }
       ],
       "spells": [],
-      "req": "Requires Level 58",
-      "reqClass": "",
-      "dur": "Durability 135 / 135",
-      "sell": 40307,
+      "req": "",
+      "reqClass": "Classes: Paladin",
+      "dur": "Durability 165 / 165",
+      "sell": 47447,
       "desc": "",
       "set": {
-       "name": "Lightforge Armor (1/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
-         "n": "Lightforge Belt",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Boots",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Bracers",
-         "eq": false
-        },
-        {
-         "n": "Lightforge Breastplate",
+         "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Lightforge Gauntlets",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
-         "n": "Lightforge Legplates",
-         "eq": false
+         "n": "Soulforge Handguards",
+         "eq": true
         },
         {
-         "n": "Lightforge Spaulders",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
-         "n": "Lightforge Helm",
-         "eq": false
+         "n": "Soulforge Legguards",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Pauldrons",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Waistguard",
+         "eq": true
+        },
+        {
+         "n": "Soulforge Wristguards",
+         "eq": true
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: +8 All Resistances.",
-         "on": false
+         "s": "Set: +8 All Resistances.",
+         "on": true
         },
         {
-         "s": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
-         "on": false
+         "s": "Set: Restores 8 mana per 5 sec.",
+         "on": true
         },
         {
-         "s": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
-         "on": false
+         "s": "Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+         "on": true
         },
         {
-         "s": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
-         "on": false
+         "s": "Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+         "on": true
         },
         {
-         "s": "(6) Set: Restores 8 mana per 5 sec.",
-         "on": false
+         "s": "Set: Increases damage and healing done by magical spells and effects by up to 23.",
+         "on": true
         }
        ]
       }
@@ -15161,23 +15235,23 @@
       "sell": 22263,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -15273,23 +15347,23 @@
       "sell": 18038,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -15378,23 +15452,23 @@
       "sell": 22344,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -15490,23 +15564,23 @@
       "sell": 47002,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -15597,23 +15671,23 @@
       "sell": 35389,
       "desc": "",
       "set": {
-       "name": "Soulforge Armor (6/8)",
+       "name": "Soulforge Armor (8/8)",
        "items": [
         {
          "n": "Soulforge Sabatons",
          "eq": true
         },
         {
-         "n": "Soulforge Chest",
-         "eq": false
+         "n": "Soulforge Chestguards",
+         "eq": true
         },
         {
          "n": "Soulforge Handguards",
          "eq": true
         },
         {
-         "n": "Soulforge Helm",
-         "eq": false
+         "n": "Soulforge Faceguard",
+         "eq": true
         },
         {
          "n": "Soulforge Legguards",
@@ -15989,17 +16063,17 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 6216
+     "v": 6786
     },
     {
      "k": "power",
      "label": "Mana",
-     "v": 3752
+     "v": 4052
     },
     {
      "k": "strength",
      "label": "Strength",
-     "v": 143
+     "v": 115
     },
     {
      "k": "agility",
@@ -16009,27 +16083,27 @@
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 341
+     "v": 369
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 168
+     "v": 188
     },
     {
      "k": "spirit",
      "label": "Spirit",
-     "v": 88
+     "v": 80
     },
     {
      "k": "armor",
      "label": "Armor",
-     "v": 6478
+     "v": 6530
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 466
+     "v": 410
     },
     {
      "k": "ranged_attack_power",
@@ -16039,42 +16113,42 @@
     {
      "k": "spell_power",
      "label": "Spell power",
-     "v": 181
+     "v": 208
     },
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 10.29,
+     "v": 9.79,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 1.93,
+     "v": 1.63,
      "p": 1
     },
     {
      "k": "spell_crit",
      "label": "Spell crit",
-     "v": 12.81,
+     "v": 12.64,
      "p": 1
     },
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 7.47,
+     "v": 7.99,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 14.43,
+     "v": 14.95,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 9.68,
+     "v": 10.2,
      "p": 1
     },
     {
@@ -16111,7 +16185,7 @@
      {
       "name": "Argent Dawn",
       "standing": "Honored",
-      "v": 6684,
+      "v": 7717,
       "max": 12000,
       "tier": 5
      },
@@ -16140,11 +16214,11 @@
    },
    "achievements": {
     "points": 0,
-    "count": 16,
+    "count": 19,
     "recent": [
-     "Journeyman Alchemist",
-     "Journeyman Leatherworker",
-     "Experienced Spelunker"
+     "Lord Valthalak Laid to Rest",
+     "Journeyman Enchanter",
+     "Journeyman Tailor"
     ]
    },
    "collections": {
@@ -16152,7 +16226,7 @@
     "pets": 5,
     "toys": 2
    },
-   "questsDone": 1190
+   "questsDone": 1228
   },
   {
    "friend": "Gareth",
