@@ -1,6 +1,6 @@
 {
  "app": "DSMG4EVA",
- "generatedAt": 1798906344232,
+ "generatedAt": 1798909839908,
  "region": "eu",
  "levelCap": 60,
  "weekId": "2026-12-30T07",
@@ -7413,7 +7413,7 @@
    "faction": "ALLIANCE",
    "ruleset": "PvP",
    "achievementPoints": 1,
-   "lastLogin": 1798883696000,
+   "lastLogin": 1798909418000,
    "apiItemLevel": 0,
    "gear": [
     {
@@ -7482,7 +7482,7 @@
       "spells": [],
       "req": "Requires Level 58",
       "reqClass": "",
-      "dur": "Durability 78 / 80",
+      "dur": "Durability 80 / 80",
       "sell": 30173,
       "desc": ""
      }
@@ -7543,99 +7543,81 @@
     {
      "slot": "SHOULDER",
      "slotName": "Shoulders",
-     "itemId": 280903,
-     "name": "Shoulders of Glory",
+     "itemId": 272789,
+     "name": "Premier Marshal's Plate Shoulderguards",
      "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "SHOULDER",
      "enchants": [],
-     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7699252.jpg",
+     "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135051.jpg",
      "tt": {
       "bind": "Binds when picked up",
       "unique": "",
       "inv": "Shoulder",
       "sub": "Plate",
-      "armor": "594 Armor",
+      "armor": "578 Armor",
       "stats": [
        {
-        "s": "+13 Agility",
+        "s": "+14 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+19 Strength",
+        "s": "+27 Stamina",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+19 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+10 Expertise",
+        "s": "+14 Critical Strike",
         "neg": false,
         "eq": true
-       },
-       {
-        "s": "+8 Nature Resistance",
-        "neg": false,
-        "eq": false
        }
       ],
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 97 / 100",
-      "sell": 55573,
+      "dur": "Durability 100 / 100",
+      "sell": 0,
       "desc": "",
       "set": {
-       "name": "Battlegear of Glory (1/6)",
+       "name": "Field Marshal's Battlegear (4/6)",
        "items": [
         {
-         "n": "Helm of Glory",
-         "eq": false
-        },
-        {
-         "n": "Shoulders of Glory",
+         "n": "Premier Lieutenant Commander's Plate Gauntlets",
          "eq": true
         },
         {
-         "n": "Breastplate of Glory",
+         "n": "Premier Knight-Champion's Plate Boots",
+         "eq": true
+        },
+        {
+         "n": "Premier Marshal's Plate Legguards",
+         "eq": true
+        },
+        {
+         "n": "Premier Field Marshal's Plate Armor",
          "eq": false
         },
         {
-         "n": "Gauntlets of Glory",
-         "eq": false
+         "n": "Premier Marshal's Plate Shoulderguards",
+         "eq": true
         },
         {
-         "n": "Legplates of Glory",
-         "eq": false
-        },
-        {
-         "n": "Greaves of Glory",
+         "n": "Premier Field Marshal's Plate Helm",
          "eq": false
         }
        ],
        "effects": [
         {
-         "s": "(2) Set: Increases your attack speed and casting speed by 1%.",
-         "on": false
+         "s": "Set: +20 Stamina.",
+         "on": true
         },
         {
-         "s": "(3) Set: Reduces the cooldown of your Intimidating Shout ability by 30 sec.",
-         "on": false
+         "s": "Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": true
         },
         {
-         "s": "(4) Set: Increases Attack Power against Humanoids by 36.",
-         "on": false
-        },
-        {
-         "s": "(4) Set: +24 Attack Power.",
-         "on": false
-        },
-        {
-         "s": "(5) Set: Reduces the cooldown of your Bloodrage ability by 30 sec.",
+         "s": "(6) Set: +40 Attack Power.",
          "on": false
         }
        ]
@@ -7728,7 +7710,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "",
-      "dur": "Durability 155 / 165",
+      "dur": "Durability 165 / 165",
       "sell": 60763,
       "desc": ""
      }
@@ -7791,7 +7773,7 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 53 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": ""
      }
@@ -7836,11 +7818,11 @@
       ],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 54 / 55",
+      "dur": "Durability 55 / 55",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Field Marshal's Battlegear (2/6)",
+       "name": "Field Marshal's Battlegear (4/6)",
        "items": [
         {
          "n": "Premier Lieutenant Commander's Plate Gauntlets",
@@ -7852,7 +7834,7 @@
         },
         {
          "n": "Premier Marshal's Plate Legguards",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Field Marshal's Plate Armor",
@@ -7860,7 +7842,7 @@
         },
         {
          "n": "Premier Marshal's Plate Shoulderguards",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Field Marshal's Plate Helm",
@@ -7873,8 +7855,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
-         "on": false
+         "s": "Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": true
         },
         {
          "s": "(6) Set: +40 Attack Power.",
@@ -7928,13 +7910,13 @@
     {
      "slot": "LEGS",
      "slotName": "Legs",
-     "itemId": 18380,
-     "name": "Eldritch Reinforced Legplates",
-     "quality": "RARE",
+     "itemId": 272788,
+     "name": "Premier Marshal's Plate Legguards",
+     "quality": "EPIC",
      "ilvl": 0,
      "inventoryType": "LEGS",
      "enchants": [
-      "Enchanted: Stamina +5 and Armor +40"
+      "Enchanted: Defense +4 and Stamina +10"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/134584.jpg",
      "tt": {
@@ -7942,40 +7924,73 @@
       "unique": "",
       "inv": "Legs",
       "sub": "Plate",
-      "armor": "566 Armor",
+      "armor": "693 Armor",
       "stats": [
        {
-        "s": "+9 Intellect",
+        "s": "+14 Agility",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+15 Strength",
+        "s": "+22 Strength",
         "neg": false,
         "eq": false
        },
        {
-        "s": "+20 Stamina",
-        "neg": false,
-        "eq": false
-       },
-       {
-        "s": "+14 Critical Strike",
-        "neg": false,
-        "eq": true
-       },
-       {
-        "s": "+8 Arcane Resistance",
+        "s": "+35 Stamina",
         "neg": false,
         "eq": false
        }
       ],
       "spells": [],
-      "req": "Requires Level 57",
-      "reqClass": "",
-      "dur": "Durability 96 / 100",
-      "sell": 38388,
-      "desc": ""
+      "req": "Requires Level 60",
+      "reqClass": "Classes: Warrior",
+      "dur": "Durability 120 / 120",
+      "sell": 0,
+      "desc": "",
+      "set": {
+       "name": "Field Marshal's Battlegear (4/6)",
+       "items": [
+        {
+         "n": "Premier Lieutenant Commander's Plate Gauntlets",
+         "eq": true
+        },
+        {
+         "n": "Premier Knight-Champion's Plate Boots",
+         "eq": true
+        },
+        {
+         "n": "Premier Marshal's Plate Legguards",
+         "eq": true
+        },
+        {
+         "n": "Premier Field Marshal's Plate Armor",
+         "eq": false
+        },
+        {
+         "n": "Premier Marshal's Plate Shoulderguards",
+         "eq": true
+        },
+        {
+         "n": "Premier Field Marshal's Plate Helm",
+         "eq": false
+        }
+       ],
+       "effects": [
+        {
+         "s": "Set: +20 Stamina.",
+         "on": true
+        },
+        {
+         "s": "Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": true
+        },
+        {
+         "s": "(6) Set: +40 Attack Power.",
+         "on": false
+        }
+       ]
+      }
      }
     },
     {
@@ -8016,11 +8031,11 @@
       "spells": [],
       "req": "Requires Level 60",
       "reqClass": "Classes: Warrior",
-      "dur": "Durability 72 / 75",
+      "dur": "Durability 75 / 75",
       "sell": 0,
       "desc": "",
       "set": {
-       "name": "Field Marshal's Battlegear (2/6)",
+       "name": "Field Marshal's Battlegear (4/6)",
        "items": [
         {
          "n": "Premier Lieutenant Commander's Plate Gauntlets",
@@ -8032,7 +8047,7 @@
         },
         {
          "n": "Premier Marshal's Plate Legguards",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Field Marshal's Plate Armor",
@@ -8040,7 +8055,7 @@
         },
         {
          "n": "Premier Marshal's Plate Shoulderguards",
-         "eq": false
+         "eq": true
         },
         {
          "n": "Premier Field Marshal's Plate Helm",
@@ -8053,8 +8068,8 @@
          "on": true
         },
         {
-         "s": "(3) Set: Reduces the cooldown of your Intercept ability by 5 sec.",
-         "on": false
+         "s": "Set: Reduces the cooldown of your Intercept ability by 5 sec.",
+         "on": true
         },
         {
          "s": "(6) Set: +40 Attack Power.",
@@ -8225,7 +8240,8 @@
      "ilvl": 0,
      "inventoryType": "TWOHWEAPON",
      "enchants": [
-      "Enchanted: Crusader"
+      "Enchanted: Weapon Chain - Immune Disarm",
+      "Sharpened +8"
      ],
      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/7957675.jpg",
      "tt": {
@@ -8310,9 +8326,9 @@
    ],
    "itemLevel": 0,
    "pvp": {
-    "hk": 4354,
-    "rank": 11,
-    "rankName": "Commander"
+    "hk": 4814,
+    "rank": 12,
+    "rankName": "Marshal"
    },
    "spec": {
     "trees": [
@@ -8375,7 +8391,7 @@
     {
      "k": "health",
      "label": "Health",
-     "v": 7559
+     "v": 7979
     },
     {
      "k": "power",
@@ -8385,22 +8401,22 @@
     {
      "k": "strength",
      "label": "Strength",
-     "v": 314
+     "v": 316
     },
     {
      "k": "agility",
      "label": "Agility",
-     "v": 158
+     "v": 159
     },
     {
      "k": "stamina",
      "label": "Stamina",
-     "v": 410
+     "v": 438
     },
     {
      "k": "intellect",
      "label": "Intellect",
-     "v": 43
+     "v": 34
     },
     {
      "k": "spirit",
@@ -8410,17 +8426,17 @@
     {
      "k": "armor",
      "label": "Armor",
-     "v": 4616
+     "v": 4689
     },
     {
      "k": "attack_power",
      "label": "Attack power",
-     "v": 830
+     "v": 834
     },
     {
      "k": "ranged_attack_power",
      "label": "Ranged attack power",
-     "v": 398
+     "v": 400
     },
     {
      "k": "spell_power",
@@ -8430,13 +8446,13 @@
     {
      "k": "melee_crit",
      "label": "Melee crit",
-     "v": 22.4,
+     "v": 22.45,
      "p": 1
     },
     {
      "k": "ranged_crit",
      "label": "Ranged crit",
-     "v": 11.32,
+     "v": 11.37,
      "p": 1
     },
     {
@@ -8448,19 +8464,19 @@
     {
      "k": "dodge",
      "label": "Dodge",
-     "v": 8.9,
+     "v": 9.11,
      "p": 1
     },
     {
      "k": "parry",
      "label": "Parry",
-     "v": 5,
+     "v": 5.16,
      "p": 1
     },
     {
      "k": "block",
      "label": "Block",
-     "v": 5,
+     "v": 5.16,
      "p": 1
     },
     {
@@ -8476,7 +8492,7 @@
      "p": 1
     }
    ],
-   "title": "Commander Steppenwolf",
+   "title": "Marshal Steppenwolf",
    "titleCount": 1,
    "reputations": {
     "total": 25,
